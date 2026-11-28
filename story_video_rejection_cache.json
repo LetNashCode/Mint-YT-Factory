@@ -5541,8 +5541,8 @@
       "source_url": "https://archive.org/details/amelia.-earhart.-docu.-final",
       "person": "Amelia Earhart",
       "start": 5.0,
-      "reason": "The video shows modern commercial airplane footage (takeoff and modern wing view), which is anachronistic and irrelevant as historical context for Amelia Earhart's 1930s aviation career.",
-      "reviewed_at": 1792143773.1344182
+      "reason": "The footage shows generic modern aircraft taking off and in flight, which relates generally to aviation and Amelia Earhart's biography, but does not depict historical events or Earhart herself.",
+      "reviewed_at": 1795893048.4097419
     },
     "f42badd0161a5c634181032e": {
       "kind": "segment_rejection",
@@ -5550,8 +5550,8 @@
       "source_url": "https://archive.org/details/amelia.-earhart.-docu.-final",
       "person": "Amelia Earhart",
       "start": 31.79,
-      "reason": "The footage shows an unidentified young person being interviewed, which has no connection to Amelia Earhart or her life story.",
-      "reviewed_at": 1792143803.415339
+      "reason": "The sampled frames show a contemporary youth in a modern chair wearing a face mask, which is unrelated to historical archival footage of Amelia Earhart.",
+      "reviewed_at": 1795893053.2728038
     },
     "0f9e2726466646dfc3403310": {
       "kind": "segment_rejection",
@@ -5559,8 +5559,8 @@
       "source_url": "https://archive.org/details/lAuHWL4U8jv7b6h7wprCTfYWIoCQnH",
       "person": "Amelia Earhart",
       "start": 5.0,
-      "reason": "The sampled frames only show title cards and distributor logos from a 1937 newsreel compilation ('The News Parade of the Year'). Amelia Earhart is not visible, and the segment contains no footage illustrating her life or disappearance.",
-      "reviewed_at": 1792143811.9152286
+      "reason": "The sampled frames only show title cards and distributor logos from a 1937 newsreel compilation. Amelia Earhart is not visible in any of the frames, and the segment does not depict her life or disappearance.",
+      "reviewed_at": 1795893069.674609
     },
     "8102d5dff52819c0c396d160": {
       "kind": "segment_rejection",
@@ -5568,8 +5568,8 @@
       "source_url": "https://archive.org/details/lAuHWL4U8jv7b6h7wprCTfYWIoCQnH",
       "person": "Amelia Earhart",
       "start": 48.85,
-      "reason": "The footage shows archival newsreel content about the Spanish Civil War and military operations in 1937, which has no connection to Amelia Earhart's biography.",
-      "reviewed_at": 1792143820.5956664
+      "reason": "The footage shows unrelated historical events from 1937 such as the Spanish Civil War and military scenes, with no connection to Amelia Earhart's life or disappearance.",
+      "reviewed_at": 1795893075.373895
     },
     "722e6d8236593483ba3c8392": {
       "kind": "segment_rejection",
@@ -5577,8 +5577,8 @@
       "source_url": "https://archive.org/details/42424-europes-powder-keg-vwr",
       "person": "Amelia Earhart",
       "start": 5.0,
-      "reason": "The sampled frames only show title cards and distributor splash screens with no footage of Amelia Earhart or her life.",
-      "reviewed_at": 1792143828.2611134
+      "reason": "The sampled frames only show title cards and distributor copyright screens, with no actual footage of Amelia Earhart or her historical context.",
+      "reviewed_at": 1795893079.5937443
     },
     "6ca5b87d3484856bf8fb433c": {
       "kind": "segment_rejection",
@@ -5586,8 +5586,8 @@
       "source_url": "https://archive.org/details/42424-europes-powder-keg-vwr",
       "person": "Amelia Earhart",
       "start": 48.85,
-      "reason": "The video segment shows archival footage of the Spanish Civil War (artillery, explosions, soldiers), which has no connection to Amelia Earhart's biography other than being part of the same general 1937 newsreel compilation.",
-      "reviewed_at": 1792143838.4558148
+      "reason": "The footage shows archival newsreel content about the Spanish Civil War and military operations in 1937, but Amelia Earhart is not visible in any of the sampled frames, and the segment has no direct or meaningful connection to her biography.",
+      "reviewed_at": 1795893085.475251
     },
     "f08f5865a9a017ba10a0ec91": {
       "kind": "segment_rejection",
@@ -6054,8 +6054,8 @@
       "source_url": "https://archive.org/details/cg_0740-Miami_Watersports_Complex_at_Amelia_Earhart_Park",
       "person": "Amelia Earhart",
       "start": 0.7,
-      "reason": "The video shows modern watersports at Amelia Earhart Park in 2015, which has no connection to the historical aviator Amelia Earhart herself beyond sharing a name.",
-      "reviewed_at": 1792231214.042168
+      "reason": "The footage shows modern wakeboarding at Amelia Earhart Park in Florida (2015), which has no historical connection to the aviator Amelia Earhart herself beyond sharing a namesake park location.",
+      "reviewed_at": 1795893111.955268
     },
     "3225c532214200a660e81a9c": {
       "kind": "segment_rejection",
@@ -8274,8 +8274,8 @@
       "source_url": "https://archive.org/details/Louis_Armstrong_International_Airport_Expansion_Announcement",
       "person": "Louis Armstrong",
       "start": 5.0,
-      "reason": "The footage shows a press conference featuring Mayor Mitch Landrieu and other officials announcing the expansion of the Louis Armstrong International Airport in 2013. Louis Armstrong is deceased (died 1971) and is not present or visible in the video; this is modern news footage about an airport named after him, not archival footage of Louis Armstrong himself.",
-      "reviewed_at": 1792785431.6607637
+      "reason": "The footage shows a press conference about the Louis Armstrong International Airport expansion featuring Mayor Mitch Landrieu in 2013, but the subject Louis Armstrong is not visible (as he passed away in 1971), making this modern news footage unusable as archival biographical material for the subject.",
+      "reviewed_at": 1795892049.7043493
     },
     "bc20b7c1ae5cbb5020918246": {
       "kind": "segment_rejection",
@@ -8283,8 +8283,8 @@
       "source_url": "https://archive.org/details/Louis_Armstrong_International_Airport_Expansion_Announcement",
       "person": "Louis Armstrong",
       "start": 140.21,
-      "reason": "The footage shows a press conference about the Louis Armstrong International Airport expansion, featuring Mayor Mitch Landrieu speaking. Louis Armstrong himself is not visible in any frame, and the video depicts a modern political event rather than historical footage of Louis Armstrong's life.",
-      "reviewed_at": 1792785439.2478297
+      "reason": "The footage shows a press conference featuring politician Mitch Landrieu discussing the expansion of the Louis Armstrong International Airport. Louis Armstrong is not visible, and the video depicts modern airport administration rather than historical context about Armstrong's life or career.",
+      "reviewed_at": 1795892054.5617375
     },
     "5b3cc1ed8f9af1a298d299f2": {
       "kind": "segment_rejection",
@@ -15898,6 +15898,596 @@
       "start": 1085.08,
       "reason": "The frames show William Everson being interviewed, not Alfred Hitchcock, making this footage unusable for depicting Hitchcock.",
       "reviewed_at": 1795875698.3256254
+    },
+    "1dbbb8a8deaac5a6cdfa8500": {
+      "kind": "segment_rejection",
+      "source_id": "archive:Meisie123-OSayaARRahmanFeaturingMIA839",
+      "source_url": "https://archive.org/details/Meisie123-OSayaARRahmanFeaturingMIA839",
+      "person": "A. R. Rahman",
+      "start": 114.41,
+      "reason": "The footage shows scenes from the music video for 'O Saya' by A. R. Rahman from Slumdog Millionaire, serving as valid biographical illustration of his work, though A. R. Rahman himself is not visible in the frames.",
+      "reviewed_at": 1795891628.504384
+    },
+    "8177960fbeb5a4321a13f208": {
+      "kind": "segment_rejection",
+      "source_id": "archive:Meisie123-OSayaARRahmanFeaturingMIA839",
+      "source_url": "https://archive.org/details/Meisie123-OSayaARRahmanFeaturingMIA839",
+      "person": "A. R. Rahman",
+      "start": 161.3,
+      "reason": "The footage shows scenes from the music video 'O Saya' for the film Slumdog Millionaire, which was composed by A. R. Rahman. While A. R. Rahman is not visible in the clip, the footage serves as valid biographical illustration related to his award-winning musical career.",
+      "reviewed_at": 1795891632.5470192
+    },
+    "ec33dc2bf8cc3b1454ad85bc": {
+      "kind": "segment_rejection",
+      "source_id": "archive:a-r-rahman-us-show",
+      "source_url": "https://archive.org/details/a-r-rahman-us-show",
+      "person": "A. R. Rahman",
+      "start": 1593.51,
+      "reason": "The sampled frames show a drummer performing on stage, but A. R. Rahman is not visible in any of the footage (the person visible is a band member/percussionist). Therefore, identity criteria are not met.",
+      "reviewed_at": 1795891641.606123
+    },
+    "afb520e6b80681b661c03149": {
+      "kind": "segment_rejection",
+      "source_id": "archive:JAIHO-AFILMONARRAHMAN-TRAILER-20141211webm",
+      "source_url": "https://archive.org/details/JAIHO-AFILMONARRAHMAN-TRAILER-20141211webm",
+      "person": "A. R. Rahman",
+      "start": 5.0,
+      "reason": "The sampled frames consist entirely of production company logos, title cards, and generic cutaways (such as a microphone), with the subject, A. R. Rahman, not visible in any frame.",
+      "reviewed_at": 1795891650.4014695
+    },
+    "a76a89e2cee4884e2f9ce97d": {
+      "kind": "segment_rejection",
+      "source_id": "archive:a-r-rahman-us-show",
+      "source_url": "https://archive.org/details/a-r-rahman-us-show",
+      "person": "A. R. Rahman",
+      "start": 5.0,
+      "reason": "The sampled frames contain only corporate event titles and abstract 3D graphical intros ('Rapport Global Events'). The subject, A. R. Rahman, is not visible in any frame, and there is no usable historical context or performance footage.",
+      "reviewed_at": 1795891660.6939554
+    },
+    "3a294a308d706e3fad0e6757": {
+      "kind": "segment_rejection",
+      "source_id": "archive:a-r-rahman-us-show",
+      "source_url": "https://archive.org/details/a-r-rahman-us-show",
+      "person": "A. R. Rahman",
+      "start": 231.93,
+      "reason": "The video shows a live concert performance, but A. R. Rahman is not visible in any of the sampled frames (the performer shown is someone else playing drums/percussion). Therefore, it cannot be verified as identity footage of the subject.",
+      "reviewed_at": 1795891665.4691021
+    },
+    "0c7bd8ca689633210709c545": {
+      "kind": "segment_rejection",
+      "source_id": "archive:JAIHO-AFILMONARRAHMAN-TRAILER-20141211webm",
+      "source_url": "https://archive.org/details/JAIHO-AFILMONARRAHMAN-TRAILER-20141211webm",
+      "person": "A. R. Rahman",
+      "start": 26.42,
+      "reason": "The video segment contains archival and documentary footage related to A. R. Rahman's life and career, including interviews with associates like Alka Yagnik and Ram Gopal Varma, but A. R. Rahman himself is not clearly visible in the sampled frames.",
+      "reviewed_at": 1795891671.2704713
+    },
+    "c2bd1f1854cb93411d4df692": {
+      "kind": "segment_rejection",
+      "source_id": "archive:JAIHO-AFILMONARRAHMAN-TRAILER-20141211webm",
+      "source_url": "https://archive.org/details/JAIHO-AFILMONARRAHMAN-TRAILER-20141211webm",
+      "person": "A. R. Rahman",
+      "start": 37.12,
+      "reason": "The sampled frames show a crowd at a concert and interviews with Mani Ratnam and Danny Boyle discussing A. R. Rahman, but the subject A. R. Rahman himself is never visible in any of the five sampled frames.",
+      "reviewed_at": 1795891676.3920243
+    },
+    "b5639c4d199c154134d0956a": {
+      "kind": "segment_rejection",
+      "source_id": "archive:a-r-rahman-net-worth-2021",
+      "source_url": "https://archive.org/details/a-r-rahman-net-worth-2021",
+      "person": "A. R. Rahman",
+      "start": 73.89,
+      "reason": "The sampled frames consist entirely of static text slides with no actual filmed footage or historical context depicting A. R. Rahman.",
+      "reviewed_at": 1795891683.8011136
+    },
+    "55257e6ccdb1b4b7ff9343c0": {
+      "kind": "segment_rejection",
+      "source_id": "archive:a-r-rahman-net-worth-2021",
+      "source_url": "https://archive.org/details/a-r-rahman-net-worth-2021",
+      "person": "A. R. Rahman",
+      "start": 103.41,
+      "reason": "The frames consist entirely of static text slides with red backgrounds and text overlays, lacking any actual filmed footage or historical context.",
+      "reviewed_at": 1795891690.4481766
+    },
+    "4353992736ed6cd257232103": {
+      "kind": "segment_rejection",
+      "source_id": "archive:AlaipayutheySeptemberMadhamVideoA.R.Rahman",
+      "source_url": "https://archive.org/details/AlaipayutheySeptemberMadhamVideoA.R.Rahman",
+      "person": "A. R. Rahman",
+      "start": 154.11,
+      "reason": "The footage shows a music video clip featuring dancers on a beach, which relates to A. R. Rahman's work as a music composer, but the subject himself is not visible in the sampled frames.",
+      "reviewed_at": 1795891695.635996
+    },
+    "feee6e6bb0cd21f62b4f7591": {
+      "kind": "segment_rejection",
+      "source_id": "archive:AlaipayutheySeptemberMadhamVideoA.R.Rahman",
+      "source_url": "https://archive.org/details/AlaipayutheySeptemberMadhamVideoA.R.Rahman",
+      "person": "A. R. Rahman",
+      "start": 218.02,
+      "reason": "The footage shows a song and dance sequence from the film 'Alaipayuthey' for which A. R. Rahman composed the music, serving as biographical illustration of his work, though A. R. Rahman himself is not visible in the frames.",
+      "reviewed_at": 1795891700.4288712
+    },
+    "948f575c613001e939f89b87": {
+      "kind": "segment_rejection",
+      "source_id": "archive:a-r-rahman-at-royal-albert-hall-london",
+      "source_url": "https://archive.org/details/a-r-rahman-at-royal-albert-hall-london",
+      "person": "A. R. Rahman",
+      "start": 5.0,
+      "reason": "The sampled frames show an orchestra performance at Royal Albert Hall, but A. R. Rahman is not clearly visible in the footage. Therefore, it cannot be used for identity footage.",
+      "reviewed_at": 1795891709.988027
+    },
+    "c0d986f72d54d2038714ff99": {
+      "kind": "segment_rejection",
+      "source_id": "archive:a-r-rahman-at-royal-albert-hall-london",
+      "source_url": "https://archive.org/details/a-r-rahman-at-royal-albert-hall-london",
+      "person": "A. R. Rahman",
+      "start": 33.62,
+      "reason": "The sampled frames show an orchestra performance at the Royal Albert Hall, but A. R. Rahman is not clearly visible or identifiable in any of the frames.",
+      "reviewed_at": 1795891715.1275866
+    },
+    "ace7fc1297c4c4dddebb7034": {
+      "kind": "segment_rejection",
+      "source_id": "archive:MoonLandingHoaxApolloPresidentKennedyWaltDisneyBullshitMoonHoax",
+      "source_url": "https://archive.org/details/MoonLandingHoaxApolloPresidentKennedyWaltDisneyBullshitMoonHoax",
+      "person": "Walt Disney",
+      "start": 5.0,
+      "reason": "The video segment contains title cards and text overlays with no actual filmed footage or visual representation of Walt Disney.",
+      "reviewed_at": 1795891769.9931395
+    },
+    "ce009bf4ae8837552f2bc47b": {
+      "kind": "segment_rejection",
+      "source_id": "archive:MoonLandingHoaxApolloPresidentKennedyWaltDisneyBullshitMoonHoax",
+      "source_url": "https://archive.org/details/MoonLandingHoaxApolloPresidentKennedyWaltDisneyBullshitMoonHoax",
+      "person": "Walt Disney",
+      "start": 14.56,
+      "reason": "The footage shows title cards and stock shots related to a conspiracy video ('Moon Landing Hoax') with no direct relevance to Walt Disney's biography.",
+      "reviewed_at": 1795891774.5961328
+    },
+    "c40668eb919a0324c7f9f6cb": {
+      "kind": "segment_rejection",
+      "source_id": "archive:MoonHoaxApollo16WaltDisneyPanelVanVehicleIsSeenOnTheSecondTVCameraInTheNevadaFakeMoonBay",
+      "source_url": "https://archive.org/details/MoonHoaxApollo16WaltDisneyPanelVanVehicleIsSeenOnTheSecondTVCameraInTheNevadaFakeMoonBay",
+      "person": "Walt Disney",
+      "start": 34.06,
+      "reason": "The footage is from a conspiracy theory video about Apollo 16 and has no genuine biographical connection to Walt Disney.",
+      "reviewed_at": 1795891779.8144257
+    },
+    "fa1689d24f063a9b1ad1d24c": {
+      "kind": "segment_rejection",
+      "source_id": "archive:MoonHoaxApollo16WaltDisneyPanelVanVehicleIsSeenOnTheSecondTVCameraInTheNevadaFakeMoonBay",
+      "source_url": "https://archive.org/details/MoonHoaxApollo16WaltDisneyPanelVanVehicleIsSeenOnTheSecondTVCameraInTheNevadaFakeMoonBay",
+      "person": "Walt Disney",
+      "start": 43.75,
+      "reason": "The video segment shows a blurry television screen displaying purported Apollo 16 footage, which has no connection to Walt Disney's life or biography despite the conspiracy theory title.",
+      "reviewed_at": 1795891783.7521012
+    },
+    "7fa3cf7d1632fd76749df4e2": {
+      "kind": "segment_rejection",
+      "source_id": "archive:MoonLandingHoaxApollo11PresidentNixonAdmitsApolloIswaltDisney",
+      "source_url": "https://archive.org/details/MoonLandingHoaxApollo11PresidentNixonAdmitsApolloIswaltDisney",
+      "person": "Walt Disney",
+      "start": 141.25,
+      "reason": "The video segment features archival footage of Richard Nixon and helicopters, but does not show Walt Disney, nor does it provide valid biographical illustration for his life.",
+      "reviewed_at": 1795891788.735058
+    },
+    "e2a6d59cec48e4965bc3c96a": {
+      "kind": "segment_rejection",
+      "source_id": "archive:MoonLandingHoaxApollo11PresidentNixonAdmitsApolloIswaltDisney",
+      "source_url": "https://archive.org/details/MoonLandingHoaxApollo11PresidentNixonAdmitsApolloIswaltDisney",
+      "person": "Walt Disney",
+      "start": 199.65,
+      "reason": "The footage shows unrelated aerospace/helicopter archival content with conspiracy text overlay and does not feature Walt Disney or any relevant biographical context.",
+      "reviewed_at": 1795891794.105831
+    },
+    "795a4b5d580ec5fdf2b26809": {
+      "kind": "segment_rejection",
+      "source_id": "archive:MoonLandingHoaxApollo11WalterCronkiteAdmitsApolloIswaltDisney",
+      "source_url": "https://archive.org/details/MoonLandingHoaxApollo11WalterCronkiteAdmitsApolloIswaltDisney",
+      "person": "Walt Disney",
+      "start": 320.43,
+      "reason": "The video segment consists of animated or altered low-quality clips related to a moon landing hoax conspiracy theory and does not provide valid archival footage or biographical illustration for Walt Disney.",
+      "reviewed_at": 1795891799.190391
+    },
+    "979126576ff5dde7a26aed9e": {
+      "kind": "segment_rejection",
+      "source_id": "archive:MoonLandingHoaxApollo11WalterCronkiteAdmitsApolloIswaltDisney",
+      "source_url": "https://archive.org/details/MoonLandingHoaxApollo11WalterCronkiteAdmitsApolloIswaltDisney",
+      "person": "Walt Disney",
+      "start": 455.62,
+      "reason": "The video segment is from a conspiracy theory video about the moon landing and does not feature Walt Disney or any valid historical context about his life, despite bizarre conspiracy overlays referencing his name.",
+      "reviewed_at": 1795891803.2338948
+    },
+    "1b20fb86dd383e6e9ef6682a": {
+      "kind": "segment_rejection",
+      "source_id": "archive:alien-encounter-from-new-tomorrowland-1995-walt-disney-world",
+      "source_url": "https://archive.org/details/alien-encounter-from-new-tomorrowland-1995-walt-disney-world",
+      "person": "Walt Disney",
+      "start": 1310.72,
+      "reason": "The footage shows FBI documents about UFOs and has no connection to Walt Disney, despite the metadata.",
+      "reviewed_at": 1795891814.5270555
+    },
+    "e5fb96cf9611ae19af1c18fa": {
+      "kind": "segment_rejection",
+      "source_id": "archive:alien-encounter-from-new-tomorrowland-1995-walt-disney-world",
+      "source_url": "https://archive.org/details/alien-encounter-from-new-tomorrowland-1995-walt-disney-world",
+      "person": "Walt Disney",
+      "start": 1870.31,
+      "reason": "The footage shows an interview about a 1995 Disney World attraction (Alien Encounter) and does not feature Walt Disney, who died in 1966.",
+      "reviewed_at": 1795891819.9444711
+    },
+    "387799bfc69e4ff6a495125f": {
+      "kind": "segment_rejection",
+      "source_id": "archive:dli.MoI.films.007991",
+      "source_url": "https://archive.org/details/dli.MoI.films.007991",
+      "person": "Vikram Sarabhai",
+      "start": 395.07,
+      "reason": "The footage shows archival B-roll of hands pulling books off a library shelf (including books on physics/Einstein), which serves as biographical illustration for a physicist's life, though the subject Vikram Sarabhai's face is not visible.",
+      "reviewed_at": 1795891879.9439824
+    },
+    "c80e36e1c0d28adb0e2b3834": {
+      "kind": "segment_rejection",
+      "source_id": "archive:dli.MoI.films.007991",
+      "source_url": "https://archive.org/details/dli.MoI.films.007991",
+      "person": "Vikram Sarabhai",
+      "start": 590.1,
+      "reason": "The footage shows laboratory scientific equipment, which is relevant as biographical illustration for a nuclear physicist and scientist like Vikram Sarabhai, but the subject himself is not visible.",
+      "reviewed_at": 1795891886.2488897
+    },
+    "3e562966b6b3467be8c91e25": {
+      "kind": "segment_rejection",
+      "source_id": "commons:83398160",
+      "source_url": "https://commons.wikimedia.org/wiki/File:En.Wikipedia-VideoWiki-Vikram_Sarabhai.webm",
+      "person": "Vikram Sarabhai",
+      "start": 5.0,
+      "reason": "The video consists entirely of static photographs and photo collages rather than genuine moving film footage or usable historical context.",
+      "reviewed_at": 1795891892.34761
+    },
+    "ddaefb9b5d975449be267b5d": {
+      "kind": "segment_rejection",
+      "source_id": "commons:83398160",
+      "source_url": "https://commons.wikimedia.org/wiki/File:En.Wikipedia-VideoWiki-Vikram_Sarabhai.webm",
+      "person": "Vikram Sarabhai",
+      "start": 60.16,
+      "reason": "The segment consists of unrelated computer-generated diagrams and architectural photos rather than actual footage or direct depictions of Vikram Sarabhai.",
+      "reviewed_at": 1795891904.274112
+    },
+    "4e7ffb4c0005c8c047ea22d3": {
+      "kind": "segment_rejection",
+      "source_id": "commons:125993153",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Integrated_Main_Parachute_Airdrop_Test.webm",
+      "person": "Vikram Sarabhai",
+      "start": 26.19,
+      "reason": "The video shows modern aerospace tests conducted by the Vikram Sarabhai Space Centre in November 2022, long after Vikram Sarabhai's death in 1971. It does not depict Sarabhai or historical events from his life.",
+      "reviewed_at": 1795891911.9107614
+    },
+    "2d9b4c5e189df22d601d2413": {
+      "kind": "segment_rejection",
+      "source_id": "commons:125993153",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Integrated_Main_Parachute_Airdrop_Test.webm",
+      "person": "Vikram Sarabhai",
+      "start": 36.78,
+      "reason": "The footage shows a parachute airdrop test from 2022, which occurred long after Vikram Sarabhai's death in 1971. Therefore, it lacks a concrete and defensible historical connection to his life.",
+      "reviewed_at": 1795891926.5282693
+    },
+    "8332a74112c0fb0afd5bdf55": {
+      "kind": "segment_rejection",
+      "source_id": "commons:83032173",
+      "source_url": "https://commons.wikimedia.org/wiki/File:En.Wikipedia-VideoWiki-Homi_J._Bhabha.webm",
+      "person": "Homi J. Bhabha",
+      "start": 5.0,
+      "reason": "The segment consists of static photographs and a graphic illustration rather than real moving film footage or usable historical context.",
+      "reviewed_at": 1795891944.1104205
+    },
+    "3c6df2fd7ffdd3cacc117a3d": {
+      "kind": "segment_rejection",
+      "source_id": "commons:83032173",
+      "source_url": "https://commons.wikimedia.org/wiki/File:En.Wikipedia-VideoWiki-Homi_J._Bhabha.webm",
+      "person": "Homi J. Bhabha",
+      "start": 24.82,
+      "reason": "The clip consists entirely of static photographs/slideshow images and a graphic placeholder, with Homi J. Bhabha not visible. Per instructions, static photographs and slideshows are rejected.",
+      "reviewed_at": 1795891949.11344
+    },
+    "0413ad7f4ab751cda020c412": {
+      "kind": "segment_rejection",
+      "source_id": "archive:Opera_s_Influence_on_Louis_Armstrong",
+      "source_url": "https://archive.org/details/Opera_s_Influence_on_Louis_Armstrong",
+      "person": "Louis Armstrong",
+      "start": 122.02,
+      "reason": "The footage shows Jon Batiste performing at the Aspen Ideas Festival, not Louis Armstrong, making it completely irrelevant and unusable for a biography of Louis Armstrong.",
+      "reviewed_at": 1795892027.6174088
+    },
+    "e8efd3ac881df44e7b9207b6": {
+      "kind": "segment_rejection",
+      "source_id": "archive:Opera_s_Influence_on_Louis_Armstrong",
+      "source_url": "https://archive.org/details/Opera_s_Influence_on_Louis_Armstrong",
+      "person": "Louis Armstrong",
+      "start": 131.77,
+      "reason": "The footage features Jon Batiste playing a melodica at the Aspen Ideas Festival, which has no direct visual or biographical connection to Louis Armstrong.",
+      "reviewed_at": 1795892032.3872883
+    },
+    "15fa2380bef8b47617386c5d": {
+      "kind": "segment_rejection",
+      "source_id": "archive:Jon_Batiste_explains_Louis_Armstrong",
+      "source_url": "https://archive.org/details/Jon_Batiste_explains_Louis_Armstrong",
+      "person": "Louis Armstrong",
+      "start": 354.14,
+      "reason": "The video shows Jon Batiste speaking about Louis Armstrong at the Aspen Ideas Festival, not Louis Armstrong himself.",
+      "reviewed_at": 1795892037.4181008
+    },
+    "7706f5825a7dd2ed8d3bd7d9": {
+      "kind": "segment_rejection",
+      "source_id": "archive:Jon_Batiste_explains_Louis_Armstrong",
+      "source_url": "https://archive.org/details/Jon_Batiste_explains_Louis_Armstrong",
+      "person": "Louis Armstrong",
+      "start": 470.52,
+      "reason": "The footage shows musician Jon Batiste discussing Louis Armstrong, but the named subject Louis Armstrong is not visible in any of the sampled frames.",
+      "reviewed_at": 1795892042.9714303
+    },
+    "b2c92234610e038213840b10": {
+      "kind": "segment_rejection",
+      "source_id": "archive:milkha-singh-lifes-distraction-to-ultimate-success",
+      "source_url": "https://archive.org/details/milkha-singh-lifes-distraction-to-ultimate-success",
+      "person": "Milkha Singh",
+      "start": 14.1,
+      "reason": "The footage consists of scenes from a dramatized biographical film (featuring actors portraying Milkha Singh) rather than actual archival footage or genuine historical documentation of the real person. Therefore, it is rejected as non-authentic identity footage.",
+      "reviewed_at": 1795892242.921173
+    },
+    "39962a1f96bc27bad9aa222f": {
+      "source_id": "commons:80408081",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Footage_of_Orson_Welles%27s_%22Voodoo%22_Macbeth_(1937).webm",
+      "reason": "strong metadata exclusion: adapted from"
+    },
+    "49189677e3dd0fd7518b84a4": {
+      "kind": "segment_rejection",
+      "source_id": "archive:orson-welles-documentary",
+      "source_url": "https://archive.org/details/orson-welles-documentary",
+      "person": "Orson Welles",
+      "start": 4493.49,
+      "reason": "The footage features an unidentified actor and stock footage of falling money, neither of which is Orson Welles. Therefore, it fails the identity requirement.",
+      "reviewed_at": 1795892357.4045134
+    },
+    "ea49645d771046b9ae40d94b": {
+      "kind": "segment_rejection",
+      "source_id": "archive:orson-welles-documentary",
+      "source_url": "https://archive.org/details/orson-welles-documentary",
+      "person": "Orson Welles",
+      "start": 5.0,
+      "reason": "The segment shows a BBC2 channel animation logo and generic archival footage without the target person Orson Welles ever appearing.",
+      "reviewed_at": 1795892399.468287
+    },
+    "b6372f958f4edeebcab0c113": {
+      "kind": "segment_rejection",
+      "source_id": "archive:orson-welles-documentary",
+      "source_url": "https://archive.org/details/orson-welles-documentary",
+      "person": "Orson Welles",
+      "start": 2569.85,
+      "reason": "The frames show two unidentified individuals in a historical dramatic or documentary scene, neither of whom is Orson Welles. Therefore, the target person is not visible, making the segment unusable for identity footage.",
+      "reviewed_at": 1795892454.7928412
+    },
+    "dd2b145a12d7336de9cc0f91": {
+      "kind": "segment_rejection",
+      "source_id": "archive:orson-welles-documentary",
+      "source_url": "https://archive.org/details/orson-welles-documentary",
+      "person": "Orson Welles",
+      "start": 5134.7,
+      "reason": "The frames show a low-quality, dark archival film clip with credits overlaying the screen, and Orson Welles is not clearly visible or identifiable in any of the sampled frames.",
+      "reviewed_at": 1795892500.0872428
+    },
+    "268ff0e737285b9555ec92a8": {
+      "kind": "segment_rejection",
+      "source_id": "archive:orson-welles-documentary",
+      "source_url": "https://archive.org/details/orson-welles-documentary",
+      "person": "Orson Welles",
+      "start": 5775.92,
+      "reason": "The footage features actor Anthony Perkins being interviewed, not Orson Welles as specified in the metadata.",
+      "reviewed_at": 1795892513.1849647
+    },
+    "f1b3a1f3c6c879ab9942a257": {
+      "kind": "segment_rejection",
+      "source_id": "archive:jesseowensadolfhitler",
+      "source_url": "https://archive.org/details/jesseowensadolfhitler",
+      "person": "Jesse Owens",
+      "start": 249.09,
+      "reason": "The segment consists entirely of static photographs from a 1937 book rather than moving archival footage or genuine video clips, making it unusable.",
+      "reviewed_at": 1795892640.6935208
+    },
+    "9c1ba27729f04fab2a5b09c8": {
+      "kind": "segment_rejection",
+      "source_id": "archive:tvrec0003_202004",
+      "source_url": "https://archive.org/details/tvrec0003_202004",
+      "person": "Jesse Owens",
+      "start": 482.72,
+      "reason": "The sampled frames feature a modern talking head interviewee who is not Jesse Owens, followed by archival running shoes, making it unsuitable as direct identity footage for Jesse Owens.",
+      "reviewed_at": 1795892647.707294
+    },
+    "dab4b4748e77d7db01bf591a": {
+      "kind": "segment_rejection",
+      "source_id": "archive:tvrec0003_202004",
+      "source_url": "https://archive.org/details/tvrec0003_202004",
+      "person": "Jesse Owens",
+      "start": 721.58,
+      "reason": "The sampled frames show historical archive footage of German officials (including Joseph Goebbels) during the Nazi era, but Jesse Owens is not visible in any of the frames, and the segment does not depict Jesse Owens.",
+      "reviewed_at": 1795892652.5060706
+    },
+    "ac5889665cb3f9f2c749ef45": {
+      "kind": "segment_rejection",
+      "source_id": "archive:cg_0740-Amelia_Earhart_Park",
+      "source_url": "https://archive.org/details/cg_0740-Amelia_Earhart_Park",
+      "person": "Amelia Earhart",
+      "start": 0.7,
+      "reason": "The footage shows modern recreational scenes at Amelia Earhart Park in Florida (a park named after Amelia Earhart), but does not feature Amelia Earhart herself nor any historical events related to her life.",
+      "reviewed_at": 1795893106.3411107
+    },
+    "6a8c081cf85b9ae94743201d": {
+      "kind": "segment_rejection",
+      "source_id": "archive:babe-ruth-documentary-by-hbo",
+      "source_url": "https://archive.org/details/babe-ruth-documentary-by-hbo",
+      "person": "Babe Ruth",
+      "start": 5.0,
+      "reason": "The footage consists of generic documentary opening title graphics ('HBO Sports' / 'Sports of the 20th Century') with no clear depiction of Babe Ruth or usable historical context.",
+      "reviewed_at": 1795893185.5505002
+    },
+    "5f83354a9d9fef65971eaa34": {
+      "kind": "segment_rejection",
+      "source_id": "archive:cbsnews-1ef0ab6a-7a57-4b6a-97d3-408467d79b07",
+      "source_url": "https://archive.org/details/cbsnews-1ef0ab6a-7a57-4b6a-97d3-408467d79b07",
+      "person": "Babe Ruth",
+      "start": 5.0,
+      "reason": "The footage shows a modern news anchor (Major Garrett) on 'The Takeout' discussing a historical radio flashback about Babe Ruth, but Babe Ruth is not visible in any of the sampled frames.",
+      "reviewed_at": 1795893203.074945
+    },
+    "7883b1276487354d1e7b6ad5": {
+      "kind": "segment_rejection",
+      "source_id": "archive:cbsnews-1ef0ab6a-7a57-4b6a-97d3-408467d79b07",
+      "source_url": "https://archive.org/details/cbsnews-1ef0ab6a-7a57-4b6a-97d3-408467d79b07",
+      "person": "Babe Ruth",
+      "start": 14.89,
+      "reason": "The frames show a modern news anchor (Major Garrett) discussing a flashback about Babe Ruth, but Babe Ruth is not visible in any of the sampled frames.",
+      "reviewed_at": 1795893212.7140846
+    },
+    "97559dcd85581263b59ac226": {
+      "kind": "segment_rejection",
+      "source_id": "archive:babe-ruth-documentary-by-hbo",
+      "source_url": "https://archive.org/details/babe-ruth-documentary-by-hbo",
+      "person": "Babe Ruth",
+      "start": 821.34,
+      "reason": "The archival footage shows a steam train arriving at a station with a large crowd gathered, which serves as generic biographical illustration of the era and travel common in Babe Ruth's life, though Babe Ruth himself is not clearly identifiable in the frames.",
+      "reviewed_at": 1795893225.3695462
+    },
+    "c4f0cef2b21b69ee44d5aa69": {
+      "kind": "segment_rejection",
+      "source_id": "archive:babe-ruth-documentary-by-hbo",
+      "source_url": "https://archive.org/details/babe-ruth-documentary-by-hbo",
+      "person": "Babe Ruth",
+      "start": 1093.46,
+      "reason": "The footage features Thomas Foley, a peanut vendor at Fenway Park from 1917-1918, providing historical context and first-hand perspective on the era, though Babe Ruth himself is not visible in the clip.",
+      "reviewed_at": 1795893232.6813033
+    },
+    "91494debbcaa5eb3294988fd": {
+      "kind": "segment_rejection",
+      "source_id": "archive:Weldon-ReiningNationalLeagueMVPJimmyRollinsReceivesAnAwardFrom925-2",
+      "source_url": "https://archive.org/details/Weldon-ReiningNationalLeagueMVPJimmyRollinsReceivesAnAwardFrom925-2",
+      "person": "Babe Ruth",
+      "start": 354.26,
+      "reason": "The footage shows Jimmy Rollins receiving an award from the Babe Ruth League in 2007, not Babe Ruth himself. Since Babe Ruth is not visible, this cannot be used as identity footage for him, and it does not depict historical events from his life.",
+      "reviewed_at": 1795893238.1040132
+    },
+    "f09cb068a7e680e6963bf986": {
+      "kind": "segment_rejection",
+      "source_id": "archive:Weldon-ReiningNationalLeagueMVPJimmyRollinsReceivesAnAwardFrom925-2",
+      "source_url": "https://archive.org/details/Weldon-ReiningNationalLeagueMVPJimmyRollinsReceivesAnAwardFrom925-2",
+      "person": "Babe Ruth",
+      "start": 503.95,
+      "reason": "The video features Jimmy Rollins receiving an award from the Babe Ruth League, but Babe Ruth himself is not visible in the footage as he died decades prior.",
+      "reviewed_at": 1795893242.0351024
+    },
+    "0bacceaeff96511248185e0b": {
+      "kind": "segment_rejection",
+      "source_id": "archive:ctv3in-2000_Babe_Ruth_World_Series_Awards",
+      "source_url": "https://archive.org/details/ctv3in-2000_Babe_Ruth_World_Series_Awards",
+      "person": "Babe Ruth",
+      "start": 1286.11,
+      "reason": "The footage shows a 2000 Babe Ruth World Series awards ceremony, which is named after Babe Ruth but does not feature Babe Ruth himself (who died in 1948). Therefore, it lacks historical or biographical relevance to Babe Ruth's actual life.",
+      "reviewed_at": 1795893249.432743
+    },
+    "7cf1124fcdbe0c2c41e2fa19": {
+      "kind": "segment_rejection",
+      "source_id": "archive:ctv3in-2000_Babe_Ruth_World_Series_Awards",
+      "source_url": "https://archive.org/details/ctv3in-2000_Babe_Ruth_World_Series_Awards",
+      "person": "Babe Ruth",
+      "start": 1835.15,
+      "reason": "The footage shows a 2000 Babe Ruth World Series awards ceremony (youth baseball league named after Babe Ruth), not the historical person Babe Ruth himself.",
+      "reviewed_at": 1795893254.8936815
+    },
+    "7e350a21aa2dac6cecd9f09f": {
+      "kind": "segment_rejection",
+      "source_id": "archive:Brooklyn_Area_Babe_Ruth_Baseball_League_-_Banquet",
+      "source_url": "https://archive.org/details/Brooklyn_Area_Babe_Ruth_Baseball_League_-_Banquet",
+      "person": "Babe Ruth",
+      "start": 33.84,
+      "reason": "The footage shows modern local community league participants and a banquet from 2013, completely unrelated to historical historical figure Babe Ruth, making it unusable for a biography.",
+      "reviewed_at": 1795893261.532477
+    },
+    "2e53768eb0fb9dd6efc2be2a": {
+      "kind": "segment_rejection",
+      "source_id": "archive:Brooklyn_Area_Babe_Ruth_Baseball_League_-_Banquet",
+      "source_url": "https://archive.org/details/Brooklyn_Area_Babe_Ruth_Baseball_League_-_Banquet",
+      "person": "Babe Ruth",
+      "start": 43.45,
+      "reason": "The video footage shows a modern local community league banquet and evaluation forms, which has no direct connection to the historical figure Babe Ruth, making it completely irrelevant to a biography of him.",
+      "reviewed_at": 1795893266.5415282
+    },
+    "bb96845d39a82ddf4cae3fe4": {
+      "kind": "segment_rejection",
+      "source_id": "archive:LeonardSusskind_2010X",
+      "source_url": "https://archive.org/details/LeonardSusskind_2010X",
+      "person": "Richard Feynman",
+      "start": 138.49,
+      "reason": "The video features physicist Leonard Susskind discussing his friend and colleague Richard Feynman at TEDxCaltech. While Richard Feynman is the subject of the narration and talk, the person appearing in the footage is Leonard Susskind, not Feynman himself. Therefore, person_visible is false, but it is valid biographical illustration.",
+      "reviewed_at": 1795893312.9316792
+    },
+    "221d46aac49ba2300cb1c80a": {
+      "kind": "segment_rejection",
+      "source_id": "archive:LeonardSusskind_2010X",
+      "source_url": "https://archive.org/details/LeonardSusskind_2010X",
+      "person": "Richard Feynman",
+      "start": 205.23,
+      "reason": "The footage features physicist Leonard Susskind giving a TEDx talk about Richard Feynman. While Richard Feynman himself is not visible (as he passed away before this talk), the speaker is discussing his personal stories and friendship with Feynman, providing valid biographical context and illustration.",
+      "reviewed_at": 1795893319.861175
+    },
+    "d2bce95832f866e21a02fdbc": {
+      "kind": "segment_rejection",
+      "source_id": "archive:LeonardSusskind_2011X",
+      "source_url": "https://archive.org/details/LeonardSusskind_2011X",
+      "person": "Richard Feynman",
+      "start": 71.75,
+      "reason": "The footage features physicist Leonard Susskind speaking about Richard Feynman in a TED talk. Richard Feynman is not visible in the frames (the speaker is Leonard Susskind), but it is real, usable archival interview footage serving as biographical illustration regarding Feynman.",
+      "reviewed_at": 1795893328.4250696
+    },
+    "2116b8a472eea89283078d16": {
+      "kind": "segment_rejection",
+      "source_id": "archive:LeonardSusskind_2011X",
+      "source_url": "https://archive.org/details/LeonardSusskind_2011X",
+      "person": "Richard Feynman",
+      "start": 205.24,
+      "reason": "The footage shows physicist Leonard Susskind speaking on stage about Richard Feynman, but Richard Feynman himself is not visible in the frames (Feynman passed away in 1988, long before this 2011 talk). Therefore, person_visible is false for the named subject Richard Feynman, making the clip unusable for direct identity footage.",
+      "reviewed_at": 1795893334.8561056
+    },
+    "3eb139f1ba00e38370bc7336": {
+      "kind": "segment_rejection",
+      "source_id": "archive:media.ccc.de-emf2018-143-richard-feynman-dick",
+      "source_url": "https://archive.org/details/media.ccc.de-emf2018-143-richard-feynman-dick",
+      "person": "Richard Feynman",
+      "start": 1106.19,
+      "reason": "static frames/no detectable motion",
+      "reviewed_at": 1795893337.1090448
+    },
+    "5ac0461c3c79b95235ce15c9": {
+      "kind": "segment_rejection",
+      "source_id": "archive:media.ccc.de-emf2018-143-richard-feynman-dick",
+      "source_url": "https://archive.org/details/media.ccc.de-emf2018-143-richard-feynman-dick",
+      "person": "Richard Feynman",
+      "start": 1197.96,
+      "reason": "The sampled frames contain only title cards and conference intro graphics from 'Electromagnetic Field 2018' with no footage of Richard Feynman or relevant historical context.",
+      "reviewed_at": 1795893347.3294926
+    },
+    "40b5d584d9267d905c696a89": {
+      "kind": "segment_rejection",
+      "source_id": "archive:how-richard-feynman-sees-a-flower",
+      "source_url": "https://archive.org/details/how-richard-feynman-sees-a-flower",
+      "person": "Richard Feynman",
+      "start": 24.81,
+      "reason": "The footage shows fields of flowers, directly illustrating the famous 'Ode to a Flower' anecdote and philosophy associated with Richard Feynman, making it appropriate biographical illustration despite Feynman himself not appearing in the clip.",
+      "reviewed_at": 1795893354.489637
+    },
+    "a7dd92f3c23d5f0a18bd2264": {
+      "kind": "segment_rejection",
+      "source_id": "archive:how-richard-feynman-sees-a-flower",
+      "source_url": "https://archive.org/details/how-richard-feynman-sees-a-flower",
+      "person": "Richard Feynman",
+      "start": 44.62,
+      "reason": "The footage shows bees and butterflies on flowers, which directly illustrates Richard Feynman's famous 'Ode to a Flower' discourse on aesthetics and nature in science. While Feynman himself is not visible, the footage serves as valid biographical and thematic illustration.",
+      "reviewed_at": 1795893361.5007026
     }
   }
 }

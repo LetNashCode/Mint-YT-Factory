@@ -1,11 +1,11 @@
 {
   "story_shorts": {
-    "videos": 44,
-    "avg_views": 322.61,
+    "videos": 45,
+    "avg_views": 315.56,
     "avg_comments": 0.2,
     "avg_shares": 0.02,
-    "avg_likes": 6.82,
-    "avg_view_percentage": 63.0
+    "avg_likes": 6.67,
+    "avg_view_percentage": 61.6
   },
   "strange_turning_point": {
     "videos": 12,
@@ -41,7 +41,7 @@
   },
   "before_they_were_famous": {
     "videos": 10,
-    "avg_views": 298.3,
+    "avg_views": 298.8,
     "avg_comments": 0.0,
     "avg_shares": 0.0,
     "avg_likes": 6.9,

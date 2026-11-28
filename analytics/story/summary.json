@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T14:38:18.958121+00:00",
-  "refresh_attempted_at": "2026-11-28T14:38:18.958121+00:00",
+  "generated_at": "2026-11-28T19:18:09.863568+00:00",
+  "refresh_attempted_at": "2026-11-28T19:18:09.863568+00:00",
   "refresh_status": "success",
   "video_count": 45,
   "optimization_ready": true,
@@ -8,12 +8,12 @@
   "advanced_metrics_videos": 43,
   "reason": "",
   "totals": {
-    "views": 14195,
+    "views": 14208,
     "likes": 300,
     "comments": 9
   },
   "averages": {
-    "views": 315.44,
+    "views": 315.73,
     "likes": 6.67,
     "comments": 0.2,
     "average_view_percentage": 61.6,
@@ -1532,6 +1532,35 @@
       "engagement_rate": 7.1429
     },
     {
+      "topic": "Alfred Hitchcock: Before crafting cinematic thrillers, he worked as an engineering draftsman and designed silent film title cards.",
+      "video_id": "geTBOuQD4Tc",
+      "title": "Before the Fame: Alfred Hitchcock's Untold Struggle",
+      "workflow": "story",
+      "published_at": "2026-11-28T14:36:48Z",
+      "hook_text": "",
+      "hook_type": "",
+      "hook_score": null,
+      "hook_score_components": {},
+      "script_word_count": null,
+      "planned_duration_seconds": null,
+      "actual_duration_seconds": null,
+      "video_width": null,
+      "video_height": null,
+      "resolution": "",
+      "creative_strategy": "",
+      "views": 13,
+      "views_after_24h": null,
+      "views_after_7d": null,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "average_view_duration": 0.0,
+      "average_view_percentage": 0.0,
+      "subscribers_gained": 0,
+      "subscribers_lost": 0,
+      "engagement_rate": 0.0
+    },
+    {
       "topic": "Steve Wozniak: Designing unauthorized phone-hacking devices as a teenager before co-founding Apple Computer.",
       "video_id": "uViLxhQaqrU",
       "title": "Before the Fame: Steve Wozniak's Untold Struggle",
@@ -1588,35 +1617,6 @@
       "subscribers_gained": 0,
       "subscribers_lost": 0,
       "engagement_rate": 0.0
-    },
-    {
-      "topic": "Alfred Hitchcock: Before crafting cinematic thrillers, he worked as an engineering draftsman and designed silent film title cards.",
-      "video_id": "geTBOuQD4Tc",
-      "title": "Before the Fame: Alfred Hitchcock's Untold Struggle",
-      "workflow": "story",
-      "published_at": "2026-11-28T14:36:48Z",
-      "hook_text": "",
-      "hook_type": "",
-      "hook_score": null,
-      "hook_score_components": {},
-      "script_word_count": null,
-      "planned_duration_seconds": null,
-      "actual_duration_seconds": null,
-      "video_width": null,
-      "video_height": null,
-      "resolution": "",
-      "creative_strategy": "",
-      "views": 0,
-      "views_after_24h": null,
-      "views_after_7d": null,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "average_view_duration": 0.0,
-      "average_view_percentage": 0.0,
-      "subscribers_gained": 0,
-      "subscribers_lost": 0,
-      "engagement_rate": 0.0
     }
   ],
   "retention_objective": {
@@ -1636,7 +1636,7 @@
         "average_view_percentage": 22.02,
         "average_view_duration": 9.0,
         "views": 24,
-        "age_hours": 667.4,
+        "age_hours": 672.1,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1648,7 +1648,7 @@
         "average_view_percentage": 26.56,
         "average_view_duration": 10.0,
         "views": 16,
-        "age_hours": 762.8,
+        "age_hours": 767.4,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1660,7 +1660,7 @@
         "average_view_percentage": 28.13,
         "average_view_duration": 12.0,
         "views": 194,
-        "age_hours": 1095.4,
+        "age_hours": 1100.1,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1672,7 +1672,7 @@
         "average_view_percentage": 33.66,
         "average_view_duration": 15.0,
         "views": 24,
-        "age_hours": 785.2,
+        "age_hours": 789.8,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1684,7 +1684,7 @@
         "average_view_percentage": 35.87,
         "average_view_duration": 13.0,
         "views": 107,
-        "age_hours": 883.5,
+        "age_hours": 888.1,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1696,7 +1696,7 @@
         "average_view_percentage": 37.76,
         "average_view_duration": 16.0,
         "views": 14,
-        "age_hours": 1839.1,
+        "age_hours": 1843.8,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1708,7 +1708,7 @@
         "average_view_percentage": 38.03,
         "average_view_duration": 15.0,
         "views": 376,
-        "age_hours": 1864.2,
+        "age_hours": 1868.8,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1720,7 +1720,7 @@
         "average_view_percentage": 38.94,
         "average_view_duration": 17.0,
         "views": 118,
-        "age_hours": 981.1,
+        "age_hours": 985.7,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1732,7 +1732,7 @@
         "average_view_percentage": 40.42,
         "average_view_duration": 13.0,
         "views": 296,
-        "age_hours": 954.6,
+        "age_hours": 959.3,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1744,7 +1744,7 @@
         "average_view_percentage": 41.0,
         "average_view_duration": 14.0,
         "views": 1090,
-        "age_hours": 1866.6,
+        "age_hours": 1871.3,
         "target_met": false,
         "status": "needs_improvement"
       }
@@ -1758,7 +1758,7 @@
         "average_view_percentage": 597.81,
         "average_view_duration": 221.0,
         "views": 109,
-        "age_hours": 692.1,
+        "age_hours": 696.8,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1770,7 +1770,7 @@
         "average_view_percentage": 118.77,
         "average_view_duration": 49.0,
         "views": 76,
-        "age_hours": 1078.2,
+        "age_hours": 1082.9,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1782,7 +1782,7 @@
         "average_view_percentage": 86.52,
         "average_view_duration": 38.0,
         "views": 1040,
-        "age_hours": 1149.4,
+        "age_hours": 1154.0,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1794,7 +1794,7 @@
         "average_view_percentage": 81.18,
         "average_view_duration": 30.0,
         "views": 11,
-        "age_hours": 765.5,
+        "age_hours": 770.1,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1806,7 +1806,7 @@
         "average_view_percentage": 79.17,
         "average_view_duration": 33.0,
         "views": 1428,
-        "age_hours": 333.4,
+        "age_hours": 338.1,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1818,7 +1818,7 @@
         "average_view_percentage": 74.66,
         "average_view_duration": 28.0,
         "views": 66,
-        "age_hours": 988.1,
+        "age_hours": 992.7,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1830,7 +1830,7 @@
         "average_view_percentage": 71.81,
         "average_view_duration": 32.0,
         "views": 35,
-        "age_hours": 1180.0,
+        "age_hours": 1184.7,
         "target_met": true,
         "status": "goal_met"
       }

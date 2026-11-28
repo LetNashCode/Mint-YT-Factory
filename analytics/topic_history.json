@@ -3480,18 +3480,6 @@
     "published_at": 1791413984
   },
   {
-    "topic": "Why do car wiper blades squeak",
-    "normalized": "why do car wiper blades squeak",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1795801075,
-    "recorded_at": 1795801075,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
     "topic": "Why do coins smell like metal",
     "normalized": "why do coins smell like metal",
     "workflow": "publish",
@@ -3522,6 +3510,18 @@
     "status": "reserved",
     "reserved_at": 1795883058,
     "recorded_at": 1795883058,
+    "metadata": {
+      "source": "publish_topic_selector",
+      "attempt": 1
+    }
+  },
+  {
+    "topic": "Why does a keyboard click",
+    "normalized": "why does a keyboard click",
+    "workflow": "publish",
+    "status": "reserved",
+    "reserved_at": 1795900513,
+    "recorded_at": 1795900513,
     "metadata": {
       "source": "publish_topic_selector",
       "attempt": 1

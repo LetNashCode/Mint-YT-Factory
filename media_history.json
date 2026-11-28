@@ -23299,6 +23299,36 @@
       "shot": 2,
       "query": "plastic butter tubs more than food stained",
       "recorded_at": 1795883225
+    },
+    {
+      "asset_key": "pixabay:video:3188",
+      "provider": "Pixabay",
+      "type": "video",
+      "source_url": "https://cdn.pixabay.com/video/2016/05/12/3188-166339073_medium.mp4",
+      "scene": 2,
+      "shot": 2,
+      "query": "keyboard click yet manufacturers spent millions",
+      "recorded_at": 1795900660
+    },
+    {
+      "asset_key": "pexels:video:29373538",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/29373538/12654123_1280_720_25fps.mp4",
+      "scene": 5,
+      "shot": 2,
+      "query": "keyboard click accidentally smashing into metal",
+      "recorded_at": 1795900680
+    },
+    {
+      "asset_key": "pexels:video:8103050",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/8103050/8103050-hd_1366_720_25fps.mp4",
+      "scene": 6,
+      "shot": 1,
+      "query": "keyboard click instead engineers engineered exact",
+      "recorded_at": 1795900684
     }
   ]
 }

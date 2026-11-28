@@ -1,11 +1,5 @@
 [
   {
-    "workdir": "output/1790425318",
-    "video_id": "HoNTPPQmZFA",
-    "topic": "Why does an apple brown",
-    "completed_at": 1790426612
-  },
-  {
     "workdir": "output/1790443429",
     "video_id": "a6nBeQyI2PA",
     "topic": "Why shower curtains attack you",
@@ -598,5 +592,11 @@
     "video_id": "W-gFYCtPy08",
     "topic": "Why do plastic butter tubs stain orange",
     "completed_at": 1795884400
+  },
+  {
+    "workdir": "output/1795900587",
+    "video_id": "eQL-bC1AyXY",
+    "topic": "Why does a keyboard click",
+    "completed_at": 1795901797
   }
 ]

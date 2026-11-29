@@ -1,11 +1,5 @@
 [
   {
-    "workdir": "output/1790531893",
-    "video_id": "WLgTCRP6WBU",
-    "topic": "Why does a kettle whistle",
-    "completed_at": 1790533262
-  },
-  {
     "workdir": "output/1790611235",
     "video_id": "WYKO_wTCpAo",
     "topic": "Why does a brush shed",
@@ -598,5 +592,11 @@
     "video_id": "JJdU0cBmkxE",
     "topic": "How do soap bubbles show rainbow colors",
     "completed_at": 1795931329
+  },
+  {
+    "workdir": "output/1795969838",
+    "video_id": "l-DrX-id_YA",
+    "topic": "Why do metal cans dent easily",
+    "completed_at": 1795971805
   }
 ]

@@ -23439,6 +23439,106 @@
       "shot": 2,
       "query": "soap bubbles show you literally watching water",
       "recorded_at": 1795930319
+    },
+    {
+      "asset_key": "pexels:video:4114173",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/4114173/4114173-hd_1280_720_50fps.mp4",
+      "scene": 1,
+      "shot": 1,
+      "query": "metal cans dent you crush soda fingers",
+      "recorded_at": 1795969891
+    },
+    {
+      "asset_key": "pexels:video:2406510",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/2406510/2406510-hd_1280_720_24fps.mp4",
+      "scene": 1,
+      "shot": 2,
+      "query": "metal cans dent yet holds heavy truck",
+      "recorded_at": 1795969898
+    },
+    {
+      "asset_key": "pexels:video:5538298",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/5538298/5538298-hd_1366_720_25fps.mp4",
+      "scene": 2,
+      "shot": 1,
+      "query": "metal cans dent thin sliver aluminum like",
+      "recorded_at": 1795969899
+    },
+    {
+      "asset_key": "pexels:video:5532768",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/5532768/5532768-hd_1366_720_25fps.mp4",
+      "scene": 2,
+      "shot": 2,
+      "query": "metal cans dent but somehow survives factory",
+      "recorded_at": 1795969900
+    },
+    {
+      "asset_key": "pexels:video:7950120",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/7950120/7950120-hd_720_1280_24fps.mp4",
+      "scene": 3,
+      "shot": 1,
+      "query": "metal cans dent secret hides stretched",
+      "recorded_at": 1795969901
+    },
+    {
+      "asset_key": "pexels:video:5532773",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/5532773/5532773-hd_1366_720_25fps.mp4",
+      "scene": 3,
+      "shot": 2,
+      "query": "metal cans dent manufacturers iron walls until",
+      "recorded_at": 1795969902
+    },
+    {
+      "asset_key": "pexels:video:5532763",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/5532763/5532763-hd_1366_720_25fps.mp4",
+      "scene": 4,
+      "shot": 2,
+      "query": "metal cans dent distributing vertical pressure like",
+      "recorded_at": 1795969904
+    },
+    {
+      "asset_key": "pixabay:video:234930",
+      "provider": "Pixabay",
+      "type": "video",
+      "source_url": "https://cdn.pixabay.com/video/2024/10/06/234930_medium.mp4",
+      "scene": 5,
+      "shot": 2,
+      "query": "metal cans dent push side neat crystals",
+      "recorded_at": 1795969906
+    },
+    {
+      "asset_key": "pexels:video:9785834",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/9785834/9785834-hd_720_1280_50fps.mp4",
+      "scene": 6,
+      "shot": 1,
+      "query": "metal cans dent without internal pressure pushing",
+      "recorded_at": 1795969908
+    },
+    {
+      "asset_key": "pexels:video:5538287",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/5538287/5538287-hd_1366_720_25fps.mp4",
+      "scene": 6,
+      "shot": 2,
+      "query": "metal cans dent paper-thin wall folds like",
+      "recorded_at": 1795969909
     }
   ]
 }

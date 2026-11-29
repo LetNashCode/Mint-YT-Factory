@@ -3480,30 +3480,6 @@
     "published_at": 1791413984
   },
   {
-    "topic": "Why do canned beans hiss when opened",
-    "normalized": "why do canned beans hiss when opened",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1795846074,
-    "recorded_at": 1795846074,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
-    "topic": "Why do plastic butter tubs stain orange",
-    "normalized": "why do plastic butter tubs stain orange",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1795883058,
-    "recorded_at": 1795883058,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
     "topic": "Why does a keyboard click",
     "normalized": "why does a keyboard click",
     "workflow": "publish",
@@ -3522,6 +3498,18 @@
     "status": "reserved",
     "reserved_at": 1795929991,
     "recorded_at": 1795929991,
+    "metadata": {
+      "source": "publish_topic_selector",
+      "attempt": 1
+    }
+  },
+  {
+    "topic": "Why do metal cans dent easily",
+    "normalized": "why do metal cans dent easily",
+    "workflow": "publish",
+    "status": "reserved",
+    "reserved_at": 1795969745,
+    "recorded_at": 1795969745,
     "metadata": {
       "source": "publish_topic_selector",
       "attempt": 1

@@ -1,6 +1,7 @@
 {
-  "status": "deferred",
-  "video_id": "",
-  "youtube_url": "",
-  "reason": "Story verifier unavailable after retries on gemini-3.5-flash-lite: invalid JSON response (finishReason=STOP, blockReason=); gemini-3.6-flash: network timeout"
+  "status": "youtube_uploaded",
+  "video_id": "vEI82bkcuys",
+  "youtube_url": "https://www.youtube.com/shorts/vEI82bkcuys",
+  "reason": "",
+  "updated_at": 1795961878
 }

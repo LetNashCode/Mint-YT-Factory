@@ -724,5 +724,18 @@
     "video_id": "geTBOuQD4Tc",
     "workdir": "",
     "published_at": 1795876696
+  },
+  {
+    "topic": "Richard Feynman: During the 1986 Rogers Commission investigation into the Space Shuttle Challenger disaster, physicist Richard Feynman conducted a live, low-tech demonstration.",
+    "normalized": "richard feynman during the 1986 rogers commission investigation into the space shuttle challenger disaster physicist richard feynman conducted a live low tech demonstration",
+    "workflow": "story",
+    "status": "reserved",
+    "reserved_at": 1795961031,
+    "recorded_at": 1795961031,
+    "metadata": {
+      "person": "Richard Feynman",
+      "pillar": "one_decision",
+      "source": "story_topic_selection"
+    }
   }
 ]

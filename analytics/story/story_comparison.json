@@ -1,23 +1,23 @@
 {
   "story_shorts": {
     "videos": 45,
-    "avg_views": 315.56,
+    "avg_views": 316.29,
     "avg_comments": 0.2,
     "avg_shares": 0.02,
     "avg_likes": 6.67,
-    "avg_view_percentage": 61.6
+    "avg_view_percentage": 62.81
   },
   "strange_turning_point": {
     "videos": 12,
-    "avg_views": 254.75,
+    "avg_views": 254.83,
     "avg_comments": 0.25,
     "avg_shares": 0.0,
     "avg_likes": 6.25,
-    "avg_view_percentage": 52.3
+    "avg_view_percentage": 56.92
   },
   "impossible_odds": {
     "videos": 6,
-    "avg_views": 149.33,
+    "avg_views": 149.5,
     "avg_comments": 0.0,
     "avg_shares": 0.0,
     "avg_likes": 1.0,
@@ -25,7 +25,7 @@
   },
   "rise_from_nothing": {
     "videos": 8,
-    "avg_views": 381.88,
+    "avg_views": 382.0,
     "avg_comments": 0.25,
     "avg_shares": 0.12,
     "avg_likes": 8.25,
@@ -41,10 +41,10 @@
   },
   "before_they_were_famous": {
     "videos": 10,
-    "avg_views": 298.8,
+    "avg_views": 301.9,
     "avg_comments": 0.0,
     "avg_shares": 0.0,
     "avg_likes": 6.9,
-    "avg_view_percentage": 105.92
+    "avg_view_percentage": 105.8
   }
 }

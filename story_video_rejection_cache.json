@@ -16488,6 +16488,51 @@
       "start": 44.62,
       "reason": "The footage shows bees and butterflies on flowers, which directly illustrates Richard Feynman's famous 'Ode to a Flower' discourse on aesthetics and nature in science. While Feynman himself is not visible, the footage serves as valid biographical and thematic illustration.",
       "reviewed_at": 1795893361.5007026
+    },
+    "778ee23b72a3efe3f03fef60": {
+      "kind": "segment_rejection",
+      "source_id": "archive:LeonardSusskind_2010X",
+      "source_url": "https://archive.org/details/LeonardSusskind_2010X",
+      "person": "Richard Feynman",
+      "start": 271.97,
+      "reason": "The video shows Leonard Susskind speaking at a TEDx event about Richard Feynman, but Richard Feynman himself is not visible in any of the sampled frames.",
+      "reviewed_at": 1795961119.4771197
+    },
+    "5355bfd9cf51423cc735a220": {
+      "kind": "segment_rejection",
+      "source_id": "archive:LeonardSusskind_2010X",
+      "source_url": "https://archive.org/details/LeonardSusskind_2010X",
+      "person": "Richard Feynman",
+      "start": 338.72,
+      "reason": "The frames show physicist Leonard Susskind speaking about Richard Feynman at TEDxCaltech. While Richard Feynman himself is not visible (as he passed away before this talk), Leonard Susskind provides authentic biographical commentary and personal stories about Feynman, making this usable as biographical illustration.",
+      "reviewed_at": 1795961128.094108
+    },
+    "d57d1566d0dba76a8706e32d": {
+      "kind": "segment_rejection",
+      "source_id": "archive:LeonardSusskind_2011X",
+      "source_url": "https://archive.org/details/LeonardSusskind_2011X",
+      "person": "Richard Feynman",
+      "start": 271.98,
+      "reason": "The footage shows Leonard Susskind speaking about Richard Feynman, but the subject Richard Feynman is not visible in any of the sampled frames.",
+      "reviewed_at": 1795961138.2402768
+    },
+    "cec24b7b878186048e2429f0": {
+      "kind": "segment_rejection",
+      "source_id": "archive:LeonardSusskind_2011X",
+      "source_url": "https://archive.org/details/LeonardSusskind_2011X",
+      "person": "Richard Feynman",
+      "start": 338.73,
+      "reason": "The video features physicist Leonard Susskind discussing his friend Richard Feynman in a TED talk. While Richard Feynman is the subject of the narration, the person visible in the footage is Leonard Susskind, not Richard Feynman. Therefore, person_visible is false and usage is biographical_illustration.",
+      "reviewed_at": 1795961145.586356
+    },
+    "acfe8ce1fe75126197b2cfa2": {
+      "kind": "segment_rejection",
+      "source_id": "archive:how-richard-feynman-sees-a-flower",
+      "source_url": "https://archive.org/details/how-richard-feynman-sees-a-flower",
+      "person": "Richard Feynman",
+      "start": 64.43,
+      "reason": "The footage shows a close-up of a red flower with subtitles referencing Richard Feynman's famous 'Ode to a Flower' quote. However, it contains severe software watermarks ('Bandicut Easy Video Cutter & Joiner') across multiple frames, making the footage unusable.",
+      "reviewed_at": 1795961155.735766
     }
   }
 }

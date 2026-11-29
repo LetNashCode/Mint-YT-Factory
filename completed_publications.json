@@ -1,11 +1,5 @@
 [
   {
-    "workdir": "output/1790443429",
-    "video_id": "a6nBeQyI2PA",
-    "topic": "Why shower curtains attack you",
-    "completed_at": 1790444614
-  },
-  {
     "workdir": "output/1790531893",
     "video_id": "WLgTCRP6WBU",
     "topic": "Why does a kettle whistle",
@@ -598,5 +592,11 @@
     "video_id": "eQL-bC1AyXY",
     "topic": "Why does a keyboard click",
     "completed_at": 1795901797
+  },
+  {
+    "workdir": "output/1795930107",
+    "video_id": "JJdU0cBmkxE",
+    "topic": "How do soap bubbles show rainbow colors",
+    "completed_at": 1795931329
   }
 ]

@@ -3480,18 +3480,6 @@
     "published_at": 1791413984
   },
   {
-    "topic": "Why do coins smell like metal",
-    "normalized": "why do coins smell like metal",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1795817830,
-    "recorded_at": 1795817830,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
     "topic": "Why do canned beans hiss when opened",
     "normalized": "why do canned beans hiss when opened",
     "workflow": "publish",
@@ -3522,6 +3510,18 @@
     "status": "reserved",
     "reserved_at": 1795900513,
     "recorded_at": 1795900513,
+    "metadata": {
+      "source": "publish_topic_selector",
+      "attempt": 1
+    }
+  },
+  {
+    "topic": "How do soap bubbles show rainbow colors",
+    "normalized": "how do soap bubble show rainbow colors",
+    "workflow": "publish",
+    "status": "reserved",
+    "reserved_at": 1795929991,
+    "recorded_at": 1795929991,
     "metadata": {
       "source": "publish_topic_selector",
       "attempt": 1

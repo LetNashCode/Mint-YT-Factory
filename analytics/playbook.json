@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-29T17:03:30.626935+00:00",
-  "video_count": 229,
-  "learning_sample_size": 192,
+  "generated_at": "2026-11-29T21:48:37.525853+00:00",
+  "video_count": 230,
+  "learning_sample_size": 194,
   "learning_ready": true,
   "metrics_available": true,
   "comparative_learning_ready": true,
-  "advanced_metrics_videos": 192,
+  "advanced_metrics_videos": 194,
   "creative_learning_version": "v6",
   "objective": "maximize viral growth signals — retention, sustainable views, shares and subscriber growth — while preserving originality",
   "strategy": {
@@ -17,7 +17,7 @@
   "weak_patterns": [
     {
       "pattern": "hook_type:curiosity_claim_hook + story_format:seven_scene_story + payoff_position:mid + explanation_position:mid + script_length:short + narration_pace:natural",
-      "score": 15.062,
+      "score": 15.019,
       "sample_size": 10
     }
   ],
@@ -37,10 +37,10 @@
     "Stephen King: The discouraging rejection phase before a manuscript fished out of the trash became a publishing phenomenon."
   ],
   "avoid_topics": [
-    "Why do socks roll up",
     "Why does a lock jam",
     "Why do aluminum foil sheets tear",
     "Why do plastic containers absorb smells",
+    "Why do rubber boots leave scuff marks",
     "Why do buttons pop off coats",
     "Why soda cans have indented bottoms",
     "Why do pill bottles pop open",
@@ -48,7 +48,7 @@
     "Why do apples squeak when polished",
     "belonging: Hearing the exact unique creak of the screen door at your grandparents' back porch that signals someone walking in with groceries after a long drive."
   ],
-  "used_topic_count": 229,
+  "used_topic_count": 230,
   "rules": [
     "Learn combinations, not templates; never copy winning topics literally.",
     "Only repeated creative evidence with n>=2 is considered a proven pattern.",

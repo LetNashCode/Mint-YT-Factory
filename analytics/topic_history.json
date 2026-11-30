@@ -3480,18 +3480,6 @@
     "published_at": 1791413984
   },
   {
-    "topic": "Why do metal cans dent easily",
-    "normalized": "why do metal cans dent easily",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1795969745,
-    "recorded_at": 1795969745,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
     "topic": "Why do ice cream scoops stick frozen",
     "normalized": "why do ice cream scoops stick frozen",
     "workflow": "publish",
@@ -3510,6 +3498,18 @@
     "status": "reserved",
     "reserved_at": 1796018319,
     "recorded_at": 1796018319,
+    "metadata": {
+      "source": "publish_topic_selector",
+      "attempt": 1
+    }
+  },
+  {
+    "topic": "Why do soap bars crack when dry",
+    "normalized": "why do soap bars crack when dry",
+    "workflow": "publish",
+    "status": "reserved",
+    "reserved_at": 1796070559,
+    "recorded_at": 1796070559,
     "metadata": {
       "source": "publish_topic_selector",
       "attempt": 1

@@ -1,11 +1,5 @@
 [
   {
-    "workdir": "output/1790676332",
-    "video_id": "idWpkPqylzY",
-    "topic": "Why do oven glass doors get striped",
-    "completed_at": 1790677541
-  },
-  {
     "workdir": "output/1790681877",
     "video_id": "QeakpzPSLi4",
     "topic": "Why do sidewalk cracks grow weeds",
@@ -598,5 +592,11 @@
     "video_id": "E_jTC3wJN3M",
     "topic": "Why do frozen water pipes burst",
     "completed_at": 1796019640
+  },
+  {
+    "workdir": "output/1796071627",
+    "video_id": "iKtCx53JwvA",
+    "topic": "Why do soap bars crack when dry",
+    "completed_at": 1796072737
   }
 ]

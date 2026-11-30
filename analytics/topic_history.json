@@ -3480,18 +3480,6 @@
     "published_at": 1791413984
   },
   {
-    "topic": "How do soap bubbles show rainbow colors",
-    "normalized": "how do soap bubble show rainbow colors",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1795929991,
-    "recorded_at": 1795929991,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
     "topic": "Why do metal cans dent easily",
     "normalized": "why do metal cans dent easily",
     "workflow": "publish",
@@ -3510,6 +3498,18 @@
     "status": "reserved",
     "reserved_at": 1795987657,
     "recorded_at": 1795987657,
+    "metadata": {
+      "source": "publish_topic_selector",
+      "attempt": 1
+    }
+  },
+  {
+    "topic": "Why do frozen water pipes burst",
+    "normalized": "why do frozen water pipes burst",
+    "workflow": "publish",
+    "status": "reserved",
+    "reserved_at": 1796018319,
+    "recorded_at": 1796018319,
     "metadata": {
       "source": "publish_topic_selector",
       "attempt": 1

@@ -36584,5 +36584,17 @@
     "hook_type": "before_they_were_famous",
     "story_format": "strange_turning_point",
     "published_at": "2026-11-28T14:36:48Z"
+  },
+  {
+    "video_id": "vEI82bkcuys",
+    "topic": "Richard Feynman: During the 1986 Rogers Commission investigation into the Space Shuttle Challenger disaster, physicist Richard Feynman conducted a live, low-tech demonstration.",
+    "pillar": "one_decision",
+    "person": "Richard Feynman",
+    "title": "The Decision That Changed Everything: Richard Feynman",
+    "workdir": "output/interactive/1795961347",
+    "latest": {},
+    "snapshots": [],
+    "hook_type": "one_decision",
+    "story_format": "one_decision"
   }
 ]

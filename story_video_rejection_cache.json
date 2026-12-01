@@ -16623,6 +16623,96 @@
       "start": 16.06,
       "reason": "The footage shows Apollo 11 moon landing archival footage with conspiracy theory subtitles about Walt Disney, but does not feature Walt Disney or any material historical context related to his biography.",
       "reviewed_at": 1796083379.5209453
+    },
+    "6e19c1a9d7aaee8859feda59": {
+      "kind": "segment_rejection",
+      "source_id": "archive:dli.MoI.films.007991",
+      "source_url": "https://archive.org/details/dli.MoI.films.007991",
+      "person": "Vikram Sarabhai",
+      "start": 785.14,
+      "reason": "The frames only show generic scenic shots of hills and clouds without depicting Vikram Sarabhai or any concrete historical event or context related to his life.",
+      "reviewed_at": 1796168387.1426167
+    },
+    "b26934ef0848e83b2b2a4b88": {
+      "kind": "segment_rejection",
+      "source_id": "archive:dli.MoI.films.007991",
+      "source_url": "https://archive.org/details/dli.MoI.films.007991",
+      "person": "Vikram Sarabhai",
+      "start": 980.17,
+      "reason": "static frames/no detectable motion",
+      "reviewed_at": 1796168394.1219826
+    },
+    "99c9c8acac805726f4fefad4": {
+      "kind": "segment_rejection",
+      "source_id": "archive:dli.MoI.films.007991",
+      "source_url": "https://archive.org/details/dli.MoI.films.007991",
+      "person": "Vikram Sarabhai",
+      "start": 1175.2,
+      "reason": "The candidate does not show Vikram Sarabhai, but rather an unidentified elderly individual sitting in a study/office in later documentary footage. It does not qualify as direct event footage.",
+      "reviewed_at": 1796168425.391795
+    },
+    "ab482681964b55ab877c7062": {
+      "kind": "segment_rejection",
+      "source_id": "commons:83398160",
+      "source_url": "https://commons.wikimedia.org/wiki/File:En.Wikipedia-VideoWiki-Vikram_Sarabhai.webm",
+      "person": "Vikram Sarabhai",
+      "start": 73.95,
+      "reason": "The candidate segment consists of a slideshow of static photographs of institutions (ATIRA and Darpana Academy) rather than real moving footage, and Vikram Sarabhai is not visible.",
+      "reviewed_at": 1796168455.8810036
+    },
+    "862025d64827694519b808fd": {
+      "kind": "segment_rejection",
+      "source_id": "commons:83398160",
+      "source_url": "https://commons.wikimedia.org/wiki/File:En.Wikipedia-VideoWiki-Vikram_Sarabhai.webm",
+      "person": "Vikram Sarabhai",
+      "start": 87.74,
+      "reason": "The candidate segment consists of static graphic images and photographs in a slideshow montage rather than genuine filmed footage.",
+      "reviewed_at": 1796168551.6588578
+    },
+    "162eb5da8199bbe2283474ac": {
+      "kind": "segment_rejection",
+      "source_id": "commons:125993153",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Integrated_Main_Parachute_Airdrop_Test.webm",
+      "person": "Vikram Sarabhai",
+      "start": 47.37,
+      "reason": "The footage shows a 2022 parachute test conducted by the Vikram Sarabhai Space Centre, decades after Vikram Sarabhai's death in 1971. Metadata naming an institution after him does not establish historical context for his life.",
+      "reviewed_at": 1796168593.3496292
+    },
+    "9fa2e195bb32eeed1a859350": {
+      "kind": "segment_rejection",
+      "source_id": "commons:125993153",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Integrated_Main_Parachute_Airdrop_Test.webm",
+      "person": "Vikram Sarabhai",
+      "start": 57.97,
+      "reason": "The footage shows a modern 2022 parachute test conducted by the Vikram Sarabhai Space Centre decades after Vikram Sarabhai's death; metadata naming the facility does not make it relevant archival footage of his life.",
+      "reviewed_at": 1796168618.113683
+    },
+    "7412e51665a7215157767ebe": {
+      "kind": "segment_rejection",
+      "source_id": "archive:dli.MoI.CVRamanEng",
+      "source_url": "https://archive.org/details/dli.MoI.CVRamanEng",
+      "person": "C. V. Raman",
+      "start": 562.31,
+      "reason": "The frames depict blank, abstract, or severely degraded dark screens with reddish grain, containing no discernable subject or historical context.",
+      "reviewed_at": 1796168659.4960878
+    },
+    "de28f17ad5b9e67a41e1269d": {
+      "kind": "segment_rejection",
+      "source_id": "archive:dli.MoI.CVRamanEng",
+      "source_url": "https://archive.org/details/dli.MoI.CVRamanEng",
+      "person": "C. V. Raman",
+      "start": 801.15,
+      "reason": "C. V. Raman is not clearly identifiable in any of the sampled frames. The segment consists primarily of close-up shots of modern 1980s journal covers published after his death, followed by a brief archival clip where he is not visibly distinguishable.",
+      "reviewed_at": 1796168749.2468972
+    },
+    "5a3c86078a319c877e2331c4": {
+      "kind": "segment_rejection",
+      "source_id": "commons:82908552",
+      "source_url": "https://commons.wikimedia.org/wiki/File:En.Video-C._V._Raman.webm",
+      "person": "C. V. Raman",
+      "start": 97.8,
+      "reason": "The video segment is a slideshow compilation of static photographs rather than moving filmed archival footage.",
+      "reviewed_at": 1796168767.6225388
     }
   }
 }

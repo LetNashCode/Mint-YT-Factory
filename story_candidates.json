@@ -1,32 +1,6 @@
 [
   {
     "format": "strange_turning_point",
-    "person": "Muhammad Ali",
-    "premise": "A twelve-year-old boy whose bicycle was stolen went to report the crime to a police officer, who channeled the boy's anger into boxing lessons.",
-    "hook": "If his red bicycle hadn't been stolen in 1954, the world might never have heard of Muhammad Ali.",
-    "key_facts": [
-      "Reported a stolen red Schwinn bicycle to Louisville police officer Joe Martin in 1954.",
-      "Martin, a local boxing trainer, suggested the angry boy learn to fight before confronting the thief.",
-      "Won the light heavyweight gold medal at the 1960 Rome Olympics six years later.",
-      "Became the first boxer to win the world heavyweight championship three separate times."
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "strange_turning_point",
-    "person": "C. V. Raman",
-    "premise": "On a return voyage across the Mediterranean Sea, an Indian physicist questioned Lord Rayleigh's theory on the color of water, sparking research that won the Nobel Prize.",
-    "hook": "A simple passenger gazing over the railing of a steamship realized the leading scientists of his era were wrong about the color of the sea.",
-    "key_facts": [
-      "Traveled across the Mediterranean in 1921 aboard the SS Narkunda.",
-      "Disputed Rayleigh's explanation that the ocean merely mirrors the blue sky using a pocket spectroscope.",
-      "Published his discovery of inelastic light scattering, the Raman Effect, in 1928.",
-      "Awarded the 1930 Nobel Prize in Physics, becoming the first Asian to win a Nobel in science."
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "strange_turning_point",
     "person": "Jacques Cousteau",
     "premise": "A catastrophic automobile accident ended a young French naval aviator's dream of flying, turning his focus to oceanic swimming for physical therapy.",
     "hook": "A devastating car crash crushed both of his arms—and redirected him to the bottom of the ocean.",
@@ -60,18 +34,6 @@
       "The stunt required the facade of a two-story house weighing over 4,000 pounds to fall directly over Keaton.",
       "Keaton stood on a precise mark so an open attic window would pass over him without hitting him.",
       "Keaton performed the take himself without a stunt double, escaping with zero clearance errors."
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "one_decision",
-    "person": "Vikram Sarabhai",
-    "premise": "In the early 1960s, Dr. Vikram Sarabhai convinced a remote fishing hamlet to donate their parish church as the launch headquarters for India's space program.",
-    "hook": "India's space agency was founded not in a high-tech laboratory, but inside a coastal village church.",
-    "key_facts": [
-      "Sarabhai selected Thumba in Kerala because it lay directly on Earth's magnetic equator.",
-      "The St. Mary Magdalene Church served as the project office, while rocket components were transported via bicycles and bullock carts.",
-      "On November 21, 1963, India successfully launched its first sounding rocket, a Nike-Apache, from the site."
     ],
     "source": "gemini_original"
   },

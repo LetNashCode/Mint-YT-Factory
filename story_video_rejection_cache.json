@@ -16533,6 +16533,96 @@
       "start": 64.43,
       "reason": "The footage shows a close-up of a red flower with subtitles referencing Richard Feynman's famous 'Ode to a Flower' quote. However, it contains severe software watermarks ('Bandicut Easy Video Cutter & Joiner') across multiple frames, making the footage unusable.",
       "reviewed_at": 1795961155.735766
+    },
+    "2d1297a0a710985ae190ecd1": {
+      "kind": "segment_rejection",
+      "source_id": "archive:MoonLandingHoaxApolloPresidentKennedyWaltDisneyBullshitMoonHoax",
+      "source_url": "https://archive.org/details/MoonLandingHoaxApolloPresidentKennedyWaltDisneyBullshitMoonHoax",
+      "person": "Walt Disney",
+      "start": 24.12,
+      "reason": "The video clip features conspiracy theory text overlaying footage of the moon and is completely irrelevant and unusable as biographical illustration or direct historical context for Walt Disney.",
+      "reviewed_at": 1796083325.292686
+    },
+    "860c4c1a6f622cf9d568db74": {
+      "kind": "segment_rejection",
+      "source_id": "archive:MoonLandingHoaxApolloPresidentKennedyWaltDisneyBullshitMoonHoax",
+      "source_url": "https://archive.org/details/MoonLandingHoaxApolloPresidentKennedyWaltDisneyBullshitMoonHoax",
+      "person": "Walt Disney",
+      "start": 33.68,
+      "reason": "The video segment features archival footage of the moon and President John F. Kennedy delivering a speech, but Walt Disney is neither visible nor relevant to the genuine historical content depicted, making it unusable for a biography of Disney.",
+      "reviewed_at": 1796083330.187722
+    },
+    "69efbfb74bd3f0f8c9d2d0fb": {
+      "kind": "segment_rejection",
+      "source_id": "archive:MoonLandingHoaxApollo16AstronautCharlieAdmitsApolloIsmoonHoax",
+      "source_url": "https://archive.org/details/MoonLandingHoaxApollo16AstronautCharlieAdmitsApolloIsmoonHoax",
+      "person": "Walt Disney",
+      "start": 3.19,
+      "reason": "The sampled frames consist entirely of scrolling text on a plain background, representing title cards or text overlays rather than real filmed archival footage of Walt Disney.",
+      "reviewed_at": 1796083335.7038105
+    },
+    "38b07c08355c5b7d05158731": {
+      "kind": "segment_rejection",
+      "source_id": "archive:MoonLandingHoaxApollo16AstronautCharlieAdmitsApolloIsmoonHoax",
+      "source_url": "https://archive.org/details/MoonLandingHoaxApollo16AstronautCharlieAdmitsApolloIsmoonHoax",
+      "person": "Walt Disney",
+      "start": 12.42,
+      "reason": "The footage features an interview about a moon landing hoax conspiracy theory and does not depict Walt Disney. Walt Disney is not visible in any of the sampled frames.",
+      "reviewed_at": 1796083340.5910594
+    },
+    "c984eb5c767ef3b17916e5ec": {
+      "kind": "segment_rejection",
+      "source_id": "archive:MoonLandingHoaxApolloSongwaltDisneyPlayMoonHoax",
+      "source_url": "https://archive.org/details/MoonLandingHoaxApolloSongwaltDisneyPlayMoonHoax",
+      "person": "Walt Disney",
+      "start": 5.0,
+      "reason": "The sampled frames show title text about a moon hoax and footage of a rocket, but Walt Disney is never visible, and the footage has no concrete historical connection to Walt Disney's biography.",
+      "reviewed_at": 1796083346.027474
+    },
+    "e4e2952c9de23ba45df88cc1": {
+      "kind": "segment_rejection",
+      "source_id": "archive:MoonLandingHoaxApolloSongwaltDisneyPlayMoonHoax",
+      "source_url": "https://archive.org/details/MoonLandingHoaxApolloSongwaltDisneyPlayMoonHoax",
+      "person": "Walt Disney",
+      "start": 14.11,
+      "reason": "The video segment shows NASA archival rocket launch and space footage unrelated to Walt Disney's actual biography or life events, featuring conspiracy theory text overlays.",
+      "reviewed_at": 1796083352.0832503
+    },
+    "88b34b169020f1a758470673": {
+      "kind": "segment_rejection",
+      "source_id": "archive:MoonLandingHoaxApolloWaltDisneyPlaysWithTheAstronautsInTheNevada_358",
+      "source_url": "https://archive.org/details/MoonLandingHoaxApolloWaltDisneyPlaysWithTheAstronautsInTheNevada_358",
+      "person": "Walt Disney",
+      "start": 44.96,
+      "reason": "The video segment shows Apollo astronauts on the lunar surface with conspiracy theory captions mentioning Disney, but Walt Disney himself is not visible in any of the frames, making it unusable as biographical footage for Walt Disney.",
+      "reviewed_at": 1796083358.7571938
+    },
+    "2e45a53b46d8f6025982df47": {
+      "kind": "segment_rejection",
+      "source_id": "archive:MoonLandingHoaxApolloWaltDisneyPlaysWithTheAstronautsInTheNevada_358",
+      "source_url": "https://archive.org/details/MoonLandingHoaxApolloWaltDisneyPlaysWithTheAstronautsInTheNevada_358",
+      "person": "Walt Disney",
+      "start": 64.94,
+      "reason": "The video shows astronaut footage and conspiracy theory text claiming involvement by Walt Disney, but Walt Disney is not visibly present in any of the sampled frames. Therefore, person_visible is false and the segment is unusable for a biography of Walt Disney.",
+      "reviewed_at": 1796083365.3831053
+    },
+    "b19dafa2f1a591fc80970e4e": {
+      "kind": "segment_rejection",
+      "source_id": "archive:MoonLandingHoaxApollo11AstronautNeilSaysPresidentNixonIsACriminal",
+      "source_url": "https://archive.org/details/MoonLandingHoaxApollo11AstronautNeilSaysPresidentNixonIsACriminal",
+      "person": "Walt Disney",
+      "start": 5.0,
+      "reason": "The sampled frames consist of text title cards making conspiracy claims and low-quality Apollo 11 footage unrelated to Walt Disney's actual life or biography, rendering it unusable and irrelevant.",
+      "reviewed_at": 1796083374.7449474
+    },
+    "5b62ac6d87f3fa0260219244": {
+      "kind": "segment_rejection",
+      "source_id": "archive:MoonLandingHoaxApollo11AstronautNeilSaysPresidentNixonIsACriminal",
+      "source_url": "https://archive.org/details/MoonLandingHoaxApollo11AstronautNeilSaysPresidentNixonIsACriminal",
+      "person": "Walt Disney",
+      "start": 16.06,
+      "reason": "The footage shows Apollo 11 moon landing archival footage with conspiracy theory subtitles about Walt Disney, but does not feature Walt Disney or any material historical context related to his biography.",
+      "reviewed_at": 1796083379.5209453
     }
   }
 }

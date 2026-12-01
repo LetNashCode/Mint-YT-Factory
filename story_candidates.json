@@ -1,19 +1,6 @@
 [
   {
     "format": "strange_turning_point",
-    "person": "Satyajit Ray",
-    "premise": "A Kolkata advertising visualizer took time off to assist French filmmaker Jean Renoir, inspiring him to mortgage his life insurance to direct his first film.",
-    "hook": "He was an advertising illustrator who had never operated a movie camera—until a chance meeting with a French director changed world cinema.",
-    "key_facts": [
-      "Worked as a junior visualizer at the British advertising firm D.J. Keymer in Calcutta.",
-      "Met French director Jean Renoir in 1949 during the location scouting for The River.",
-      "Pawned his wife's jewelry and life insurance policy to finance Pather Panchali.",
-      "Pather Panchali won the Best Human Document award at the 1956 Cannes Film Festival."
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "strange_turning_point",
     "person": "Muhammad Ali",
     "premise": "A twelve-year-old boy whose bicycle was stolen went to report the crime to a police officer, who channeled the boy's anger into boxing lessons.",
     "hook": "If his red bicycle hadn't been stolen in 1954, the world might never have heard of Muhammad Ali.",
@@ -73,18 +60,6 @@
       "The stunt required the facade of a two-story house weighing over 4,000 pounds to fall directly over Keaton.",
       "Keaton stood on a precise mark so an open attic window would pass over him without hitting him.",
       "Keaton performed the take himself without a stunt double, escaping with zero clearance errors."
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "rise_from_nothing",
-    "person": "Walt Disney",
-    "premise": "After losing the rights to his first hit character and facing financial ruin, Walt Disney created a replacement character on a train ride to California.",
-    "hook": "A studio executive took away his hit cartoon, his animation staff, and his copyright in a single meeting.",
-    "key_facts": [
-      "In 1928, distributor Charles Mintz hired away Disney's animators and retained the legal rights to Oswald the Lucky Rabbit.",
-      "Refusing to accept a reduced budget, Disney walked away with only animator Ub Iwerks remaining loyal.",
-      "Disney developed Mickey Mouse during his cross-country train return to Hollywood, debuting him later that year in 'Steamboat Willie'."
     ],
     "source": "gemini_original"
   },

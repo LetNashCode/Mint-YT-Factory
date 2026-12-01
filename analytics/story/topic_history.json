@@ -726,16 +726,19 @@
     "published_at": 1795876696
   },
   {
-    "topic": "Richard Feynman: During the 1986 Rogers Commission investigation into the Space Shuttle Challenger disaster, physicist Richard Feynman conducted a live, low-tech demonstration.",
-    "normalized": "richard feynman during the 1986 rogers commission investigation into the space shuttle challenger disaster physicist richard feynman conducted a live low tech demonstration",
+    "topic": "Walt Disney: After losing the rights to his first hit character and facing financial ruin, Walt Disney created a replacement character on a train ride to California.",
+    "normalized": "walt disney after losing the rights to his first hit character and facing financial ruin walt disney created a replacement character on a train ride to california",
     "workflow": "story",
-    "status": "reserved",
-    "reserved_at": 1795961031,
-    "recorded_at": 1795961031,
+    "status": "published",
+    "reserved_at": 1796083190,
+    "recorded_at": 1796083190,
     "metadata": {
-      "person": "Richard Feynman",
-      "pillar": "one_decision",
-      "source": "story_topic_selection"
-    }
+      "person": "Walt Disney",
+      "pillar": "rise_from_nothing"
+    },
+    "title": "Walt Disney: After losing the rights to his first hit character and facing financial ruin, Walt Disney created a replacement character on a train ride to California.",
+    "video_id": "uwglwSMXNh8",
+    "workdir": "",
+    "published_at": 1796083911
   }
 ]

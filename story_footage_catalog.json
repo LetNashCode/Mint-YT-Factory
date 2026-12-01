@@ -2,192 +2,6 @@
   "schema_version": 1,
   "segments": [
     {
-      "person": "Temple Grandin",
-      "source": {
-        "id": "archive:tamutx-Dr._Temple_Grandin_Addresses_Texas_A_M_Graduates-20140826",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/tamutx-Dr._Temple_Grandin_Addresses_Texas_A_M_Graduates-20140826/Dr._Temple_Grandin_Addresses_Texas_A_M_Graduates-20140826.mp4",
-        "source_url": "https://archive.org/details/tamutx-Dr._Temple_Grandin_Addresses_Texas_A_M_Graduates-20140826",
-        "title": "Dr. Temple Grandin Addresses Texas A&M Graduates",
-        "description": "Addressing Texas A&M University graduates, Dr. Grandin gave a humor-laced presentation titled “The World Needs All Kinds of Minds,” and spoke her mind on variety of topics, including how she views the world, as well as how others view it—and even how animals take note of their surroundings. Subscribe → http://tx.ag/youtubesub Follow Texas A&M on social media: Instagram → http://instagram.com/tamu Facebook → http://facebook.com/tamu Twitter → http://twitter.com/tamu ['Texas', 'Kingsville', 'Texas ALONGNAMEM University', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Texas A&M University', 'A&M', 'University', 'College', 'TAMU', 'College Station', 'graduation', 'commencement', 'ceremony', 'address', 'speech', 'temple', 'grandin', 'graduate', 'graduates', 'Aggie', 'Aggies', 'Education', 'Higher education', 'motivation', 'inspiration', '2014']",
-        "creator": "Texas ALONGNAMEM University",
-        "license": "",
-        "subject": "['Texas', 'Kingsville', 'Texas ALONGNAMEM University', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Texas A&M University', 'A&M', 'University', 'College', 'TAMU', 'College Station', 'graduation', 'commencement', 'ceremony', 'address', 'speech', 'temple', 'grandin', 'graduate', 'graduates', 'Aggie', 'Aggies', 'Education', 'Higher education', 'motivation', 'inspiration', '2014']",
-        "runtime": "00:31:58",
-        "direct_subject": true,
-        "duration_hint": 1918.151485,
-        "identity_score": 13.0,
-        "archival_signal": 3
-      },
-      "start": 590.89,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6,
-        "reason": "The video segment shows real footage of Temple Grandin speaking at a podium (identifiable in the first four frames), followed by a presentation slide with text and historical imagery in the fifth frame. While it is a speech/presentation rather than archival life footage, Temple Grandin is clearly visible and it serves as valid biographical illustration footage.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "681da8f404a612ef42365318a4ea17bf71bf65460bfac38fd02474894c4b25a5",
-      "reviewed_at": 1793045130.4799898
-    },
-    {
-      "person": "Temple Grandin",
-      "source": {
-        "id": "archive:bliptv-20131104-223143-AutismLive-TempleEmmysEccentric1189",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/bliptv-20131104-223143-AutismLive-TempleEmmysEccentric1189/bliptv-20131104-223143-AutismLive-TempleEmmysEccentric1189.mp4",
-        "source_url": "https://archive.org/details/bliptv-20131104-223143-AutismLive-TempleEmmysEccentric1189",
-        "title": "Temple Grandin on Uniqueness",
-        "description": "Like Autism Live on Facebook at http://facebook.com/autismlive Temple Grandin answers questions on what she wore to the Emmy Awards the night the HBO Film based on her life won multiple awards. Was she pressured to wear an evening gown? Listen to Temple’s remarkable answer about the importance of being able to be uniquely who you are without offending anyone. This is wonderful example of Temple’s sense of humor, ability to take perspective and her passion for the rights of individuals on the Autism spectrum. Autism Live is a production of the Center for Autism and Related Disorders (CARD), headquartered in Tarzana, California, and with offices throughout the United States and around the globe. For more information on therapy for autism and other related disorders, visit the CARD website at http://centerforautism.com ['autism treatment', 'aba', 'autism live', 'autism speaks network', 'emmy awards', 'uniqueness', 'temple grandin', 'dealing with quirks', 'hbo', 'shannon penrod', 'autism', 'claire danes', 'thinking in pictures', 'ralph lauren']",
-        "creator": "",
-        "license": "",
-        "subject": "['autism treatment', 'aba', 'autism live', 'autism speaks network', 'emmy awards', 'uniqueness', 'temple grandin', 'dealing with quirks', 'hbo', 'shannon penrod', 'autism', 'claire danes', 'thinking in pictures', 'ralph lauren']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 106.064278,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 23.41,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video features an interview with Temple Grandin herself, clearly identifiable in multiple frames (such as frame 3), making it valid biographical footage.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "bff940dd04c7fb69e0c9a16d345fb3499632224c99dd9f54e37710ded84a3bf9",
-      "reviewed_at": 1793045152.1316578
-    },
-    {
-      "person": "Temple Grandin",
-      "source": {
-        "id": "archive:tamutx-Dr._Temple_Grandin_Addresses_Texas_A_M_Graduates-20140826",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/tamutx-Dr._Temple_Grandin_Addresses_Texas_A_M_Graduates-20140826/Dr._Temple_Grandin_Addresses_Texas_A_M_Graduates-20140826.mp4",
-        "source_url": "https://archive.org/details/tamutx-Dr._Temple_Grandin_Addresses_Texas_A_M_Graduates-20140826",
-        "title": "Dr. Temple Grandin Addresses Texas A&M Graduates",
-        "description": "Addressing Texas A&M University graduates, Dr. Grandin gave a humor-laced presentation titled “The World Needs All Kinds of Minds,” and spoke her mind on variety of topics, including how she views the world, as well as how others view it—and even how animals take note of their surroundings. Subscribe → http://tx.ag/youtubesub Follow Texas A&M on social media: Instagram → http://instagram.com/tamu Facebook → http://facebook.com/tamu Twitter → http://twitter.com/tamu ['Texas', 'Kingsville', 'Texas ALONGNAMEM University', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Texas A&M University', 'A&M', 'University', 'College', 'TAMU', 'College Station', 'graduation', 'commencement', 'ceremony', 'address', 'speech', 'temple', 'grandin', 'graduate', 'graduates', 'Aggie', 'Aggies', 'Education', 'Higher education', 'motivation', 'inspiration', '2014']",
-        "creator": "Texas ALONGNAMEM University",
-        "license": "",
-        "subject": "['Texas', 'Kingsville', 'Texas ALONGNAMEM University', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Texas A&M University', 'A&M', 'University', 'College', 'TAMU', 'College Station', 'graduation', 'commencement', 'ceremony', 'address', 'speech', 'temple', 'grandin', 'graduate', 'graduates', 'Aggie', 'Aggies', 'Education', 'Higher education', 'motivation', 'inspiration', '2014']",
-        "runtime": "00:31:58",
-        "direct_subject": true,
-        "duration_hint": 1918.151485,
-        "identity_score": 13.0,
-        "archival_signal": 3
-      },
-      "start": 737.37,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6,
-        "reason": "Temple Grandin is clearly visible giving her speech in the middle frames, but the clip also contains presentation slides and text overlays which are less ideal for biographical narrative footage.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "7d73158829af2f04e0174535bf338de86eb5a36b96ad522279cf9401c267c3ea",
-      "reviewed_at": 1793045162.7728307
-    },
-    {
-      "person": "Temple Grandin",
-      "source": {
-        "id": "archive:bliptv-20131104-223143-AutismLive-TempleEmmysEccentric1189",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/bliptv-20131104-223143-AutismLive-TempleEmmysEccentric1189/bliptv-20131104-223143-AutismLive-TempleEmmysEccentric1189.mp4",
-        "source_url": "https://archive.org/details/bliptv-20131104-223143-AutismLive-TempleEmmysEccentric1189",
-        "title": "Temple Grandin on Uniqueness",
-        "description": "Like Autism Live on Facebook at http://facebook.com/autismlive Temple Grandin answers questions on what she wore to the Emmy Awards the night the HBO Film based on her life won multiple awards. Was she pressured to wear an evening gown? Listen to Temple’s remarkable answer about the importance of being able to be uniquely who you are without offending anyone. This is wonderful example of Temple’s sense of humor, ability to take perspective and her passion for the rights of individuals on the Autism spectrum. Autism Live is a production of the Center for Autism and Related Disorders (CARD), headquartered in Tarzana, California, and with offices throughout the United States and around the globe. For more information on therapy for autism and other related disorders, visit the CARD website at http://centerforautism.com ['autism treatment', 'aba', 'autism live', 'autism speaks network', 'emmy awards', 'uniqueness', 'temple grandin', 'dealing with quirks', 'hbo', 'shannon penrod', 'autism', 'claire danes', 'thinking in pictures', 'ralph lauren']",
-        "creator": "",
-        "license": "",
-        "subject": "['autism treatment', 'aba', 'autism live', 'autism speaks network', 'emmy awards', 'uniqueness', 'temple grandin', 'dealing with quirks', 'hbo', 'shannon penrod', 'autism', 'claire danes', 'thinking in pictures', 'ralph lauren']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 106.064278,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 41.83,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The video features genuine interview footage of Temple Grandin speaking about her life and experiences. Although the final frame shows the interviewer, Temple Grandin is clearly visible and identifiable in the first four sampled frames.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "c3f06bba884ef2e773b84f9490776d18cbaaa73a75febfbac4aecafacb3d9a97",
-      "reviewed_at": 1793045183.2283573
-    },
-    {
-      "person": "Temple Grandin",
-      "source": {
-        "id": "archive:tamutx-Dr._Temple_Grandin_Addresses_Texas_A_M_Graduates-20140826",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/tamutx-Dr._Temple_Grandin_Addresses_Texas_A_M_Graduates-20140826/Dr._Temple_Grandin_Addresses_Texas_A_M_Graduates-20140826.mp4",
-        "source_url": "https://archive.org/details/tamutx-Dr._Temple_Grandin_Addresses_Texas_A_M_Graduates-20140826",
-        "title": "Dr. Temple Grandin Addresses Texas A&M Graduates",
-        "description": "Addressing Texas A&M University graduates, Dr. Grandin gave a humor-laced presentation titled “The World Needs All Kinds of Minds,” and spoke her mind on variety of topics, including how she views the world, as well as how others view it—and even how animals take note of their surroundings. Subscribe → http://tx.ag/youtubesub Follow Texas A&M on social media: Instagram → http://instagram.com/tamu Facebook → http://facebook.com/tamu Twitter → http://twitter.com/tamu ['Texas', 'Kingsville', 'Texas ALONGNAMEM University', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Texas A&M University', 'A&M', 'University', 'College', 'TAMU', 'College Station', 'graduation', 'commencement', 'ceremony', 'address', 'speech', 'temple', 'grandin', 'graduate', 'graduates', 'Aggie', 'Aggies', 'Education', 'Higher education', 'motivation', 'inspiration', '2014']",
-        "creator": "Texas ALONGNAMEM University",
-        "license": "",
-        "subject": "['Texas', 'Kingsville', 'Texas ALONGNAMEM University', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Texas A&M University', 'A&M', 'University', 'College', 'TAMU', 'College Station', 'graduation', 'commencement', 'ceremony', 'address', 'speech', 'temple', 'grandin', 'graduate', 'graduates', 'Aggie', 'Aggies', 'Education', 'Higher education', 'motivation', 'inspiration', '2014']",
-        "runtime": "00:31:58",
-        "direct_subject": true,
-        "duration_hint": 1918.151485,
-        "identity_score": 13.0,
-        "archival_signal": 3
-      },
-      "start": 883.84,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video features real archival footage of Temple Grandin speaking at a podium, making her clearly visible and identifiable throughout the frames.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "eeaf1c0960ae3d2ec1eceded6ca14c18518ab0ff2e26546db438049cbaf28c61",
-      "reviewed_at": 1793045199.1183336
-    },
-    {
-      "person": "Temple Grandin",
-      "source": {
-        "id": "archive:bliptv-20131104-223143-AutismLive-TempleEmmysEccentric1189",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/bliptv-20131104-223143-AutismLive-TempleEmmysEccentric1189/bliptv-20131104-223143-AutismLive-TempleEmmysEccentric1189.mp4",
-        "source_url": "https://archive.org/details/bliptv-20131104-223143-AutismLive-TempleEmmysEccentric1189",
-        "title": "Temple Grandin on Uniqueness",
-        "description": "Like Autism Live on Facebook at http://facebook.com/autismlive Temple Grandin answers questions on what she wore to the Emmy Awards the night the HBO Film based on her life won multiple awards. Was she pressured to wear an evening gown? Listen to Temple’s remarkable answer about the importance of being able to be uniquely who you are without offending anyone. This is wonderful example of Temple’s sense of humor, ability to take perspective and her passion for the rights of individuals on the Autism spectrum. Autism Live is a production of the Center for Autism and Related Disorders (CARD), headquartered in Tarzana, California, and with offices throughout the United States and around the globe. For more information on therapy for autism and other related disorders, visit the CARD website at http://centerforautism.com ['autism treatment', 'aba', 'autism live', 'autism speaks network', 'emmy awards', 'uniqueness', 'temple grandin', 'dealing with quirks', 'hbo', 'shannon penrod', 'autism', 'claire danes', 'thinking in pictures', 'ralph lauren']",
-        "creator": "",
-        "license": "",
-        "subject": "['autism treatment', 'aba', 'autism live', 'autism speaks network', 'emmy awards', 'uniqueness', 'temple grandin', 'dealing with quirks', 'hbo', 'shannon penrod', 'autism', 'claire danes', 'thinking in pictures', 'ralph lauren']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 106.064278,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 60.24,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 7,
-        "reason": "The video features real interview footage of Temple Grandin, making it valid biographical illustration material for a short about her life.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "ac3983a2c7bb8eb72ad161d371d6684270564e6f0701ea814c2e50b5e1b81ee1",
-      "reviewed_at": 1793045219.8378744
-    },
-    {
       "person": "Ernest Shackleton",
       "source": {
         "id": "archive:ernest-shackleton-to-the-end-of-the-earth",
@@ -19079,6 +18893,210 @@
       },
       "review_key": "43ca1fd0feeea9c7dfd0008e1efb50a9a7e8cd2b50c46f6daa4b1053cea9f199",
       "reviewed_at": 1795961329.2750742
+    },
+    {
+      "person": "Walt Disney",
+      "source": {
+        "id": "archive:WaltDisneyInterviewedByFletcherMarkle",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/WaltDisneyInterviewedByFletcherMarkle/Walt%20Disney%20Interviewed%20By%20Fletcher%20Markle.mp4",
+        "source_url": "https://archive.org/details/WaltDisneyInterviewedByFletcherMarkle",
+        "title": "Walt Disney Interviewed By Fletcher Markle - DisneyAvenue.com",
+        "description": "Many audio and video biographies of Walt Disney have pulled clips or sound bytes from this 1963 interview conducted by Fletcher Markle, an actor-announcer-writer-producer-director who had just finished directing Walt Disney’s The Incredible Journey . There are few cutaways to Markle during the single-camera interview; the focus stays on Walt in long takes, making the conversation a rare and illuminating glimpse of Disney in his 60’s. Here now is the full Fletcher Markle interview of Walt Disney which seems to be pretty hard to find and is complements of DisneyAvenue.com . This video is the property of its respective copyright holder. It is presented under the Fair Use Law and is intended for educational purposes only. ['Walt Disney', 'Fletcher Markle', 'Disney Avenue']",
+        "creator": "DisneyAvenue.com",
+        "license": "http://creativecommons.org/licenses/by-nd/3.0/",
+        "subject": "['Walt Disney', 'Fletcher Markle', 'Disney Avenue']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1835.866667,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/WaltDisneyInterviewedByFletcherMarkle/Walt%20Disney%20Interviewed%20By%20Fletcher%20Markle.ogv"
+        ]
+      },
+      "start": 1126.15,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The sampled frames clearly feature archival interview footage of Walt Disney alongside Fletcher Markle, discussing animatronics with an animatronic bird present. The footage is authentic, relevant, and directly depicts Walt Disney in his later years.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "137e9c0e02570fbdda7543633c29f9779220d9784e5bee39f06b2344beefdb17",
+      "reviewed_at": 1796083414.6458735
+    },
+    {
+      "person": "Walt Disney",
+      "source": {
+        "id": "archive:WaltDisneyInterviewedByFletcherMarkle",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/WaltDisneyInterviewedByFletcherMarkle/Walt%20Disney%20Interviewed%20By%20Fletcher%20Markle.mp4",
+        "source_url": "https://archive.org/details/WaltDisneyInterviewedByFletcherMarkle",
+        "title": "Walt Disney Interviewed By Fletcher Markle - DisneyAvenue.com",
+        "description": "Many audio and video biographies of Walt Disney have pulled clips or sound bytes from this 1963 interview conducted by Fletcher Markle, an actor-announcer-writer-producer-director who had just finished directing Walt Disney’s The Incredible Journey . There are few cutaways to Markle during the single-camera interview; the focus stays on Walt in long takes, making the conversation a rare and illuminating glimpse of Disney in his 60’s. Here now is the full Fletcher Markle interview of Walt Disney which seems to be pretty hard to find and is complements of DisneyAvenue.com . This video is the property of its respective copyright holder. It is presented under the Fair Use Law and is intended for educational purposes only. ['Walt Disney', 'Fletcher Markle', 'Disney Avenue']",
+        "creator": "DisneyAvenue.com",
+        "license": "http://creativecommons.org/licenses/by-nd/3.0/",
+        "subject": "['Walt Disney', 'Fletcher Markle', 'Disney Avenue']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1835.866667,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/WaltDisneyInterviewedByFletcherMarkle/Walt%20Disney%20Interviewed%20By%20Fletcher%20Markle.ogv"
+        ]
+      },
+      "start": 1266.29,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The footage shows genuine archival video of Walt Disney being interviewed in 1963, perfectly matching the biographical subject and narration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "d2ebbea8a9a3f986541c3f0bd3e46422370d8f73edce7d01417da02b9614e1c0",
+      "reviewed_at": 1796083422.5686896
+    },
+    {
+      "person": "Walt Disney",
+      "source": {
+        "id": "archive:WaltDisneyInterviewedByFletcherMarkle",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/WaltDisneyInterviewedByFletcherMarkle/Walt%20Disney%20Interviewed%20By%20Fletcher%20Markle.mp4",
+        "source_url": "https://archive.org/details/WaltDisneyInterviewedByFletcherMarkle",
+        "title": "Walt Disney Interviewed By Fletcher Markle - DisneyAvenue.com",
+        "description": "Many audio and video biographies of Walt Disney have pulled clips or sound bytes from this 1963 interview conducted by Fletcher Markle, an actor-announcer-writer-producer-director who had just finished directing Walt Disney’s The Incredible Journey . There are few cutaways to Markle during the single-camera interview; the focus stays on Walt in long takes, making the conversation a rare and illuminating glimpse of Disney in his 60’s. Here now is the full Fletcher Markle interview of Walt Disney which seems to be pretty hard to find and is complements of DisneyAvenue.com . This video is the property of its respective copyright holder. It is presented under the Fair Use Law and is intended for educational purposes only. ['Walt Disney', 'Fletcher Markle', 'Disney Avenue']",
+        "creator": "DisneyAvenue.com",
+        "license": "http://creativecommons.org/licenses/by-nd/3.0/",
+        "subject": "['Walt Disney', 'Fletcher Markle', 'Disney Avenue']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1835.866667,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/WaltDisneyInterviewedByFletcherMarkle/Walt%20Disney%20Interviewed%20By%20Fletcher%20Markle.ogv"
+        ]
+      },
+      "start": 1406.44,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The sampled frames clearly feature Walt Disney being interviewed in archival footage, making it highly usable as biographical illustration for a video about his life.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "6f8f7b349dd678eb15a71778e3b4255b820f446a1526448bb66840002ac58504",
+      "reviewed_at": 1796083429.721607
+    },
+    {
+      "person": "Walt Disney",
+      "source": {
+        "id": "archive:WaltDisneyInterviewedByFletcherMarkle",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/WaltDisneyInterviewedByFletcherMarkle/Walt%20Disney%20Interviewed%20By%20Fletcher%20Markle.mp4",
+        "source_url": "https://archive.org/details/WaltDisneyInterviewedByFletcherMarkle",
+        "title": "Walt Disney Interviewed By Fletcher Markle - DisneyAvenue.com",
+        "description": "Many audio and video biographies of Walt Disney have pulled clips or sound bytes from this 1963 interview conducted by Fletcher Markle, an actor-announcer-writer-producer-director who had just finished directing Walt Disney’s The Incredible Journey . There are few cutaways to Markle during the single-camera interview; the focus stays on Walt in long takes, making the conversation a rare and illuminating glimpse of Disney in his 60’s. Here now is the full Fletcher Markle interview of Walt Disney which seems to be pretty hard to find and is complements of DisneyAvenue.com . This video is the property of its respective copyright holder. It is presented under the Fair Use Law and is intended for educational purposes only. ['Walt Disney', 'Fletcher Markle', 'Disney Avenue']",
+        "creator": "DisneyAvenue.com",
+        "license": "http://creativecommons.org/licenses/by-nd/3.0/",
+        "subject": "['Walt Disney', 'Fletcher Markle', 'Disney Avenue']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1835.866667,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/WaltDisneyInterviewedByFletcherMarkle/Walt%20Disney%20Interviewed%20By%20Fletcher%20Markle.ogv"
+        ]
+      },
+      "start": 1546.58,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The video features real archival footage of Walt Disney being interviewed in 1963, making it directly relevant and usable as biographical illustration for a biography Short.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "87c089e31c7bcf0c372de3ee2d2abab840d14c17d144c156a1e12d9c470ffdac",
+      "reviewed_at": 1796083435.3686981
+    },
+    {
+      "person": "Walt Disney",
+      "source": {
+        "id": "archive:WaltDisneyInterviewedByFletcherMarkle",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/WaltDisneyInterviewedByFletcherMarkle/Walt%20Disney%20Interviewed%20By%20Fletcher%20Markle.mp4",
+        "source_url": "https://archive.org/details/WaltDisneyInterviewedByFletcherMarkle",
+        "title": "Walt Disney Interviewed By Fletcher Markle - DisneyAvenue.com",
+        "description": "Many audio and video biographies of Walt Disney have pulled clips or sound bytes from this 1963 interview conducted by Fletcher Markle, an actor-announcer-writer-producer-director who had just finished directing Walt Disney’s The Incredible Journey . There are few cutaways to Markle during the single-camera interview; the focus stays on Walt in long takes, making the conversation a rare and illuminating glimpse of Disney in his 60’s. Here now is the full Fletcher Markle interview of Walt Disney which seems to be pretty hard to find and is complements of DisneyAvenue.com . This video is the property of its respective copyright holder. It is presented under the Fair Use Law and is intended for educational purposes only. ['Walt Disney', 'Fletcher Markle', 'Disney Avenue']",
+        "creator": "DisneyAvenue.com",
+        "license": "http://creativecommons.org/licenses/by-nd/3.0/",
+        "subject": "['Walt Disney', 'Fletcher Markle', 'Disney Avenue']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1835.866667,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/WaltDisneyInterviewedByFletcherMarkle/Walt%20Disney%20Interviewed%20By%20Fletcher%20Markle.ogv"
+        ]
+      },
+      "start": 1686.72,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The video features genuine archival interview footage of Walt Disney himself speaking in 1963. He is clearly visible across all frames in the segment, making it highly relevant and usable as biographical illustration for a Short about his life.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "a8ac3f62889cc9b46efb35f1ac49f89878a05b43099b101ea7a1ccb7eddba5d2",
+      "reviewed_at": 1796083440.5748968
+    },
+    {
+      "person": "Walt Disney",
+      "source": {
+        "id": "archive:WaltDisneyInterviewedByFletcherMarkle",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/WaltDisneyInterviewedByFletcherMarkle/Walt%20Disney%20Interviewed%20By%20Fletcher%20Markle.mp4",
+        "source_url": "https://archive.org/details/WaltDisneyInterviewedByFletcherMarkle",
+        "title": "Walt Disney Interviewed By Fletcher Markle - DisneyAvenue.com",
+        "description": "Many audio and video biographies of Walt Disney have pulled clips or sound bytes from this 1963 interview conducted by Fletcher Markle, an actor-announcer-writer-producer-director who had just finished directing Walt Disney’s The Incredible Journey . There are few cutaways to Markle during the single-camera interview; the focus stays on Walt in long takes, making the conversation a rare and illuminating glimpse of Disney in his 60’s. Here now is the full Fletcher Markle interview of Walt Disney which seems to be pretty hard to find and is complements of DisneyAvenue.com . This video is the property of its respective copyright holder. It is presented under the Fair Use Law and is intended for educational purposes only. ['Walt Disney', 'Fletcher Markle', 'Disney Avenue']",
+        "creator": "DisneyAvenue.com",
+        "license": "http://creativecommons.org/licenses/by-nd/3.0/",
+        "subject": "['Walt Disney', 'Fletcher Markle', 'Disney Avenue']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1835.866667,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/WaltDisneyInterviewedByFletcherMarkle/Walt%20Disney%20Interviewed%20By%20Fletcher%20Markle.ogv"
+        ]
+      },
+      "start": 1826.87,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The video features real archival interview footage of Walt Disney himself speaking in 1963, matching the subject of the biography, although some frames show title cards and logo watermarks.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "338bd18f7783fa2423a3fbc50f8a2e0bde1ba74e13654987c506d746f12ae65a",
+      "reviewed_at": 1796083446.9048696
     }
   ]
 }

@@ -3480,18 +3480,6 @@
     "published_at": 1791413984
   },
   {
-    "topic": "Why do frozen water pipes burst",
-    "normalized": "why do frozen water pipes burst",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1796018319,
-    "recorded_at": 1796018319,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
     "topic": "Why do soap bars crack when dry",
     "normalized": "why do soap bars crack when dry",
     "workflow": "publish",
@@ -3510,6 +3498,18 @@
     "status": "reserved",
     "reserved_at": 1796098042,
     "recorded_at": 1796098042,
+    "metadata": {
+      "source": "publish_topic_selector",
+      "attempt": 1
+    }
+  },
+  {
+    "topic": "Why do chalk sticks break easily",
+    "normalized": "why do chalk sticks break easily",
+    "workflow": "publish",
+    "status": "reserved",
+    "reserved_at": 1796133787,
+    "recorded_at": 1796133787,
     "metadata": {
       "source": "publish_topic_selector",
       "attempt": 1

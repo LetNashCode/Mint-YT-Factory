@@ -1,11 +1,5 @@
 [
   {
-    "workdir": "output/1790691208",
-    "video_id": "S7UYGBLDIMM",
-    "topic": "Why do lightbulbs pop",
-    "completed_at": 1790693365
-  },
-  {
     "workdir": "output/1790708292",
     "video_id": "GS6OVKJ6jec",
     "topic": "Why do toast crumbs burn",
@@ -598,5 +592,11 @@
     "video_id": "frHrb_Gfrj4",
     "topic": "Why do shower curtains cling inward",
     "completed_at": 1796099260
+  },
+  {
+    "workdir": "output/1796133923",
+    "video_id": "zGIwqBBuVaw",
+    "topic": "Why do chalk sticks break easily",
+    "completed_at": 1796135286
   }
 ]

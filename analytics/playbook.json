@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T21:05:41.023963+00:00",
-  "video_count": 232,
+  "generated_at": "2026-12-01T04:27:44.917891+00:00",
+  "video_count": 233,
   "learning_sample_size": 197,
   "learning_ready": true,
   "metrics_available": true,
@@ -48,7 +48,7 @@
     "Why do canned beans hiss when opened",
     "belonging: Hearing the exact unique creak of the screen door at your grandparents' back porch that signals someone walking in with groceries after a long drive."
   ],
-  "used_topic_count": 232,
+  "used_topic_count": 233,
   "rules": [
     "Learn combinations, not templates; never copy winning topics literally.",
     "Only repeated creative evidence with n>=2 is considered a proven pattern.",

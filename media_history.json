@@ -23819,6 +23819,76 @@
       "shot": 2,
       "query": "soap bars trying hold onto its",
       "recorded_at": 1796071775
+    },
+    {
+      "asset_key": "pexels:video:41144890",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/41144890/17621276_720_1280_30fps.mp4",
+      "scene": 1,
+      "shot": 1,
+      "query": "shower curtains cling plastic curtain edge",
+      "recorded_at": 1796098146
+    },
+    {
+      "asset_key": "pexels:video:9155283",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/9155283/9155283-hd_720_1366_25fps.mp4",
+      "scene": 1,
+      "shot": 2,
+      "query": "shower curtains cling lunges straight your bare",
+      "recorded_at": 1796098151
+    },
+    {
+      "asset_key": "pexels:video:4238704",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/4238704/4238704-hd_1280_720_60fps.mp4",
+      "scene": 3,
+      "shot": 1,
+      "query": "shower curtains cling hot water spray acts",
+      "recorded_at": 1796098162
+    },
+    {
+      "asset_key": "pixabay:video:694",
+      "provider": "Pixabay",
+      "type": "video",
+      "source_url": "https://cdn.pixabay.com/video/2015/09/05/694-138408488_medium.mp4",
+      "scene": 3,
+      "shot": 2,
+      "query": "shower curtains cling making them lighter they",
+      "recorded_at": 1796098165
+    },
+    {
+      "asset_key": "pixabay:video:128321",
+      "provider": "Pixabay",
+      "type": "video",
+      "source_url": "https://cdn.pixabay.com/video/2022/08/18/128321-741195841_medium.mp4",
+      "scene": 4,
+      "shot": 1,
+      "query": "shower curtains cling warm air rises escapes",
+      "recorded_at": 1796098168
+    },
+    {
+      "asset_key": "pixabay:video:1958",
+      "provider": "Pixabay",
+      "type": "video",
+      "source_url": "https://cdn.pixabay.com/video/2016/01/19/1958-152339838_medium.mp4",
+      "scene": 5,
+      "shot": 1,
+      "query": "shower curtains cling you probably thought water",
+      "recorded_at": 1796098173
+    },
+    {
+      "asset_key": "pixabay:video:283736",
+      "provider": "Pixabay",
+      "type": "video",
+      "source_url": "https://cdn.pixabay.com/video/2025/06/05/283736_medium.mp4",
+      "scene": 6,
+      "shot": 2,
+      "query": "shower curtains cling tiny weather storm right",
+      "recorded_at": 1796098181
     }
   ]
 }

@@ -1,11 +1,5 @@
 [
   {
-    "workdir": "output/1790681877",
-    "video_id": "QeakpzPSLi4",
-    "topic": "Why do sidewalk cracks grow weeds",
-    "completed_at": 1790683256
-  },
-  {
     "workdir": "output/1790691208",
     "video_id": "S7UYGBLDIMM",
     "topic": "Why do lightbulbs pop",
@@ -598,5 +592,11 @@
     "video_id": "iKtCx53JwvA",
     "topic": "Why do soap bars crack when dry",
     "completed_at": 1796072737
+  },
+  {
+    "workdir": "output/1796098101",
+    "video_id": "frHrb_Gfrj4",
+    "topic": "Why do shower curtains cling inward",
+    "completed_at": 1796099260
   }
 ]

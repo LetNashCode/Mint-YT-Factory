@@ -3480,18 +3480,6 @@
     "published_at": 1791413984
   },
   {
-    "topic": "Why do ice cream scoops stick frozen",
-    "normalized": "why do ice cream scoops stick frozen",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1795987657,
-    "recorded_at": 1795987657,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
     "topic": "Why do frozen water pipes burst",
     "normalized": "why do frozen water pipes burst",
     "workflow": "publish",
@@ -3510,6 +3498,18 @@
     "status": "reserved",
     "reserved_at": 1796070559,
     "recorded_at": 1796070559,
+    "metadata": {
+      "source": "publish_topic_selector",
+      "attempt": 1
+    }
+  },
+  {
+    "topic": "Why do shower curtains cling inward",
+    "normalized": "why do shower curtains cling inward",
+    "workflow": "publish",
+    "status": "reserved",
+    "reserved_at": 1796098042,
+    "recorded_at": 1796098042,
     "metadata": {
       "source": "publish_topic_selector",
       "attempt": 1

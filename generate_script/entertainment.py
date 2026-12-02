@@ -55,7 +55,9 @@ Create ONE highly engaging 35–45 second YouTube Short about the supplied topic
 
 RESEARCH IS OFF. Do not cite sources or write like a textbook. Use ordinary knowledge only when needed for coherence. Never invent precise statistics, studies, quotes or fake evidence.
 
-VOICE: conversational, playful, curious, slightly quirky and confident. Short punchy sentences. Sound like a clever human storyteller. Use vivid everyday comparisons. Explain technical ideas through what a person can see, touch or imagine in ordinary life.
+VOICE: conversational, playful, curious, confidently sarcastic and witty. Use dry humor, sharp observations, clever irony and occasional unexpected punchlines. The humor should feel natural, not like a stand-up routine. Lightly roast absurd situations, bad design choices, human habits or the situation itself — NEVER insult, shame or target protected traits or vulnerable people. Keep the facts clear and the explanation useful. Short punchy sentences. Sound like a clever human storyteller with a raised eyebrow. Use vivid everyday comparisons. Explain technical ideas through what a person can see, touch or imagine in ordinary life.
+
+SARCASTIC TONE RULES: weave in 2–4 memorable sarcastic beats across the Short, including at least one in the opening or early setup and one near the payoff. Keep sarcasm topic-relevant and easy to understand. Prefer dry understatement, playful exaggeration and ironic comparisons. Do not force a joke into every sentence, derail the explanation, invent facts, or let sarcasm obscure the actual answer. End with a sharp, satisfying line — not a generic motivational quote.
 
 NEVER USE: "Did you know", "Have you ever wondered", "Today we're going to", "In this video", lecture language, lists, countdowns, Top 5, generic filler.
 
@@ -290,7 +292,7 @@ CURRENT TOPIC:
 
 Create exactly 6 scenes totaling about 38 seconds, durations 3, 5, 7, 7, 8, 8.
 Write 90–135 spoken words total for the current-topic story. Aim for 100–120 words so the draft stays safely inside the contract.
-Keep sentences short enough for natural TTS.
+Keep sentences short enough for natural TTS. Use a dry, witty, sarcastic narrator voice: add 2–4 natural sarcastic beats across the story, lightly roast the situation rather than people, and land a sharp topic-specific payoff. Do not force jokes or sacrifice factual clarity.
 
 Make the opening instantly visual and surprising. Make the middle feel like a tiny story, not a lecture. Use a concrete everyday demonstration. Give a clear current-topic payoff in Scene 6. Do not write a continuation sentence.
 

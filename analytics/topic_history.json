@@ -3480,18 +3480,6 @@
     "published_at": 1791413984
   },
   {
-    "topic": "Why do chalk sticks break easily",
-    "normalized": "why do chalk sticks break easily",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1796133787,
-    "recorded_at": 1796133787,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
     "topic": "Why do car tires thump rhythmically",
     "normalized": "why do car tires thump rhythmically",
     "workflow": "publish",
@@ -3522,6 +3510,18 @@
     "status": "reserved",
     "reserved_at": 1796212720,
     "recorded_at": 1796212720,
+    "metadata": {
+      "source": "publish_topic_selector",
+      "attempt": 1
+    }
+  },
+  {
+    "topic": "Why do wooden spoons stain dark",
+    "normalized": "why do wooden spoons stain dark",
+    "workflow": "publish",
+    "status": "reserved",
+    "reserved_at": 1796241454,
+    "recorded_at": 1796241454,
     "metadata": {
       "source": "publish_topic_selector",
       "attempt": 1

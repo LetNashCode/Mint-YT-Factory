@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-02T12:24:08.721095+00:00",
-  "video_count": 237,
-  "learning_sample_size": 202,
+  "generated_at": "2026-12-02T20:20:13.341351+00:00",
+  "video_count": 238,
+  "learning_sample_size": 205,
   "learning_ready": true,
   "metrics_available": true,
   "comparative_learning_ready": true,
-  "advanced_metrics_videos": 202,
+  "advanced_metrics_videos": 205,
   "creative_learning_version": "v6",
   "objective": "maximize viral growth signals — retention, sustainable views, shares and subscriber growth — while preserving originality",
   "strategy": {
@@ -17,7 +17,7 @@
   "weak_patterns": [
     {
       "pattern": "hook_type:curiosity_claim_hook + story_format:seven_scene_story + payoff_position:mid + explanation_position:mid + script_length:short + narration_pace:natural",
-      "score": 14.718,
+      "score": 14.351,
       "sample_size": 10
     }
   ],
@@ -37,7 +37,6 @@
     "Stephen King: The discouraging rejection phase before a manuscript fished out of the trash became a publishing phenomenon."
   ],
   "avoid_topics": [
-    "Why do aluminum foil sheets tear",
     "Why do plastic containers absorb smells",
     "Why do rubber boots leave scuff marks",
     "Why do buttons pop off coats",
@@ -46,9 +45,10 @@
     "Why do envelopes taste sweet",
     "Why do apples squeak when polished",
     "belonging: Hearing the exact unique creak of the screen door at your grandparents' back porch that signals someone walking in with groceries after a long drive.",
-    "Why do canned beans hiss when opened"
+    "Why do canned beans hiss when opened",
+    "Why do shower curtains cling inward"
   ],
-  "used_topic_count": 237,
+  "used_topic_count": 238,
   "rules": [
     "Learn combinations, not templates; never copy winning topics literally.",
     "Only repeated creative evidence with n>=2 is considered a proven pattern.",

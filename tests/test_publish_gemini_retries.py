@@ -31,3 +31,11 @@ def test_publish_script_rotates_models_and_retries_transient_503(monkeypatch):
 
     assert result == {"topic": "Why do cats purr?"}
     assert models.calls == ["primary", "fallback", "tertiary", "primary", "fallback"]
+
+
+def test_publish_writer_uses_sarcastic_but_respectful_tone():
+    prompt = entertainment.SYSTEM_PROMPT.lower()
+    assert "confidently sarcastic and witty" in prompt
+    assert "2–4 memorable sarcastic beats" in prompt
+    assert "never insult, shame or target protected traits" in prompt
+    assert "do not force a joke into every sentence" in prompt

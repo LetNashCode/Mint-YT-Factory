@@ -1,11 +1,5 @@
 [
   {
-    "workdir": "output/1790779196",
-    "video_id": "XJa3nDBLWUE",
-    "topic": "Why do wooden hangers smell",
-    "completed_at": 1790780769
-  },
-  {
     "workdir": "output/1790793326",
     "video_id": "4LmoFG_-GYw",
     "topic": "Why do keys jingle",
@@ -598,5 +592,11 @@
     "video_id": "fqyWJho5NfM",
     "topic": "Why do wool socks itch bare skin",
     "completed_at": 1796205270
+  },
+  {
+    "workdir": "output/1796212781",
+    "video_id": "K9TvBx95SvY",
+    "topic": "Why do envelopes stick shut tightly",
+    "completed_at": 1796214244
   }
 ]

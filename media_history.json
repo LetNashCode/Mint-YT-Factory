@@ -24109,6 +24109,126 @@
       "shot": 2,
       "query": "car you get steady highway",
       "recorded_at": 1796187497
+    },
+    {
+      "asset_key": "pexels:video:36685828",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/36685828/15551701_1280_720_25fps.mp4",
+      "scene": 1,
+      "shot": 1,
+      "query": "wool socks itch pulling thick",
+      "recorded_at": 1796203862
+    },
+    {
+      "asset_key": "pexels:video:7589763",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/7589763/7589763-hd_720_1280_25fps.mp4",
+      "scene": 1,
+      "shot": 2,
+      "query": "wool socks itch until your ankles instantly",
+      "recorded_at": 1796203866
+    },
+    {
+      "asset_key": "pexels:video:6638306",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/6638306/6638306-hd_1366_720_25fps.mp4",
+      "scene": 2,
+      "shot": 1,
+      "query": "wool socks itch isn smooth coarse",
+      "recorded_at": 1796203870
+    },
+    {
+      "asset_key": "pexels:video:37158826",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/37158826/15741743_1280_720_30fps.mp4",
+      "scene": 2,
+      "shot": 2,
+      "query": "wool socks itch each strand wrapped jagged",
+      "recorded_at": 1796203873
+    },
+    {
+      "asset_key": "pexels:video:5787914",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/5787914/5787914-hd_1280_720_25fps.mp4",
+      "scene": 3,
+      "shot": 1,
+      "query": "wool socks itch coarse fibers too",
+      "recorded_at": 1796203876
+    },
+    {
+      "asset_key": "pexels:video:2075162",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/2075162/2075162-hd_1280_720_50fps.mp4",
+      "scene": 3,
+      "shot": 2,
+      "query": "wool socks itch they jab straight into",
+      "recorded_at": 1796203881
+    },
+    {
+      "asset_key": "pexels:video:6278961",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/6278961/6278961-hd_1366_720_25fps.mp4",
+      "scene": 4,
+      "shot": 1,
+      "query": "wool socks itch cotton fibers flop over",
+      "recorded_at": 1796203886
+    },
+    {
+      "asset_key": "pexels:video:6381280",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/6381280/6381280-hd_1280_720_24fps.mp4",
+      "scene": 4,
+      "shot": 2,
+      "query": "wool socks itch stiff strands stand",
+      "recorded_at": 1796203890
+    },
+    {
+      "asset_key": "pexels:video:39033973",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/39033973/16609700_1280_720_25fps.mp4",
+      "scene": 5,
+      "shot": 1,
+      "query": "wool socks itch finer merino doesn",
+      "recorded_at": 1796203896
+    },
+    {
+      "asset_key": "pexels:video:13770846",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/13770846/13770846-hd_1280_720_24fps.mp4",
+      "scene": 5,
+      "shot": 2,
+      "query": "wool socks itch your skin isn dramatic",
+      "recorded_at": 1796203899
+    },
+    {
+      "asset_key": "pexels:video:30764312",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/30764312/13159820_1280_720_25fps.mp4",
+      "scene": 6,
+      "shot": 1,
+      "query": "wool socks itch your winter aren",
+      "recorded_at": 1796203903
+    },
+    {
+      "asset_key": "pexels:video:7281355",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/7281355/7281355-hd_720_1280_24fps.mp4",
+      "scene": 6,
+      "shot": 2,
+      "query": "wool socks itch they thousands tiny wooden",
+      "recorded_at": 1796203907
     }
   ]
 }

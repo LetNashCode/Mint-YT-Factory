@@ -1,11 +1,5 @@
 [
   {
-    "workdir": "output/1790754684",
-    "video_id": "7OgQWIlTXmM",
-    "topic": "Why do frying pans warp",
-    "completed_at": 1790755897
-  },
-  {
     "workdir": "output/1790779196",
     "video_id": "XJa3nDBLWUE",
     "topic": "Why do wooden hangers smell",
@@ -598,5 +592,11 @@
     "video_id": "q3RGMqVhVLg",
     "topic": "Why do car tires thump rhythmically",
     "completed_at": 1796188409
+  },
+  {
+    "workdir": "output/1796203802",
+    "video_id": "fqyWJho5NfM",
+    "topic": "Why do wool socks itch bare skin",
+    "completed_at": 1796205270
   }
 ]

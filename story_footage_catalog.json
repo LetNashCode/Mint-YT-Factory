@@ -2,130 +2,6 @@
   "schema_version": 1,
   "segments": [
     {
-      "person": "Ernest Shackleton",
-      "source": {
-        "id": "archive:ernest-shackleton-to-the-end-of-the-earth",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/ernest-shackleton-to-the-end-of-the-earth/Ernest%20Shackleton%20%20To%20The%20End%20of%20The%20Earth.mp4",
-        "source_url": "https://archive.org/details/ernest-shackleton-to-the-end-of-the-earth",
-        "title": "Ernest Shackleton To The End Of The Earth",
-        "description": "Ernest Shackleton Documentaries Shackleton",
-        "creator": "",
-        "license": "",
-        "subject": "Shackleton",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 2860.32,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 1756.58,
-      "length": 8.0,
-      "verification": {
-        "person_visible": false,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The footage shows authentic historical archival material depicting the Endurance ship trapped in Antarctic ice during Shackleton's expedition, perfectly matching the biographical narration. While Shackleton himself is not clearly distinguishable due to the distant figures, the historical context is concrete and direct.",
-        "usage": "direct_event"
-      },
-      "review_key": "75915e06dd450ed1dcd91b89d1cef145cac665cff36d1c84229cd394fcec3704",
-      "reviewed_at": 1793048323.5796947
-    },
-    {
-      "person": "Sachin Tendulkar",
-      "source": {
-        "id": "archive:sachinmrindia-scn",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/sachinmrindia-scn/SACHINMRINDIA_SCN.mp4",
-        "source_url": "https://archive.org/details/sachinmrindia-scn",
-        "title": "Sachin Tendulkar The making of a legend",
-        "description": "Cricket, a passion of the nation, witnessed the stroke of a genius over a decade ago. The Little Master had arrived. Barely over 16, ready to take on the world, hammering away the toughest balls, dazzling bowlers and spectators alike. Sacghin Tendulkar. The man, the run machine, the don of the cricketing fraternity. Relentless and ever hungry for runs, the legend ontinues. Watch the legacy of a trailblazing cricketing career unfold ['Sachin Tendulkar', 'biography', 'cricket player', 'India']",
-        "creator": "Professional Management Group",
-        "license": "",
-        "subject": "['Sachin Tendulkar', 'biography', 'cricket player', 'India']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 2422.155489,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 1857.43,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video segment shows archival match footage of Sachin Tendulkar playing cricket and celebrating during the 2000-01 India vs Australia Test in Chennai, directly illustrating his career.",
-        "usage": "direct_event"
-      },
-      "review_key": "ef1c844f282606d35048985b29d5c5da462147de91f85b893067ffd4107099fd",
-      "reviewed_at": 1793048671.138658
-    },
-    {
-      "person": "Malala Yousafzai",
-      "source": {
-        "id": "archive:Malala_Yousafzai_at_the_opening_of_the_2013_Aspen_Ideas_Festival",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/Malala_Yousafzai_at_the_opening_of_the_2013_Aspen_Ideas_Festival/Malala_Yousafzai_at_the_opening_of_the_2013_Aspen_Ideas_Festival.mp4",
-        "source_url": "https://archive.org/details/Malala_Yousafzai_at_the_opening_of_the_2013_Aspen_Ideas_Festival",
-        "title": "Malala Yousafzai at the opening of the 2013 Aspen Ideas Festival",
-        "description": "Find out more at www.aspenideas.org. ['Colorado', 'Aspen', 'The Aspen Instititue', 'Youtube', 'Malala Yousafzai (Award Winner)', 'united nations', 'education', 'girls', \"women's rights\", 'aspen institute', 'aspen ideas festival', 'aspen ideas', 'Aspen Ideas', '2013']",
-        "creator": "The Aspen Institute",
-        "license": "",
-        "subject": "['Colorado', 'Aspen', 'The Aspen Instititue', 'Youtube', 'Malala Yousafzai (Award Winner)', 'united nations', 'education', 'girls', \"women's rights\", 'aspen institute', 'aspen ideas festival', 'aspen ideas', 'Aspen Ideas', '2013']",
-        "runtime": "00:00:42",
-        "direct_subject": true,
-        "duration_hint": 42.242242,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 23.3,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The video shows actual filmed interview footage of Malala Yousafzai speaking outdoors, making it suitable as biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "cb7ebe5efe806939b908d72620409fa021b8117e13357e82fb872dce01f15f11",
-      "reviewed_at": 1793048978.4639175
-    },
-    {
-      "person": "Malala Yousafzai",
-      "source": {
-        "id": "archive:Malala_Yousafzai_at_the_opening_of_the_2013_Aspen_Ideas_Festival",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/Malala_Yousafzai_at_the_opening_of_the_2013_Aspen_Ideas_Festival/Malala_Yousafzai_at_the_opening_of_the_2013_Aspen_Ideas_Festival.mp4",
-        "source_url": "https://archive.org/details/Malala_Yousafzai_at_the_opening_of_the_2013_Aspen_Ideas_Festival",
-        "title": "Malala Yousafzai at the opening of the 2013 Aspen Ideas Festival",
-        "description": "Find out more at www.aspenideas.org. ['Colorado', 'Aspen', 'The Aspen Instititue', 'Youtube', 'Malala Yousafzai (Award Winner)', 'united nations', 'education', 'girls', \"women's rights\", 'aspen institute', 'aspen ideas festival', 'aspen ideas', 'Aspen Ideas', '2013']",
-        "creator": "The Aspen Institute",
-        "license": "",
-        "subject": "['Colorado', 'Aspen', 'The Aspen Instititue', 'Youtube', 'Malala Yousafzai (Award Winner)', 'united nations', 'education', 'girls', \"women's rights\", 'aspen institute', 'aspen ideas festival', 'aspen ideas', 'Aspen Ideas', '2013']",
-        "runtime": "00:00:42",
-        "direct_subject": true,
-        "duration_hint": 42.242242,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 3.42,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video segment clearly shows Malala Yousafzai speaking in an interview setting, providing excellent biographical footage for her profile.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "d9f9f493478c53f8e399b8c3e0772daf2e37a7a5bba3959654960312b343050a",
-      "reviewed_at": 1793049020.4260232
-    },
-    {
       "person": "Malala Yousafzai",
       "source": {
         "id": "archive:Malala_Yousafzai_at_the_opening_of_the_2013_Aspen_Ideas_Festival",
@@ -17817,296 +17693,6 @@
       "reviewed_at": 1795892516.1803775
     },
     {
-      "person": "Jesse Owens",
-      "source": {
-        "id": "archive:jesseowensadolfhitler",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/jesseowensadolfhitler/American%20National%20Socialism%20-%20Jesse%20Owens.ia.mp4",
-        "source_url": "https://archive.org/details/jesseowensadolfhitler",
-        "title": "Jesse Owens & Adolf Hitler (The True Story - History Documentary)",
-        "description": "Created by https://www.bitchute.com/channel/adolfhitlerthegreateststoryevertold/ ['tgsnt', 'the greatest story never told', 'adolf hitler', 'hitler', 'jesse owens', 'movies', 'the movie', 'documentary', 'nazis', 'nazi germany', 'conspiracy', 'story', 'narrative', 'news', 'holohoax', 'national socialism', 'national socialist', 'nationalism', 'third reich', 'olympics', 'olympic history', 'awards', 'freedom fighters']",
-        "creator": "",
-        "license": "",
-        "subject": "['tgsnt', 'the greatest story never told', 'adolf hitler', 'hitler', 'jesse owens', 'movies', 'the movie', 'documentary', 'nazis', 'nazi germany', 'conspiracy', 'story', 'narrative', 'news', 'holohoax', 'national socialism', 'national socialist', 'nationalism', 'third reich', 'olympics', 'olympic history', 'awards', 'freedom fighters']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 542.866667,
-        "identity_score": 13.0,
-        "archival_signal": 2,
-        "alternate_urls": [
-          "https://archive.org/download/jesseowensadolfhitler/American%20National%20Socialism%20-%20Jesse%20Owens.mp4"
-        ]
-      },
-      "start": 45.68,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The segment features authentic historical archival footage of Jesse Owens standing on the podium at the 1936 Berlin Olympics, making it directly relevant and high quality for biographical use.",
-        "usage": "direct_event"
-      },
-      "review_key": "cd782fc2a9c21313527e3bd59e1f32cd986987de9a98cb1d7f38f5a1e50e58fb",
-      "reviewed_at": 1795892626.879501
-    },
-    {
-      "person": "Jesse Owens",
-      "source": {
-        "id": "archive:tvrec0003_202004",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/tvrec0003_202004/TVREC0003.mp4",
-        "source_url": "https://archive.org/details/tvrec0003_202004",
-        "title": "Jesse Owens - American Experience (VHS Recording)",
-        "description": "Taken from a VHS Recording (Small glitch at 11:53) Documentary",
-        "creator": "",
-        "license": "",
-        "subject": "Documentary",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 3119.2,
-        "identity_score": 13.0,
-        "archival_signal": 1,
-        "alternate_urls": []
-      },
-      "start": 2393.62,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The first frame clearly shows Jesse Owens in archival athletic footage, while subsequent frames show a documentary historian discussing the subject. This constitutes valid biographical illustration footage for a Jesse Owens biography short.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "efe01da4f280b99c75a236ddcaf8f5df89600f1740c4204f90eb466affd61c57",
-      "reviewed_at": 1795892632.829185
-    },
-    {
-      "person": "Jesse Owens",
-      "source": {
-        "id": "archive:wptvca-Black_History_Month_-_Jesse_Owens",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/wptvca-Black_History_Month_-_Jesse_Owens/Black_History_Month_-_Jesse_Owens.mp4",
-        "source_url": "https://archive.org/details/wptvca-Black_History_Month_-_Jesse_Owens",
-        "title": "Black History Month - Jesse Owens",
-        "description": "As part of Black History Month, the COHS Black Student Union honor Jesse Ownes. ------------------------------------------------------------------------------------------------------------ § 107 . Limitations on exclusive rights: Fair use The fair use of a copyrighted work, for purposes such as criticism, comment, news reporting, teaching, scholarship, or research, is not an infringement of copyright. (http://www.copyright.gov/title17/92chap1.html#107) ['California', 'Elk Grove', 'Wolfpack TV', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Cohs', 'wptv', 'Wolfpacktv', 'cosumnes oaks high school', 'egusd', 'elk grove unified school district', '2026']",
-        "creator": "Wolfpack TV",
-        "license": "",
-        "subject": "['California', 'Elk Grove', 'Wolfpack TV', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Cohs', 'wptv', 'Wolfpacktv', 'cosumnes oaks high school', 'egusd', 'elk grove unified school district', '2026']",
-        "runtime": "00:00:38",
-        "direct_subject": true,
-        "duration_hint": 38.073394,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": []
-      },
-      "start": 16.04,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The sampled frames clearly feature archival footage of Jesse Owens competing and on the podium at the 1936 Olympic Games, perfectly matching the narration and biography requirements.",
-        "usage": "direct_event"
-      },
-      "review_key": "b262fbc36dae3490c5e973698739911a4d00333883c441d2610d4310e358eda2",
-      "reviewed_at": 1795892655.4047618
-    },
-    {
-      "person": "Jesse Owens",
-      "source": {
-        "id": "archive:wptvca-Black_History_Month_-_Jesse_Owens",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/wptvca-Black_History_Month_-_Jesse_Owens/Black_History_Month_-_Jesse_Owens.mp4",
-        "source_url": "https://archive.org/details/wptvca-Black_History_Month_-_Jesse_Owens",
-        "title": "Black History Month - Jesse Owens",
-        "description": "As part of Black History Month, the COHS Black Student Union honor Jesse Ownes. ------------------------------------------------------------------------------------------------------------ § 107 . Limitations on exclusive rights: Fair use The fair use of a copyrighted work, for purposes such as criticism, comment, news reporting, teaching, scholarship, or research, is not an infringement of copyright. (http://www.copyright.gov/title17/92chap1.html#107) ['California', 'Elk Grove', 'Wolfpack TV', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Cohs', 'wptv', 'Wolfpacktv', 'cosumnes oaks high school', 'egusd', 'elk grove unified school district', '2026']",
-        "creator": "Wolfpack TV",
-        "license": "",
-        "subject": "['California', 'Elk Grove', 'Wolfpack TV', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Cohs', 'wptv', 'Wolfpacktv', 'cosumnes oaks high school', 'egusd', 'elk grove unified school district', '2026']",
-        "runtime": "00:00:38",
-        "direct_subject": true,
-        "duration_hint": 38.073394,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": []
-      },
-      "start": 29.07,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The segment features authentic archival footage of Jesse Owens in his running stance, directly relevant to his biography, alongside modern student presentation footage discussing his legacy.",
-        "usage": "direct_event"
-      },
-      "review_key": "914f4134a2e968beab969ca4fb31103abc76cc6c83734aea96c6700ae564f0e6",
-      "reviewed_at": 1795892660.377561
-    },
-    {
-      "person": "Jesse Owens",
-      "source": {
-        "id": "archive:hctv23va-HCTV_Celebrates_Black_History_Month_-_Jesse_Owens",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/hctv23va-HCTV_Celebrates_Black_History_Month_-_Jesse_Owens/HCTV_Celebrates_Black_History_Month_-_Jesse_Owens.mp4",
-        "source_url": "https://archive.org/details/hctv23va-HCTV_Celebrates_Black_History_Month_-_Jesse_Owens",
-        "title": "HCTV Celebrates Black History Month: Jesse Owens",
-        "description": "With Gigi Smith & Casey Molina Produced by Herndon Community Television www.hctv.org HCTV: Fairfax County Cox Channel 23 Fairfax County Verizon Channel 28 Worldwide at http://hctv.org/livestream © HCTV 2014 Funding provided by a grant from the Town of Herndon ['Virginia', 'Herndon', 'Herndon Community TV', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'hctv', 'herndon community television', 'Jesse Owens (Olympic Athlete)', 'Gigi Smith', 'Casey Molina', 'Herndon Live', 'Black History Month (Quotation Subject)', '2015']",
-        "creator": "Herndon Community TV",
-        "license": "",
-        "subject": "['Virginia', 'Herndon', 'Herndon Community TV', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'hctv', 'herndon community television', 'Jesse Owens (Olympic Athlete)', 'Gigi Smith', 'Casey Molina', 'Herndon Live', 'Black History Month (Quotation Subject)', '2015']",
-        "runtime": "00:00:57",
-        "direct_subject": true,
-        "duration_hint": 57.290624,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": []
-      },
-      "start": 4.93,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 7,
-        "reason": "The segment includes archival footage of Jesse Owens running on a track, which is relevant to his biography, though it transitions into a studio discussion segment featuring interviewers/hosts.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "7164cc1b44fd97592281d3ccba78e42606223805fc9dfc70e4a63f3a8f786fc1",
-      "reviewed_at": 1795892665.5741563
-    },
-    {
-      "person": "Jesse Owens",
-      "source": {
-        "id": "archive:cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix/Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix.mp4",
-        "source_url": "https://archive.org/details/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
-        "title": "Black History Month - Jesse Owens and His Lasting Impact on Phoenix",
-        "description": "#JesseOwens was a legendary track and field athlete and #humanitarian. He moved to #Phoenix in 1972 and left a lasting impact. Jesse's four olympic gold medals are often showcased at local track meets to inspire student athletes. Please Subscribe to this YouTube Channel! Stay connected with us: Latest News: http://www.phoenix.gov/newsroom Web: Phoenix.gov Social: @CityofPhoenixAZ on Facebook, Twitter and Instagram 24/7 Live and on-demand programming: https://www.Phoenix.gov/PHXTV *Please note: The city does not have control over the ads that are played on this platform by YouTube. *Please be aware of our terms of use before commenting: Phoenix.gov/Social/Terms ['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
-        "creator": "City of Phoenix",
-        "license": "",
-        "subject": "['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
-        "runtime": "00:01:17",
-        "direct_subject": true,
-        "duration_hint": 76.476476,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": []
-      },
-      "start": 36.24,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9.0,
-        "reason": "The video segment contains authentic archival footage of Jesse Owens competing in track and field events (specifically the 1936 Olympics), making him clearly visible and the footage directly relevant to his athletic biography.",
-        "usage": "direct_event"
-      },
-      "review_key": "0e7d42eda0cb791aad97d69a57ac339cc99418eeafcc786396a0c22327a1ed43",
-      "reviewed_at": 1795892671.2139282
-    },
-    {
-      "person": "Jesse Owens",
-      "source": {
-        "id": "archive:cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix/Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix.mp4",
-        "source_url": "https://archive.org/details/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
-        "title": "Black History Month - Jesse Owens and His Lasting Impact on Phoenix",
-        "description": "#JesseOwens was a legendary track and field athlete and #humanitarian. He moved to #Phoenix in 1972 and left a lasting impact. Jesse's four olympic gold medals are often showcased at local track meets to inspire student athletes. Please Subscribe to this YouTube Channel! Stay connected with us: Latest News: http://www.phoenix.gov/newsroom Web: Phoenix.gov Social: @CityofPhoenixAZ on Facebook, Twitter and Instagram 24/7 Live and on-demand programming: https://www.Phoenix.gov/PHXTV *Please note: The city does not have control over the ads that are played on this platform by YouTube. *Please be aware of our terms of use before commenting: Phoenix.gov/Social/Terms ['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
-        "creator": "City of Phoenix",
-        "license": "",
-        "subject": "['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
-        "runtime": "00:01:17",
-        "direct_subject": true,
-        "duration_hint": 76.476476,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": []
-      },
-      "start": 15.41,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The segment features genuine archival footage of Jesse Owens competing in track and field events, directly illustrating his athletic career as narrated.",
-        "usage": "direct_event"
-      },
-      "review_key": "bfc96723c40dda47f9bef9ef8f6badd7b5f692224ef12e2bb3d96f3caeed768b",
-      "reviewed_at": 1795892676.305645
-    },
-    {
-      "person": "Jesse Owens",
-      "source": {
-        "id": "archive:cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix/Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix.mp4",
-        "source_url": "https://archive.org/details/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
-        "title": "Black History Month - Jesse Owens and His Lasting Impact on Phoenix",
-        "description": "#JesseOwens was a legendary track and field athlete and #humanitarian. He moved to #Phoenix in 1972 and left a lasting impact. Jesse's four olympic gold medals are often showcased at local track meets to inspire student athletes. Please Subscribe to this YouTube Channel! Stay connected with us: Latest News: http://www.phoenix.gov/newsroom Web: Phoenix.gov Social: @CityofPhoenixAZ on Facebook, Twitter and Instagram 24/7 Live and on-demand programming: https://www.Phoenix.gov/PHXTV *Please note: The city does not have control over the ads that are played on this platform by YouTube. *Please be aware of our terms of use before commenting: Phoenix.gov/Social/Terms ['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
-        "creator": "City of Phoenix",
-        "license": "",
-        "subject": "['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
-        "runtime": "00:01:17",
-        "direct_subject": true,
-        "duration_hint": 76.476476,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": []
-      },
-      "start": 25.83,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The segment features genuine historical archival footage of Jesse Owens competing in track and field events and smiling for the camera, directly matching the biography narration.",
-        "usage": "direct_event"
-      },
-      "review_key": "1588f21d85a0f0c6b0c70f5d5e2d6d570cf2199c590e7f1ad980b88f4f08e6c6",
-      "reviewed_at": 1795892681.6606803
-    },
-    {
-      "person": "Jesse Owens",
-      "source": {
-        "id": "archive:qatvma-Black_History_Month_-_Jesse_Owens",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/qatvma-Black_History_Month_-_Jesse_Owens/Black_History_Month_-_Jesse_Owens.mp4",
-        "source_url": "https://archive.org/details/qatvma-Black_History_Month_-_Jesse_Owens",
-        "title": "Black History Month: Jesse Owens",
-        "description": "A short piece by Quincy High School intern Abby Bither ['Massachusetts', 'Quincy', 'Quincy Access Television', 'QATV', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'Quincy Access TV', 'Quincy Massachusetts', 'Quincy MA', 'Quincy Mass', 'public access tv', 'Black History Month', 'history', 'short subject', 'Quincy High School', 'Quincy Public Schools', 'Jesse Owens', 'Mark Crosby', 'Abby Bither', '2024']",
-        "creator": "QATV",
-        "license": "",
-        "subject": "['Massachusetts', 'Quincy', 'Quincy Access Television', 'QATV', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'Quincy Access TV', 'Quincy Massachusetts', 'Quincy MA', 'Quincy Mass', 'public access tv', 'Black History Month', 'history', 'short subject', 'Quincy High School', 'Quincy Public Schools', 'Jesse Owens', 'Mark Crosby', 'Abby Bither', '2024']",
-        "runtime": "00:00:30",
-        "direct_subject": true,
-        "duration_hint": 30.063397,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": []
-      },
-      "start": 21.06,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6,
-        "reason": "The segment features historical photographic footage of Jesse Owens being awarded a medal, accompanied by biographical text and imagery, serving as useful biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "df7a8de0ec1f9849fa84261481e8b54dfc3a2c03c52de7f9f52b7c005475289f",
-      "reviewed_at": 1795892687.6288083
-    },
-    {
       "person": "Amelia Earhart",
       "source": {
         "id": "archive:lAuHWL4U8jv7b6h7wprCTfYWIoCQnH",
@@ -19097,6 +18683,432 @@
       },
       "review_key": "338bd18f7783fa2423a3fbc50f8a2e0bde1ba74e13654987c506d746f12ae65a",
       "reviewed_at": 1796083446.9048696
+    },
+    {
+      "person": "C. V. Raman",
+      "source": {
+        "id": "archive:dli.MoI.CVRamanEng",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/dli.MoI.CVRamanEng/CVRamanEng.mp4",
+        "source_url": "https://archive.org/details/dli.MoI.CVRamanEng",
+        "title": "C. V. Raman",
+        "description": "From the Government of India, Ministry of Information, Films Division. A biographical film on CV Raman, India's great scientist. CV Raman was born at Tiruvanaikkaval, near Trichinapally in Tamil nadu on November 7, 1888. He had a brilliant academic career.He got the prestigious position of Assistant Accountant Generalat Calcutta when he was only 18. Later Raman joined theIndian Association for the Cultivation of Science. This Association was founded in 1876 by Mahendra Lal Sarkar for the cultivationof science through original research. CV Raman became world famous for his discovery on the new radiation (the Raman Effect) in 1928.For this discovery he was awarded the Nobel Prize for Physics onDecember 11, 1930. He received innumerable international and national awards, including the Bharat Ratna. Prof. CV Ramanpassed away on November 21, 1970. ['Persons of Eminence', 'GoI Films', 'Biography']",
+        "creator": "Ministry of Information, Films Division",
+        "license": "",
+        "subject": "['Persons of Eminence', 'GoI Films', 'Biography']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1049.0,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/dli.MoI.CVRamanEng/CVRamanEng.ogv"
+        ]
+      },
+      "start": 84.62,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The segment features authentic historical footage and photographs of C. V. Raman, clearly identifying him in multiple frames alongside relevant contextual locations, fitting the biographical narrative well.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "7639940473d34f9042187edc2017773ea8d945834f6b07d7b7d30db9c1145ed0",
+      "reviewed_at": 1796200694.111568
+    },
+    {
+      "person": "Jesse Owens",
+      "source": {
+        "id": "archive:jesseowensadolfhitler",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/jesseowensadolfhitler/American%20National%20Socialism%20-%20Jesse%20Owens.ia.mp4",
+        "source_url": "https://archive.org/details/jesseowensadolfhitler",
+        "title": "Jesse Owens & Adolf Hitler (The True Story - History Documentary)",
+        "description": "Created by https://www.bitchute.com/channel/adolfhitlerthegreateststoryevertold/ ['tgsnt', 'the greatest story never told', 'adolf hitler', 'hitler', 'jesse owens', 'movies', 'the movie', 'documentary', 'nazis', 'nazi germany', 'conspiracy', 'story', 'narrative', 'news', 'holohoax', 'national socialism', 'national socialist', 'nationalism', 'third reich', 'olympics', 'olympic history', 'awards', 'freedom fighters']",
+        "creator": "",
+        "license": "",
+        "subject": "['tgsnt', 'the greatest story never told', 'adolf hitler', 'hitler', 'jesse owens', 'movies', 'the movie', 'documentary', 'nazis', 'nazi germany', 'conspiracy', 'story', 'narrative', 'news', 'holohoax', 'national socialism', 'national socialist', 'nationalism', 'third reich', 'olympics', 'olympic history', 'awards', 'freedom fighters']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 542.866667,
+        "identity_score": 13.0,
+        "archival_signal": 2,
+        "alternate_urls": [
+          "https://archive.org/download/jesseowensadolfhitler/American%20National%20Socialism%20-%20Jesse%20Owens.mp4"
+        ]
+      },
+      "start": 45.68,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The segment features authentic archival footage of Jesse Owens standing on the Olympic podium at the 1936 Berlin Games, making it directly relevant and high quality.",
+        "usage": "direct_event"
+      },
+      "review_key": "c904395d0b9c844046daaa8f01e79237180e68dc7c6c71fa811e96190ee83369",
+      "reviewed_at": 1796200926.0278978
+    },
+    {
+      "person": "Jesse Owens",
+      "source": {
+        "id": "archive:tvrec0003_202004",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/tvrec0003_202004/TVREC0003.mp4",
+        "source_url": "https://archive.org/details/tvrec0003_202004",
+        "title": "Jesse Owens - American Experience (VHS Recording)",
+        "description": "Taken from a VHS Recording (Small glitch at 11:53) Documentary",
+        "creator": "",
+        "license": "",
+        "subject": "Documentary",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 3119.2,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": []
+      },
+      "start": 2393.62,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The first frame clearly shows Jesse Owens in archival footage wearing a USA uniform, while subsequent frames show a documentary historian discussing the subject. This provides valid biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "fae00d64c3eb91f6b98dd2be93274e6aaef2833cf70527040de7bedeea6c1921",
+      "reviewed_at": 1796200934.3999846
+    },
+    {
+      "person": "Jesse Owens",
+      "source": {
+        "id": "archive:wptvca-Black_History_Month_-_Jesse_Owens",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/wptvca-Black_History_Month_-_Jesse_Owens/Black_History_Month_-_Jesse_Owens.mp4",
+        "source_url": "https://archive.org/details/wptvca-Black_History_Month_-_Jesse_Owens",
+        "title": "Black History Month - Jesse Owens",
+        "description": "As part of Black History Month, the COHS Black Student Union honor Jesse Ownes. ------------------------------------------------------------------------------------------------------------ § 107 . Limitations on exclusive rights: Fair use The fair use of a copyrighted work, for purposes such as criticism, comment, news reporting, teaching, scholarship, or research, is not an infringement of copyright. (http://www.copyright.gov/title17/92chap1.html#107) ['California', 'Elk Grove', 'Wolfpack TV', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Cohs', 'wptv', 'Wolfpacktv', 'cosumnes oaks high school', 'egusd', 'elk grove unified school district', '2026']",
+        "creator": "Wolfpack TV",
+        "license": "",
+        "subject": "['California', 'Elk Grove', 'Wolfpack TV', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Cohs', 'wptv', 'Wolfpacktv', 'cosumnes oaks high school', 'egusd', 'elk grove unified school district', '2026']",
+        "runtime": "00:00:38",
+        "direct_subject": true,
+        "duration_hint": 38.073394,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 16.04,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The segment features authentic historical archival footage of Jesse Owens competing and on the podium at the 1936 Olympic Games in Berlin, directly matching the biographical narration.",
+        "usage": "direct_event"
+      },
+      "review_key": "19ecd9ebee1fd75c08644ee8009cb01be89284672d08eb3c0f779f41c844c7c3",
+      "reviewed_at": 1796200954.9347308
+    },
+    {
+      "person": "Jesse Owens",
+      "source": {
+        "id": "archive:wptvca-Black_History_Month_-_Jesse_Owens",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/wptvca-Black_History_Month_-_Jesse_Owens/Black_History_Month_-_Jesse_Owens.mp4",
+        "source_url": "https://archive.org/details/wptvca-Black_History_Month_-_Jesse_Owens",
+        "title": "Black History Month - Jesse Owens",
+        "description": "As part of Black History Month, the COHS Black Student Union honor Jesse Ownes. ------------------------------------------------------------------------------------------------------------ § 107 . Limitations on exclusive rights: Fair use The fair use of a copyrighted work, for purposes such as criticism, comment, news reporting, teaching, scholarship, or research, is not an infringement of copyright. (http://www.copyright.gov/title17/92chap1.html#107) ['California', 'Elk Grove', 'Wolfpack TV', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Cohs', 'wptv', 'Wolfpacktv', 'cosumnes oaks high school', 'egusd', 'elk grove unified school district', '2026']",
+        "creator": "Wolfpack TV",
+        "license": "",
+        "subject": "['California', 'Elk Grove', 'Wolfpack TV', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Cohs', 'wptv', 'Wolfpacktv', 'cosumnes oaks high school', 'egusd', 'elk grove unified school district', '2026']",
+        "runtime": "00:00:38",
+        "direct_subject": true,
+        "duration_hint": 38.073394,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 29.07,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The segment features genuine archival footage of Jesse Owens in the starting blocks, clearly showing the subject, alongside introductory student presentation footage suitable for biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "47641a470c6f99541a94a341a387122c0fc6202ab6e2869e747d14411f4a7063",
+      "reviewed_at": 1796200960.3688898
+    },
+    {
+      "person": "Jesse Owens",
+      "source": {
+        "id": "archive:hctv23va-HCTV_Celebrates_Black_History_Month_-_Jesse_Owens",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/hctv23va-HCTV_Celebrates_Black_History_Month_-_Jesse_Owens/HCTV_Celebrates_Black_History_Month_-_Jesse_Owens.mp4",
+        "source_url": "https://archive.org/details/hctv23va-HCTV_Celebrates_Black_History_Month_-_Jesse_Owens",
+        "title": "HCTV Celebrates Black History Month: Jesse Owens",
+        "description": "With Gigi Smith & Casey Molina Produced by Herndon Community Television www.hctv.org HCTV: Fairfax County Cox Channel 23 Fairfax County Verizon Channel 28 Worldwide at http://hctv.org/livestream © HCTV 2014 Funding provided by a grant from the Town of Herndon ['Virginia', 'Herndon', 'Herndon Community TV', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'hctv', 'herndon community television', 'Jesse Owens (Olympic Athlete)', 'Gigi Smith', 'Casey Molina', 'Herndon Live', 'Black History Month (Quotation Subject)', '2015']",
+        "creator": "Herndon Community TV",
+        "license": "",
+        "subject": "['Virginia', 'Herndon', 'Herndon Community TV', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'hctv', 'herndon community television', 'Jesse Owens (Olympic Athlete)', 'Gigi Smith', 'Casey Molina', 'Herndon Live', 'Black History Month (Quotation Subject)', '2015']",
+        "runtime": "00:00:57",
+        "direct_subject": true,
+        "duration_hint": 57.290624,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 4.93,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The sampled frames clearly feature archival footage of Jesse Owens running, alongside commentary hosts discussing his life for Black History Month, making it suitable as biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "9672d0e8dff47dfab35fd92250c321f14c17d2138694bce7e6bcf62264d1bc5b",
+      "reviewed_at": 1796200968.3967047
+    },
+    {
+      "person": "Jesse Owens",
+      "source": {
+        "id": "archive:cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix/Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix.mp4",
+        "source_url": "https://archive.org/details/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
+        "title": "Black History Month - Jesse Owens and His Lasting Impact on Phoenix",
+        "description": "#JesseOwens was a legendary track and field athlete and #humanitarian. He moved to #Phoenix in 1972 and left a lasting impact. Jesse's four olympic gold medals are often showcased at local track meets to inspire student athletes. Please Subscribe to this YouTube Channel! Stay connected with us: Latest News: http://www.phoenix.gov/newsroom Web: Phoenix.gov Social: @CityofPhoenixAZ on Facebook, Twitter and Instagram 24/7 Live and on-demand programming: https://www.Phoenix.gov/PHXTV *Please note: The city does not have control over the ads that are played on this platform by YouTube. *Please be aware of our terms of use before commenting: Phoenix.gov/Social/Terms ['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
+        "creator": "City of Phoenix",
+        "license": "",
+        "subject": "['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
+        "runtime": "00:01:17",
+        "direct_subject": true,
+        "duration_hint": 76.476476,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 36.24,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The video segment contains authentic archival footage of Jesse Owens competing in track and field events (likely the 1936 Olympics), matching the biographical subject and narration.",
+        "usage": "direct_event"
+      },
+      "review_key": "07b0aa0f06769de665a9871a60ef644e6a5637ac0da14de3a7d9f1d0b35326a4",
+      "reviewed_at": 1796200976.4113846
+    },
+    {
+      "person": "Jesse Owens",
+      "source": {
+        "id": "archive:cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix/Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix.mp4",
+        "source_url": "https://archive.org/details/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
+        "title": "Black History Month - Jesse Owens and His Lasting Impact on Phoenix",
+        "description": "#JesseOwens was a legendary track and field athlete and #humanitarian. He moved to #Phoenix in 1972 and left a lasting impact. Jesse's four olympic gold medals are often showcased at local track meets to inspire student athletes. Please Subscribe to this YouTube Channel! Stay connected with us: Latest News: http://www.phoenix.gov/newsroom Web: Phoenix.gov Social: @CityofPhoenixAZ on Facebook, Twitter and Instagram 24/7 Live and on-demand programming: https://www.Phoenix.gov/PHXTV *Please note: The city does not have control over the ads that are played on this platform by YouTube. *Please be aware of our terms of use before commenting: Phoenix.gov/Social/Terms ['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
+        "creator": "City of Phoenix",
+        "license": "",
+        "subject": "['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
+        "runtime": "00:01:17",
+        "direct_subject": true,
+        "duration_hint": 76.476476,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 15.41,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The segment features genuine archival footage of Jesse Owens competing in track and field events, directly illustrating his athletic career and historical achievements as narrated.",
+        "usage": "direct_event"
+      },
+      "review_key": "07c669ecde8199109b023d3a6fba07aa814a16bdd92f2d371172367147c681be",
+      "reviewed_at": 1796200982.60916
+    },
+    {
+      "person": "Jesse Owens",
+      "source": {
+        "id": "archive:cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix/Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix.mp4",
+        "source_url": "https://archive.org/details/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
+        "title": "Black History Month - Jesse Owens and His Lasting Impact on Phoenix",
+        "description": "#JesseOwens was a legendary track and field athlete and #humanitarian. He moved to #Phoenix in 1972 and left a lasting impact. Jesse's four olympic gold medals are often showcased at local track meets to inspire student athletes. Please Subscribe to this YouTube Channel! Stay connected with us: Latest News: http://www.phoenix.gov/newsroom Web: Phoenix.gov Social: @CityofPhoenixAZ on Facebook, Twitter and Instagram 24/7 Live and on-demand programming: https://www.Phoenix.gov/PHXTV *Please note: The city does not have control over the ads that are played on this platform by YouTube. *Please be aware of our terms of use before commenting: Phoenix.gov/Social/Terms ['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
+        "creator": "City of Phoenix",
+        "license": "",
+        "subject": "['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
+        "runtime": "00:01:17",
+        "direct_subject": true,
+        "duration_hint": 76.476476,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 25.83,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10.0,
+        "reason": "The segment features genuine archival footage of Jesse Owens participating in track and field events, clearly showing him competing and smiling in multiple frames.",
+        "usage": "direct_event"
+      },
+      "review_key": "01d20735f9296ab977a25d812534b842aaf4fba95329617c35364db563d62e4d",
+      "reviewed_at": 1796200989.4991143
+    },
+    {
+      "person": "Jesse Owens",
+      "source": {
+        "id": "archive:qatvma-Black_History_Month_-_Jesse_Owens",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/qatvma-Black_History_Month_-_Jesse_Owens/Black_History_Month_-_Jesse_Owens.mp4",
+        "source_url": "https://archive.org/details/qatvma-Black_History_Month_-_Jesse_Owens",
+        "title": "Black History Month: Jesse Owens",
+        "description": "A short piece by Quincy High School intern Abby Bither ['Massachusetts', 'Quincy', 'Quincy Access Television', 'QATV', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'Quincy Access TV', 'Quincy Massachusetts', 'Quincy MA', 'Quincy Mass', 'public access tv', 'Black History Month', 'history', 'short subject', 'Quincy High School', 'Quincy Public Schools', 'Jesse Owens', 'Mark Crosby', 'Abby Bither', '2024']",
+        "creator": "QATV",
+        "license": "",
+        "subject": "['Massachusetts', 'Quincy', 'Quincy Access Television', 'QATV', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'Quincy Access TV', 'Quincy Massachusetts', 'Quincy MA', 'Quincy Mass', 'public access tv', 'Black History Month', 'history', 'short subject', 'Quincy High School', 'Quincy Public Schools', 'Jesse Owens', 'Mark Crosby', 'Abby Bither', '2024']",
+        "runtime": "00:00:30",
+        "direct_subject": true,
+        "duration_hint": 30.063397,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 21.06,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 7.0,
+        "reason": "The video features historical footage and images related to Jesse Owens, including archival footage of him receiving an award, serving as biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "875952dd02bc561a9bd43987d285deb4dc9e5a03d05c7908a321c5cdeea4bf29",
+      "reviewed_at": 1796200997.618145
+    },
+    {
+      "person": "Buster Keaton",
+      "source": {
+        "id": "archive:so-funny-it-hurt",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/so-funny-it-hurt/So%20Funny%20It%20Hurt%20Buster%20Keaton%20%26%20MGM%20%282004%29.ia.mp4",
+        "source_url": "https://archive.org/details/so-funny-it-hurt",
+        "title": "So Funny It Hurt: Buster Keaton & MGM (2004)",
+        "description": "Hosted by longime Buster Keaton Friend James Karen, this 2004 documentary by silent film historian Kevin Brownlow and filmmaker Christopher Bird focuses on Keaton's time at MGM. In his autobiography, Keaton describes signing with the studio as \"the worst mistake of my life.\" Directed by Christopher Bird and Kevin Brownlow Produced by Melissa Roller and Patrick Stanbury Incidental Music Composed by Robert Israel, John Lanchbery, and Nic Raine Editing by Christopher Bird Sound by Richard Bytnar and Jim Palmer Narrated and Hosted by James Karen ['So Funny It Hurt: Buster Keaton & MGM', 'Buster Keaton', 'Metro-Goldwyn-Mayer', 'MGM', 'Kevin Brownlow', 'Christopher Bird', 'cinema', 'James Karen', 'documentary', 'documentary film', 'documentaries', 'documentary films', 'Melissa Roller', 'Patrick Stanbury', 'Robert Israel', 'John Lanchbery', 'Nic Raine', 'Richard Bytnar', 'Jim Palmer', 'Photoplay Productions', 'Turner Classic Movies', 'TCM', 'star system', 'studio system', 'screen comedy', 'Red Skelton', 'Spite Marriage', 'I Dood It', 'film history', 'Buster Keaton Productions', 'Irving Thalberg', 'Louis B. Mayer', 'Joseph M. Schenck', 'Nicholas Schenck', 'Roscoe Arbuckle', 'Fatty Arbuckle', 'Edward Sedgwick', 'improvisation', 'film production', 'filmmaking', 'The Cameraman', 'behind the scenes', 'New York filmmaking', 'silent film', 'silent comedy', 'silent films', 'silent cinema', 'comedy films', 'slapstick', 'slapstick comedy', 'silent', 'silent era', 'sound film', 'film stunts', 'Dorothy Sebastian', 'Natalie Talmadge', 'The Hollywood Revue', 'The Hollywood Revue of 1929', 'Free and Easy', 'Cecil B. DeMille', 'Joseph W. Farnham', 'talkies', 'alcoholism', 'farce', 'Doughboys', 'Marx Brothers', 'gag men', 'Jimmy Durante', 'dialogue', 'divorce', 'Watch the Bride', 'Eleanor Keaton']",
+        "creator": "['Christopher Bird', 'Kevin Brownlow']",
+        "license": "",
+        "subject": "['So Funny It Hurt: Buster Keaton & MGM', 'Buster Keaton', 'Metro-Goldwyn-Mayer', 'MGM', 'Kevin Brownlow', 'Christopher Bird', 'cinema', 'James Karen', 'documentary', 'documentary film', 'documentaries', 'documentary films', 'Melissa Roller', 'Patrick Stanbury', 'Robert Israel', 'John Lanchbery', 'Nic Raine', 'Richard Bytnar', 'Jim Palmer', 'Photoplay Productions', 'Turner Classic Movies', 'TCM', 'star system', 'studio system', 'screen comedy', 'Red Skelton', 'Spite Marriage', 'I Dood It', 'film history', 'Buster Keaton Productions', 'Irving Thalberg', 'Louis B. Mayer', 'Joseph M. Schenck', 'Nicholas Schenck', 'Roscoe Arbuckle', 'Fatty Arbuckle', 'Edward Sedgwick', 'improvisation', 'film production', 'filmmaking', 'The Cameraman', 'behind the scenes', 'New York filmmaking', 'silent film', 'silent comedy', 'silent films', 'silent cinema', 'comedy films', 'slapstick', 'slapstick comedy', 'silent', 'silent era', 'sound film', 'film stunts', 'Dorothy Sebastian', 'Natalie Talmadge', 'The Hollywood Revue', 'The Hollywood Revue of 1929', 'Free and Easy', 'Cecil B. DeMille', 'Joseph W. Farnham', 'talkies', 'alcoholism', 'farce', 'Doughboys', 'Marx Brothers', 'gag men', 'Jimmy Durante', 'dialogue', 'divorce', 'Watch the Bride', 'Eleanor Keaton']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 2302.3,
+        "identity_score": 13.0,
+        "archival_signal": 2,
+        "alternate_urls": [
+          "https://archive.org/download/so-funny-it-hurt/So%20Funny%20It%20Hurt%20Buster%20Keaton%20%26%20MGM%20%282004%29.mp4"
+        ]
+      },
+      "start": 357.05,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The sampled frames clearly feature Buster Keaton both in later archival interview footage and in his classic silent film physical comedy acting on a moving fire truck, making this highly relevant biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "79c1784ff415c262e7c6ea0e6c2cf87506ca853f9d4b5289ca2c7b68891d9114",
+      "reviewed_at": 1796201131.4642816
+    },
+    {
+      "person": "Buster Keaton",
+      "source": {
+        "id": "archive:buster-keaton-the-genius-destroyed-by-hollywood",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/buster-keaton-the-genius-destroyed-by-hollywood/Buster_Keaton_-_The_Genius_Crushed_by_Hollywood_A_revealing_look_at_how_Buste...-318282769327717.ia.mp4",
+        "source_url": "https://archive.org/details/buster-keaton-the-genius-destroyed-by-hollywood",
+        "title": "Buster Keaton:The Genius Destroyed By Hollywood",
+        "description": "A spotlight on the 7 years during which his life changed, using extracts of Keaton’s films as magnifying mirrors, the film recounts the dramatic life of this creative genius and the Hollywood studios. ['Buster Keaton', 'Documentary', 'Jean-Baptiste Péretié']",
+        "creator": "",
+        "license": "",
+        "subject": "['Buster Keaton', 'Documentary', 'Jean-Baptiste Péretié']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 3177.48,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/buster-keaton-the-genius-destroyed-by-hollywood/Buster_Keaton_-_The_Genius_Crushed_by_Hollywood_A_revealing_look_at_how_Buste...-318282769327717.mp4"
+        ]
+      },
+      "start": 5.0,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The segment features authentic archival footage of Buster Keaton from his films, showing him clearly in the first four frames, perfectly matching the biographical narration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "c43bb0d3f34d5b0ce04cacf170f51a73e35bcd4637c2c0d8dcd4752279cb08c4",
+      "reviewed_at": 1796201264.5081632
+    },
+    {
+      "person": "Buster Keaton",
+      "source": {
+        "id": "archive:buster-keaton-the-genius-destroyed-by-hollywood",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/buster-keaton-the-genius-destroyed-by-hollywood/Buster_Keaton_-_The_Genius_Crushed_by_Hollywood_A_revealing_look_at_how_Buste...-318282769327717.ia.mp4",
+        "source_url": "https://archive.org/details/buster-keaton-the-genius-destroyed-by-hollywood",
+        "title": "Buster Keaton:The Genius Destroyed By Hollywood",
+        "description": "A spotlight on the 7 years during which his life changed, using extracts of Keaton’s films as magnifying mirrors, the film recounts the dramatic life of this creative genius and the Hollywood studios. ['Buster Keaton', 'Documentary', 'Jean-Baptiste Péretié']",
+        "creator": "",
+        "license": "",
+        "subject": "['Buster Keaton', 'Documentary', 'Jean-Baptiste Péretié']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 3177.48,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/buster-keaton-the-genius-destroyed-by-hollywood/Buster_Keaton_-_The_Genius_Crushed_by_Hollywood_A_revealing_look_at_how_Buste...-318282769327717.mp4"
+        ]
+      },
+      "start": 248.34,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The footage features actual archival scenes from Buster Keaton's silent films, clearly showing the subject himself performing, fulfilling all criteria for biographical illustration and direct historical context.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "c3eb98a21eeb057f8a6c2044bbd9ec3de705166b1134983253fdf94dd8bbadc9",
+      "reviewed_at": 1796201274.7032926
     }
   ]
 }

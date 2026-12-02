@@ -4402,8 +4402,8 @@
       "source_url": "https://archive.org/details/cosdaz-Roald_Amundsen_Pullman_Car",
       "person": "Roald Amundsen",
       "start": 519.24,
-      "reason": "The sampled frames depict an unrelated interview subject (Earl D. Eisenhower) and a static historical photograph of a woman, neither of whom is Roald Amundsen. Furthermore, the segment is a slideshow of static photographs and unrelated archive footage, failing all criteria for usable moving footage of the subject.",
-      "reviewed_at": 1792101193.665632
+      "reason": "The video segment features an interview with Earl D. Eisenhower and static photographs of a woman, which have no connection to the polar explorer Roald Amundsen.",
+      "reviewed_at": 1796200830.5909297
     },
     "4f4f7230a58b862f0bed3afe": {
       "kind": "segment_rejection",
@@ -4420,8 +4420,8 @@
       "source_url": "https://archive.org/details/Roald_Amundsen_High_School",
       "person": "Roald Amundsen",
       "start": 294.65,
-      "reason": "The video footage shows modern high school students presenting a project at the 2016 Aspen Challenge, completely unrelated to the historical polar explorer Roald Amundsen.",
-      "reviewed_at": 1792101206.1865256
+      "reason": "The video shows students presenting a project at the 2016 Aspen Challenge representing Roald Amundsen High School. Roald Amundsen the historical polar explorer is not depicted, and this modern school project footage lacks any concrete historical connection to his life.",
+      "reviewed_at": 1796200838.7388868
     },
     "27d40f16dbbf750ccb086c0a": {
       "kind": "segment_rejection",
@@ -4429,8 +4429,8 @@
       "source_url": "https://archive.org/details/Roald_Amundsen_High_School",
       "person": "Roald Amundsen",
       "start": 418.78,
-      "reason": "The video shows modern students presenting a project at the Aspen Challenge, which has no connection to the historical explorer Roald Amundsen, despite the school sharing his name.",
-      "reviewed_at": 1792101211.6226134
+      "reason": "The video shows modern students presenting at a school challenge event in 2016, which has no connection to the historical polar explorer Roald Amundsen.",
+      "reviewed_at": 1796200844.4276295
     },
     "4a3fc8358bbdc9b2090707c0": {
       "kind": "segment_rejection",
@@ -16713,6 +16713,114 @@
       "start": 97.8,
       "reason": "The video segment is a slideshow compilation of static photographs rather than moving filmed archival footage.",
       "reviewed_at": 1796168767.6225388
+    },
+    "12d3a645f909f8dfb1c5da81": {
+      "kind": "segment_rejection",
+      "source_id": "archive:dli.MoI.CVRamanEng",
+      "source_url": "https://archive.org/details/dli.MoI.CVRamanEng",
+      "person": "C. V. Raman",
+      "start": 5.0,
+      "reason": "The sampled frames show archival title cards and general scientific equipment/personnel from a Films Division documentary about C.V. Raman, but C.V. Raman himself is not visibly present in the footage.",
+      "reviewed_at": 1796200685.6903493
+    },
+    "ed01539ab2c9608020841393": {
+      "kind": "segment_rejection",
+      "source_id": "commons:82908552",
+      "source_url": "https://commons.wikimedia.org/wiki/File:En.Video-C._V._Raman.webm",
+      "person": "C. V. Raman",
+      "start": 137.57,
+      "reason": "The footage shows a static graphic logo and a static panning shot of a building (Indian Institute of Science), but C. V. Raman is not visible in any frame, and the video lacks dynamic historical context or event depiction.",
+      "reviewed_at": 1796200700.9580972
+    },
+    "573e777e371ad30c413e9e72": {
+      "kind": "segment_rejection",
+      "source_id": "commons:82908552",
+      "source_url": "https://commons.wikimedia.org/wiki/File:En.Video-C._V._Raman.webm",
+      "person": "C. V. Raman",
+      "start": 5.0,
+      "reason": "static frames/no detectable motion",
+      "reviewed_at": 1796200703.1316674
+    },
+    "46868ed83487517cce418490": {
+      "kind": "segment_rejection",
+      "source_id": "commons:82908552",
+      "source_url": "https://commons.wikimedia.org/wiki/File:En.Video-C._V._Raman.webm",
+      "person": "C. V. Raman",
+      "start": 18.26,
+      "reason": "static frames/no detectable motion",
+      "reviewed_at": 1796200705.6645198
+    },
+    "e713bdb23359e6ed7322040c": {
+      "kind": "segment_rejection",
+      "source_id": "commons:82908552",
+      "source_url": "https://commons.wikimedia.org/wiki/File:En.Video-C._V._Raman.webm",
+      "person": "C. V. Raman",
+      "start": 31.51,
+      "reason": "static frames/no detectable motion",
+      "reviewed_at": 1796200708.4729989
+    },
+    "83dc9f359a1ef3986385a3af": {
+      "kind": "segment_rejection",
+      "source_id": "archive:dli.MoI.CVRamanEng",
+      "source_url": "https://archive.org/details/dli.MoI.CVRamanEng",
+      "person": "C. V. Raman",
+      "start": 164.23,
+      "reason": "The sampled frames show archival portrait illustrations and handwritten documents rather than the subject C. V. Raman himself in moving footage or clear biographical illustration context, making it unsuitable for a dynamic video short.",
+      "reviewed_at": 1796200725.4459963
+    },
+    "c7207b24cc8498ed28c6035f": {
+      "kind": "segment_rejection",
+      "source_id": "archive:dli.MoI.CVRamanEng",
+      "source_url": "https://archive.org/details/dli.MoI.CVRamanEng",
+      "person": "C. V. Raman",
+      "start": 243.85,
+      "reason": "The footage provides historical context by showing archival shots of the Indian Association for the Cultivation of Science and laboratory equipment relevant to C. V. Raman's career, though Raman himself is not visibly present in the moving footage.",
+      "reviewed_at": 1796200735.4267335
+    },
+    "df3d68e80916a119299f53f0": {
+      "kind": "segment_rejection",
+      "source_id": "archive:cosdaz-Roald_Amundsen_Pullman_Car",
+      "source_url": "https://archive.org/details/cosdaz-Roald_Amundsen_Pullman_Car",
+      "person": "Roald Amundsen",
+      "start": 364.97,
+      "reason": "The segment shows an unrelated train dining car and historic group photos of women that have no connection to the explorer Roald Amundsen.",
+      "reviewed_at": 1796200824.7432694
+    },
+    "c306f422cb5ed5ffd01aa6a5": {
+      "kind": "segment_rejection",
+      "source_id": "archive:tvrec0003_202004",
+      "source_url": "https://archive.org/details/tvrec0003_202004",
+      "person": "Jesse Owens",
+      "start": 960.45,
+      "reason": "The footage shows a contemporary commentator (Jeremy Schaap) followed by archival crowd footage, but Jesse Owens himself is not clearly visible in the sampled frames. However, the archival footage provides valid biographical illustration/context for a Jesse Owens documentary.",
+      "reviewed_at": 1796200943.5466328
+    },
+    "03dca97093a7221660371f43": {
+      "kind": "segment_rejection",
+      "source_id": "archive:tvrec0003_202004",
+      "source_url": "https://archive.org/details/tvrec0003_202004",
+      "person": "Jesse Owens",
+      "start": 1199.31,
+      "reason": "The frames show an unidentified modern talking head interview subject, not Jesse Owens.",
+      "reviewed_at": 1796200950.2201083
+    },
+    "bf724b6f1ba35b72cff22c92": {
+      "kind": "segment_rejection",
+      "source_id": "archive:so-funny-it-hurt",
+      "source_url": "https://archive.org/details/so-funny-it-hurt",
+      "person": "Buster Keaton",
+      "start": 533.07,
+      "reason": "The clip shows typewritten script pages and a distant wide shot of an empty stadium, but Buster Keaton is not clearly identifiable in any of the frames, making it unsuitable for direct identity footage.",
+      "reviewed_at": 1796201158.6886907
+    },
+    "7b383e726937fbc082b6fa5e": {
+      "kind": "segment_rejection",
+      "source_id": "archive:so-funny-it-hurt",
+      "source_url": "https://archive.org/details/so-funny-it-hurt",
+      "person": "Buster Keaton",
+      "start": 709.09,
+      "reason": "The footage shows archival silent film comedy clips from Buster Keaton's era, but Buster Keaton himself is not clearly visible in the sampled frames (feature others acting), serving as general biographical illustration.",
+      "reviewed_at": 1796201173.7137883
     }
   }
 }

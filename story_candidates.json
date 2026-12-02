@@ -26,42 +26,6 @@
     "source": "gemini_original"
   },
   {
-    "format": "impossible_odds",
-    "person": "Buster Keaton",
-    "premise": "During the filming of 'Steamboat Bill, Jr.', Keaton risked his life on a single unrepeatable physical stunt with zero safety nets.",
-    "hook": "A two-ton building wall was dropped directly on top of him with only a two-inch margin for survival.",
-    "key_facts": [
-      "The stunt required the facade of a two-story house weighing over 4,000 pounds to fall directly over Keaton.",
-      "Keaton stood on a precise mark so an open attic window would pass over him without hitting him.",
-      "Keaton performed the take himself without a stunt double, escaping with zero clearance errors."
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "impossible_odds",
-    "person": "Jesse Owens",
-    "premise": "Competing in Nazi Germany at the 1936 Berlin Olympics, Jesse Owens shattered racial supremacy theories by winning four gold medals.",
-    "hook": "He stepped into an arena built to showcase Aryan supremacy and broke four world standards in seven days.",
-    "key_facts": [
-      "Owens won gold in the 100 meters, 200 meters, 4x100 meter relay, and the long jump.",
-      "After fouling on his first two attempts in long jump qualifying, German competitor Luz Long offered him technical advice to avoid disqualification.",
-      "Owens set an Olympic long jump record of 8.06 meters that stood for 24 years."
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "impossible_odds",
-    "person": "Kapil Dev",
-    "premise": "Entering the 1983 Cricket World Cup as 66-1 underdogs, Kapil Dev led the Indian team against the two-time reigning champion West Indies.",
-    "hook": "Bookmakers gave them a 66-to-1 chance of winning, and their own board hadn't budgeted for a final.",
-    "key_facts": [
-      "India was bowled out for just 183 runs in the final at Lord's against the West Indies bowling attack.",
-      "Kapil Dev took a running over-the-shoulder catch to dismiss dangerous batsman Viv Richards for 33.",
-      "India bowled out the West Indies for 140, securing their first-ever World Cup victory."
-    ],
-    "source": "gemini_original"
-  },
-  {
     "format": "rise_from_nothing",
     "person": "Dhyan Chand",
     "premise": "A regular soldier in the British Indian Army who practiced hockey under moonlight rose to become the most dominant field hockey forward in history.",
@@ -82,18 +46,6 @@
       "Armstrong grew up in an impoverished section of New Orleans called 'The Battlefield'.",
       "In 1912, he was sent to the Colored Waif's Home for Boys, where band director Peter Davis handed him a bugle and cornet.",
       "Within a decade, his Hot Five and Hot Seven recordings established solo improvisation as the core of modern jazz."
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "one_decision",
-    "person": "Roald Amundsen",
-    "premise": "In 1910, explorer Roald Amundsen kept his crew and the world in the dark as he secretly altered his destination toward Antarctica.",
-    "hook": "He told his financial backers he was heading to the North Pole, then sent a telegram heading South.",
-    "key_facts": [
-      "After learning Robert Peary and Frederick Cook claimed the North Pole, Amundsen secretly redirected his expedition ship, Fram.",
-      "He revealed the change of plans to his crew only after reaching Madeira, sending a telegram to rival Robert Falcon Scott.",
-      "On December 14, 1911, Amundsen's team became the first humans to reach the South Pole."
     ],
     "source": "gemini_original"
   }

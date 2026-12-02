@@ -740,5 +740,21 @@
     "video_id": "uwglwSMXNh8",
     "workdir": "",
     "published_at": 1796083911
+  },
+  {
+    "topic": "Buster Keaton: During the filming of 'Steamboat Bill, Jr.', Keaton risked his life on a single unrepeatable physical stunt with zero safety nets.",
+    "normalized": "buster keaton during the filming of steamboat bill jr keaton risked his life on a single unrepeatable physical stunt with zero safety nets",
+    "workflow": "story",
+    "status": "published",
+    "reserved_at": 1796201092,
+    "recorded_at": 1796201092,
+    "metadata": {
+      "person": "Buster Keaton",
+      "pillar": "impossible_odds"
+    },
+    "title": "Buster Keaton: During the filming of 'Steamboat Bill, Jr.', Keaton risked his life on a single unrepeatable physical stunt with zero safety nets.",
+    "video_id": "b_eRYByXzHk",
+    "workdir": "",
+    "published_at": 1796201817
   }
 ]

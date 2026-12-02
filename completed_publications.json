@@ -1,11 +1,5 @@
 [
   {
-    "workdir": "output/1790708292",
-    "video_id": "GS6OVKJ6jec",
-    "topic": "Why do toast crumbs burn",
-    "completed_at": 1790709720
-  },
-  {
     "workdir": "output/1790754684",
     "video_id": "7OgQWIlTXmM",
     "topic": "Why do frying pans warp",
@@ -598,5 +592,11 @@
     "video_id": "zGIwqBBuVaw",
     "topic": "Why do chalk sticks break easily",
     "completed_at": 1796135286
+  },
+  {
+    "workdir": "output/1796187258",
+    "video_id": "q3RGMqVhVLg",
+    "topic": "Why do car tires thump rhythmically",
+    "completed_at": 1796188409
   }
 ]

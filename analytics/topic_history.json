@@ -3480,36 +3480,24 @@
     "published_at": 1791413984
   },
   {
-    "topic": "Why do soap bars crack when dry",
-    "normalized": "why do soap bars crack when dry",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1796070559,
-    "recorded_at": 1796070559,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
-    "topic": "Why do shower curtains cling inward",
-    "normalized": "why do shower curtains cling inward",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1796098042,
-    "recorded_at": 1796098042,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
     "topic": "Why do chalk sticks break easily",
     "normalized": "why do chalk sticks break easily",
     "workflow": "publish",
     "status": "reserved",
     "reserved_at": 1796133787,
     "recorded_at": 1796133787,
+    "metadata": {
+      "source": "publish_topic_selector",
+      "attempt": 1
+    }
+  },
+  {
+    "topic": "Why do car tires thump rhythmically",
+    "normalized": "why do car tires thump rhythmically",
+    "workflow": "publish",
+    "status": "reserved",
+    "reserved_at": 1796187197,
+    "recorded_at": 1796187197,
     "metadata": {
       "source": "publish_topic_selector",
       "attempt": 1

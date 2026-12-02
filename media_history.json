@@ -23999,6 +23999,116 @@
       "shot": 2,
       "query": "chalk you unzipping stack microscopic",
       "recorded_at": 1796134038
+    },
+    {
+      "asset_key": "pexels:video:8987017",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/8987017/8987017-hd_1280_720_30fps.mp4",
+      "scene": 1,
+      "shot": 1,
+      "query": "car rhythmic thumping sound under",
+      "recorded_at": 1796187458
+    },
+    {
+      "asset_key": "pexels:video:30133284",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/30133284/12921776_1280_720_29fps.mp4",
+      "scene": 1,
+      "shot": 2,
+      "query": "car sounds like tiny marching",
+      "recorded_at": 1796187466
+    },
+    {
+      "asset_key": "pexels:video:31782200",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/31782200/13539597_1280_720_30fps.mp4",
+      "scene": 2,
+      "shot": 1,
+      "query": "car you notice open highway",
+      "recorded_at": 1796187471
+    },
+    {
+      "asset_key": "pexels:video:8470697",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/8470697/8470697-hd_1280_720_25fps.mp4",
+      "scene": 3,
+      "shot": 1,
+      "query": "car your tires not completely",
+      "recorded_at": 1796187483
+    },
+    {
+      "asset_key": "pexels:video:7606542",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/7606542/7606542-hd_1280_720_30fps.mp4",
+      "scene": 3,
+      "shot": 2,
+      "query": "car they carved deep grooves",
+      "recorded_at": 1796187490
+    },
+    {
+      "asset_key": "pixabay:video:2165",
+      "provider": "Pixabay",
+      "type": "video",
+      "source_url": "https://cdn.pixabay.com/video/2016/02/14/2165-155327596_medium.mp4",
+      "scene": 4,
+      "shot": 1,
+      "query": "car blocks hit pavement rubber",
+      "recorded_at": 1796187491
+    },
+    {
+      "asset_key": "pexels:video:34101447",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/34101447/14463248_1280_720_30fps.mp4",
+      "scene": 4,
+      "shot": 2,
+      "query": "car they squish down trap",
+      "recorded_at": 1796187492
+    },
+    {
+      "asset_key": "pexels:video:40308618",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/40308618/17220793_720_1280_60fps.mp4",
+      "scene": 5,
+      "shot": 1,
+      "query": "car rubber lifts back tread",
+      "recorded_at": 1796187493
+    },
+    {
+      "asset_key": "pexels:video:41286488",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/41286488/17691988_1280_720_25fps.mp4",
+      "scene": 5,
+      "shot": 2,
+      "query": "car compressed air shoots out",
+      "recorded_at": 1796187494
+    },
+    {
+      "asset_key": "pexels:video:40293969",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/40293969/17212166_720_1280_50fps.mp4",
+      "scene": 6,
+      "shot": 1,
+      "query": "car multiply thousands tiny air",
+      "recorded_at": 1796187495
+    },
+    {
+      "asset_key": "pexels:video:40523422",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/40523422/17314832_720_1280_30fps.mp4",
+      "scene": 6,
+      "shot": 2,
+      "query": "car you get steady highway",
+      "recorded_at": 1796187497
     }
   ]
 }

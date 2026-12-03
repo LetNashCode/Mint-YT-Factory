@@ -1,12 +1,12 @@
 {
   "generated_at": "2026-12-01T23:04:45.329607+00:00",
-  "refresh_attempted_at": "2026-12-01T23:04:45.329607+00:00",
-  "refresh_status": "success",
+  "refresh_attempted_at": "2026-12-03T04:10:53.677842+00:00",
+  "refresh_status": "failed",
   "video_count": 49,
-  "optimization_ready": true,
-  "live_metrics_ready": true,
+  "optimization_ready": false,
+  "live_metrics_ready": false,
   "advanced_metrics_videos": 47,
-  "reason": "",
+  "reason": "Live YouTube statistics unavailable; displayed metrics are from the last successful refresh.",
   "totals": {
     "views": 20064,
     "likes": 168,

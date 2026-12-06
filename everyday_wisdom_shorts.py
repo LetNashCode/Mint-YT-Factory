@@ -769,7 +769,7 @@ def _stock_search_variants(query):
     variants = [query]
     simplified = re.sub(
         r"\b(?:close[- ]?up|wide[- ]?shot|detailed|cinematic|warm|quiet|"
-        r"evening|morning|vertical|portrait)\\b",
+        r"evening|morning|vertical|portrait)\b",
         " ",
         query,
         flags=re.I,

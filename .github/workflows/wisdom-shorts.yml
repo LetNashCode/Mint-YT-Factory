@@ -194,9 +194,29 @@ jobs:
           fi
 
           git commit -m "Persist Everyday Wisdom topic and analytics state"
-          git fetch origin main
-          git rebase origin/main
-          git push origin HEAD:main
+
+          # Other factory workflows also write state to main. Retry a rejected
+          # push after rebasing so a harmless concurrent commit does not mark
+          # an otherwise successful Wisdom publication as failed.
+          for attempt in 1 2 3; do
+            git fetch origin main
+            if ! git rebase origin/main; then
+              git rebase --abort || true
+              echo "State rebase failed; refusing to overwrite main."
+              exit 1
+            fi
+
+            if git push origin HEAD:main; then
+              echo "Wisdom state persisted to main."
+              exit 0
+            fi
+
+            echo "State push attempt $attempt/3 was rejected; refreshing main and retrying."
+            sleep $((attempt * 3))
+          done
+
+          echo "Could not persist Wisdom state after 3 attempts."
+          exit 1
 
       - name: Upload production artifact
         if: always()

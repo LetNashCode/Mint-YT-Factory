@@ -12487,8 +12487,8 @@
       "source_url": "https://archive.org/details/dli.MoI.films.007991",
       "person": "Vikram Sarabhai",
       "start": 1370.24,
-      "reason": "The footage shows archival scenes of agriculture and rural life (a tractor in a field with palm trees) from a biographical documentary about Vikram Sarabhai, serving as generic historical/biographical illustration rather than direct footage of the subject.",
-      "reviewed_at": 1793799034.2932854
+      "reason": "The footage shows archival documentary B-roll of agricultural activity (a tractor working in a field with palm trees), which serves as biographical illustration for Vikram Sarabhai's work in agricultural applications of science, but the subject himself is not visible.",
+      "reviewed_at": 1796568215.997265
     },
     "a68947564473bfe13b711dfa": {
       "kind": "segment_rejection",
@@ -12496,8 +12496,8 @@
       "source_url": "https://archive.org/details/dli.MoI.films.007991",
       "person": "Vikram Sarabhai",
       "start": 1955.34,
-      "reason": "The footage shows archival nature scenes with trees and animals (a gecko and birds) from a biographical documentary about Vikram Sarabhai, but the subject himself is not visible. It serves as general biographical illustration footage.",
-      "reviewed_at": 1793799045.8836432
+      "reason": "The footage shows trees and animals (a lizard and a bird) indoors or in an enclosure, with no appearance of Vikram Sarabhai or any direct connection to his biographical narrative.",
+      "reviewed_at": 1796568223.4681487
     },
     "efdda920b152b73af0daa04b": {
       "kind": "segment_rejection",
@@ -12505,8 +12505,8 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:En.Wikipedia-VideoWiki-Vikram_Sarabhai.webm",
       "person": "Vikram Sarabhai",
       "start": 101.53,
-      "reason": "The frames consist of static photographs (a building entrance and archival satellite pictures) with a digital blur effect added to the background, functioning essentially as a slideshow rather than genuine moving historical footage or footage depicting Vikram Sarabhai.",
-      "reviewed_at": 1793799053.3000135
+      "reason": "The segment consists of static photographs and slideshow-style images rather than genuine moving footage or identity footage of Vikram Sarabhai.",
+      "reviewed_at": 1796568229.0782943
     },
     "497caa1b7324cd50b7bd27a7": {
       "kind": "segment_rejection",
@@ -12514,8 +12514,8 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:En.Wikipedia-VideoWiki-Vikram_Sarabhai.webm",
       "person": "Vikram Sarabhai",
       "start": 142.9,
-      "reason": "The video shows the United Nations headquarters and a medal illustration as generic biographical context for Vikram Sarabhai's life and achievements, but the subject himself is not visible.",
-      "reviewed_at": 1793799059.124105
+      "reason": "The video consists of static architectural photos (UN headquarters) and a graphic/medal image, which fail the requirement for real moving footage or historical context directly depicting Vikram Sarabhai.",
+      "reviewed_at": 1796568233.46716
     },
     "cc98f2ecdb90a2904d219d92": {
       "kind": "segment_rejection",
@@ -12523,8 +12523,8 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Integrated_Main_Parachute_Airdrop_Test.webm",
       "person": "Vikram Sarabhai",
       "start": 79.15,
-      "reason": "The footage shows a test conducted by the Vikram Sarabhai Space Centre (named after Vikram Sarabhai), making it relevant historical context as biographical illustration, even though Vikram Sarabhai himself is not visible (having passed away long before 2022).",
-      "reviewed_at": 1793799079.512962
+      "reason": "The footage shows a parachute airdrop test conducted in 2022 by the Vikram Sarabhai Space Centre, long after Vikram Sarabhai passed away in 1971. It has no direct connection to his personal life or biography, making it unusable.",
+      "reviewed_at": 1796568245.4476056
     },
     "82f831cf4f46f5c9192ed3a2": {
       "kind": "segment_rejection",
@@ -12532,8 +12532,8 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Integrated_Main_Parachute_Airdrop_Test.webm",
       "person": "Vikram Sarabhai",
       "start": 110.93,
-      "reason": "The footage shows parachute airdrop testing conducted by the Vikram Sarabhai Space Centre in 2022, which is long after Vikram Sarabhai's death in 1971. However, it can serve as biographical illustration representing the ongoing work and legacy of the institution he founded.",
-      "reviewed_at": 1793799093.5455458
+      "reason": "The footage shows a parachute airdrop test conducted in November 2022 by the Vikram Sarabhai Space Centre, which was founded by Vikram Sarabhai, but the test occurred long after his death in 1971. Therefore, it has no direct connection to his life or history beyond sharing the name of the research center.",
+      "reviewed_at": 1796568254.8207726
     },
     "cc73d964e84c4f3df2b62fb7": {
       "kind": "segment_rejection",
@@ -16821,6 +16821,411 @@
       "start": 709.09,
       "reason": "The footage shows archival silent film comedy clips from Buster Keaton's era, but Buster Keaton himself is not clearly visible in the sampled frames (feature others acting), serving as general biographical illustration.",
       "reviewed_at": 1796201173.7137883
+    },
+    "f97b88190d062e08d563dc88": {
+      "kind": "segment_rejection",
+      "source_id": "archive:cbsnews-1ef0ab6a-7a57-4b6a-97d3-408467d79b07",
+      "source_url": "https://archive.org/details/cbsnews-1ef0ab6a-7a57-4b6a-97d3-408467d79b07",
+      "person": "Babe Ruth",
+      "start": 24.79,
+      "reason": "The frames show a modern news broadcast host (Major Garrett) introducing an archival flashback about Babe Ruth, but Babe Ruth himself is not visible in any of the sampled frames. It provides biographical illustration context through modern discussion/narration.",
+      "reviewed_at": 1796567119.302336
+    },
+    "fda674305f849b6cb3be3599": {
+      "kind": "segment_rejection",
+      "source_id": "archive:cbsnews-1ef0ab6a-7a57-4b6a-97d3-408467d79b07",
+      "source_url": "https://archive.org/details/cbsnews-1ef0ab6a-7a57-4b6a-97d3-408467d79b07",
+      "person": "Babe Ruth",
+      "start": 34.68,
+      "reason": "The frames show a modern news anchor (Major Garrett) on the set of 'The Takeout', not Babe Ruth. Babe Ruth is not visible in any of the sampled frames.",
+      "reviewed_at": 1796567136.8185103
+    },
+    "7aa8ec52e6a53afde52d139f": {
+      "kind": "segment_rejection",
+      "source_id": "archive:babe-ruth-documentary-by-hbo",
+      "source_url": "https://archive.org/details/babe-ruth-documentary-by-hbo",
+      "person": "Babe Ruth",
+      "start": 3270.37,
+      "reason": "The footage shows archival crowds and generic period scenes related to an era associated with Babe Ruth, but Babe Ruth himself is not clearly identifiable in any of the sampled frames.",
+      "reviewed_at": 1796567191.865991
+    },
+    "cc978068a194522e3a92e6d6": {
+      "kind": "segment_rejection",
+      "source_id": "archive:babe-ruth-documentary-by-hbo",
+      "source_url": "https://archive.org/details/babe-ruth-documentary-by-hbo",
+      "person": "Babe Ruth",
+      "start": 3542.48,
+      "reason": "The sampled frames show only the HBO Sports network intro/title card and fading to black, with no footage of Babe Ruth or relevant historical context.",
+      "reviewed_at": 1796567198.3591897
+    },
+    "f0c8f4cfeeb47723081db452": {
+      "kind": "segment_rejection",
+      "source_id": "archive:bronxny-On_this_Date_-_Babe_Ruth_hits_first_career_home_run",
+      "source_url": "https://archive.org/details/bronxny-On_this_Date_-_Babe_Ruth_hits_first_career_home_run",
+      "person": "Babe Ruth",
+      "start": 36.1,
+      "reason": "The clip features a modern talking-head interview segment followed by B-roll footage of Babe Ruth Plaza and Yankee Stadium banners. While Babe Ruth is not visibly present as a living subject in the footage, the B-roll provides relevant historical context and landmarks related to his legacy, making it usable as biographical illustration.",
+      "reviewed_at": 1796567206.4629123
+    },
+    "8a962bb98b936dcedcf3623c": {
+      "kind": "segment_rejection",
+      "source_id": "archive:bronxny-On_this_Date_-_Babe_Ruth_hits_first_career_home_run",
+      "source_url": "https://archive.org/details/bronxny-On_this_Date_-_Babe_Ruth_hits_first_career_home_run",
+      "person": "Babe Ruth",
+      "start": 56.84,
+      "reason": "The video features a modern individual speaking on a couch, completely unrelated to historical archival footage of Babe Ruth.",
+      "reviewed_at": 1796567211.2815802
+    },
+    "3e9ade71cf03595ad0f34c1f": {
+      "kind": "segment_rejection",
+      "source_id": "archive:alctvoh-Babe_Ruth_s_500th_Home_Run",
+      "source_url": "https://archive.org/details/alctvoh-Babe_Ruth_s_500th_Home_Run",
+      "person": "Babe Ruth",
+      "start": 149.46,
+      "reason": "The video shows a modern speaker/historian giving a presentation about Babe Ruth rather than archival footage of Babe Ruth himself.",
+      "reviewed_at": 1796567218.8471434
+    },
+    "56b4bd4ff517a0ed6406a757": {
+      "kind": "segment_rejection",
+      "source_id": "archive:alctvoh-Babe_Ruth_s_500th_Home_Run",
+      "source_url": "https://archive.org/details/alctvoh-Babe_Ruth_s_500th_Home_Run",
+      "person": "Babe Ruth",
+      "start": 211.37,
+      "reason": "The video features author Scott Longert presenting a talk about Babe Ruth's life and historical context during the Great Depression. While Babe Ruth himself is not visible in the footage, the speaker provides valid biographical illustration and historical context regarding the subject.",
+      "reviewed_at": 1796567224.0673199
+    },
+    "56c97ae719e781f148c294b0": {
+      "kind": "segment_rejection",
+      "source_id": "archive:tccca-Torrance_Babe_Ruth_-_World_Series_Champions",
+      "source_url": "https://archive.org/details/tccca-Torrance_Babe_Ruth_-_World_Series_Champions",
+      "person": "Babe Ruth",
+      "start": 111.62,
+      "reason": "The video segment shows modern youth baseball footage (Torrance Babe Ruth League) from 2024, which has no historical connection to the actual historical figure Babe Ruth (1895-1948). Therefore, it is unusable as biographical illustration or direct event footage for Babe Ruth.",
+      "reviewed_at": 1796567232.892412
+    },
+    "c88b91998cdb8c8fca0dad4a": {
+      "kind": "segment_rejection",
+      "source_id": "archive:tccca-Torrance_Babe_Ruth_-_World_Series_Champions",
+      "source_url": "https://archive.org/details/tccca-Torrance_Babe_Ruth_-_World_Series_Champions",
+      "person": "Babe Ruth",
+      "start": 157.32,
+      "reason": "The video features contemporary local youth baseball players discussing the Torrance Babe Ruth league, not historical footage or direct depiction of the historical subject Babe Ruth.",
+      "reviewed_at": 1796567262.6305573
+    },
+    "31df870d4aa97ce818a27a62": {
+      "kind": "segment_rejection",
+      "source_id": "archive:pctvma-Babe_Ruth_Sendoff_2013_HD_1080p",
+      "source_url": "https://archive.org/details/pctvma-Babe_Ruth_Sendoff_2013_HD_1080p",
+      "person": "Babe Ruth",
+      "start": 229.2,
+      "reason": "The video shows modern community access footage from 2013 covering a local softball team event, with no footage of Babe Ruth who passed away in 1948.",
+      "reviewed_at": 1796567270.3524346
+    },
+    "3cb2691e9edcd489c0541536": {
+      "kind": "segment_rejection",
+      "source_id": "archive:pctvma-Babe_Ruth_Sendoff_2013_HD_1080p",
+      "source_url": "https://archive.org/details/pctvma-Babe_Ruth_Sendoff_2013_HD_1080p",
+      "person": "Babe Ruth",
+      "start": 325.28,
+      "reason": "The video shows modern community media footage from 2013 (Pittsfield City Hall send-off) featuring contemporary local citizens, not Babe Ruth who died in 1948.",
+      "reviewed_at": 1796567276.081521
+    },
+    "9be84414de3fe6d862cfde8b": {
+      "kind": "segment_rejection",
+      "source_id": "commons:82908552",
+      "source_url": "https://commons.wikimedia.org/wiki/File:En.Video-C._V._Raman.webm",
+      "person": "C. V. Raman",
+      "start": 44.77,
+      "reason": "static frames/no detectable motion",
+      "reviewed_at": 1796567294.3963828
+    },
+    "e9a8cbb8a38964e6ef82104c": {
+      "kind": "segment_rejection",
+      "source_id": "commons:82908552",
+      "source_url": "https://commons.wikimedia.org/wiki/File:En.Video-C._V._Raman.webm",
+      "person": "C. V. Raman",
+      "start": 58.03,
+      "reason": "The video consists of static photographs and emblems rather than moving archival footage, making it unsuitable for a dynamic video segment.",
+      "reviewed_at": 1796567299.2499795
+    },
+    "cc7459caaeb0bd8750f31a98": {
+      "kind": "segment_rejection",
+      "source_id": "commons:82908552",
+      "source_url": "https://commons.wikimedia.org/wiki/File:En.Video-C._V._Raman.webm",
+      "person": "C. V. Raman",
+      "start": 71.28,
+      "reason": "The frames show a static diagram of hydrogen wave functions, which is irrelevant physics content and not real footage depicting C. V. Raman or his specific work on light scattering.",
+      "reviewed_at": 1796567303.4150147
+    },
+    "db6b770a2536a10b5db22fdc": {
+      "kind": "segment_rejection",
+      "source_id": "archive:dli.MoI.CVRamanEng",
+      "source_url": "https://archive.org/details/dli.MoI.CVRamanEng",
+      "person": "C. V. Raman",
+      "start": 323.46,
+      "reason": "The segment shows archival footage of a historical typed letter discussing Mr. Venkataraman (C. V. Raman's birth name) during his early career, serving as useful biographical illustration, though the subject is not visibly present.",
+      "reviewed_at": 1796567383.9888453
+    },
+    "30f2147b42c8984e46b8f880": {
+      "kind": "segment_rejection",
+      "source_id": "archive:dli.MoI.CVRamanEng",
+      "source_url": "https://archive.org/details/dli.MoI.CVRamanEng",
+      "person": "C. V. Raman",
+      "start": 403.08,
+      "reason": "The video footage shows a woman playing a stringed musical instrument (a veena/sitar), which serves as archival B-roll/illustration for the biographical documentary about C.V. Raman. C.V. Raman himself is not visible in these frames, but the footage is genuine historical documentary material used for cultural context and biographical illustration.",
+      "reviewed_at": 1796567392.6977503
+    },
+    "07f7b645778f1948e5a4d1e3": {
+      "kind": "segment_rejection",
+      "source_id": "archive:cctvia-Pancham_-_The_Genius_of_R._D._Burman",
+      "source_url": "https://archive.org/details/cctvia-Pancham_-_The_Genius_of_R._D._Burman",
+      "person": "R. D. Burman",
+      "start": 3593.22,
+      "reason": "The footage shows a live stage tribute performance dedicated to R.D. Burman, but the composer himself is not visible since he passed away before this 2018 event. It serves as biographical illustration of his ongoing legacy.",
+      "reviewed_at": 1796567438.851102
+    },
+    "839a78b79cf870579e2673b7": {
+      "kind": "segment_rejection",
+      "source_id": "archive:cctvia-Pancham_-_The_Genius_of_R._D._Burman",
+      "source_url": "https://archive.org/details/cctvia-Pancham_-_The_Genius_of_R._D._Burman",
+      "person": "R. D. Burman",
+      "start": 5131.03,
+      "reason": "The footage shows a tribute stage performance in 2018, long after R. D. Burman's passing, and does not feature the subject himself or any direct historical archive material related to his life.",
+      "reviewed_at": 1796567445.3724065
+    },
+    "2d32b42b07e73ac919a62969": {
+      "kind": "segment_rejection",
+      "source_id": "archive:WadaKaroNahinChodogeTumMeraSaathKishoreKumarLataMangeshkarAaGaleLagJaaSongs1973",
+      "source_url": "https://archive.org/details/WadaKaroNahinChodogeTumMeraSaathKishoreKumarLataMangeshkarAaGaleLagJaaSongs1973",
+      "person": "R. D. Burman",
+      "start": 180.2,
+      "reason": "The video shows classic Bollywood film footage, but the person depicted is an actor/dancer, not the composer R. D. Burman himself. It serves as biographical illustration for his era's cinema.",
+      "reviewed_at": 1796567466.9993913
+    },
+    "f6d62990030271c3b19edd6d": {
+      "kind": "segment_rejection",
+      "source_id": "archive:WadaKaroNahinChodogeTumMeraSaathKishoreKumarLataMangeshkarAaGaleLagJaaSongs1973",
+      "source_url": "https://archive.org/details/WadaKaroNahinChodogeTumMeraSaathKishoreKumarLataMangeshkarAaGaleLagJaaSongs1973",
+      "person": "R. D. Burman",
+      "start": 255.29,
+      "reason": "The video segment shows archival film footage of a song/dance sequence from a movie, featuring actors, but R. D. Burman (the music composer) is not visible in any of the sampled frames. It can be used as biographical illustration for his film work, but since he is not present, person_visible is false and direct_event is not applicable.",
+      "reviewed_at": 1796567474.9612026
+    },
+    "f9f06be6713e303509e1d62d": {
+      "kind": "segment_rejection",
+      "source_id": "archive:RajuChalRajuKishoreKumarAzaadSong",
+      "source_url": "https://archive.org/details/RajuChalRajuKishoreKumarAzaadSong",
+      "person": "R. D. Burman",
+      "start": 182.99,
+      "reason": "The footage shows a man riding a horse in front of schoolchildren, but this is clearly an actor (resembling Shah Rukh Khan) in a feature film, not the music composer R. D. Burman. Therefore, it is misidentified archival footage.",
+      "reviewed_at": 1796567486.6090977
+    },
+    "b23c8108eb857b437add9ab3": {
+      "kind": "segment_rejection",
+      "source_id": "archive:RajuChalRajuKishoreKumarAzaadSong",
+      "source_url": "https://archive.org/details/RajuChalRajuKishoreKumarAzaadSong",
+      "person": "R. D. Burman",
+      "start": 259.26,
+      "reason": "The video shows movie clips (featuring actors like Dharmendra), but R.D. Burman (the music composer) is not visible in the footage, and it does not provide genuine historical context or archival material specifically about his life.",
+      "reviewed_at": 1796567494.6397886
+    },
+    "f03974bb4f02a7437afa000b": {
+      "kind": "segment_rejection",
+      "source_id": "archive:HaiReHaiTeraGhunghtaKishoreKumarAshaBhosleDhongeeSongs1973NeetuSingh",
+      "source_url": "https://archive.org/details/HaiReHaiTeraGhunghtaKishoreKumarAshaBhosleDhongeeSongs1973NeetuSingh",
+      "person": "R. D. Burman",
+      "start": 202.17,
+      "reason": "The sampled frames show actors/dancers from a movie scene (with R.D. Burman's music, but R.D. Burman himself is not visibly present in the footage).",
+      "reviewed_at": 1796567505.3572173
+    },
+    "bc6f5c59f1a8eea067daa9fb": {
+      "kind": "segment_rejection",
+      "source_id": "archive:HaiReHaiTeraGhunghtaKishoreKumarAshaBhosleDhongeeSongs1973NeetuSingh",
+      "source_url": "https://archive.org/details/HaiReHaiTeraGhunghtaKishoreKumarAshaBhosleDhongeeSongs1973NeetuSingh",
+      "person": "R. D. Burman",
+      "start": 286.68,
+      "reason": "The video features actors dancing in a film song sequence, but the named subject, composer R. D. Burman, is not visible in any of the sampled frames.",
+      "reviewed_at": 1796567512.5461159
+    },
+    "711419a57a594363da47d577": {
+      "kind": "segment_rejection",
+      "source_id": "archive:EkChaturNaarPadosanSairaBanuSunilDuttKishoreKumar",
+      "source_url": "https://archive.org/details/EkChaturNaarPadosanSairaBanuSunilDuttKishoreKumar",
+      "person": "R. D. Burman",
+      "start": 210.6,
+      "reason": "The sampled frames depict actors/comedians (such as Mehmood) from a classic Indian film, but the subject of the biography, R. D. Burman (music composer), is not visible in any of the footage.",
+      "reviewed_at": 1796567523.5607312
+    },
+    "463b9f6181ca7b49207143b3": {
+      "kind": "segment_rejection",
+      "source_id": "archive:EkChaturNaarPadosanSairaBanuSunilDuttKishoreKumar",
+      "source_url": "https://archive.org/details/EkChaturNaarPadosanSairaBanuSunilDuttKishoreKumar",
+      "person": "R. D. Burman",
+      "start": 298.71,
+      "reason": "The video segment shows classic Bollywood film footage from the era, but R. D. Burman (the music composer) is not visible in any of the sampled frames. It can serve as biographical illustration for his era of film music, but has low direct relevance.",
+      "reviewed_at": 1796567531.0378995
+    },
+    "55a88568c8ceab038726d4a5": {
+      "kind": "segment_rejection",
+      "source_id": "archive:KishoreKumarSentimentalMoodsMusicRahulDevBurman",
+      "source_url": "https://archive.org/details/KishoreKumarSentimentalMoodsMusicRahulDevBurman",
+      "person": "R. D. Burman",
+      "start": 5.0,
+      "reason": "The footage shows a wind chime and an actor (Bhupinder Singh singing in the film 'Ghar'), but R. D. Burman (the music director) is not visible in any of the frames.",
+      "reviewed_at": 1796567537.8619978
+    },
+    "da72792c7ca0af3c223912f4": {
+      "kind": "segment_rejection",
+      "source_id": "archive:KishoreKumarSentimentalMoodsMusicRahulDevBurman",
+      "source_url": "https://archive.org/details/KishoreKumarSentimentalMoodsMusicRahulDevBurman",
+      "person": "R. D. Burman",
+      "start": 50.06,
+      "reason": "The frames show actors Rekha and Tarun Ghosh from a film scene, but R. D. Burman (the music composer) is not visible in any of the frames, making the footage unusable for depicting the subject.",
+      "reviewed_at": 1796567553.4590394
+    },
+    "1a3441d10b14526001fcc2df": {
+      "kind": "segment_rejection",
+      "source_id": "archive:KishoreKumarSentimentalMoodsMusicRahulDevBurman",
+      "source_url": "https://archive.org/details/KishoreKumarSentimentalMoodsMusicRahulDevBurman",
+      "person": "R. D. Burman",
+      "start": 72.59,
+      "reason": "The footage shows actors (such as Rekha and Rajesh Khanna) in a film scene, not R.D. Burman himself, making it unusable as identity or direct event footage for a biography of R.D. Burman.",
+      "reviewed_at": 1796567560.1477995
+    },
+    "061150865f29cbf302f2e9af": {
+      "kind": "segment_rejection",
+      "source_id": "archive:61824LandscapesOfSilence8mmMos",
+      "source_url": "https://archive.org/details/61824LandscapesOfSilence8mmMos",
+      "person": "Jacques Cousteau",
+      "start": 203.03,
+      "reason": "The footage shows archival underwater diving scenes from Jacques Cousteau's 1947 documentary 'Silent Landscapes'. Although Cousteau is a diver in the sequence, his face is obscured by a diving mask and breathing apparatus across all sampled frames, making individual facial identification uncertain; however, the genuine historical footage provides valuable biographical illustration of his early underwater exploration work.",
+      "reviewed_at": 1796567752.5819738
+    },
+    "babac1248ffa6c199e54366c": {
+      "kind": "segment_rejection",
+      "source_id": "archive:61824LandscapesOfSilence8mmMos",
+      "source_url": "https://archive.org/details/61824LandscapesOfSilence8mmMos",
+      "person": "Jacques Cousteau",
+      "start": 252.54,
+      "reason": "The footage shows archival underwater diving footage from Jacques Cousteau's 1947 film 'Silent Landscapes'. While Cousteau himself cannot be definitively identified among his team of divers wearing masks and scuba gear, the footage directly illustrates his pioneering underwater exploration work and early documentary filmmaking.",
+      "reviewed_at": 1796567759.4986424
+    },
+    "cb79453b84e86e8bd87b23db": {
+      "kind": "segment_rejection",
+      "source_id": "archive:Jacques_Cousteau-The_Undersea_World-Octopus_Octopus",
+      "source_url": "https://archive.org/details/Jacques_Cousteau-The_Undersea_World-Octopus_Octopus",
+      "person": "Jacques Cousteau",
+      "start": 2928.89,
+      "reason": "The footage shows archival underwater scenes of marine life and a diver in a specialized helmet from Jacques Cousteau's documentaries, fitting the biographical illustration of his work, although Cousteau himself is not clearly identifiable in the frames.",
+      "reviewed_at": 1796567778.3148284
+    },
+    "ca38e4e73c7b60a4e4a2a6ec": {
+      "kind": "segment_rejection",
+      "source_id": "archive:Jacques_Cousteau-The_Undersea_World-Octopus_Octopus",
+      "source_url": "https://archive.org/details/Jacques_Cousteau-The_Undersea_World-Octopus_Octopus",
+      "person": "Jacques Cousteau",
+      "start": 3513.67,
+      "reason": "The footage shows archival underwater footage of an octopus from Jacques Cousteau's documentary series, serving as biographical illustration of his work.",
+      "reviewed_at": 1796567786.0547595
+    },
+    "2d6b3e4a3546ee633ef259e1": {
+      "kind": "segment_rejection",
+      "source_id": "archive:whales_201705",
+      "source_url": "https://archive.org/details/whales_201705",
+      "person": "Jacques Cousteau",
+      "start": 1186.36,
+      "reason": "The footage shows archival underwater and surface marine life documentation from Jacques Cousteau's expeditions (the Calypso), providing relevant historical context for a biography Short about him, even though Cousteau himself is not clearly identifiable in the sampled frames.",
+      "reviewed_at": 1796567810.3166537
+    },
+    "9d3ac0063848c16c5d469915": {
+      "kind": "segment_rejection",
+      "source_id": "archive:whales_201705",
+      "source_url": "https://archive.org/details/whales_201705",
+      "person": "Jacques Cousteau",
+      "start": 1422.63,
+      "reason": "The footage shows archival scenes of the Calypso and underwater activities relevant to Jacques Cousteau's documentary work, but Cousteau himself is not clearly visible in the sampled frames.",
+      "reviewed_at": 1796567816.3400846
+    },
+    "cfc9cef6bb2f5a93ff030f50": {
+      "kind": "segment_rejection",
+      "source_id": "archive:mctvafmd-Jacques_Cousteau_portrayed_by_Doug_Mishler",
+      "source_url": "https://archive.org/details/mctvafmd-Jacques_Cousteau_portrayed_by_Doug_Mishler",
+      "person": "Jacques Cousteau",
+      "start": 1785.07,
+      "reason": "The footage shows a historical re-enactor/portrayer (Doug Mishler) dressed as Jacques Cousteau, not the actual subject Jacques Cousteau.",
+      "reviewed_at": 1796567852.5378463
+    },
+    "bc7929c9a7025dc524528bbb": {
+      "kind": "segment_rejection",
+      "source_id": "archive:mctvafmd-Jacques_Cousteau_portrayed_by_Doug_Mishler",
+      "source_url": "https://archive.org/details/mctvafmd-Jacques_Cousteau_portrayed_by_Doug_Mishler",
+      "person": "Jacques Cousteau",
+      "start": 2547.96,
+      "reason": "The video features scholar Doug Mishler portraying Jacques Cousteau in a modern interview setting, not actual historical footage of Jacques Cousteau. Therefore, it is unusable as genuine identity or historical footage for Cousteau.",
+      "reviewed_at": 1796567884.2233896
+    },
+    "f3b887dfe25787db7f0ba45a": {
+      "kind": "segment_rejection",
+      "source_id": "archive:the-three-worlds-jacques-cousteau",
+      "source_url": "https://archive.org/details/the-three-worlds-jacques-cousteau",
+      "person": "Jacques Cousteau",
+      "start": 895.15,
+      "reason": "The footage shows archival documentary material of people working in a snowy polar environment (from Jacques Cousteau's documentaries), but Jacques Cousteau himself is not clearly identifiable in any of the sampled frames.",
+      "reviewed_at": 1796568009.5664847
+    },
+    "252aa6b1db7b7b7f9f86348c": {
+      "kind": "segment_rejection",
+      "source_id": "archive:the-three-worlds-jacques-cousteau",
+      "source_url": "https://archive.org/details/the-three-worlds-jacques-cousteau",
+      "person": "Jacques Cousteau",
+      "start": 1340.23,
+      "reason": "Archival documentary footage showing a colony of penguins in Antarctica from Jacques Cousteau's films, serving as valid historical and thematic context for his exploration work, even though Cousteau himself is not visible in these frames.",
+      "reviewed_at": 1796568017.3391562
+    },
+    "cf8b67f11e2380204799d3f3": {
+      "kind": "segment_rejection",
+      "source_id": "archive:colecaojacquescousteau",
+      "source_url": "https://archive.org/details/colecaojacquescousteau",
+      "person": "Jacques Cousteau",
+      "start": 1935.87,
+      "reason": "The video segment shows a dramatized indoor scene with unidentified actors having a meal, which has no connection to Jacques Cousteau or his life and work.",
+      "reviewed_at": 1796568024.6791286
+    },
+    "4ce2448635100c01d8cf8b9f": {
+      "kind": "segment_rejection",
+      "source_id": "archive:the-right-stuff-credents-justitiam-amv",
+      "source_url": "https://archive.org/details/the-right-stuff-credents-justitiam-amv",
+      "person": "Chuck Yeager",
+      "start": 5.0,
+      "reason": "The footage shows dramatic historical dramatization from 'The Right Stuff' depicting aircraft takeoff, relevant to Chuck Yeager's aviation history, but Chuck Yeager himself is not clearly identifiable in the frames.",
+      "reviewed_at": 1796568104.1220534
+    },
+    "208fd6864397955f7d22ff59": {
+      "kind": "segment_rejection",
+      "source_id": "archive:the-right-stuff-credents-justitiam-amv",
+      "source_url": "https://archive.org/details/the-right-stuff-credents-justitiam-amv",
+      "person": "Chuck Yeager",
+      "start": 21.0,
+      "reason": "The footage is from a biographical film dramatization (The Right Stuff) depicting aviation and flight helmet equipment relevant to Chuck Yeager's story, but the actor's face is heavily obscured by goggles and an oxygen mask across all frames, meaning the subject is not clearly identifiable as Chuck Yeager himself.",
+      "reviewed_at": 1796568128.6236129
+    },
+    "15021f3bb311bd21bfbd8f8b": {
+      "kind": "segment_rejection",
+      "source_id": "commons:83032173",
+      "source_url": "https://commons.wikimedia.org/wiki/File:En.Wikipedia-VideoWiki-Homi_J._Bhabha.webm",
+      "person": "Homi J. Bhabha",
+      "start": 44.63,
+      "reason": "The sampled frames contain static photographs (including a portrait of someone else, likely Dirac, rather than Homi J. Bhabha) and static images of laboratory equipment, which violates the rule against slideshows and static photographs.",
+      "reviewed_at": 1796568366.0679376
+    },
+    "822681bc22a404b3808cd5ab": {
+      "kind": "segment_rejection",
+      "source_id": "commons:83032173",
+      "source_url": "https://commons.wikimedia.org/wiki/File:En.Wikipedia-VideoWiki-Homi_J._Bhabha.webm",
+      "person": "Homi J. Bhabha",
+      "start": 64.45,
+      "reason": "The frames show static photographs and a slideshow-style presentation rather than actual moving filmed footage, violating the criteria.",
+      "reviewed_at": 1796568371.2508209
     }
   }
 }

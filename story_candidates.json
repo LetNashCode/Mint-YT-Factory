@@ -1,31 +1,5 @@
 [
   {
-    "format": "strange_turning_point",
-    "person": "Jacques Cousteau",
-    "premise": "A catastrophic automobile accident ended a young French naval aviator's dream of flying, turning his focus to oceanic swimming for physical therapy.",
-    "hook": "A devastating car crash crushed both of his arms—and redirected him to the bottom of the ocean.",
-    "key_facts": [
-      "Suffered multiple fractures and punctured lungs in an automobile accident in 1936.",
-      "Began daily swimming in the Mediterranean Sea to rebuild arm strength and mobility.",
-      "Co-developed the modern open-circuit scuba system, the Aqua-Lung, with engineer Émile Gagnan in 1943.",
-      "Produced the pioneering color underwater documentary The Silent World, winning an Oscar in 1957."
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "strange_turning_point",
-    "person": "Ratan Tata",
-    "premise": "Facing dismissal from foreign executives after an early automotive struggle, he returned years later to acquire those very vehicle brands.",
-    "hook": "When he offered to sell an underperforming car line in 1999, executives told him he knew nothing about cars; nine years later, he bought their flagship marques.",
-    "key_facts": [
-      "Launched the Tata Indica in 1998 as India's first indigenous passenger car, which faced early commercial hurdles.",
-      "Met with Ford officials in Detroit in 1999 to discuss selling the car business, where executives expressed skepticism about Tata's capabilities.",
-      "Continued refining the vehicle line, achieving strong market sales across subsequent years.",
-      "Led Tata Motors to purchase Ford's Jaguar and Land Rover brands in 2008 for $2.3 billion."
-    ],
-    "source": "gemini_original"
-  },
-  {
     "format": "rise_from_nothing",
     "person": "Dhyan Chand",
     "premise": "A regular soldier in the British Indian Army who practiced hockey under moonlight rose to become the most dominant field hockey forward in history.",
@@ -46,6 +20,222 @@
       "Armstrong grew up in an impoverished section of New Orleans called 'The Battlefield'.",
       "In 1912, he was sent to the Colored Waif's Home for Boys, where band director Peter Davis handed him a bugle and cornet.",
       "Within a decade, his Hot Five and Hot Seven recordings established solo improvisation as the core of modern jazz."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "one_decision",
+    "person": "Muhammad Ali",
+    "premise": "Facing the seemingly invincible power-puncher George Foreman in 1974, Ali decided mid-fight to abandon footwork and absorb blows against the ropes.",
+    "hook": "In the sweltering heat of Zaire, Muhammad Ali leaned against loose ring ropes and invented the 'rope-a-dope'.",
+    "key_facts": [
+      "Fought heavyweight champion George Foreman in Kinshasa, Zaire, on October 30, 1974.",
+      "Foreman entered the ring undefeated with 40 wins, 37 by knockout.",
+      "Ali leaned back against elastic ropes to absorb body blows, exhausting Foreman before landing a decisive eighth-round knockout."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "impossible_odds",
+    "person": "Satyajit Ray",
+    "premise": "Satyajit Ray struggled for nearly three years to complete his debut film Pather Panchali, halting production repeatedly due to a lack of funds until pawning family assets.",
+    "hook": "To finish his first movie, Satyajit Ray had to pawn his wife's jewelry and show unfinished rushes to government officials.",
+    "key_facts": [
+      "Began shooting Pather Panchali in 1952 with an amateur crew and self-funded savings.",
+      "Production stopped for months when his money ran out entirely.",
+      "The West Bengal government provided a loan after reviewing rough footage, allowing him to complete the film that won at Cannes in 1956."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "one_decision",
+    "person": "Jesse Owens",
+    "premise": "On the verge of fouling out in the long jump qualifiers at the 1936 Berlin Olympics, Owens took advice from his German rival to adjust his takeoff mark.",
+    "hook": "One foot fault away from elimination, Jesse Owens listened to his German competitor and secured Olympic history.",
+    "key_facts": [
+      "Fouled his first two attempts in the long jump qualifying round at the 1936 Berlin Games.",
+      "German competitor Luz Long suggested he place a towel inches behind the board and take off well behind the foul line.",
+      "Owens qualified comfortably on his third leap and won the gold medal with an 8.06-meter jump."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "impossible_odds",
+    "person": "Jim Thorpe",
+    "premise": "On the morning of his decisive Olympic track events in 1912, Thorpe discovered his shoes had been stolen, forcing him to compete in discarded footwear.",
+    "hook": "He won two Olympic gold medals wearing mismatched shoes pulled from an athletic garbage can.",
+    "key_facts": [
+      "Represented the United States at the 1912 Olympic Games in Stockholm, Sweden.",
+      "Found mismatched shoes in a trash bin after his own were stolen on the morning of competition.",
+      "Wore extra socks to fit one oversized shoe and went on to win gold in both the pentathlon and decathlon."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "impossible_odds",
+    "person": "Sunil Gavaskar",
+    "premise": "Facing the formidable West Indies bowling attack in 1971 without modern helmets, a rookie Gavaskar played through severe tooth pain to complete an historic debut series.",
+    "hook": "A 21-year-old debutant scored 774 runs in the Caribbean while battling an infected tooth and hostile fast bowling.",
+    "key_facts": [
+      "Made his Test debut in the second Test of the 1971 West Indies tour after missing the first due to infection.",
+      "Batted without a helmet against legendary West Indian fast bowlers.",
+      "Scored 774 runs in four Tests at an average of 154.80, a world record for a debut series."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "rise_from_nothing",
+    "person": "A. P. J. Abdul Kalam",
+    "premise": "A boy who distributed newspapers in a small coastal town rose to lead India's satellite launch vehicle program and space initiatives.",
+    "hook": "Before launching India into the space age, he was selling newspapers at dawn just to fund his schoolbooks.",
+    "key_facts": [
+      "Grew up in Rameswaram, Tamil Nadu, helping support his family through newspaper distribution.",
+      "Graduated in aeronautical engineering from the Madras Institute of Technology.",
+      "Served as project director for SLV-III, India's first indigenous satellite launch vehicle, successfully deploying Rohini in 1980.",
+      "Led the Integrated Guided Missile Development Programme at DRDO."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "rise_from_nothing",
+    "person": "Milkha Singh",
+    "premise": "After losing his family during Partition, an orphaned refugee joined the army and became one of Asia's most dominant sprinters.",
+    "hook": "Orphaned and living on Delhi railway platforms, his only goal in joining the army was finding regular meals.",
+    "key_facts": [
+      "Escaped to Delhi during the 1947 Partition after his parents were killed in Punjab.",
+      "Enlisted in the Indian Army on his fourth attempt in 1951, where his running talent was identified.",
+      "Won gold medals in the 200m and 400m at the 1958 Asian Games.",
+      "Became independent India's first individual Commonwealth Games gold medalist in 1958."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "rise_from_nothing",
+    "person": "Wilma Rudolph",
+    "premise": "Paralyzed by polio as a young child, she discarded her leg braces to become the fastest woman on the planet.",
+    "hook": "Doctors told her mother she would never walk again, yet she outran every athlete at the 1960 Olympics.",
+    "key_facts": [
+      "Contracted infantile paralysis caused by polio at age four and wore a leg brace until age nine.",
+      "Received regular leg massage treatments from her mother and siblings to regain motor function.",
+      "Qualified for the 1956 Melbourne Olympics at age sixteen, winning a bronze medal in the 4x100m relay.",
+      "Became the first American woman to win three track-and-field gold medals at a single Olympic Games (Rome 1960)."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "one_decision",
+    "person": "Jonas Salk",
+    "premise": "Rather than patenting the polio vaccine to secure personal fortune, a virologist chose to make it accessible to everyone.",
+    "hook": "When asked who owned the patent to his revolutionary vaccine, he replied: 'Could you patent the sun?'",
+    "key_facts": [
+      "Developed the inactivated polio vaccine using formal virus strains grown in monkey kidney cells.",
+      "Announced the successful field trial results involving 1.8 million children on April 12, 1955.",
+      "Chose not to patent the formulation, forfeiting an estimated billions in commercial royalties.",
+      "Founded the Salk Institute for Biological Studies in La Jolla, California, in 1960."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "one_decision",
+    "person": "Douglas Engelbart",
+    "premise": "A computer scientist bet his reputation on a single live presentation to prove computers were tools for human collaboration.",
+    "hook": "In 1968, he walked onto a San Francisco stage to demonstrate a wooden box with two metal wheels—the world's first computer mouse.",
+    "key_facts": [
+      "Conducted a 90-minute live demonstration at the Fall Joint Computer Conference on December 9, 1968.",
+      "Demonstrated the computer mouse, hypertext links, dynamic windowed screens, and video conferencing in one session.",
+      "Utilized custom microwave links to communicate between the auditorium and his lab at SRI in Menlo Park.",
+      "The presentation became known in computing history as 'The Mother of All Demos.'"
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "one_decision",
+    "person": "Homi J. Bhabha",
+    "premise": "A prominent physicist at Cambridge chose to abandon his European academic post to establish atomic research institutions in India.",
+    "hook": "Stranded in India by the outbreak of World War II, he chose never to return to his Cambridge fellowship.",
+    "key_facts": [
+      "Conducted fundamental cosmic-ray research at Cambridge, contributing to the formulation of Bhabha scattering.",
+      "Stayed in India after 1939 and persuaded the Sir Dorabji Tata Trust to found the Tata Institute of Fundamental Research (TIFR).",
+      "Drafted India's three-stage nuclear power program relying on domestic thorium reserves.",
+      "Directed the establishment of the Atomic Energy Establishment, Trombay (now BARC)."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "before_they_were_famous",
+    "person": "Julia Child",
+    "premise": "Before introducing French culinary techniques to American television, an OSS clerk discovered cooking in her late thirties.",
+    "hook": "She worked as an intelligence researcher during World War II and could barely boil water until she moved to Paris at thirty-six.",
+    "key_facts": [
+      "Served in the Office of Strategic Services (OSS) in Washington, Ceylon, and China from 1942 to 1945.",
+      "Enrolled in the Cordon Bleu cooking school in Paris in 1949 after marrying diplomat Paul Child.",
+      "Spent a decade co-authoring the 734-page 'Mastering the Art of French Cooking', published in 1961.",
+      "Landed her first TV series, 'The French Chef', after demonstrating an omelette on a Boston public television book interview in 1962."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "impossible_odds",
+    "person": "Chuck Yeager",
+    "premise": "A test pilot secretly strapped into an experimental rocket plane with two broken ribs to chase the sound barrier.",
+    "hook": "He fell off a horse two nights before the flight, broke two ribs, and used a broom handle to lock his cockpit door shut.",
+    "key_facts": [
+      "Broke two ribs during a horseback ride two nights before his supersonic flight on October 14, 1947.",
+      "Had flight engineer Jack Ridley fashion a severed broomstick handle so Yeager could reach and latch the Bell X-1's cabin hatch.",
+      "Piloted the Bell X-1, named 'Glamorous Glennis', after being air-dropped from a B-29 bomber over Muroc Dry Lake.",
+      "Reached Mach 1.06 at 43,000 feet, becoming the first pilot confirmed to exceed the speed of sound in level flight."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "strange_turning_point",
+    "person": "Jacques Cousteau",
+    "premise": "A devastating sports-car crash ended a young naval officer's aviation dreams and steered him into the deep sea.",
+    "hook": "A car crash that nearly severed both his arms was the only reason he ever picked up a pair of swimming goggles.",
+    "key_facts": [
+      "Trained at the École Navale and was preparing to earn his wings as a French naval aviation pilot.",
+      "Suffered broken ribs and multiple arm fractures in a severe car accident on a mountain road in 1936.",
+      "Began daily ocean swimming in the Mediterranean at Toulon to rehabilitate his paralyzed arm muscles.",
+      "Co-invented the open-circuit underwater breathing apparatus (the Aqua-Lung) with Émile Gagnan in 1943."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "strange_turning_point",
+    "person": "Harry Houdini",
+    "premise": "A struggling vaudeville card trickster abandoned conventional sleight of hand to specialize entirely in escaping handcuffs.",
+    "hook": "Ten years of failing as a stage magician vanished the day an agent told him to throw away his card decks and lock himself in chains.",
+    "key_facts": [
+      "Toured small dime museums and carnival sideshows for a decade performing traditional card tricks as 'The King of Cards.'",
+      "Met vaudeville impresario Martin Beck in 1899, who advised him to drop card magic and focus exclusively on escapes.",
+      "Issued open challenges to police forces across Europe to restrain him using local regulation handcuffs.",
+      "Achieved international fame through publicized jailbreaks and outdoor suspended straitjacket escapes recorded on newsreels."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "strange_turning_point",
+    "person": "Ravi Shankar",
+    "premise": "A touring dancer in his brother's troupe shaved his head, abandoned Parisian stage life, and returned to India for years of rigorous sitar study.",
+    "hook": "He was dancing on world stages in custom European suits until an ascetic master told him he was wasting his musical soul.",
+    "key_facts": [
+      "Toured Europe and the United States throughout the 1930s as a dancer in his brother Uday Shankar's cultural company.",
+      "Met multi-instrumentalist Allauddin Khan during a 1935 European tour and resolved to become his disciple.",
+      "Gave up his performance career in 1938, moved to the rural town of Maihar, and underwent intensive sitar training under the guru-shishya tradition.",
+      "Became the primary ambassador of Indian classical music to the West, performing at the Monterey Pop Festival in 1967."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "strange_turning_point",
+    "person": "Soichiro Honda",
+    "premise": "After Toyota rejected his piston rings for failing basic quality tests, an eccentric mechanic returned to school to master metallurgy.",
+    "hook": "Toyota rejected 48 of his first 50 piston rings, so he swallowed his pride and enrolled in technical school at thirty-one.",
+    "key_facts": [
+      "Ran an auto repair workshop called Art Shokai before founding Tokai Seiki in 1937 to manufacture piston rings.",
+      "Lost an early supplier contract when Toyota rejected nearly all of his sample rings due to inadequate metal elasticity.",
+      "Attended Hamamatsu Advanced Industrial School without seeking a degree, focusing solely on metallurgical engineering.",
+      "Re-engineered the production process to supply Toyota, later attaching surplus war generator engines to bicycles to launch Honda Motor Co. in 1948."
     ],
     "source": "gemini_original"
   }

@@ -11,7 +11,7 @@
       "likes": 14,
       "comments": 0,
       "engagement_rate": 1.2844,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 1090,
       "analytics_likes": 14,
       "analytics_comments": 0,
@@ -23,22 +23,6 @@
       "estimated_minutes_watched": 128.0
     },
     "snapshots": [
-      {
-        "views": 1090,
-        "likes": 14,
-        "comments": 0,
-        "engagement_rate": 1.2844,
-        "checked_at": "2026-10-25T17:35:45.806696+00:00",
-        "analytics_views": 1090,
-        "analytics_likes": 14,
-        "analytics_comments": 0,
-        "shares": 0,
-        "average_view_duration": 14.0,
-        "average_view_percentage": 41.0,
-        "subscribers_gained": 1,
-        "subscribers_lost": 0,
-        "estimated_minutes_watched": 128.0
-      },
       {
         "views": 1090,
         "likes": 14,
@@ -964,6 +948,22 @@
         "comments": 0,
         "engagement_rate": 1.2844,
         "checked_at": "2026-12-02T08:34:00.174278+00:00",
+        "analytics_views": 1090,
+        "analytics_likes": 14,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 14.0,
+        "average_view_percentage": 41.0,
+        "subscribers_gained": 1,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 128.0
+      },
+      {
+        "views": 1090,
+        "likes": 14,
+        "comments": 0,
+        "engagement_rate": 1.2844,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
         "analytics_views": 1090,
         "analytics_likes": 14,
         "analytics_comments": 0,
@@ -989,7 +989,7 @@
       "likes": 1,
       "comments": 0,
       "engagement_rate": 0.266,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 376,
       "analytics_likes": 1,
       "analytics_comments": 0,
@@ -1001,22 +1001,6 @@
       "estimated_minutes_watched": 28.0
     },
     "snapshots": [
-      {
-        "views": 376,
-        "likes": 1,
-        "comments": 0,
-        "engagement_rate": 0.266,
-        "checked_at": "2026-10-25T17:35:45.806696+00:00",
-        "analytics_views": 376,
-        "analytics_likes": 1,
-        "analytics_comments": 0,
-        "shares": 0,
-        "average_view_duration": 15.0,
-        "average_view_percentage": 38.03,
-        "subscribers_gained": 0,
-        "subscribers_lost": 0,
-        "estimated_minutes_watched": 28.0
-      },
       {
         "views": 376,
         "likes": 1,
@@ -1942,6 +1926,22 @@
         "comments": 0,
         "engagement_rate": 0.266,
         "checked_at": "2026-12-02T08:34:00.174278+00:00",
+        "analytics_views": 376,
+        "analytics_likes": 1,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 15.0,
+        "average_view_percentage": 38.03,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 28.0
+      },
+      {
+        "views": 376,
+        "likes": 1,
+        "comments": 0,
+        "engagement_rate": 0.266,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
         "analytics_views": 376,
         "analytics_likes": 1,
         "analytics_comments": 0,
@@ -1967,7 +1967,7 @@
       "likes": 16,
       "comments": 0,
       "engagement_rate": 1.4801,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 1081,
       "analytics_likes": 16,
       "analytics_comments": 0,
@@ -1979,22 +1979,6 @@
       "estimated_minutes_watched": 182.0
     },
     "snapshots": [
-      {
-        "views": 1081,
-        "likes": 16,
-        "comments": 0,
-        "engagement_rate": 1.4801,
-        "checked_at": "2026-10-25T17:35:45.806696+00:00",
-        "analytics_views": 1081,
-        "analytics_likes": 16,
-        "analytics_comments": 0,
-        "shares": 0,
-        "average_view_duration": 17.0,
-        "average_view_percentage": 43.39,
-        "subscribers_gained": 2,
-        "subscribers_lost": 0,
-        "estimated_minutes_watched": 182.0
-      },
       {
         "views": 1081,
         "likes": 16,
@@ -2920,6 +2904,22 @@
         "comments": 0,
         "engagement_rate": 1.4801,
         "checked_at": "2026-12-02T08:34:00.174278+00:00",
+        "analytics_views": 1081,
+        "analytics_likes": 16,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 17.0,
+        "average_view_percentage": 43.39,
+        "subscribers_gained": 2,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 182.0
+      },
+      {
+        "views": 1081,
+        "likes": 16,
+        "comments": 0,
+        "engagement_rate": 1.4801,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
         "analytics_views": 1081,
         "analytics_likes": 16,
         "analytics_comments": 0,
@@ -2941,38 +2941,22 @@
     "title": "The Decision That Changed Everything: Phil Knight",
     "workdir": "output/interactive/1789208199",
     "latest": {
-      "views": 1079,
+      "views": 1080,
       "likes": 13,
       "comments": 0,
-      "engagement_rate": 1.2048,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
-      "analytics_views": 1079,
+      "engagement_rate": 1.2037,
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
+      "analytics_views": 1080,
       "analytics_likes": 13,
       "analytics_comments": 0,
       "shares": 0,
       "average_view_duration": 24.0,
-      "average_view_percentage": 60.809999999999995,
+      "average_view_percentage": 60.83,
       "subscribers_gained": 1,
       "subscribers_lost": 0,
-      "estimated_minutes_watched": 221.0
+      "estimated_minutes_watched": 222.0
     },
     "snapshots": [
-      {
-        "views": 1079,
-        "likes": 13,
-        "comments": 0,
-        "engagement_rate": 1.2048,
-        "checked_at": "2026-10-25T17:35:45.806696+00:00",
-        "analytics_views": 1079,
-        "analytics_likes": 13,
-        "analytics_comments": 0,
-        "shares": 0,
-        "average_view_duration": 24.0,
-        "average_view_percentage": 60.809999999999995,
-        "subscribers_gained": 1,
-        "subscribers_lost": 0,
-        "estimated_minutes_watched": 221.0
-      },
       {
         "views": 1079,
         "likes": 13,
@@ -3907,6 +3891,22 @@
         "subscribers_gained": 1,
         "subscribers_lost": 0,
         "estimated_minutes_watched": 221.0
+      },
+      {
+        "views": 1080,
+        "likes": 13,
+        "comments": 0,
+        "engagement_rate": 1.2037,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
+        "analytics_views": 1080,
+        "analytics_likes": 13,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 24.0,
+        "average_view_percentage": 60.83,
+        "subscribers_gained": 1,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 222.0
       }
     ],
     "published_at": "2026-09-12T10:46:01Z"
@@ -3923,7 +3923,7 @@
       "likes": 15,
       "comments": 0,
       "engagement_rate": 1.4191,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 1057,
       "analytics_likes": 15,
       "analytics_comments": 0,
@@ -3935,22 +3935,6 @@
       "estimated_minutes_watched": 150.0
     },
     "snapshots": [
-      {
-        "views": 1056,
-        "likes": 15,
-        "comments": 0,
-        "engagement_rate": 1.4205,
-        "checked_at": "2026-10-25T17:35:45.806696+00:00",
-        "analytics_views": 1056,
-        "analytics_likes": 15,
-        "analytics_comments": 0,
-        "shares": 0,
-        "average_view_duration": 18.0,
-        "average_view_percentage": 41.49,
-        "subscribers_gained": 1,
-        "subscribers_lost": 0,
-        "estimated_minutes_watched": 150.0
-      },
       {
         "views": 1056,
         "likes": 15,
@@ -4876,6 +4860,22 @@
         "comments": 0,
         "engagement_rate": 1.4191,
         "checked_at": "2026-12-02T08:34:00.174278+00:00",
+        "analytics_views": 1057,
+        "analytics_likes": 15,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 18.0,
+        "average_view_percentage": 41.4,
+        "subscribers_gained": 1,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 150.0
+      },
+      {
+        "views": 1057,
+        "likes": 15,
+        "comments": 0,
+        "engagement_rate": 1.4191,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
         "analytics_views": 1057,
         "analytics_likes": 15,
         "analytics_comments": 0,
@@ -4901,7 +4901,7 @@
       "likes": 1,
       "comments": 0,
       "engagement_rate": 7.1429,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 14,
       "analytics_likes": 1,
       "analytics_comments": 0,
@@ -4913,22 +4913,6 @@
       "estimated_minutes_watched": 2.0
     },
     "snapshots": [
-      {
-        "views": 14,
-        "likes": 1,
-        "comments": 0,
-        "engagement_rate": 7.1429,
-        "checked_at": "2026-10-25T17:35:45.806696+00:00",
-        "analytics_views": 14,
-        "analytics_likes": 1,
-        "analytics_comments": 0,
-        "shares": 0,
-        "average_view_duration": 16.0,
-        "average_view_percentage": 37.76,
-        "subscribers_gained": 0,
-        "subscribers_lost": 0,
-        "estimated_minutes_watched": 2.0
-      },
       {
         "views": 14,
         "likes": 1,
@@ -5854,6 +5838,22 @@
         "comments": 0,
         "engagement_rate": 7.1429,
         "checked_at": "2026-12-02T08:34:00.174278+00:00",
+        "analytics_views": 14,
+        "analytics_likes": 1,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 16.0,
+        "average_view_percentage": 37.76,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 2.0
+      },
+      {
+        "views": 14,
+        "likes": 1,
+        "comments": 0,
+        "engagement_rate": 7.1429,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
         "analytics_views": 14,
         "analytics_likes": 1,
         "analytics_comments": 0,
@@ -5879,7 +5879,7 @@
       "likes": 1,
       "comments": 0,
       "engagement_rate": 2.8571,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 35,
       "analytics_likes": 1,
       "analytics_comments": 0,
@@ -5891,22 +5891,6 @@
       "estimated_minutes_watched": 8.0
     },
     "snapshots": [
-      {
-        "views": 35,
-        "likes": 1,
-        "comments": 0,
-        "engagement_rate": 2.8571,
-        "checked_at": "2026-10-25T17:35:45.806696+00:00",
-        "analytics_views": 35,
-        "analytics_likes": 1,
-        "analytics_comments": 0,
-        "shares": 0,
-        "average_view_duration": 32.0,
-        "average_view_percentage": 71.81,
-        "subscribers_gained": 0,
-        "subscribers_lost": 0,
-        "estimated_minutes_watched": 8.0
-      },
       {
         "views": 35,
         "likes": 1,
@@ -6832,6 +6816,22 @@
         "comments": 0,
         "engagement_rate": 2.8571,
         "checked_at": "2026-12-02T08:34:00.174278+00:00",
+        "analytics_views": 35,
+        "analytics_likes": 1,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 32.0,
+        "average_view_percentage": 71.81,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 8.0
+      },
+      {
+        "views": 35,
+        "likes": 1,
+        "comments": 0,
+        "engagement_rate": 2.8571,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
         "analytics_views": 35,
         "analytics_likes": 1,
         "analytics_comments": 0,
@@ -6857,7 +6857,7 @@
       "likes": 1,
       "comments": 0,
       "engagement_rate": 3.0303,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 33,
       "analytics_likes": 1,
       "analytics_comments": 0,
@@ -6869,22 +6869,6 @@
       "estimated_minutes_watched": 5.0
     },
     "snapshots": [
-      {
-        "views": 33,
-        "likes": 1,
-        "comments": 0,
-        "engagement_rate": 3.0303,
-        "checked_at": "2026-10-25T17:35:45.806696+00:00",
-        "analytics_views": 33,
-        "analytics_likes": 1,
-        "analytics_comments": 0,
-        "shares": 0,
-        "average_view_duration": 19.0,
-        "average_view_percentage": 44.08,
-        "subscribers_gained": 0,
-        "subscribers_lost": 0,
-        "estimated_minutes_watched": 5.0
-      },
       {
         "views": 33,
         "likes": 1,
@@ -7810,6 +7794,22 @@
         "comments": 0,
         "engagement_rate": 3.0303,
         "checked_at": "2026-12-02T08:34:00.174278+00:00",
+        "analytics_views": 33,
+        "analytics_likes": 1,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 19.0,
+        "average_view_percentage": 44.08,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 5.0
+      },
+      {
+        "views": 33,
+        "likes": 1,
+        "comments": 0,
+        "engagement_rate": 3.0303,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
         "analytics_views": 33,
         "analytics_likes": 1,
         "analytics_comments": 0,
@@ -7831,11 +7831,11 @@
     "title": "Before the Fame: Jackie Chan",
     "workdir": "output/interactive/1791738432",
     "latest": {
-      "views": 1040,
+      "views": 1041,
       "likes": 29,
       "comments": 0,
-      "engagement_rate": 2.7885,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "engagement_rate": 2.7858,
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 1040,
       "analytics_likes": 29,
       "analytics_comments": 0,
@@ -7847,22 +7847,6 @@
       "estimated_minutes_watched": 344.0
     },
     "snapshots": [
-      {
-        "views": 1040,
-        "likes": 29,
-        "comments": 0,
-        "engagement_rate": 2.7885,
-        "checked_at": "2026-10-25T17:35:45.806696+00:00",
-        "analytics_views": 1040,
-        "analytics_likes": 29,
-        "analytics_comments": 0,
-        "shares": 0,
-        "average_view_duration": 38.0,
-        "average_view_percentage": 86.52,
-        "subscribers_gained": 1,
-        "subscribers_lost": 0,
-        "estimated_minutes_watched": 344.0
-      },
       {
         "views": 1040,
         "likes": 29,
@@ -8788,6 +8772,22 @@
         "comments": 0,
         "engagement_rate": 2.7885,
         "checked_at": "2026-12-02T08:34:00.174278+00:00",
+        "analytics_views": 1040,
+        "analytics_likes": 29,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 38.0,
+        "average_view_percentage": 86.52,
+        "subscribers_gained": 1,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 344.0
+      },
+      {
+        "views": 1041,
+        "likes": 29,
+        "comments": 0,
+        "engagement_rate": 2.7858,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
         "analytics_views": 1040,
         "analytics_likes": 29,
         "analytics_comments": 0,
@@ -8813,7 +8813,7 @@
       "likes": 0,
       "comments": 0,
       "engagement_rate": 0.0,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 194,
       "analytics_likes": 0,
       "analytics_comments": 0,
@@ -8825,22 +8825,6 @@
       "estimated_minutes_watched": 18.0
     },
     "snapshots": [
-      {
-        "views": 192,
-        "likes": 0,
-        "comments": 0,
-        "engagement_rate": 0.0,
-        "checked_at": "2026-10-25T17:35:45.806696+00:00",
-        "analytics_views": 192,
-        "analytics_likes": 0,
-        "analytics_comments": 0,
-        "shares": 0,
-        "average_view_duration": 12.0,
-        "average_view_percentage": 28.470000000000002,
-        "subscribers_gained": 0,
-        "subscribers_lost": 0,
-        "estimated_minutes_watched": 18.0
-      },
       {
         "views": 192,
         "likes": 0,
@@ -9775,6 +9759,22 @@
         "subscribers_gained": 0,
         "subscribers_lost": 0,
         "estimated_minutes_watched": 18.0
+      },
+      {
+        "views": 194,
+        "likes": 0,
+        "comments": 0,
+        "engagement_rate": 0.0,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
+        "analytics_views": 194,
+        "analytics_likes": 0,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 12.0,
+        "average_view_percentage": 28.13,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 18.0
       }
     ],
     "published_at": "2026-10-13T23:12:26Z"
@@ -9791,7 +9791,7 @@
       "likes": 43,
       "comments": 2,
       "engagement_rate": 3.7068,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 1214,
       "analytics_likes": 43,
       "analytics_comments": 1,
@@ -9803,22 +9803,6 @@
       "estimated_minutes_watched": 301.0
     },
     "snapshots": [
-      {
-        "views": 1212,
-        "likes": 43,
-        "comments": 2,
-        "engagement_rate": 3.7129,
-        "checked_at": "2026-10-25T17:35:45.806696+00:00",
-        "analytics_views": 1208,
-        "analytics_likes": 43,
-        "analytics_comments": 1,
-        "shares": 1,
-        "average_view_duration": 28.0,
-        "average_view_percentage": 62.45,
-        "subscribers_gained": 3,
-        "subscribers_lost": 0,
-        "estimated_minutes_watched": 301.0
-      },
       {
         "views": 1212,
         "likes": 43,
@@ -10753,6 +10737,22 @@
         "subscribers_gained": 3,
         "subscribers_lost": 0,
         "estimated_minutes_watched": 301.0
+      },
+      {
+        "views": 1214,
+        "likes": 43,
+        "comments": 2,
+        "engagement_rate": 3.7068,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
+        "analytics_views": 1214,
+        "analytics_likes": 43,
+        "analytics_comments": 1,
+        "shares": 1,
+        "average_view_duration": 28.0,
+        "average_view_percentage": 62.36000000000001,
+        "subscribers_gained": 3,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 301.0
       }
     ],
     "published_at": "2026-10-14T08:37:57Z"
@@ -10769,8 +10769,8 @@
       "likes": 1,
       "comments": 0,
       "engagement_rate": 1.2821,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
-      "analytics_views": 76,
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
+      "analytics_views": 78,
       "analytics_likes": 1,
       "analytics_comments": 0,
       "shares": 0,
@@ -10781,22 +10781,6 @@
       "estimated_minutes_watched": 23.0
     },
     "snapshots": [
-      {
-        "views": 76,
-        "likes": 1,
-        "comments": 0,
-        "engagement_rate": 1.3158,
-        "checked_at": "2026-10-25T17:35:45.806696+00:00",
-        "analytics_views": 76,
-        "analytics_likes": 1,
-        "analytics_comments": 0,
-        "shares": 0,
-        "average_view_duration": 49.0,
-        "average_view_percentage": 118.77,
-        "subscribers_gained": 0,
-        "subscribers_lost": 0,
-        "estimated_minutes_watched": 23.0
-      },
       {
         "views": 76,
         "likes": 1,
@@ -11723,6 +11707,22 @@
         "engagement_rate": 1.2821,
         "checked_at": "2026-12-02T08:34:00.174278+00:00",
         "analytics_views": 76,
+        "analytics_likes": 1,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 49.0,
+        "average_view_percentage": 118.77,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 23.0
+      },
+      {
+        "views": 78,
+        "likes": 1,
+        "comments": 0,
+        "engagement_rate": 1.2821,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
+        "analytics_views": 78,
         "analytics_likes": 1,
         "analytics_comments": 0,
         "shares": 0,
@@ -11747,7 +11747,7 @@
       "likes": 1,
       "comments": 0,
       "engagement_rate": 2.7778,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 36,
       "analytics_likes": 1,
       "analytics_comments": 0,
@@ -11759,22 +11759,6 @@
       "estimated_minutes_watched": 9.0
     },
     "snapshots": [
-      {
-        "views": 34,
-        "likes": 1,
-        "comments": 0,
-        "engagement_rate": 2.9412,
-        "checked_at": "2026-10-25T17:35:45.806696+00:00",
-        "analytics_views": 34,
-        "analytics_likes": 1,
-        "analytics_comments": 0,
-        "shares": 0,
-        "average_view_duration": 25.0,
-        "average_view_percentage": 57.04,
-        "subscribers_gained": 0,
-        "subscribers_lost": 0,
-        "estimated_minutes_watched": 8.0
-      },
       {
         "views": 34,
         "likes": 1,
@@ -12700,6 +12684,22 @@
         "comments": 0,
         "engagement_rate": 2.7778,
         "checked_at": "2026-12-02T08:34:00.174278+00:00",
+        "analytics_views": 36,
+        "analytics_likes": 1,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 25.0,
+        "average_view_percentage": 57.38999999999999,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 9.0
+      },
+      {
+        "views": 36,
+        "likes": 1,
+        "comments": 0,
+        "engagement_rate": 2.7778,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
         "analytics_views": 36,
         "analytics_likes": 1,
         "analytics_comments": 0,
@@ -12725,7 +12725,7 @@
       "likes": 0,
       "comments": 0,
       "engagement_rate": 0.0,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 22,
       "analytics_likes": 0,
       "analytics_comments": 0,
@@ -12737,22 +12737,6 @@
       "estimated_minutes_watched": 3.0
     },
     "snapshots": [
-      {
-        "views": 22,
-        "likes": 0,
-        "comments": 0,
-        "engagement_rate": 0.0,
-        "checked_at": "2026-10-25T17:35:45.806696+00:00",
-        "analytics_views": 22,
-        "analytics_likes": 0,
-        "analytics_comments": 0,
-        "shares": 0,
-        "average_view_duration": 16.0,
-        "average_view_percentage": 42.3,
-        "subscribers_gained": 0,
-        "subscribers_lost": 0,
-        "estimated_minutes_watched": 3.0
-      },
       {
         "views": 22,
         "likes": 0,
@@ -13678,6 +13662,22 @@
         "comments": 0,
         "engagement_rate": 0.0,
         "checked_at": "2026-12-02T08:34:00.174278+00:00",
+        "analytics_views": 22,
+        "analytics_likes": 0,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 16.0,
+        "average_view_percentage": 42.3,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 3.0
+      },
+      {
+        "views": 22,
+        "likes": 0,
+        "comments": 0,
+        "engagement_rate": 0.0,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
         "analytics_views": 22,
         "analytics_likes": 0,
         "analytics_comments": 0,
@@ -13703,7 +13703,7 @@
       "likes": 1,
       "comments": 0,
       "engagement_rate": 1.4493,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 69,
       "analytics_likes": 1,
       "analytics_comments": 0,
@@ -13715,22 +13715,6 @@
       "estimated_minutes_watched": 7.0
     },
     "snapshots": [
-      {
-        "views": 58,
-        "likes": 1,
-        "comments": 0,
-        "engagement_rate": 1.7241,
-        "checked_at": "2026-10-25T17:35:45.806696+00:00",
-        "analytics_views": 57,
-        "analytics_likes": 1,
-        "analytics_comments": 0,
-        "shares": 0,
-        "average_view_duration": 14.0,
-        "average_view_percentage": 43.7,
-        "subscribers_gained": 0,
-        "subscribers_lost": 0,
-        "estimated_minutes_watched": 6.0
-      },
       {
         "views": 58,
         "likes": 1,
@@ -14665,6 +14649,22 @@
         "subscribers_gained": 0,
         "subscribers_lost": 0,
         "estimated_minutes_watched": 7.0
+      },
+      {
+        "views": 69,
+        "likes": 1,
+        "comments": 0,
+        "engagement_rate": 1.4493,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
+        "analytics_views": 69,
+        "analytics_likes": 1,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 15.0,
+        "average_view_percentage": 46.5,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 7.0
       }
     ],
     "published_at": "2026-10-17T10:12:54Z"
@@ -14681,7 +14681,7 @@
       "likes": 5,
       "comments": 0,
       "engagement_rate": 5.3763,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 93,
       "analytics_likes": 5,
       "analytics_comments": 0,
@@ -14693,22 +14693,6 @@
       "estimated_minutes_watched": 13.0
     },
     "snapshots": [
-      {
-        "views": 87,
-        "likes": 5,
-        "comments": 0,
-        "engagement_rate": 5.7471,
-        "checked_at": "2026-10-25T17:35:45.806696+00:00",
-        "analytics_views": 85,
-        "analytics_likes": 5,
-        "analytics_comments": 0,
-        "shares": 0,
-        "average_view_duration": 17.0,
-        "average_view_percentage": 47.29,
-        "subscribers_gained": 1,
-        "subscribers_lost": 0,
-        "estimated_minutes_watched": 12.0
-      },
       {
         "views": 87,
         "likes": 5,
@@ -15643,6 +15627,22 @@
         "subscribers_gained": 1,
         "subscribers_lost": 0,
         "estimated_minutes_watched": 13.0
+      },
+      {
+        "views": 93,
+        "likes": 5,
+        "comments": 0,
+        "engagement_rate": 5.3763,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
+        "analytics_views": 93,
+        "analytics_likes": 5,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 16.0,
+        "average_view_percentage": 43.67,
+        "subscribers_gained": 1,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 13.0
       }
     ],
     "published_at": "2026-10-17T17:15:29Z"
@@ -15659,7 +15659,7 @@
       "likes": 44,
       "comments": 2,
       "engagement_rate": 3.752,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 1226,
       "analytics_likes": 44,
       "analytics_comments": 1,
@@ -15671,22 +15671,6 @@
       "estimated_minutes_watched": 198.0
     },
     "snapshots": [
-      {
-        "views": 1221,
-        "likes": 44,
-        "comments": 2,
-        "engagement_rate": 3.7674,
-        "checked_at": "2026-10-25T17:35:45.806696+00:00",
-        "analytics_views": 1218,
-        "analytics_likes": 44,
-        "analytics_comments": 1,
-        "shares": 0,
-        "average_view_duration": 19.0,
-        "average_view_percentage": 44.45,
-        "subscribers_gained": 1,
-        "subscribers_lost": 0,
-        "estimated_minutes_watched": 197.0
-      },
       {
         "views": 1221,
         "likes": 44,
@@ -16621,6 +16605,22 @@
         "subscribers_gained": 1,
         "subscribers_lost": 0,
         "estimated_minutes_watched": 198.0
+      },
+      {
+        "views": 1226,
+        "likes": 44,
+        "comments": 2,
+        "engagement_rate": 3.752,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
+        "analytics_views": 1226,
+        "analytics_likes": 44,
+        "analytics_comments": 1,
+        "shares": 0,
+        "average_view_duration": 19.0,
+        "average_view_percentage": 44.54,
+        "subscribers_gained": 1,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 198.0
       }
     ],
     "published_at": "2026-10-17T18:26:02Z"
@@ -16637,7 +16637,7 @@
       "likes": 2,
       "comments": 0,
       "engagement_rate": 3.0303,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 66,
       "analytics_likes": 2,
       "analytics_comments": 0,
@@ -16649,22 +16649,6 @@
       "estimated_minutes_watched": 6.0
     },
     "snapshots": [
-      {
-        "views": 64,
-        "likes": 2,
-        "comments": 0,
-        "engagement_rate": 3.125,
-        "checked_at": "2026-10-25T17:35:45.806696+00:00",
-        "analytics_views": 63,
-        "analytics_likes": 2,
-        "analytics_comments": 0,
-        "shares": 0,
-        "average_view_duration": 29.0,
-        "average_view_percentage": 78.09,
-        "subscribers_gained": 1,
-        "subscribers_lost": 0,
-        "estimated_minutes_watched": 6.0
-      },
       {
         "views": 64,
         "likes": 2,
@@ -17590,6 +17574,22 @@
         "comments": 0,
         "engagement_rate": 3.0303,
         "checked_at": "2026-12-02T08:34:00.174278+00:00",
+        "analytics_views": 66,
+        "analytics_likes": 2,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 28.0,
+        "average_view_percentage": 74.66,
+        "subscribers_gained": 1,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 6.0
+      },
+      {
+        "views": 66,
+        "likes": 2,
+        "comments": 0,
+        "engagement_rate": 3.0303,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
         "analytics_views": 66,
         "analytics_likes": 2,
         "analytics_comments": 0,
@@ -17615,7 +17615,7 @@
       "likes": 2,
       "comments": 1,
       "engagement_rate": 2.5424,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 118,
       "analytics_likes": 2,
       "analytics_comments": 1,
@@ -17627,22 +17627,6 @@
       "estimated_minutes_watched": 16.0
     },
     "snapshots": [
-      {
-        "views": 118,
-        "likes": 2,
-        "comments": 1,
-        "engagement_rate": 2.5424,
-        "checked_at": "2026-10-25T17:35:45.806696+00:00",
-        "analytics_views": 118,
-        "analytics_likes": 2,
-        "analytics_comments": 1,
-        "shares": 0,
-        "average_view_duration": 17.0,
-        "average_view_percentage": 38.94,
-        "subscribers_gained": 0,
-        "subscribers_lost": 0,
-        "estimated_minutes_watched": 16.0
-      },
       {
         "views": 118,
         "likes": 2,
@@ -18568,6 +18552,22 @@
         "comments": 1,
         "engagement_rate": 2.5424,
         "checked_at": "2026-12-02T08:34:00.174278+00:00",
+        "analytics_views": 118,
+        "analytics_likes": 2,
+        "analytics_comments": 1,
+        "shares": 0,
+        "average_view_duration": 17.0,
+        "average_view_percentage": 38.94,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 16.0
+      },
+      {
+        "views": 118,
+        "likes": 2,
+        "comments": 1,
+        "engagement_rate": 2.5424,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
         "analytics_views": 118,
         "analytics_likes": 2,
         "analytics_comments": 1,
@@ -18593,7 +18593,7 @@
       "likes": 0,
       "comments": 0,
       "engagement_rate": 0.0,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 37,
       "analytics_likes": 0,
       "analytics_comments": 0,
@@ -18605,22 +18605,6 @@
       "estimated_minutes_watched": 3.0
     },
     "snapshots": [
-      {
-        "views": 37,
-        "likes": 0,
-        "comments": 0,
-        "engagement_rate": 0.0,
-        "checked_at": "2026-10-25T17:35:45.806696+00:00",
-        "analytics_views": 37,
-        "analytics_likes": 0,
-        "analytics_comments": 0,
-        "shares": 0,
-        "average_view_duration": 21.0,
-        "average_view_percentage": 58.69,
-        "subscribers_gained": 0,
-        "subscribers_lost": 0,
-        "estimated_minutes_watched": 3.0
-      },
       {
         "views": 37,
         "likes": 0,
@@ -19555,6 +19539,22 @@
         "subscribers_gained": 0,
         "subscribers_lost": 0,
         "estimated_minutes_watched": 3.0
+      },
+      {
+        "views": 37,
+        "likes": 0,
+        "comments": 0,
+        "engagement_rate": 0.0,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
+        "analytics_views": 37,
+        "analytics_likes": 0,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 21.0,
+        "average_view_percentage": 58.69,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 3.0
       }
     ],
     "published_at": "2026-10-18T19:10:00Z"
@@ -19567,12 +19567,12 @@
     "title": "Against Impossible Odds: Diana Nyad",
     "workdir": "output/interactive/1792439704",
     "latest": {
-      "views": 296,
+      "views": 297,
       "likes": 3,
       "comments": 0,
-      "engagement_rate": 1.0135,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
-      "analytics_views": 296,
+      "engagement_rate": 1.0101,
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
+      "analytics_views": 297,
       "analytics_likes": 3,
       "analytics_comments": 0,
       "shares": 0,
@@ -19583,22 +19583,6 @@
       "estimated_minutes_watched": 21.0
     },
     "snapshots": [
-      {
-        "views": 286,
-        "likes": 3,
-        "comments": 0,
-        "engagement_rate": 1.049,
-        "checked_at": "2026-10-25T17:35:45.806696+00:00",
-        "analytics_views": 284,
-        "analytics_likes": 3,
-        "analytics_comments": 0,
-        "shares": 0,
-        "average_view_duration": 13.0,
-        "average_view_percentage": 38.79,
-        "subscribers_gained": 0,
-        "subscribers_lost": 0,
-        "estimated_minutes_watched": 19.0
-      },
       {
         "views": 286,
         "likes": 3,
@@ -20533,6 +20517,22 @@
         "subscribers_gained": 0,
         "subscribers_lost": 0,
         "estimated_minutes_watched": 21.0
+      },
+      {
+        "views": 297,
+        "likes": 3,
+        "comments": 0,
+        "engagement_rate": 1.0101,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
+        "analytics_views": 297,
+        "analytics_likes": 3,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 13.0,
+        "average_view_percentage": 40.42,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 21.0
       }
     ],
     "published_at": "2026-10-19T20:02:30Z"
@@ -20549,7 +20549,7 @@
       "likes": 2,
       "comments": 0,
       "engagement_rate": 3.3898,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 59,
       "analytics_likes": 2,
       "analytics_comments": 0,
@@ -20561,22 +20561,6 @@
       "estimated_minutes_watched": 10.0
     },
     "snapshots": [
-      {
-        "views": 54,
-        "likes": 2,
-        "comments": 0,
-        "engagement_rate": 3.7037,
-        "checked_at": "2026-10-25T17:35:45.806696+00:00",
-        "analytics_views": 54,
-        "analytics_likes": 2,
-        "analytics_comments": 0,
-        "shares": 0,
-        "average_view_duration": 24.0,
-        "average_view_percentage": 55.43,
-        "subscribers_gained": 0,
-        "subscribers_lost": 0,
-        "estimated_minutes_watched": 9.0
-      },
       {
         "views": 54,
         "likes": 2,
@@ -21502,6 +21486,22 @@
         "comments": 0,
         "engagement_rate": 3.3898,
         "checked_at": "2026-12-02T08:34:00.174278+00:00",
+        "analytics_views": 59,
+        "analytics_likes": 2,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 25.0,
+        "average_view_percentage": 56.2,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 10.0
+      },
+      {
+        "views": 59,
+        "likes": 2,
+        "comments": 0,
+        "engagement_rate": 3.3898,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
         "analytics_views": 59,
         "analytics_likes": 2,
         "analytics_comments": 0,
@@ -21527,7 +21527,7 @@
       "likes": 4,
       "comments": 0,
       "engagement_rate": 2.139,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 187,
       "analytics_likes": 4,
       "analytics_comments": 0,
@@ -21539,22 +21539,6 @@
       "estimated_minutes_watched": 16.0
     },
     "snapshots": [
-      {
-        "views": 187,
-        "likes": 4,
-        "comments": 0,
-        "engagement_rate": 2.139,
-        "checked_at": "2026-10-25T17:35:45.806696+00:00",
-        "analytics_views": 188,
-        "analytics_likes": 4,
-        "analytics_comments": 0,
-        "shares": 0,
-        "average_view_duration": 17.0,
-        "average_view_percentage": 45.24,
-        "subscribers_gained": 0,
-        "subscribers_lost": 0,
-        "estimated_minutes_watched": 16.0
-      },
       {
         "views": 187,
         "likes": 4,
@@ -22480,6 +22464,22 @@
         "comments": 0,
         "engagement_rate": 2.139,
         "checked_at": "2026-12-02T08:34:00.174278+00:00",
+        "analytics_views": 187,
+        "analytics_likes": 4,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 17.0,
+        "average_view_percentage": 45.24,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 16.0
+      },
+      {
+        "views": 187,
+        "likes": 4,
+        "comments": 0,
+        "engagement_rate": 2.139,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
         "analytics_views": 187,
         "analytics_likes": 4,
         "analytics_comments": 0,
@@ -22505,7 +22505,7 @@
       "likes": 2,
       "comments": 0,
       "engagement_rate": 0.4608,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 434,
       "analytics_likes": 2,
       "analytics_comments": 0,
@@ -22517,22 +22517,6 @@
       "estimated_minutes_watched": 29.0
     },
     "snapshots": [
-      {
-        "views": 432,
-        "likes": 2,
-        "comments": 0,
-        "engagement_rate": 0.463,
-        "checked_at": "2026-10-25T17:35:45.806696+00:00",
-        "analytics_views": 433,
-        "analytics_likes": 2,
-        "analytics_comments": 0,
-        "shares": 0,
-        "average_view_duration": 21.0,
-        "average_view_percentage": 52.81,
-        "subscribers_gained": 0,
-        "subscribers_lost": 0,
-        "estimated_minutes_watched": 28.0
-      },
       {
         "views": 432,
         "likes": 2,
@@ -23467,6 +23451,22 @@
         "subscribers_gained": 0,
         "subscribers_lost": 0,
         "estimated_minutes_watched": 29.0
+      },
+      {
+        "views": 434,
+        "likes": 2,
+        "comments": 0,
+        "engagement_rate": 0.4608,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
+        "analytics_views": 434,
+        "analytics_likes": 2,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 22.0,
+        "average_view_percentage": 55.19,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 29.0
       }
     ],
     "published_at": "2026-10-20T20:25:57Z"
@@ -23483,7 +23483,7 @@
       "likes": 0,
       "comments": 0,
       "engagement_rate": 0.0,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 107,
       "analytics_likes": 0,
       "analytics_comments": 0,
@@ -23495,22 +23495,6 @@
       "estimated_minutes_watched": 8.0
     },
     "snapshots": [
-      {
-        "views": 101,
-        "likes": 0,
-        "comments": 0,
-        "engagement_rate": 0.0,
-        "checked_at": "2026-10-25T17:35:45.806696+00:00",
-        "analytics_views": 89,
-        "analytics_likes": 0,
-        "analytics_comments": 0,
-        "shares": 0,
-        "average_view_duration": 13.0,
-        "average_view_percentage": 37.24,
-        "subscribers_gained": 0,
-        "subscribers_lost": 0,
-        "estimated_minutes_watched": 7.0
-      },
       {
         "views": 101,
         "likes": 0,
@@ -24445,6 +24429,22 @@
         "subscribers_gained": 0,
         "subscribers_lost": 0,
         "estimated_minutes_watched": 8.0
+      },
+      {
+        "views": 107,
+        "likes": 0,
+        "comments": 0,
+        "engagement_rate": 0.0,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
+        "analytics_views": 107,
+        "analytics_likes": 0,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 13.0,
+        "average_view_percentage": 35.87,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 8.0
       }
     ],
     "published_at": "2026-10-22T19:09:53Z"
@@ -24461,7 +24461,7 @@
       "likes": 5,
       "comments": 0,
       "engagement_rate": 1.5773,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 317,
       "analytics_likes": 5,
       "analytics_comments": 0,
@@ -24473,22 +24473,6 @@
       "estimated_minutes_watched": 31.0
     },
     "snapshots": [
-      {
-        "views": 314,
-        "likes": 5,
-        "comments": 0,
-        "engagement_rate": 1.5924,
-        "checked_at": "2026-10-25T17:35:45.806696+00:00",
-        "analytics_views": 83,
-        "analytics_likes": 2,
-        "analytics_comments": 0,
-        "shares": 0,
-        "average_view_duration": 18.0,
-        "average_view_percentage": 45.87,
-        "subscribers_gained": 0,
-        "subscribers_lost": 0,
-        "estimated_minutes_watched": 10.0
-      },
       {
         "views": 314,
         "likes": 5,
@@ -25423,6 +25407,22 @@
         "subscribers_gained": 1,
         "subscribers_lost": 0,
         "estimated_minutes_watched": 31.0
+      },
+      {
+        "views": 317,
+        "likes": 5,
+        "comments": 0,
+        "engagement_rate": 1.5773,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
+        "analytics_views": 317,
+        "analytics_likes": 5,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 18.0,
+        "average_view_percentage": 46.13,
+        "subscribers_gained": 1,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 31.0
       }
     ],
     "published_at": "2026-10-22T21:16:18Z"
@@ -25435,29 +25435,22 @@
     "title": "Before the Fame: Jim Henson",
     "workdir": "output/interactive/1792786141",
     "latest": {
-      "views": 132,
-      "likes": 0,
+      "views": 133,
+      "likes": 1,
       "comments": 0,
-      "engagement_rate": 0.0,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
-      "analytics_views": 132,
-      "analytics_likes": 0,
+      "engagement_rate": 0.7519,
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
+      "analytics_views": 133,
+      "analytics_likes": 1,
       "analytics_comments": 0,
       "shares": 0,
       "average_view_duration": 24.0,
-      "average_view_percentage": 61.27,
+      "average_view_percentage": 61.74000000000001,
       "subscribers_gained": 1,
       "subscribers_lost": 0,
       "estimated_minutes_watched": 22.0
     },
     "snapshots": [
-      {
-        "views": 90,
-        "likes": 0,
-        "comments": 0,
-        "engagement_rate": 0.0,
-        "checked_at": "2026-10-25T17:35:45.806696+00:00"
-      },
       {
         "views": 90,
         "likes": 0,
@@ -26383,6 +26376,22 @@
         "subscribers_gained": 1,
         "subscribers_lost": 0,
         "estimated_minutes_watched": 22.0
+      },
+      {
+        "views": 133,
+        "likes": 1,
+        "comments": 0,
+        "engagement_rate": 0.7519,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
+        "analytics_views": 133,
+        "analytics_likes": 1,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 24.0,
+        "average_view_percentage": 61.74000000000001,
+        "subscribers_gained": 1,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 22.0
       }
     ],
     "published_at": "2026-10-23T20:19:01Z"
@@ -26399,7 +26408,7 @@
       "likes": 0,
       "comments": 0,
       "engagement_rate": 0.0,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 27,
       "analytics_likes": 0,
       "analytics_comments": 0,
@@ -27277,6 +27286,22 @@
         "subscribers_gained": 0,
         "subscribers_lost": 0,
         "estimated_minutes_watched": 4.0
+      },
+      {
+        "views": 27,
+        "likes": 0,
+        "comments": 0,
+        "engagement_rate": 0.0,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
+        "analytics_views": 27,
+        "analytics_likes": 0,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 16.0,
+        "average_view_percentage": 43.38,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 4.0
       }
     ],
     "published_at": "2026-10-26T12:05:11Z"
@@ -27293,7 +27318,7 @@
       "likes": 0,
       "comments": 0,
       "engagement_rate": 0.0,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 29,
       "analytics_likes": 0,
       "analytics_comments": 0,
@@ -28164,6 +28189,22 @@
         "subscribers_gained": 0,
         "subscribers_lost": 0,
         "estimated_minutes_watched": 5.0
+      },
+      {
+        "views": 29,
+        "likes": 0,
+        "comments": 0,
+        "engagement_rate": 0.0,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
+        "analytics_views": 29,
+        "analytics_likes": 0,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 25.0,
+        "average_view_percentage": 68.95,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 5.0
       }
     ],
     "published_at": "2026-10-26T20:16:28Z"
@@ -28180,7 +28221,7 @@
       "likes": 0,
       "comments": 0,
       "engagement_rate": 0.0,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 24,
       "analytics_likes": 0,
       "analytics_comments": 0,
@@ -29044,6 +29085,22 @@
         "subscribers_gained": 0,
         "subscribers_lost": 0,
         "estimated_minutes_watched": 2.0
+      },
+      {
+        "views": 24,
+        "likes": 0,
+        "comments": 0,
+        "engagement_rate": 0.0,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
+        "analytics_views": 24,
+        "analytics_likes": 0,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 15.0,
+        "average_view_percentage": 33.66,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 2.0
       }
     ],
     "published_at": "2026-10-26T21:28:20Z"
@@ -29060,7 +29117,7 @@
       "likes": 0,
       "comments": 0,
       "engagement_rate": 0.0,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 11,
       "analytics_likes": 0,
       "analytics_comments": 0,
@@ -29908,6 +29965,22 @@
         "subscribers_gained": 0,
         "subscribers_lost": 0,
         "estimated_minutes_watched": 1.0
+      },
+      {
+        "views": 11,
+        "likes": 0,
+        "comments": 0,
+        "engagement_rate": 0.0,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
+        "analytics_views": 11,
+        "analytics_likes": 0,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 30.0,
+        "average_view_percentage": 81.18,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 1.0
       }
     ],
     "hook_text": "Teenager Steve Wozniak built illegal devices to hack the national phone system.",
@@ -29927,7 +30000,7 @@
       "likes": 0,
       "comments": 0,
       "engagement_rate": 0.0,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 16,
       "analytics_likes": 0,
       "analytics_comments": 0,
@@ -30768,6 +30841,22 @@
         "subscribers_gained": 0,
         "subscribers_lost": 0,
         "estimated_minutes_watched": 0.0
+      },
+      {
+        "views": 16,
+        "likes": 0,
+        "comments": 0,
+        "engagement_rate": 0.0,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
+        "analytics_views": 16,
+        "analytics_likes": 0,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 10.0,
+        "average_view_percentage": 26.56,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 0.0
       }
     ],
     "hook_text": "Men barred her from diving expeditions because she was a woman.",
@@ -30787,7 +30876,7 @@
       "likes": 0,
       "comments": 0,
       "engagement_rate": 0.0,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 109,
       "analytics_likes": 0,
       "analytics_comments": 0,
@@ -31578,6 +31667,22 @@
         "subscribers_gained": 0,
         "subscribers_lost": 0,
         "estimated_minutes_watched": 90.0
+      },
+      {
+        "views": 109,
+        "likes": 0,
+        "comments": 0,
+        "engagement_rate": 0.0,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
+        "analytics_views": 109,
+        "analytics_likes": 0,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 221.0,
+        "average_view_percentage": 597.81,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 90.0
       }
     ],
     "hook_text": "Every single dawn, bundles of wet papers landed at his feet.",
@@ -31597,7 +31702,7 @@
       "likes": 0,
       "comments": 0,
       "engagement_rate": 0.0,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 25,
       "analytics_likes": 0,
       "analytics_comments": 0,
@@ -32374,6 +32479,22 @@
         "subscribers_gained": 0,
         "subscribers_lost": 0,
         "estimated_minutes_watched": 1.0
+      },
+      {
+        "views": 25,
+        "likes": 0,
+        "comments": 0,
+        "engagement_rate": 0.0,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
+        "analytics_views": 25,
+        "analytics_likes": 0,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 9.0,
+        "average_view_percentage": 22.02,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 1.0
       }
     ],
     "hook_text": "He punched railway tickets while dreaming of cricket.",
@@ -32393,7 +32514,7 @@
       "likes": 1,
       "comments": 0,
       "engagement_rate": 1.6129,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 62,
       "analytics_likes": 1,
       "analytics_comments": 0,
@@ -33136,6 +33257,22 @@
         "subscribers_gained": 0,
         "subscribers_lost": 0,
         "estimated_minutes_watched": 7.0
+      },
+      {
+        "views": 62,
+        "likes": 1,
+        "comments": 0,
+        "engagement_rate": 1.6129,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
+        "analytics_views": 62,
+        "analytics_likes": 1,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 18.0,
+        "average_view_percentage": 49.77,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 7.0
       }
     ],
     "hook_text": "He walked into battle carrying bandages, refusing to hold a rifle.",
@@ -33155,7 +33292,7 @@
       "likes": 1,
       "comments": 0,
       "engagement_rate": 0.7092,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 141,
       "analytics_likes": 1,
       "analytics_comments": 0,
@@ -33873,6 +34010,22 @@
         "subscribers_gained": 0,
         "subscribers_lost": 0,
         "estimated_minutes_watched": 11.0
+      },
+      {
+        "views": 141,
+        "likes": 1,
+        "comments": 0,
+        "engagement_rate": 0.7092,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
+        "analytics_views": 141,
+        "analytics_likes": 1,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 17.0,
+        "average_view_percentage": 50.74999999999999,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 11.0
       }
     ],
     "hook_text": "Doctors swore severe stuttering meant he could never dance.",
@@ -33892,7 +34045,7 @@
       "likes": 8,
       "comments": 1,
       "engagement_rate": 1.25,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 720,
       "analytics_likes": 8,
       "analytics_comments": 1,
@@ -34585,6 +34738,22 @@
         "subscribers_gained": 0,
         "subscribers_lost": 0,
         "estimated_minutes_watched": 109.0
+      },
+      {
+        "views": 720,
+        "likes": 8,
+        "comments": 1,
+        "engagement_rate": 1.25,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
+        "analytics_views": 720,
+        "analytics_likes": 8,
+        "analytics_comments": 1,
+        "shares": 0,
+        "average_view_duration": 19.0,
+        "average_view_percentage": 52.839999999999996,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 109.0
       }
     ],
     "hook_text": "Tom Hanks nearly destroyed his comedy career on purpose.",
@@ -34600,20 +34769,20 @@
     "title": "The Impossible Comeback: Luciano Pavarotti",
     "workdir": "output/interactive/1793817677",
     "latest": {
-      "views": 267,
+      "views": 272,
       "likes": 3,
       "comments": 0,
-      "engagement_rate": 1.1236,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
-      "analytics_views": 266,
+      "engagement_rate": 1.1029,
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
+      "analytics_views": 271,
       "analytics_likes": 3,
       "analytics_comments": 0,
       "shares": 0,
-      "average_view_duration": 22.0,
-      "average_view_percentage": 62.11,
+      "average_view_duration": 23.0,
+      "average_view_percentage": 63.22,
       "subscribers_gained": 0,
       "subscribers_lost": 0,
-      "estimated_minutes_watched": 46.0
+      "estimated_minutes_watched": 50.0
     },
     "snapshots": [
       {
@@ -35276,6 +35445,22 @@
         "subscribers_gained": 0,
         "subscribers_lost": 0,
         "estimated_minutes_watched": 46.0
+      },
+      {
+        "views": 272,
+        "likes": 3,
+        "comments": 0,
+        "engagement_rate": 1.1029,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
+        "analytics_views": 271,
+        "analytics_likes": 3,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 23.0,
+        "average_view_percentage": 63.22,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 50.0
       }
     ],
     "hook_text": "A near fatal lung disease nearly silenced the world's most famous voice forever.",
@@ -35295,7 +35480,7 @@
       "likes": 17,
       "comments": 0,
       "engagement_rate": 4.2607,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 399,
       "analytics_likes": 17,
       "analytics_comments": 0,
@@ -35892,6 +36077,22 @@
         "subscribers_gained": 0,
         "subscribers_lost": 0,
         "estimated_minutes_watched": 52.0
+      },
+      {
+        "views": 399,
+        "likes": 17,
+        "comments": 0,
+        "engagement_rate": 4.2607,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
+        "analytics_views": 399,
+        "analytics_likes": 17,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 17.0,
+        "average_view_percentage": 47.96,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 52.0
       }
     ],
     "hook_text": "A starving child scavenged cold Victorian London streets before conquering global cinema.",
@@ -35911,7 +36112,7 @@
       "likes": 1,
       "comments": 0,
       "engagement_rate": 1.4493,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 69,
       "analytics_likes": 1,
       "analytics_comments": 0,
@@ -36439,6 +36640,22 @@
         "subscribers_gained": 0,
         "subscribers_lost": 0,
         "estimated_minutes_watched": 10.0
+      },
+      {
+        "views": 69,
+        "likes": 1,
+        "comments": 0,
+        "engagement_rate": 1.4493,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
+        "analytics_views": 69,
+        "analytics_likes": 1,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 22.0,
+        "average_view_percentage": 51.61,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 10.0
       }
     ],
     "hook_type": "rise_from_nothing",
@@ -36457,7 +36674,7 @@
       "likes": 53,
       "comments": 2,
       "engagement_rate": 3.8515,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 1428,
       "analytics_likes": 53,
       "analytics_comments": 2,
@@ -36937,6 +37154,22 @@
         "subscribers_gained": 3,
         "subscribers_lost": 0,
         "estimated_minutes_watched": 410.0
+      },
+      {
+        "views": 1428,
+        "likes": 53,
+        "comments": 2,
+        "engagement_rate": 3.8515,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
+        "analytics_views": 1428,
+        "analytics_likes": 53,
+        "analytics_comments": 2,
+        "shares": 0,
+        "average_view_duration": 33.0,
+        "average_view_percentage": 79.17,
+        "subscribers_gained": 3,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 410.0
       }
     ],
     "hook_text": "A famous royal stepped into an active explosive field wearing body armor.",
@@ -36952,11 +37185,11 @@
     "title": "The Moment Everything Changed: Pelé",
     "workdir": "output/interactive/1795463707",
     "latest": {
-      "views": 269,
+      "views": 270,
       "likes": 8,
       "comments": 1,
-      "engagement_rate": 3.3457,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "engagement_rate": 3.3333,
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 269,
       "analytics_likes": 8,
       "analytics_comments": 1,
@@ -37164,6 +37397,22 @@
         "subscribers_gained": 0,
         "subscribers_lost": 0,
         "estimated_minutes_watched": 40.0
+      },
+      {
+        "views": 270,
+        "likes": 8,
+        "comments": 1,
+        "engagement_rate": 3.3333,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
+        "analytics_views": 269,
+        "analytics_likes": 8,
+        "analytics_comments": 1,
+        "shares": 0,
+        "average_view_duration": 17.0,
+        "average_view_percentage": 41.28,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 40.0
       }
     ],
     "hook_text": "A poor boy kicked a heavy sock stuffed with rags through dusty streets.",
@@ -37183,8 +37432,8 @@
       "likes": 2,
       "comments": 0,
       "engagement_rate": 1.8519,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
-      "analytics_views": 107,
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
+      "analytics_views": 108,
       "analytics_likes": 2,
       "analytics_comments": 0,
       "shares": 0,
@@ -37318,6 +37567,22 @@
         "subscribers_gained": 1,
         "subscribers_lost": 0,
         "estimated_minutes_watched": 11.0
+      },
+      {
+        "views": 108,
+        "likes": 2,
+        "comments": 0,
+        "engagement_rate": 1.8519,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
+        "analytics_views": 108,
+        "analytics_likes": 2,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 17.0,
+        "average_view_percentage": 44.64,
+        "subscribers_gained": 1,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 11.0
       }
     ],
     "hook_text": "This famous Bollywood icon never learned classical singing notes.",
@@ -37337,7 +37602,7 @@
       "likes": 0,
       "comments": 0,
       "engagement_rate": 0.0,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
       "analytics_views": 9,
       "analytics_likes": 0,
       "analytics_comments": 0,
@@ -37447,6 +37712,22 @@
         "subscribers_gained": 0,
         "subscribers_lost": 0,
         "estimated_minutes_watched": 2.0
+      },
+      {
+        "views": 9,
+        "likes": 0,
+        "comments": 0,
+        "engagement_rate": 0.0,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
+        "analytics_views": 9,
+        "analytics_likes": 0,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 33.0,
+        "average_view_percentage": 76.78,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 2.0
       }
     ],
     "hook_text": "A blinding flash shattered the desert silence before anyone heard the thunder.",
@@ -37466,16 +37747,16 @@
       "likes": 1,
       "comments": 0,
       "engagement_rate": 1.9231,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
-      "analytics_views": 49,
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
+      "analytics_views": 52,
       "analytics_likes": 1,
       "analytics_comments": 0,
       "shares": 0,
       "average_view_duration": 17.0,
-      "average_view_percentage": 39.86,
+      "average_view_percentage": 37.94,
       "subscribers_gained": 0,
       "subscribers_lost": 0,
-      "estimated_minutes_watched": 4.0
+      "estimated_minutes_watched": 5.0
     },
     "snapshots": [
       {
@@ -37539,6 +37820,22 @@
         "subscribers_gained": 0,
         "subscribers_lost": 0,
         "estimated_minutes_watched": 4.0
+      },
+      {
+        "views": 52,
+        "likes": 1,
+        "comments": 0,
+        "engagement_rate": 1.9231,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
+        "analytics_views": 52,
+        "analytics_likes": 1,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 17.0,
+        "average_view_percentage": 37.94,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 5.0
       }
     ],
     "hook_text": "Alfred Hitchcock never studied cinema; he drew blueprint diagrams for electric telegraph cables.",
@@ -37554,20 +37851,20 @@
     "title": "The Decision That Changed Everything: Richard Feynman",
     "workdir": "output/interactive/1795961347",
     "latest": {
-      "views": 148,
+      "views": 149,
       "likes": 3,
       "comments": 0,
-      "engagement_rate": 2.027,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00",
-      "analytics_views": 119,
+      "engagement_rate": 2.0134,
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
+      "analytics_views": 148,
       "analytics_likes": 3,
       "analytics_comments": 0,
       "shares": 0,
-      "average_view_duration": 115.0,
-      "average_view_percentage": 256.36,
+      "average_view_duration": 99.0,
+      "average_view_percentage": 220.1,
       "subscribers_gained": 0,
       "subscribers_lost": 0,
-      "estimated_minutes_watched": 97.0
+      "estimated_minutes_watched": 102.0
     },
     "snapshots": [
       {
@@ -37608,6 +37905,22 @@
         "subscribers_gained": 0,
         "subscribers_lost": 0,
         "estimated_minutes_watched": 97.0
+      },
+      {
+        "views": 149,
+        "likes": 3,
+        "comments": 0,
+        "engagement_rate": 2.0134,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
+        "analytics_views": 148,
+        "analytics_likes": 3,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 99.0,
+        "average_view_percentage": 220.1,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 102.0
       }
     ],
     "hook_type": "one_decision",
@@ -37622,11 +37935,20 @@
     "title": "The Impossible Comeback: Walt Disney",
     "workdir": "output/interactive/1796083470",
     "latest": {
-      "views": 58,
+      "views": 73,
       "likes": 2,
       "comments": 0,
-      "engagement_rate": 3.4483,
-      "checked_at": "2026-12-02T08:34:00.174278+00:00"
+      "engagement_rate": 2.7397,
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
+      "analytics_views": 74,
+      "analytics_likes": 2,
+      "analytics_comments": 0,
+      "shares": 0,
+      "average_view_duration": 17.0,
+      "average_view_percentage": 52.800000000000004,
+      "subscribers_gained": 0,
+      "subscribers_lost": 0,
+      "estimated_minutes_watched": 6.0
     },
     "snapshots": [
       {
@@ -37642,6 +37964,22 @@
         "comments": 0,
         "engagement_rate": 3.4483,
         "checked_at": "2026-12-02T08:34:00.174278+00:00"
+      },
+      {
+        "views": 73,
+        "likes": 2,
+        "comments": 0,
+        "engagement_rate": 2.7397,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
+        "analytics_views": 74,
+        "analytics_likes": 2,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 17.0,
+        "average_view_percentage": 52.800000000000004,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 6.0
       }
     ],
     "hook_text": "Every single drawing rights vanished in a boardroom betrayal.",
@@ -37656,10 +37994,43 @@
     "person": "Buster Keaton",
     "title": "Against Impossible Odds: Buster Keaton",
     "workdir": "output/interactive/1796201320",
-    "latest": {},
-    "snapshots": [],
+    "latest": {
+      "views": 329,
+      "likes": 0,
+      "comments": 0,
+      "engagement_rate": 0.0,
+      "checked_at": "2026-12-06T14:18:35.135627+00:00",
+      "analytics_views": 326,
+      "analytics_likes": 0,
+      "analytics_comments": 0,
+      "shares": 0,
+      "average_view_duration": 12.0,
+      "average_view_percentage": 43.0,
+      "subscribers_gained": 0,
+      "subscribers_lost": 0,
+      "estimated_minutes_watched": 20.0
+    },
+    "snapshots": [
+      {
+        "views": 329,
+        "likes": 0,
+        "comments": 0,
+        "engagement_rate": 0.0,
+        "checked_at": "2026-12-06T14:18:35.135627+00:00",
+        "analytics_views": 326,
+        "analytics_likes": 0,
+        "analytics_comments": 0,
+        "shares": 0,
+        "average_view_duration": 12.0,
+        "average_view_percentage": 43.0,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "estimated_minutes_watched": 20.0
+      }
+    ],
     "hook_text": "Buster Keaton deliberately let a two ton wall crush him.",
     "hook_type": "impossible_odds",
-    "story_format": "one_decision"
+    "story_format": "one_decision",
+    "published_at": "2026-12-02T08:56:19Z"
   }
 ]

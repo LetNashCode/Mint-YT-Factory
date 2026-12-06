@@ -2,620 +2,6 @@
   "schema_version": 1,
   "segments": [
     {
-      "person": "Malala Yousafzai",
-      "source": {
-        "id": "archive:Malala_Yousafzai_at_the_opening_of_the_2013_Aspen_Ideas_Festival",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/Malala_Yousafzai_at_the_opening_of_the_2013_Aspen_Ideas_Festival/Malala_Yousafzai_at_the_opening_of_the_2013_Aspen_Ideas_Festival.mp4",
-        "source_url": "https://archive.org/details/Malala_Yousafzai_at_the_opening_of_the_2013_Aspen_Ideas_Festival",
-        "title": "Malala Yousafzai at the opening of the 2013 Aspen Ideas Festival",
-        "description": "Find out more at www.aspenideas.org. ['Colorado', 'Aspen', 'The Aspen Instititue', 'Youtube', 'Malala Yousafzai (Award Winner)', 'united nations', 'education', 'girls', \"women's rights\", 'aspen institute', 'aspen ideas festival', 'aspen ideas', 'Aspen Ideas', '2013']",
-        "creator": "The Aspen Institute",
-        "license": "",
-        "subject": "['Colorado', 'Aspen', 'The Aspen Instititue', 'Youtube', 'Malala Yousafzai (Award Winner)', 'united nations', 'education', 'girls', \"women's rights\", 'aspen institute', 'aspen ideas festival', 'aspen ideas', 'Aspen Ideas', '2013']",
-        "runtime": "00:00:42",
-        "direct_subject": true,
-        "duration_hint": 42.242242,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 13.36,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video features real archival footage of Malala Yousafzai speaking in an interview setting, making it highly usable as biographical illustration for her life and work.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "8293710fe96a8f7247abc060c3d5c4fe854a38635eeaabbfde14b53246e9b58b",
-      "reviewed_at": 1793049026.293876
-    },
-    {
-      "person": "Malala Yousafzai",
-      "source": {
-        "id": "archive:Malala_Yousafzai_at_the_opening_of_the_2013_Aspen_Ideas_Festival",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/Malala_Yousafzai_at_the_opening_of_the_2013_Aspen_Ideas_Festival/Malala_Yousafzai_at_the_opening_of_the_2013_Aspen_Ideas_Festival.mp4",
-        "source_url": "https://archive.org/details/Malala_Yousafzai_at_the_opening_of_the_2013_Aspen_Ideas_Festival",
-        "title": "Malala Yousafzai at the opening of the 2013 Aspen Ideas Festival",
-        "description": "Find out more at www.aspenideas.org. ['Colorado', 'Aspen', 'The Aspen Instititue', 'Youtube', 'Malala Yousafzai (Award Winner)', 'united nations', 'education', 'girls', \"women's rights\", 'aspen institute', 'aspen ideas festival', 'aspen ideas', 'Aspen Ideas', '2013']",
-        "creator": "The Aspen Institute",
-        "license": "",
-        "subject": "['Colorado', 'Aspen', 'The Aspen Instititue', 'Youtube', 'Malala Yousafzai (Award Winner)', 'united nations', 'education', 'girls', \"women's rights\", 'aspen institute', 'aspen ideas festival', 'aspen ideas', 'Aspen Ideas', '2013']",
-        "runtime": "00:00:42",
-        "direct_subject": true,
-        "duration_hint": 42.242242,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 33.24,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The sampled frames clearly feature real filmed footage of Malala Yousafzai speaking, making it highly suitable for biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "75667f8b89a371ae7e54ceb24f807253502cf7b51a170ca2e2fb430d540ee792",
-      "reviewed_at": 1793049031.625681
-    },
-    {
-      "person": "Satyen Bose",
-      "source": {
-        "id": "archive:dli.MoI.films.111",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/dli.MoI.films.111/Dr%20Satyen%20Bose.ia.mp4",
-        "source_url": "https://archive.org/details/dli.MoI.films.111",
-        "title": "Dr. Satyen Bose",
-        "description": "['In January 1974, Calcutta celebrated the 50th Anniversary of the Bose Statistics. In 1924, at the age of thirty Dr. Satyen Bosemade an original contribution to theoretical Physics. This biographical film, informs the viewer about the life story of the great scientist, to whom Rabindra Nath Tagore dedicated his work Viswa Parichaya way back in 1937. The Bangiya Vigyan Parishad was founded by Dr. Bose in 1948. In 1958 he became National Professor. A world-renowned scientist, Dr. Bose was also a great humanist. Dr. Bose died on February 4, 1974. Director: Gopal Sanyal', 'From the Government of India, Ministry of Information, Films Division'] GoI Films",
-        "creator": "Ministry of Information, Films Division",
-        "license": "",
-        "subject": "GoI Films",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 1138.2,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 91.48,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The sampled archival video frames clearly depict Satyen Bose speaking at a podium (specifically at the 50th Anniversary of Bose Statistics in January 1974), serving as authentic biographical footage illustrating his life and public presence.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "7ca0979d50c23c56b30509a8ae22f38c58186bbd65bd6a094c0202f53cc309fd",
-      "reviewed_at": 1793049070.739696
-    },
-    {
-      "person": "Satyen Bose",
-      "source": {
-        "id": "archive:dli.MoI.films.111",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/dli.MoI.films.111/Dr%20Satyen%20Bose.ia.mp4",
-        "source_url": "https://archive.org/details/dli.MoI.films.111",
-        "title": "Dr. Satyen Bose",
-        "description": "['In January 1974, Calcutta celebrated the 50th Anniversary of the Bose Statistics. In 1924, at the age of thirty Dr. Satyen Bosemade an original contribution to theoretical Physics. This biographical film, informs the viewer about the life story of the great scientist, to whom Rabindra Nath Tagore dedicated his work Viswa Parichaya way back in 1937. The Bangiya Vigyan Parishad was founded by Dr. Bose in 1948. In 1958 he became National Professor. A world-renowned scientist, Dr. Bose was also a great humanist. Dr. Bose died on February 4, 1974. Director: Gopal Sanyal', 'From the Government of India, Ministry of Information, Films Division'] GoI Films",
-        "creator": "Ministry of Information, Films Division",
-        "license": "",
-        "subject": "GoI Films",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 1138.2,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 437.38,
-      "length": 8.0,
-      "verification": {
-        "person_visible": false,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 7,
-        "reason": "The frames show historical documents and publications related to Bose statistics and Einstein's Gas Theory from 1924, providing valid historical context for Satyen Bose's scientific work, even though the person himself is not visible in the footage.",
-        "usage": "direct_event"
-      },
-      "review_key": "da40c8e53c3d2e0937002f4ddd803925fbd06ece96045c559ec6c58ff262ac61",
-      "reviewed_at": 1793049088.3731725
-    },
-    {
-      "person": "Satyen Bose",
-      "source": {
-        "id": "archive:dli.MoI.films.111",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/dli.MoI.films.111/Dr%20Satyen%20Bose.ia.mp4",
-        "source_url": "https://archive.org/details/dli.MoI.films.111",
-        "title": "Dr. Satyen Bose",
-        "description": "['In January 1974, Calcutta celebrated the 50th Anniversary of the Bose Statistics. In 1924, at the age of thirty Dr. Satyen Bosemade an original contribution to theoretical Physics. This biographical film, informs the viewer about the life story of the great scientist, to whom Rabindra Nath Tagore dedicated his work Viswa Parichaya way back in 1937. The Bangiya Vigyan Parishad was founded by Dr. Bose in 1948. In 1958 he became National Professor. A world-renowned scientist, Dr. Bose was also a great humanist. Dr. Bose died on February 4, 1974. Director: Gopal Sanyal', 'From the Government of India, Ministry of Information, Films Division'] GoI Films",
-        "creator": "Ministry of Information, Films Division",
-        "license": "",
-        "subject": "GoI Films",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 1138.2,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 696.82,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The footage features clear archival moving shots of Satyen Bose himself in the later frames, preceded by historical documents/equations relevant to his work, making it highly usable as biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "ad027f94deefb7802b5396b039a69427d70120a97af7b2c1e7f322c59bee1b8e",
-      "reviewed_at": 1793049111.3259444
-    },
-    {
-      "person": "Satyen Bose",
-      "source": {
-        "id": "archive:dli.MoI.films.111",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/dli.MoI.films.111/Dr%20Satyen%20Bose.ia.mp4",
-        "source_url": "https://archive.org/details/dli.MoI.films.111",
-        "title": "Dr. Satyen Bose",
-        "description": "['In January 1974, Calcutta celebrated the 50th Anniversary of the Bose Statistics. In 1924, at the age of thirty Dr. Satyen Bosemade an original contribution to theoretical Physics. This biographical film, informs the viewer about the life story of the great scientist, to whom Rabindra Nath Tagore dedicated his work Viswa Parichaya way back in 1937. The Bangiya Vigyan Parishad was founded by Dr. Bose in 1948. In 1958 he became National Professor. A world-renowned scientist, Dr. Bose was also a great humanist. Dr. Bose died on February 4, 1974. Director: Gopal Sanyal', 'From the Government of India, Ministry of Information, Films Division'] GoI Films",
-        "creator": "Ministry of Information, Films Division",
-        "license": "",
-        "subject": "GoI Films",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 1138.2,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 783.29,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The sampled frames clearly feature archival film footage of Satyen Bose in his later years, making it highly relevant and usable as biographical illustration for a documentary short.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "c2bcbd316cf86c1b57d1dc2579255fd10907dc8122559b1e93fe723d4a08c8f6",
-      "reviewed_at": 1793049122.385074
-    },
-    {
-      "person": "Satyen Bose",
-      "source": {
-        "id": "archive:dli.MoI.films.111",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/dli.MoI.films.111/Dr%20Satyen%20Bose.ia.mp4",
-        "source_url": "https://archive.org/details/dli.MoI.films.111",
-        "title": "Dr. Satyen Bose",
-        "description": "['In January 1974, Calcutta celebrated the 50th Anniversary of the Bose Statistics. In 1924, at the age of thirty Dr. Satyen Bosemade an original contribution to theoretical Physics. This biographical film, informs the viewer about the life story of the great scientist, to whom Rabindra Nath Tagore dedicated his work Viswa Parichaya way back in 1937. The Bangiya Vigyan Parishad was founded by Dr. Bose in 1948. In 1958 he became National Professor. A world-renowned scientist, Dr. Bose was also a great humanist. Dr. Bose died on February 4, 1974. Director: Gopal Sanyal', 'From the Government of India, Ministry of Information, Films Division'] GoI Films",
-        "creator": "Ministry of Information, Films Division",
-        "license": "",
-        "subject": "GoI Films",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 1138.2,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 869.77,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The archival footage clearly shows Satyen Bose speaking at a public gathering/celebration, matching the biographical context.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "bff49a2fdf0262448e49e63511ae6028d6f3fea2a0410c6dcf8b798d1e57fd41",
-      "reviewed_at": 1793049145.6752124
-    },
-    {
-      "person": "Satyen Bose",
-      "source": {
-        "id": "archive:dli.MoI.films.111",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/dli.MoI.films.111/Dr%20Satyen%20Bose.ia.mp4",
-        "source_url": "https://archive.org/details/dli.MoI.films.111",
-        "title": "Dr. Satyen Bose",
-        "description": "['In January 1974, Calcutta celebrated the 50th Anniversary of the Bose Statistics. In 1924, at the age of thirty Dr. Satyen Bosemade an original contribution to theoretical Physics. This biographical film, informs the viewer about the life story of the great scientist, to whom Rabindra Nath Tagore dedicated his work Viswa Parichaya way back in 1937. The Bangiya Vigyan Parishad was founded by Dr. Bose in 1948. In 1958 he became National Professor. A world-renowned scientist, Dr. Bose was also a great humanist. Dr. Bose died on February 4, 1974. Director: Gopal Sanyal', 'From the Government of India, Ministry of Information, Films Division'] GoI Films",
-        "creator": "Ministry of Information, Films Division",
-        "license": "",
-        "subject": "GoI Films",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 1138.2,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 1042.72,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The sampled archival footage shows real historical context of a procession/crowd related to Satyen Bose, followed by a clear close-up profile shot of Satyen Bose himself in the later frames.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "6a3cdf8b234d6a6b5eb57051699c5dd549c97e4532e806bc2cf87f9238474f25",
-      "reviewed_at": 1793049165.3340049
-    },
-    {
-      "person": "Rosa Parks",
-      "source": {
-        "id": "archive:thelfshow-The_FIRST_documentary_on_Rosa_Parks_is_out_this_week._Learn_more_at_our_YT_channel_histor",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/thelfshow-The_FIRST_documentary_on_Rosa_Parks_is_out_this_week._Learn_more_at_our_YT_channel_histor/The_FIRST_documentary_on_Rosa_Parks_is_out_this_week._Learn_more_at_our_YT_channel_history_film.mp4",
-        "source_url": "https://archive.org/details/thelfshow-The_FIRST_documentary_on_Rosa_Parks_is_out_this_week._Learn_more_at_our_YT_channel_histor",
-        "title": "The FIRST #documentary on Rosa Parks is out this week. Learn more at our YT channel #history #film",
-        "description": " ['New York', 'The Laura Flanders Show', 'Youtube', '2022']",
-        "creator": "LF",
-        "license": "",
-        "subject": "['New York', 'The Laura Flanders Show', 'Youtube', '2022']",
-        "runtime": "00:00:40",
-        "direct_subject": true,
-        "duration_hint": 39.906573,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 21.67,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video segment contains archival footage featuring Rosa Parks herself in historical film clips and photos, along with relevant documentary commentary, making it highly usable as biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "ad0db4cbb12b5f4347d2a32145a50b3e0833abfb6680555a592085e452d3a372",
-      "reviewed_at": 1793049327.9812994
-    },
-    {
-      "person": "Rosa Parks",
-      "source": {
-        "id": "archive:thelfshow-The_FIRST_documentary_on_Rosa_Parks_is_out_this_week._Learn_more_at_our_YT_channel_histor",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/thelfshow-The_FIRST_documentary_on_Rosa_Parks_is_out_this_week._Learn_more_at_our_YT_channel_histor/The_FIRST_documentary_on_Rosa_Parks_is_out_this_week._Learn_more_at_our_YT_channel_history_film.mp4",
-        "source_url": "https://archive.org/details/thelfshow-The_FIRST_documentary_on_Rosa_Parks_is_out_this_week._Learn_more_at_our_YT_channel_histor",
-        "title": "The FIRST #documentary on Rosa Parks is out this week. Learn more at our YT channel #history #film",
-        "description": " ['New York', 'The Laura Flanders Show', 'Youtube', '2022']",
-        "creator": "LF",
-        "license": "",
-        "subject": "['New York', 'The Laura Flanders Show', 'Youtube', '2022']",
-        "runtime": "00:00:40",
-        "direct_subject": true,
-        "duration_hint": 39.906573,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 12.43,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 7,
-        "reason": "The segment includes archival footage and documentary interview footage discussing Rosa Parks, with Rosa Parks herself visible in historical group footage (such as frame 5 seated near MLK), making it usable for biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "3ce0f10260475d9787be76a5c29b3de79b89e73ae5a4e796c6ff487c1cf80d0b",
-      "reviewed_at": 1793049342.5126772
-    },
-    {
-      "person": "Rosa Parks",
-      "source": {
-        "id": "archive:btvin-Rosa_Parks_a_Hero",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/btvin-Rosa_Parks_a_Hero/Rosa_Parks_a_Hero.mp4",
-        "source_url": "https://archive.org/details/btvin-Rosa_Parks_a_Hero",
-        "title": "Rosa Parks a Hero",
-        "description": "This is a documentary about Rosa Parks and why she is a hero. ['Batecholr Middle School - Batchelor Television', 'Indiana', 'Bloomington', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Batchelor Middle School', 'unsung hero', 'documentary', '2023']",
-        "creator": "Bloomington",
-        "license": "",
-        "subject": "['Batecholr Middle School - Batchelor Television', 'Indiana', 'Bloomington', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Batchelor Middle School', 'unsung hero', 'documentary', '2023']",
-        "runtime": "00:02:28",
-        "direct_subject": true,
-        "duration_hint": 148.033333,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 5.0,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video features historical footage and photographs illustrating the life and civil rights context of Rosa Parks, including Martin Luther King Jr.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "7872aa45044832876f54d6f3cb8e67b98e9301ab917e4fb58039b5af2c16c749",
-      "reviewed_at": 1793049364.7644851
-    },
-    {
-      "person": "Rosa Parks",
-      "source": {
-        "id": "archive:btvin-Rosa_Parks_a_Hero",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/btvin-Rosa_Parks_a_Hero/Rosa_Parks_a_Hero.mp4",
-        "source_url": "https://archive.org/details/btvin-Rosa_Parks_a_Hero",
-        "title": "Rosa Parks a Hero",
-        "description": "This is a documentary about Rosa Parks and why she is a hero. ['Batecholr Middle School - Batchelor Television', 'Indiana', 'Bloomington', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Batchelor Middle School', 'unsung hero', 'documentary', '2023']",
-        "creator": "Bloomington",
-        "license": "",
-        "subject": "['Batecholr Middle School - Batchelor Television', 'Indiana', 'Bloomington', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Batchelor Middle School', 'unsung hero', 'documentary', '2023']",
-        "runtime": "00:02:28",
-        "direct_subject": true,
-        "duration_hint": 148.033333,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 25.62,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The sampled frames clearly feature Rosa Parks in archival video footage and photographs, perfectly illustrating her life and biography.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "51742559796da59466127c699ce3872fd1885f9854ed010feace496f3d3a896d",
-      "reviewed_at": 1793049378.2229226
-    },
-    {
-      "person": "Rosa Parks",
-      "source": {
-        "id": "archive:btvin-Rosa_Parks_a_Hero",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/btvin-Rosa_Parks_a_Hero/Rosa_Parks_a_Hero.mp4",
-        "source_url": "https://archive.org/details/btvin-Rosa_Parks_a_Hero",
-        "title": "Rosa Parks a Hero",
-        "description": "This is a documentary about Rosa Parks and why she is a hero. ['Batecholr Middle School - Batchelor Television', 'Indiana', 'Bloomington', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Batchelor Middle School', 'unsung hero', 'documentary', '2023']",
-        "creator": "Bloomington",
-        "license": "",
-        "subject": "['Batecholr Middle School - Batchelor Television', 'Indiana', 'Bloomington', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Batchelor Middle School', 'unsung hero', 'documentary', '2023']",
-        "runtime": "00:02:28",
-        "direct_subject": true,
-        "duration_hint": 148.033333,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 35.93,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The sampled frames clearly feature archival footage of Rosa Parks herself, including historical imagery of her being fingerprinted after her arrest, making it highly relevant and usable as biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "89e212515e35f63e24a3b84553f871f1eb6a82d5fcdc81aaf91fd0f219796205",
-      "reviewed_at": 1793049384.423697
-    },
-    {
-      "person": "Rosa Parks",
-      "source": {
-        "id": "archive:btvin-Rosa_Parks_a_Hero",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/btvin-Rosa_Parks_a_Hero/Rosa_Parks_a_Hero.mp4",
-        "source_url": "https://archive.org/details/btvin-Rosa_Parks_a_Hero",
-        "title": "Rosa Parks a Hero",
-        "description": "This is a documentary about Rosa Parks and why she is a hero. ['Batecholr Middle School - Batchelor Television', 'Indiana', 'Bloomington', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Batchelor Middle School', 'unsung hero', 'documentary', '2023']",
-        "creator": "Bloomington",
-        "license": "",
-        "subject": "['Batecholr Middle School - Batchelor Television', 'Indiana', 'Bloomington', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Batchelor Middle School', 'unsung hero', 'documentary', '2023']",
-        "runtime": "00:02:28",
-        "direct_subject": true,
-        "duration_hint": 148.033333,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 46.24,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The segment features real archival photographs and footage of Rosa Parks, including her iconic bus depiction and historical moments, directly illustrating her life and biography.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "b72276fdc34042fce04a756ddaa732e12e184cfcd738f13a24de87f2747078f5",
-      "reviewed_at": 1793049391.5753057
-    },
-    {
-      "person": "Rosa Parks",
-      "source": {
-        "id": "archive:btvin-Rosa_Parks_a_Hero",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/btvin-Rosa_Parks_a_Hero/Rosa_Parks_a_Hero.mp4",
-        "source_url": "https://archive.org/details/btvin-Rosa_Parks_a_Hero",
-        "title": "Rosa Parks a Hero",
-        "description": "This is a documentary about Rosa Parks and why she is a hero. ['Batecholr Middle School - Batchelor Television', 'Indiana', 'Bloomington', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Batchelor Middle School', 'unsung hero', 'documentary', '2023']",
-        "creator": "Bloomington",
-        "license": "",
-        "subject": "['Batecholr Middle School - Batchelor Television', 'Indiana', 'Bloomington', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Batchelor Middle School', 'unsung hero', 'documentary', '2023']",
-        "runtime": "00:02:28",
-        "direct_subject": true,
-        "duration_hint": 148.033333,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 56.55,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The video footage clearly shows Rosa Parks in archival photographs and historical context related to her life and civil rights activism, making it highly relevant and usable for a biographical short.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "638920afd1449e6b181f83d4e5294a07631475dab5ac6e200fc99b4a108a4b6c",
-      "reviewed_at": 1793049398.533777
-    },
-    {
-      "person": "Rosa Parks",
-      "source": {
-        "id": "archive:btvin-Rosa_Parks_a_Hero",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/btvin-Rosa_Parks_a_Hero/Rosa_Parks_a_Hero.mp4",
-        "source_url": "https://archive.org/details/btvin-Rosa_Parks_a_Hero",
-        "title": "Rosa Parks a Hero",
-        "description": "This is a documentary about Rosa Parks and why she is a hero. ['Batecholr Middle School - Batchelor Television', 'Indiana', 'Bloomington', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Batchelor Middle School', 'unsung hero', 'documentary', '2023']",
-        "creator": "Bloomington",
-        "license": "",
-        "subject": "['Batecholr Middle School - Batchelor Television', 'Indiana', 'Bloomington', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Batchelor Middle School', 'unsung hero', 'documentary', '2023']",
-        "runtime": "00:02:28",
-        "direct_subject": true,
-        "duration_hint": 148.033333,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 66.86,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The sampled frames clearly feature archival footage of Rosa Parks, making it suitable for biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "c30271291b60e65a75af619138623afeca8a11ae0afc2baa74175ee171f63831",
-      "reviewed_at": 1793049405.151731
-    },
-    {
-      "person": "Rosa Parks",
-      "source": {
-        "id": "archive:btvin-Rosa_Parks_a_Hero",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/btvin-Rosa_Parks_a_Hero/Rosa_Parks_a_Hero.mp4",
-        "source_url": "https://archive.org/details/btvin-Rosa_Parks_a_Hero",
-        "title": "Rosa Parks a Hero",
-        "description": "This is a documentary about Rosa Parks and why she is a hero. ['Batecholr Middle School - Batchelor Television', 'Indiana', 'Bloomington', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Batchelor Middle School', 'unsung hero', 'documentary', '2023']",
-        "creator": "Bloomington",
-        "license": "",
-        "subject": "['Batecholr Middle School - Batchelor Television', 'Indiana', 'Bloomington', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Batchelor Middle School', 'unsung hero', 'documentary', '2023']",
-        "runtime": "00:02:28",
-        "direct_subject": true,
-        "duration_hint": 148.033333,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 87.48,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The video segment contains archival footage featuring Rosa Parks clearly visible across multiple frames, serving as effective biographical illustration for her life and legacy.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "1f3da2a673526777389dd587d14aebaa697d922c3b2bdd4471b69392df608a48",
-      "reviewed_at": 1793049423.4977076
-    },
-    {
-      "person": "Rosa Parks",
-      "source": {
-        "id": "archive:btvin-Rosa_Parks_a_Hero",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/btvin-Rosa_Parks_a_Hero/Rosa_Parks_a_Hero.mp4",
-        "source_url": "https://archive.org/details/btvin-Rosa_Parks_a_Hero",
-        "title": "Rosa Parks a Hero",
-        "description": "This is a documentary about Rosa Parks and why she is a hero. ['Batecholr Middle School - Batchelor Television', 'Indiana', 'Bloomington', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Batchelor Middle School', 'unsung hero', 'documentary', '2023']",
-        "creator": "Bloomington",
-        "license": "",
-        "subject": "['Batecholr Middle School - Batchelor Television', 'Indiana', 'Bloomington', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Batchelor Middle School', 'unsung hero', 'documentary', '2023']",
-        "runtime": "00:02:28",
-        "direct_subject": true,
-        "duration_hint": 148.033333,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 97.79,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The sampled frames clearly feature archival documentary footage of Rosa Parks speaking and smiling, fitting the biographical illustration criteria.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "e3e063fdbba88e43b4edf440f82ac1d8a7f37a328b43187acc65d6b0dc325328",
-      "reviewed_at": 1793049430.6973028
-    },
-    {
-      "person": "A.P.J. Abdul Kalam",
-      "source": {
-        "id": "commons:82812902",
-        "provider": "Wikimedia Commons",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/En.Wikipedia-VideoWiki-A._P._J._Abdul_Kalam.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "source_url": "https://commons.wikimedia.org/wiki/File:En.Wikipedia-VideoWiki-A._P._J._Abdul_Kalam.webm",
-        "title": "File:En.Wikipedia-VideoWiki-A. P. J. Abdul Kalam.webm",
-        "description": "Wikipedia:VideoWiki/A._P._J._Abdul_Kalam",
-        "creator": "See script and authors listed in details below.",
-        "license": "Public domain",
-        "direct_subject": false,
-        "identity_score": 10.0,
-        "duration_hint": 258.269
-      },
-      "start": 117.74,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 7,
-        "reason": "The segment includes a depiction of A.P.J. Abdul Kalam on a postage stamp in the first frame, followed by historical archival imagery related to Indian defense and missile testing context. Although the subsequent frames show static aerial views of test sites, the segment provides valid biographical illustration for a documentary short.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "c92384bfe3f54f702cbd3050d7aaf507dc201b8ff63577669591d8ba1a06ac3f",
-      "reviewed_at": 1793119739.6809847
-    },
-    {
-      "person": "A.P.J. Abdul Kalam",
-      "source": {
-        "id": "commons:82812902",
-        "provider": "Wikimedia Commons",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/En.Wikipedia-VideoWiki-A._P._J._Abdul_Kalam.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "source_url": "https://commons.wikimedia.org/wiki/File:En.Wikipedia-VideoWiki-A._P._J._Abdul_Kalam.webm",
-        "title": "File:En.Wikipedia-VideoWiki-A. P. J. Abdul Kalam.webm",
-        "description": "Wikipedia:VideoWiki/A._P._J._Abdul_Kalam",
-        "creator": "See script and authors listed in details below.",
-        "license": "Public domain",
-        "direct_subject": false,
-        "identity_score": 10.0,
-        "duration_hint": 258.269
-      },
-      "start": 174.11,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The video footage shows A.P.J. Abdul Kalam speaking at a podium before an audience, with clear identity and good archival context. The final frame goes dark, but the initial frames clearly depict the subject.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "154550d66ec29af71dc4f9fbe3b0ebaa9f48d32b0c3a89b7a8e1ba91e407b8fd",
-      "reviewed_at": 1793119750.3804197
-    },
-    {
       "person": "Steve Wozniak",
       "source": {
         "id": "archive:steve-wozniak-computing",
@@ -13373,38 +12759,6 @@
     {
       "person": "Chuck Yeager",
       "source": {
-        "id": "archive:2359779-chuck-yeager-eerste-mens-door-de-geluidsbarriere",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/2359779-chuck-yeager-eerste-mens-door-de-geluidsbarriere/2359779-chuck-yeager-eerste-mens-door-de-geluidsbarriere.mp4",
-        "source_url": "https://archive.org/details/2359779-chuck-yeager-eerste-mens-door-de-geluidsbarriere",
-        "title": "Chuck Yeager: eerste mens door de geluidsbarrière",
-        "description": "Description (Dutch): Bekijk hier beelden van vluchten die Yeager maakte met de X1 in 1947 en 1948. De missies waren strikt geheim. De beelden kwamen pas later vrij. Description (English): View images of flights Yeager made with the X1 in 1947 and 1948. The missions were strictly secret. The images were released later. ['NOS', 'News']",
-        "creator": "NOS",
-        "license": "",
-        "subject": "['NOS', 'News']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 22.32,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": []
-      },
-      "start": 1.43,
-      "length": 8.0,
-      "verification": {
-        "person_visible": false,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The archival footage shows authentic historical scenes of Chuck Yeager's Bell X-1 rocket plane flights in 1947-1948, depicting the actual event and aircraft discussed in the narration, although Yeager's face is not clearly identifiable inside the cockpit.",
-        "usage": "direct_event"
-      },
-      "review_key": "e8f058db8bb3e875cbca5ea93cb2ee79cf3e310638ffb167210f06a06dd9ad79",
-      "reviewed_at": 1795704987.7692437
-    },
-    {
-      "person": "Chuck Yeager",
-      "source": {
         "id": "archive:40844c-chuck-yeager-sound-barrier-flight-vwr",
         "provider": "Internet Archive",
         "url": "https://archive.org/download/40844c-chuck-yeager-sound-barrier-flight-vwr/40844c%20Chuck%20Yeager%20Sound%20Barrier%20Flight_vwr.mp4",
@@ -14017,40 +13371,6 @@
     {
       "person": "Jacques Cousteau",
       "source": {
-        "id": "archive:Jacques_Cousteau-The_Undersea_World-Octopus_Octopus",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/Jacques_Cousteau-The_Undersea_World-Octopus_Octopus/The%20Undersea%20World%20of%20Jacques%20Cousteau%20-%20Octopus%2C%20Octopus.mp4",
-        "source_url": "https://archive.org/details/Jacques_Cousteau-The_Undersea_World-Octopus_Octopus",
-        "title": "The Undersea World of Jacques Cousteau: Octopus, Octopus",
-        "description": " ['Jacques Cousteau', 'Jacques-Yves Cousteau', 'ocean', 'octopus', 'documentary', 'sea', 'marine', 'Andy White', 'Metromedia Productions', 'Les Réquins Associés', 'Albert Falco', 'Frederick Dumas', 'Marshall Flaum', 'Leonard Rosenman', 'Michel Deloire', 'Pierre Goupil', 'Yves Omer', 'Jacques Renoir', 'John Soh', 'Lawrence E. Neiman', 'Rod Serling', 'The Cousteau Odyssey', 'mollusk', 'mollusca', 'molluscs', 'mollusks', 'phylum', 'invertebrate']",
-        "creator": "Jacques Cousteau",
-        "license": "",
-        "subject": "['Jacques Cousteau', 'Jacques-Yves Cousteau', 'ocean', 'octopus', 'documentary', 'sea', 'marine', 'Andy White', 'Metromedia Productions', 'Les Réquins Associés', 'Albert Falco', 'Frederick Dumas', 'Marshall Flaum', 'Leonard Rosenman', 'Michel Deloire', 'Pierre Goupil', 'Yves Omer', 'Jacques Renoir', 'John Soh', 'Lawrence E. Neiman', 'Rod Serling', 'The Cousteau Odyssey', 'mollusk', 'mollusca', 'molluscs', 'mollusks', 'phylum', 'invertebrate']",
-        "runtime": "02:06:56",
-        "direct_subject": true,
-        "duration_hint": 7616.124878,
-        "identity_score": 13.0,
-        "archival_signal": 1,
-        "alternate_urls": [
-          "https://archive.org/download/Jacques_Cousteau-The_Undersea_World-Octopus_Octopus/The%20Undersea%20World%20of%20Jacques%20Cousteau%20-%20Octopus%2C%20Octopus.ogv"
-        ]
-      },
-      "start": 4098.45,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The sampled frames clearly feature Jacques Cousteau handling marine life on a boat during his documentary series, perfectly matching the biographical subject and narration.",
-        "usage": "direct_event"
-      },
-      "review_key": "a086f0c51e09a94d301cececf671cb7f57175bec8b22dd7d0004b6d1af9d217e",
-      "reviewed_at": 1795705493.7372317
-    },
-    {
-      "person": "Jacques Cousteau",
-      "source": {
         "id": "archive:61824LandscapesOfSilence8mmMos",
         "provider": "Internet Archive",
         "url": "https://archive.org/download/61824LandscapesOfSilence8mmMos/61824%2BLandscapes%2BOf%2BSilence%2B8mm_mos.mp4",
@@ -14081,74 +13401,6 @@
       },
       "review_key": "5db01fa2bdb20b44d9c6b54e2757457a9a1c555ef71ea6804c807314463e1fa5",
       "reviewed_at": 1795705511.540875
-    },
-    {
-      "person": "Jacques Cousteau",
-      "source": {
-        "id": "archive:Jacques_Cousteau-The_Undersea_World-Octopus_Octopus",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/Jacques_Cousteau-The_Undersea_World-Octopus_Octopus/The%20Undersea%20World%20of%20Jacques%20Cousteau%20-%20Octopus%2C%20Octopus.mp4",
-        "source_url": "https://archive.org/details/Jacques_Cousteau-The_Undersea_World-Octopus_Octopus",
-        "title": "The Undersea World of Jacques Cousteau: Octopus, Octopus",
-        "description": " ['Jacques Cousteau', 'Jacques-Yves Cousteau', 'ocean', 'octopus', 'documentary', 'sea', 'marine', 'Andy White', 'Metromedia Productions', 'Les Réquins Associés', 'Albert Falco', 'Frederick Dumas', 'Marshall Flaum', 'Leonard Rosenman', 'Michel Deloire', 'Pierre Goupil', 'Yves Omer', 'Jacques Renoir', 'John Soh', 'Lawrence E. Neiman', 'Rod Serling', 'The Cousteau Odyssey', 'mollusk', 'mollusca', 'molluscs', 'mollusks', 'phylum', 'invertebrate']",
-        "creator": "Jacques Cousteau",
-        "license": "",
-        "subject": "['Jacques Cousteau', 'Jacques-Yves Cousteau', 'ocean', 'octopus', 'documentary', 'sea', 'marine', 'Andy White', 'Metromedia Productions', 'Les Réquins Associés', 'Albert Falco', 'Frederick Dumas', 'Marshall Flaum', 'Leonard Rosenman', 'Michel Deloire', 'Pierre Goupil', 'Yves Omer', 'Jacques Renoir', 'John Soh', 'Lawrence E. Neiman', 'Rod Serling', 'The Cousteau Odyssey', 'mollusk', 'mollusca', 'molluscs', 'mollusks', 'phylum', 'invertebrate']",
-        "runtime": "02:06:56",
-        "direct_subject": true,
-        "duration_hint": 7616.124878,
-        "identity_score": 13.0,
-        "archival_signal": 1,
-        "alternate_urls": [
-          "https://archive.org/download/Jacques_Cousteau-The_Undersea_World-Octopus_Octopus/The%20Undersea%20World%20of%20Jacques%20Cousteau%20-%20Octopus%2C%20Octopus.ogv"
-        ]
-      },
-      "start": 589.78,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The segment features authentic archival documentary footage of Jacques Cousteau diving with underwater equipment in the first two frames, followed by underwater footage of marine life (an octopus) from his series, directly illustrating his life's work.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "a40e4664a2aaf95516481d290cbd45a288330a3edab8f153593b2dd6bc13656b",
-      "reviewed_at": 1795705524.6822224
-    },
-    {
-      "person": "Jacques Cousteau",
-      "source": {
-        "id": "archive:Jacques_Cousteau-The_Undersea_World-Octopus_Octopus",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/Jacques_Cousteau-The_Undersea_World-Octopus_Octopus/The%20Undersea%20World%20of%20Jacques%20Cousteau%20-%20Octopus%2C%20Octopus.mp4",
-        "source_url": "https://archive.org/details/Jacques_Cousteau-The_Undersea_World-Octopus_Octopus",
-        "title": "The Undersea World of Jacques Cousteau: Octopus, Octopus",
-        "description": " ['Jacques Cousteau', 'Jacques-Yves Cousteau', 'ocean', 'octopus', 'documentary', 'sea', 'marine', 'Andy White', 'Metromedia Productions', 'Les Réquins Associés', 'Albert Falco', 'Frederick Dumas', 'Marshall Flaum', 'Leonard Rosenman', 'Michel Deloire', 'Pierre Goupil', 'Yves Omer', 'Jacques Renoir', 'John Soh', 'Lawrence E. Neiman', 'Rod Serling', 'The Cousteau Odyssey', 'mollusk', 'mollusca', 'molluscs', 'mollusks', 'phylum', 'invertebrate']",
-        "creator": "Jacques Cousteau",
-        "license": "",
-        "subject": "['Jacques Cousteau', 'Jacques-Yves Cousteau', 'ocean', 'octopus', 'documentary', 'sea', 'marine', 'Andy White', 'Metromedia Productions', 'Les Réquins Associés', 'Albert Falco', 'Frederick Dumas', 'Marshall Flaum', 'Leonard Rosenman', 'Michel Deloire', 'Pierre Goupil', 'Yves Omer', 'Jacques Renoir', 'John Soh', 'Lawrence E. Neiman', 'Rod Serling', 'The Cousteau Odyssey', 'mollusk', 'mollusca', 'molluscs', 'mollusks', 'phylum', 'invertebrate']",
-        "runtime": "02:06:56",
-        "direct_subject": true,
-        "duration_hint": 7616.124878,
-        "identity_score": 13.0,
-        "archival_signal": 1,
-        "alternate_urls": [
-          "https://archive.org/download/Jacques_Cousteau-The_Undersea_World-Octopus_Octopus/The%20Undersea%20World%20of%20Jacques%20Cousteau%20-%20Octopus%2C%20Octopus.ogv"
-        ]
-      },
-      "start": 1174.56,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The footage features genuine archival material of Jacques Cousteau handling an octopus on a boat from his documentary series, matching the biographical subject and narration.",
-        "usage": "direct_event"
-      },
-      "review_key": "543d8ea6d97ad8119ede53d62912c2f32cfda2464ba0eb81d84324699c117abb",
-      "reviewed_at": 1795705549.8998268
     },
     {
       "person": "Jacques Cousteau",
@@ -19109,6 +18361,815 @@
       },
       "review_key": "c3eb98a21eeb057f8a6c2044bbd9ec3de705166b1134983253fdf94dd8bbadc9",
       "reviewed_at": 1796201274.7032926
+    },
+    {
+      "person": "Babe Ruth",
+      "source": {
+        "id": "archive:babe-ruth-documentary-by-hbo",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/babe-ruth-documentary-by-hbo/Babe%20Ruth%20Documentary%20by%20HBO.mp4",
+        "source_url": "https://archive.org/details/babe-ruth-documentary-by-hbo",
+        "title": "Babe Ruth Documentary By HBO",
+        "description": "The life of Babe Ruth Babe Ruth baseball",
+        "creator": "HBO",
+        "license": "",
+        "subject": "Babe Ruth baseball",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 3551.481267,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/babe-ruth-documentary-by-hbo/A%20Night%20In%20Casablanca%20%281946%29.mp4",
+          "https://archive.org/download/babe-ruth-documentary-by-hbo/Brooklyn%20Dodgers%20-%20The%20Ghosts%20of%20Flatbush.mp4"
+        ]
+      },
+      "start": 1365.57,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The segment features authentic archival footage of Babe Ruth in various settings, including historical clips where he is clearly visible, making it highly relevant and usable for biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "5b48f1eacbe26fe41c78dfbc280da0406dc2ba56b80ae381066758e77a892099",
+      "reviewed_at": 1796567145.7783153
+    },
+    {
+      "person": "Babe Ruth",
+      "source": {
+        "id": "archive:babe-ruth-documentary-by-hbo",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/babe-ruth-documentary-by-hbo/Babe%20Ruth%20Documentary%20by%20HBO.mp4",
+        "source_url": "https://archive.org/details/babe-ruth-documentary-by-hbo",
+        "title": "Babe Ruth Documentary By HBO",
+        "description": "The life of Babe Ruth Babe Ruth baseball",
+        "creator": "HBO",
+        "license": "",
+        "subject": "Babe Ruth baseball",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 3551.481267,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/babe-ruth-documentary-by-hbo/A%20Night%20In%20Casablanca%20%281946%29.mp4",
+          "https://archive.org/download/babe-ruth-documentary-by-hbo/Brooklyn%20Dodgers%20-%20The%20Ghosts%20of%20Flatbush.mp4"
+        ]
+      },
+      "start": 1637.68,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The segment features real archival footage of Babe Ruth interacting with children in a gym setting, clearly identifiable in multiple frames, making it highly relevant and usable for a biographical short.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "5b830f9fb919bee7a667c4d1e1834e84acf4847950cdfeacea5de7c8b55c4e56",
+      "reviewed_at": 1796567151.6506119
+    },
+    {
+      "person": "Babe Ruth",
+      "source": {
+        "id": "archive:babe-ruth-documentary-by-hbo",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/babe-ruth-documentary-by-hbo/Babe%20Ruth%20Documentary%20by%20HBO.mp4",
+        "source_url": "https://archive.org/details/babe-ruth-documentary-by-hbo",
+        "title": "Babe Ruth Documentary By HBO",
+        "description": "The life of Babe Ruth Babe Ruth baseball",
+        "creator": "HBO",
+        "license": "",
+        "subject": "Babe Ruth baseball",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 3551.481267,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/babe-ruth-documentary-by-hbo/A%20Night%20In%20Casablanca%20%281946%29.mp4",
+          "https://archive.org/download/babe-ruth-documentary-by-hbo/Brooklyn%20Dodgers%20-%20The%20Ghosts%20of%20Flatbush.mp4"
+        ]
+      },
+      "start": 2181.91,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The segment features authentic historical archival footage of Babe Ruth batting and running the bases, perfectly illustrating his baseball career.",
+        "usage": "direct_event"
+      },
+      "review_key": "12b1fad5bf30d1eae5c521de845c0ad0bee3986139d651d41a0dba875b928207",
+      "reviewed_at": 1796567158.5014224
+    },
+    {
+      "person": "Babe Ruth",
+      "source": {
+        "id": "archive:babe-ruth-documentary-by-hbo",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/babe-ruth-documentary-by-hbo/Babe%20Ruth%20Documentary%20by%20HBO.mp4",
+        "source_url": "https://archive.org/details/babe-ruth-documentary-by-hbo",
+        "title": "Babe Ruth Documentary By HBO",
+        "description": "The life of Babe Ruth Babe Ruth baseball",
+        "creator": "HBO",
+        "license": "",
+        "subject": "Babe Ruth baseball",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 3551.481267,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/babe-ruth-documentary-by-hbo/A%20Night%20In%20Casablanca%20%281946%29.mp4",
+          "https://archive.org/download/babe-ruth-documentary-by-hbo/Brooklyn%20Dodgers%20-%20The%20Ghosts%20of%20Flatbush.mp4"
+        ]
+      },
+      "start": 2454.03,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "Babe Ruth is clearly visible in the first four archival frames in his Yankees uniform, while the fifth frame shows an interviewee discussing his life, which is standard documentary format.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "6a547989836001bea649ee6a14fa754bd2876536838b34920f3e6af7e71fe54d",
+      "reviewed_at": 1796567169.6038437
+    },
+    {
+      "person": "Babe Ruth",
+      "source": {
+        "id": "archive:babe-ruth-documentary-by-hbo",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/babe-ruth-documentary-by-hbo/Babe%20Ruth%20Documentary%20by%20HBO.mp4",
+        "source_url": "https://archive.org/details/babe-ruth-documentary-by-hbo",
+        "title": "Babe Ruth Documentary By HBO",
+        "description": "The life of Babe Ruth Babe Ruth baseball",
+        "creator": "HBO",
+        "license": "",
+        "subject": "Babe Ruth baseball",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 3551.481267,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/babe-ruth-documentary-by-hbo/A%20Night%20In%20Casablanca%20%281946%29.mp4",
+          "https://archive.org/download/babe-ruth-documentary-by-hbo/Brooklyn%20Dodgers%20-%20The%20Ghosts%20of%20Flatbush.mp4"
+        ]
+      },
+      "start": 2726.14,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The archival footage clearly shows Babe Ruth participating in promotional or exhibition events and running the bases, providing genuine historical context and visual illustration for a biography short.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "9cd092d9ef9fd163390160998f40dd09898025fcd5c816d92ed05db61357a447",
+      "reviewed_at": 1796567176.144578
+    },
+    {
+      "person": "Babe Ruth",
+      "source": {
+        "id": "archive:babe-ruth-documentary-by-hbo",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/babe-ruth-documentary-by-hbo/Babe%20Ruth%20Documentary%20by%20HBO.mp4",
+        "source_url": "https://archive.org/details/babe-ruth-documentary-by-hbo",
+        "title": "Babe Ruth Documentary By HBO",
+        "description": "The life of Babe Ruth Babe Ruth baseball",
+        "creator": "HBO",
+        "license": "",
+        "subject": "Babe Ruth baseball",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 3551.481267,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/babe-ruth-documentary-by-hbo/A%20Night%20In%20Casablanca%20%281946%29.mp4",
+          "https://archive.org/download/babe-ruth-documentary-by-hbo/Brooklyn%20Dodgers%20-%20The%20Ghosts%20of%20Flatbush.mp4"
+        ]
+      },
+      "start": 2998.25,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The segment features authentic historical archival footage showing Babe Ruth interacting with fans and speaking at a stadium event, making it highly relevant and usable for a biographical short.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "0a04b9cfffde765e13e68e9068d63de9a815adc373b166feffbcc2f957b9de79",
+      "reviewed_at": 1796567182.6366668
+    },
+    {
+      "person": "R. D. Burman",
+      "source": {
+        "id": "archive:KishoreKumarSentimentalMoodsMusicRahulDevBurman",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/KishoreKumarSentimentalMoodsMusicRahulDevBurman/Kishore%20Kumar%20Sentimental%20Moods%20Music%20Rahul%20Dev%20Burman.mp4",
+        "source_url": "https://archive.org/details/KishoreKumarSentimentalMoodsMusicRahulDevBurman",
+        "title": "R D Burman -5",
+        "description": "R D Burman -5 R D Burman -5",
+        "creator": "",
+        "license": "",
+        "subject": "R D Burman -5",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 306.872206,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/KishoreKumarSentimentalMoodsMusicRahulDevBurman/Main%20Laila%20Ka%20Majnu%2C%20Dharmendra%2C%20Kishore%20Kumar%20-%20Azaad%20Song.mp4",
+          "https://archive.org/download/KishoreKumarSentimentalMoodsMusicRahulDevBurman/Kiski%20Sadayen%20-%20Kishore%20Kumar%2C%20Asha%20Bhosle%2C%20Red%20Rose%20Romantic%20Song.mp4"
+        ]
+      },
+      "start": 162.7,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 6,
+        "reason": "The footage shows R.D. Burman acting in a scene inside a bedroom, providing biographical illustration of his multifaceted artistic involvement, though not directly documenting a specific historical event.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "6e0a2a8ee5783aed937bd295ce7478965abd867da4890acfcb6602495e23dd88",
+      "reviewed_at": 1796567453.8934972
+    },
+    {
+      "person": "R. D. Burman",
+      "source": {
+        "id": "archive:KishoreKumarSentimentalMoodsMusicRahulDevBurman",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/KishoreKumarSentimentalMoodsMusicRahulDevBurman/Kishore%20Kumar%20Sentimental%20Moods%20Music%20Rahul%20Dev%20Burman.mp4",
+        "source_url": "https://archive.org/details/KishoreKumarSentimentalMoodsMusicRahulDevBurman",
+        "title": "R D Burman -5",
+        "description": "R D Burman -5 R D Burman -5",
+        "creator": "",
+        "license": "",
+        "subject": "R D Burman -5",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 306.872206,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/KishoreKumarSentimentalMoodsMusicRahulDevBurman/Main%20Laila%20Ka%20Majnu%2C%20Dharmendra%2C%20Kishore%20Kumar%20-%20Azaad%20Song.mp4",
+          "https://archive.org/download/KishoreKumarSentimentalMoodsMusicRahulDevBurman/Kiski%20Sadayen%20-%20Kishore%20Kumar%2C%20Asha%20Bhosle%2C%20Red%20Rose%20Romantic%20Song.mp4"
+        ]
+      },
+      "start": 27.53,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The sampled frames clearly feature R. D. Burman in archival footage, making it suitable as biographical illustration for a short about his life.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "c4f2c684675ab883506c69f6e7fbb9d921786bfc5b718c61e148f1720ec5cd2f",
+      "reviewed_at": 1796567544.0223112
+    },
+    {
+      "person": "Jacques Cousteau",
+      "source": {
+        "id": "archive:Jacques_Cousteau-The_Undersea_World-Octopus_Octopus",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/Jacques_Cousteau-The_Undersea_World-Octopus_Octopus/The%20Undersea%20World%20of%20Jacques%20Cousteau%20-%20Octopus%2C%20Octopus.mp4",
+        "source_url": "https://archive.org/details/Jacques_Cousteau-The_Undersea_World-Octopus_Octopus",
+        "title": "The Undersea World of Jacques Cousteau: Octopus, Octopus",
+        "description": " ['Jacques Cousteau', 'Jacques-Yves Cousteau', 'ocean', 'octopus', 'documentary', 'sea', 'marine', 'Andy White', 'Metromedia Productions', 'Les Réquins Associés', 'Albert Falco', 'Frederick Dumas', 'Marshall Flaum', 'Leonard Rosenman', 'Michel Deloire', 'Pierre Goupil', 'Yves Omer', 'Jacques Renoir', 'John Soh', 'Lawrence E. Neiman', 'Rod Serling', 'The Cousteau Odyssey', 'mollusk', 'mollusca', 'molluscs', 'mollusks', 'phylum', 'invertebrate']",
+        "creator": "Jacques Cousteau",
+        "license": "",
+        "subject": "['Jacques Cousteau', 'Jacques-Yves Cousteau', 'ocean', 'octopus', 'documentary', 'sea', 'marine', 'Andy White', 'Metromedia Productions', 'Les Réquins Associés', 'Albert Falco', 'Frederick Dumas', 'Marshall Flaum', 'Leonard Rosenman', 'Michel Deloire', 'Pierre Goupil', 'Yves Omer', 'Jacques Renoir', 'John Soh', 'Lawrence E. Neiman', 'Rod Serling', 'The Cousteau Odyssey', 'mollusk', 'mollusca', 'molluscs', 'mollusks', 'phylum', 'invertebrate']",
+        "runtime": "02:06:56",
+        "direct_subject": true,
+        "duration_hint": 7616.124878,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/Jacques_Cousteau-The_Undersea_World-Octopus_Octopus/The%20Undersea%20World%20of%20Jacques%20Cousteau%20-%20Octopus%2C%20Octopus.ogv"
+        ]
+      },
+      "start": 4098.45,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The footage clearly shows Jacques Cousteau handling an octopus aboard a boat, perfectly matching the biographical subject and archival documentary context.",
+        "usage": "direct_event"
+      },
+      "review_key": "7a13d1932beec691a39830437463f875c86d75e99037cba92b6028c044d05948",
+      "reviewed_at": 1796567730.713314
+    },
+    {
+      "person": "Jacques Cousteau",
+      "source": {
+        "id": "archive:Jacques_Cousteau-The_Undersea_World-Octopus_Octopus",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/Jacques_Cousteau-The_Undersea_World-Octopus_Octopus/The%20Undersea%20World%20of%20Jacques%20Cousteau%20-%20Octopus%2C%20Octopus.mp4",
+        "source_url": "https://archive.org/details/Jacques_Cousteau-The_Undersea_World-Octopus_Octopus",
+        "title": "The Undersea World of Jacques Cousteau: Octopus, Octopus",
+        "description": " ['Jacques Cousteau', 'Jacques-Yves Cousteau', 'ocean', 'octopus', 'documentary', 'sea', 'marine', 'Andy White', 'Metromedia Productions', 'Les Réquins Associés', 'Albert Falco', 'Frederick Dumas', 'Marshall Flaum', 'Leonard Rosenman', 'Michel Deloire', 'Pierre Goupil', 'Yves Omer', 'Jacques Renoir', 'John Soh', 'Lawrence E. Neiman', 'Rod Serling', 'The Cousteau Odyssey', 'mollusk', 'mollusca', 'molluscs', 'mollusks', 'phylum', 'invertebrate']",
+        "creator": "Jacques Cousteau",
+        "license": "",
+        "subject": "['Jacques Cousteau', 'Jacques-Yves Cousteau', 'ocean', 'octopus', 'documentary', 'sea', 'marine', 'Andy White', 'Metromedia Productions', 'Les Réquins Associés', 'Albert Falco', 'Frederick Dumas', 'Marshall Flaum', 'Leonard Rosenman', 'Michel Deloire', 'Pierre Goupil', 'Yves Omer', 'Jacques Renoir', 'John Soh', 'Lawrence E. Neiman', 'Rod Serling', 'The Cousteau Odyssey', 'mollusk', 'mollusca', 'molluscs', 'mollusks', 'phylum', 'invertebrate']",
+        "runtime": "02:06:56",
+        "direct_subject": true,
+        "duration_hint": 7616.124878,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/Jacques_Cousteau-The_Undersea_World-Octopus_Octopus/The%20Undersea%20World%20of%20Jacques%20Cousteau%20-%20Octopus%2C%20Octopus.ogv"
+        ]
+      },
+      "start": 589.78,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The video segment clearly shows Jacques Cousteau diving with underwater diving gear in the first two frames, followed by archival footage of marine life (an octopus) from his documentary series, perfectly illustrating his life's work and expeditions.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "f30ad6e6915d1d3529143e2bc5f5c13f64888b7ad37b273fb9e5cea8ed341a3a",
+      "reviewed_at": 1796567743.0519757
+    },
+    {
+      "person": "Jacques Cousteau",
+      "source": {
+        "id": "archive:Jacques_Cousteau-The_Undersea_World-Octopus_Octopus",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/Jacques_Cousteau-The_Undersea_World-Octopus_Octopus/The%20Undersea%20World%20of%20Jacques%20Cousteau%20-%20Octopus%2C%20Octopus.mp4",
+        "source_url": "https://archive.org/details/Jacques_Cousteau-The_Undersea_World-Octopus_Octopus",
+        "title": "The Undersea World of Jacques Cousteau: Octopus, Octopus",
+        "description": " ['Jacques Cousteau', 'Jacques-Yves Cousteau', 'ocean', 'octopus', 'documentary', 'sea', 'marine', 'Andy White', 'Metromedia Productions', 'Les Réquins Associés', 'Albert Falco', 'Frederick Dumas', 'Marshall Flaum', 'Leonard Rosenman', 'Michel Deloire', 'Pierre Goupil', 'Yves Omer', 'Jacques Renoir', 'John Soh', 'Lawrence E. Neiman', 'Rod Serling', 'The Cousteau Odyssey', 'mollusk', 'mollusca', 'molluscs', 'mollusks', 'phylum', 'invertebrate']",
+        "creator": "Jacques Cousteau",
+        "license": "",
+        "subject": "['Jacques Cousteau', 'Jacques-Yves Cousteau', 'ocean', 'octopus', 'documentary', 'sea', 'marine', 'Andy White', 'Metromedia Productions', 'Les Réquins Associés', 'Albert Falco', 'Frederick Dumas', 'Marshall Flaum', 'Leonard Rosenman', 'Michel Deloire', 'Pierre Goupil', 'Yves Omer', 'Jacques Renoir', 'John Soh', 'Lawrence E. Neiman', 'Rod Serling', 'The Cousteau Odyssey', 'mollusk', 'mollusca', 'molluscs', 'mollusks', 'phylum', 'invertebrate']",
+        "runtime": "02:06:56",
+        "direct_subject": true,
+        "duration_hint": 7616.124878,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/Jacques_Cousteau-The_Undersea_World-Octopus_Octopus/The%20Undersea%20World%20of%20Jacques%20Cousteau%20-%20Octopus%2C%20Octopus.ogv"
+        ]
+      },
+      "start": 1174.56,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The footage shows Jacques Cousteau handling an octopus on a boat from his documentary series, making it highly relevant and authentic archive material.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "3dee2e531d3a23f4a8c4bc8924be3184d8efbea67edc498eb9a68892fc07c54e",
+      "reviewed_at": 1796567768.2292144
+    },
+    {
+      "person": "Jacques Cousteau",
+      "source": {
+        "id": "archive:whales_201705",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/whales_201705/whales_201705.mp4",
+        "source_url": "https://archive.org/details/whales_201705",
+        "title": "The Undersea World of Jacques Cousteau: Whales",
+        "description": "CLICK HERE TO SEE THE STUDY GUIDE FOR THIS FILM During the past sixty millions years, the whale evolved from a seagoing animal to a land animal. More recently, it has reversed the process and reentered the sea. The whale is the largest animal to ever evolve on the Earth. The purpose of the cruise of the Calypso in this film is to gather data on the biology, physiology and natural history of this remarkable animal. Divers film, for the first time, giant finback whales underwater. They also attach marking buoys to try to track the migratory patterns of the whale. Underwater listening devices are used to record the peculiar sounds produced by whales. Whales",
+        "creator": "Metromedia Producers Corporation",
+        "license": "",
+        "subject": "Whales",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 3085.541667,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/whales_201705/whales_201705.ogv"
+        ]
+      },
+      "start": 950.09,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "Jacques Cousteau is clearly visible in the archival footage from his documentary series, making it directly relevant biographical footage.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "af0dad82ae40a056963c757980e1262da18825c4779195392fa8fce93d684586",
+      "reviewed_at": 1796567797.9536278
+    },
+    {
+      "person": "Jacques Cousteau",
+      "source": {
+        "id": "archive:the-three-worlds-jacques-cousteau",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/the-three-worlds-jacques-cousteau/Voyage%20to%20the%20End%20of%20the%20Earth%20%281981%29.mp4",
+        "source_url": "https://archive.org/details/the-three-worlds-jacques-cousteau",
+        "title": "The Three Worlds of Jacques Cousteau",
+        "description": "Three movies from Jacques-Yves Cousteau: - The Silent World (1956) (French: Le monde du silence) - World Without Sun (1964) (French: Le monde sans soleil) - Voyage to the End of the Earth (1981) (French: Voyage au bout du monde) 1080p, H.265 10-bit (Q22), AC3 mono sound in English and French. MKV files: https://archive.org/download/the-three-worlds-jacques-cousteau ['Jacques Cousteau', 'The Silent World', 'Le monde du silence', 'World Without Sun', 'Le monde sans soleil', 'Voyage to the End of the Earth', 'Voyage au bout du monde', 'Calypso', 'Jacques-Yves Cousteau']",
+        "creator": "",
+        "license": "",
+        "subject": "['Jacques Cousteau', 'The Silent World', 'Le monde du silence', 'World Without Sun', 'Le monde sans soleil', 'Voyage to the End of the Earth', 'Voyage au bout du monde', 'Calypso', 'Jacques-Yves Cousteau']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 5800.0,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/the-three-worlds-jacques-cousteau/World%20Without%20Sun%20%281964%29.mp4",
+          "https://archive.org/download/the-three-worlds-jacques-cousteau/The%20Silent%20World%20%281956%29.mp4"
+        ]
+      },
+      "start": 3120.54,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The segment features authentic archival documentary footage of Jacques Cousteau (clearly identifiable wearing headset/red vest in frame 4) during an expedition in icy polar waters aboard a small boat from the Calypso, directly illustrating his life and exploratory work.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "5d28f680ef9a196301b624788995cacbba15501d53971ce0ca942b437e8b9167",
+      "reviewed_at": 1796567921.016888
+    },
+    {
+      "person": "Jacques Cousteau",
+      "source": {
+        "id": "archive:the-three-worlds-jacques-cousteau",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/the-three-worlds-jacques-cousteau/Voyage%20to%20the%20End%20of%20the%20Earth%20%281981%29.mp4",
+        "source_url": "https://archive.org/details/the-three-worlds-jacques-cousteau",
+        "title": "The Three Worlds of Jacques Cousteau",
+        "description": "Three movies from Jacques-Yves Cousteau: - The Silent World (1956) (French: Le monde du silence) - World Without Sun (1964) (French: Le monde sans soleil) - Voyage to the End of the Earth (1981) (French: Voyage au bout du monde) 1080p, H.265 10-bit (Q22), AC3 mono sound in English and French. MKV files: https://archive.org/download/the-three-worlds-jacques-cousteau ['Jacques Cousteau', 'The Silent World', 'Le monde du silence', 'World Without Sun', 'Le monde sans soleil', 'Voyage to the End of the Earth', 'Voyage au bout du monde', 'Calypso', 'Jacques-Yves Cousteau']",
+        "creator": "",
+        "license": "",
+        "subject": "['Jacques Cousteau', 'The Silent World', 'Le monde du silence', 'World Without Sun', 'Le monde sans soleil', 'Voyage to the End of the Earth', 'Voyage au bout du monde', 'Calypso', 'Jacques-Yves Cousteau']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 5800.0,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/the-three-worlds-jacques-cousteau/World%20Without%20Sun%20%281964%29.mp4",
+          "https://archive.org/download/the-three-worlds-jacques-cousteau/The%20Silent%20World%20%281956%29.mp4"
+        ]
+      },
+      "start": 5.0,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The frames show archival documentary footage from Jacques Cousteau's expeditions featuring the Calypso and crew members, with Jacques Cousteau clearly identifiable in multiple frames (wearing the iconic red beanie).",
+        "usage": "direct_event"
+      },
+      "review_key": "2c28f5034a85368e3fa275ca67e9583cd96cf7a11d270d4d4dfb96e63f861ffb",
+      "reviewed_at": 1796567963.4838023
+    },
+    {
+      "person": "Jacques Cousteau",
+      "source": {
+        "id": "archive:the-three-worlds-jacques-cousteau",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/the-three-worlds-jacques-cousteau/Voyage%20to%20the%20End%20of%20the%20Earth%20%281981%29.mp4",
+        "source_url": "https://archive.org/details/the-three-worlds-jacques-cousteau",
+        "title": "The Three Worlds of Jacques Cousteau",
+        "description": "Three movies from Jacques-Yves Cousteau: - The Silent World (1956) (French: Le monde du silence) - World Without Sun (1964) (French: Le monde sans soleil) - Voyage to the End of the Earth (1981) (French: Voyage au bout du monde) 1080p, H.265 10-bit (Q22), AC3 mono sound in English and French. MKV files: https://archive.org/download/the-three-worlds-jacques-cousteau ['Jacques Cousteau', 'The Silent World', 'Le monde du silence', 'World Without Sun', 'Le monde sans soleil', 'Voyage to the End of the Earth', 'Voyage au bout du monde', 'Calypso', 'Jacques-Yves Cousteau']",
+        "creator": "",
+        "license": "",
+        "subject": "['Jacques Cousteau', 'The Silent World', 'Le monde du silence', 'World Without Sun', 'Le monde sans soleil', 'Voyage to the End of the Earth', 'Voyage au bout du monde', 'Calypso', 'Jacques-Yves Cousteau']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 5800.0,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/the-three-worlds-jacques-cousteau/World%20Without%20Sun%20%281964%29.mp4",
+          "https://archive.org/download/the-three-worlds-jacques-cousteau/The%20Silent%20World%20%281956%29.mp4"
+        ]
+      },
+      "start": 450.08,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 6,
+        "reason": "The video features archival documentary footage showing Jacques Cousteau in polar gear, appearing clearly in the first frame, suitable for biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "b1b3a0db03328122c46c581625ef725522f748b766f88aad087d381209254129",
+      "reviewed_at": 1796567968.1254673
+    },
+    {
+      "person": "Chuck Yeager",
+      "source": {
+        "id": "archive:2359779-chuck-yeager-eerste-mens-door-de-geluidsbarriere",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/2359779-chuck-yeager-eerste-mens-door-de-geluidsbarriere/2359779-chuck-yeager-eerste-mens-door-de-geluidsbarriere.mp4",
+        "source_url": "https://archive.org/details/2359779-chuck-yeager-eerste-mens-door-de-geluidsbarriere",
+        "title": "Chuck Yeager: eerste mens door de geluidsbarrière",
+        "description": "Description (Dutch): Bekijk hier beelden van vluchten die Yeager maakte met de X1 in 1947 en 1948. De missies waren strikt geheim. De beelden kwamen pas later vrij. Description (English): View images of flights Yeager made with the X1 in 1947 and 1948. The missions were strictly secret. The images were released later. ['NOS', 'News']",
+        "creator": "NOS",
+        "license": "",
+        "subject": "['NOS', 'News']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 22.32,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 1.43,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The video segment shows authentic historical archival footage of Chuck Yeager entering and operating the Bell X-1 cockpit and flying the aircraft during his record missions, aligning directly with the biographical narration.",
+        "usage": "direct_event"
+      },
+      "review_key": "09efdbf6f96f4aa9bc364c64af8ebf54ba04678133f18db9f1ebebcf8c8eb3b3",
+      "reviewed_at": 1796568076.9025419
+    },
+    {
+      "person": "Orson Welles",
+      "source": {
+        "id": "archive:bbc-co-uk-p00p8d76",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/bbc-co-uk-p00p8d76/p00p8d76.mp4",
+        "source_url": "https://archive.org/details/bbc-co-uk-p00p8d76",
+        "title": "BBC - Press Conference, Orson Welles, Violence and Youth",
+        "description": "Orson Welles discusses the effect of violent films on young people. Source: https://www.bbc.co.uk/programmes/p00p8d6x Uploader: tubeup.py ['BBCCoUk', 'video']",
+        "creator": "tubeup.py",
+        "license": "",
+        "subject": "['BBCCoUk', 'video']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 107.2,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": []
+      },
+      "start": 51.6,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The footage features archival video of Orson Welles speaking in an interview/press conference setting, making it suitable as biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "931c2de3b4293ca659e4765734befcec925432176e624e12a365aba6b28ff9d9",
+      "reviewed_at": 1796568995.352348
+    },
+    {
+      "person": "Orson Welles",
+      "source": {
+        "id": "archive:bbc-co-uk-p00p8d76",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/bbc-co-uk-p00p8d76/p00p8d76.mp4",
+        "source_url": "https://archive.org/details/bbc-co-uk-p00p8d76",
+        "title": "BBC - Press Conference, Orson Welles, Violence and Youth",
+        "description": "Orson Welles discusses the effect of violent films on young people. Source: https://www.bbc.co.uk/programmes/p00p8d6x Uploader: tubeup.py ['BBCCoUk', 'video']",
+        "creator": "tubeup.py",
+        "license": "",
+        "subject": "['BBCCoUk', 'video']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 107.2,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": []
+      },
+      "start": 5.0,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 7.0,
+        "reason": "The footage features archival video of Orson Welles speaking in an interview setting, providing good biographical illustration material, though the video quality is slightly soft and low contrast.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "b5f3a155406a9a8f6333856792958006f97c437f5e333f4a91fd2e46f3ed6a09",
+      "reviewed_at": 1796569080.9470296
+    },
+    {
+      "person": "Orson Welles",
+      "source": {
+        "id": "archive:bbc-co-uk-p00p8d76",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/bbc-co-uk-p00p8d76/p00p8d76.mp4",
+        "source_url": "https://archive.org/details/bbc-co-uk-p00p8d76",
+        "title": "BBC - Press Conference, Orson Welles, Violence and Youth",
+        "description": "Orson Welles discusses the effect of violent films on young people. Source: https://www.bbc.co.uk/programmes/p00p8d6x Uploader: tubeup.py ['BBCCoUk', 'video']",
+        "creator": "tubeup.py",
+        "license": "",
+        "subject": "['BBCCoUk', 'video']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 107.2,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": []
+      },
+      "start": 14.32,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The sampled frames feature genuine archival video footage of Orson Welles speaking during a BBC press conference. Although the first three frames show another speaker/interviewer, Orson Welles is clearly identifiable in frames four and five.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "55266955cbab2460f1d9616fcfd214117d5ccb8b4246934a263b276588f30d19",
+      "reviewed_at": 1796569091.5094843
+    },
+    {
+      "person": "Orson Welles",
+      "source": {
+        "id": "archive:bbc-co-uk-p00p8d76",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/bbc-co-uk-p00p8d76/p00p8d76.mp4",
+        "source_url": "https://archive.org/details/bbc-co-uk-p00p8d76",
+        "title": "BBC - Press Conference, Orson Welles, Violence and Youth",
+        "description": "Orson Welles discusses the effect of violent films on young people. Source: https://www.bbc.co.uk/programmes/p00p8d6x Uploader: tubeup.py ['BBCCoUk', 'video']",
+        "creator": "tubeup.py",
+        "license": "",
+        "subject": "['BBCCoUk', 'video']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 107.2,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": []
+      },
+      "start": 23.64,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The sampled frames clearly feature archival footage of Orson Welles speaking during a BBC press conference, making it authentic and directly usable as biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "8bc0792e7e5b5cb437eb598fa9086e4e4b6b69ab3fc7d0bfb06a8192e345d47f",
+      "reviewed_at": 1796569109.9043503
+    },
+    {
+      "person": "Orson Welles",
+      "source": {
+        "id": "archive:bbc-co-uk-p00p8d76",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/bbc-co-uk-p00p8d76/p00p8d76.mp4",
+        "source_url": "https://archive.org/details/bbc-co-uk-p00p8d76",
+        "title": "BBC - Press Conference, Orson Welles, Violence and Youth",
+        "description": "Orson Welles discusses the effect of violent films on young people. Source: https://www.bbc.co.uk/programmes/p00p8d6x Uploader: tubeup.py ['BBCCoUk', 'video']",
+        "creator": "tubeup.py",
+        "license": "",
+        "subject": "['BBCCoUk', 'video']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 107.2,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": []
+      },
+      "start": 32.96,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The video shows authentic archival footage of Orson Welles speaking in a press interview setting, making it suitable for biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "df71bfc651e1f618f1ab02eb7b47af76475602a08017814ebfcc387ad0da6da0",
+      "reviewed_at": 1796569186.7867565
+    },
+    {
+      "person": "Orson Welles",
+      "source": {
+        "id": "archive:bbc-co-uk-p00p8d76",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/bbc-co-uk-p00p8d76/p00p8d76.mp4",
+        "source_url": "https://archive.org/details/bbc-co-uk-p00p8d76",
+        "title": "BBC - Press Conference, Orson Welles, Violence and Youth",
+        "description": "Orson Welles discusses the effect of violent films on young people. Source: https://www.bbc.co.uk/programmes/p00p8d6x Uploader: tubeup.py ['BBCCoUk', 'video']",
+        "creator": "tubeup.py",
+        "license": "",
+        "subject": "['BBCCoUk', 'video']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 107.2,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": []
+      },
+      "start": 42.28,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The video features genuine archival footage of Orson Welles speaking in an interview/press conference setting, perfectly suitable as biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "0d84391c54a684e0a1e59739e3b20246235d357353c61b5a234315ecd3e03517",
+      "reviewed_at": 1796569271.7762463
+    },
+    {
+      "person": "Orson Welles",
+      "source": {
+        "id": "archive:orson-welles-documentary",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/orson-welles-documentary/Orson%20Welles%20documentary.mp4",
+        "source_url": "https://archive.org/details/orson-welles-documentary",
+        "title": "Interview - Orson Welles, Documentary",
+        "description": "interview interview",
+        "creator": "",
+        "license": "",
+        "subject": "interview",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 8349.766667,
+        "identity_score": 13.0,
+        "archival_signal": 2,
+        "alternate_urls": []
+      },
+      "start": 7058.34,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8.0,
+        "reason": "The video features genuine archival interview footage of Orson Welles speaking, making it suitable as biographical illustration for a documentary short.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "b3c09c3e7f93082eb7b394bf0e3374d35bee7c306a15a077b5192a82303d21df",
+      "reviewed_at": 1796569276.377078
+    },
+    {
+      "person": "Orson Welles",
+      "source": {
+        "id": "archive:bbc-co-uk-p00p8d76",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/bbc-co-uk-p00p8d76/p00p8d76.mp4",
+        "source_url": "https://archive.org/details/bbc-co-uk-p00p8d76",
+        "title": "BBC - Press Conference, Orson Welles, Violence and Youth",
+        "description": "Orson Welles discusses the effect of violent films on young people. Source: https://www.bbc.co.uk/programmes/p00p8d6x Uploader: tubeup.py ['BBCCoUk', 'video']",
+        "creator": "tubeup.py",
+        "license": "",
+        "subject": "['BBCCoUk', 'video']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 107.2,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": []
+      },
+      "start": 60.92,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The footage features genuine historical interview footage of Orson Welles speaking, making it usable as biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "535e79a0f194d250faa9f2b74f181409d794704d5823c7fc65aa7f2261625780",
+      "reviewed_at": 1796569287.358892
     }
   ]
 }

@@ -38032,5 +38032,17 @@
     "hook_type": "impossible_odds",
     "story_format": "one_decision",
     "published_at": "2026-12-02T08:56:19Z"
+  },
+  {
+    "video_id": "eLtLV6dtU2c",
+    "topic": "Orson Welles: Before revolutionizing Hollywood with Citizen Kane, a twenty-three-year-old theater prodigy sent a nation into panic with a radio drama.",
+    "pillar": "before_they_were_famous",
+    "person": "Orson Welles",
+    "title": "Before the Fame: Orson Welles",
+    "workdir": "output/interactive/1796569519",
+    "latest": {},
+    "snapshots": [],
+    "hook_type": "before_they_were_famous",
+    "story_format": "before_they_were_famous"
   }
 ]

@@ -1,0 +1,63 @@
+name: Wisdom Shorts CI
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "everyday_wisdom_shorts.py"
+      - "tests/test_wisdom_outage_fallback.py"
+      - "tests/test_everyday_wisdom_feedback.py"
+      - "tests/test_wisdom_recovery.py"
+      - ".github/workflows/wisdom-shorts.yml"
+      - ".github/workflows/wisdom-ci.yml"
+  pull_request:
+    paths:
+      - "everyday_wisdom_shorts.py"
+      - "tests/test_wisdom_outage_fallback.py"
+      - "tests/test_everyday_wisdom_feedback.py"
+      - "tests/test_wisdom_recovery.py"
+      - ".github/workflows/wisdom-shorts.yml"
+      - ".github/workflows/wisdom-ci.yml"
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: wisdom-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  wisdom-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install \
+            "pytest>=8.0.0" \
+            "google-genai>=1.30.0" \
+            "google-api-python-client>=2.130.0" \
+            "google-auth>=2.29.0" \
+            "requests>=2.31.0" \
+            "kokoro>=0.9.4"
+
+      - name: Compile Wisdom pipeline
+        run: python -m py_compile everyday_wisdom_shorts.py
+
+      - name: Run Wisdom recovery and feedback tests
+        run: |
+          python -m pytest -q \
+            tests/test_wisdom_outage_fallback.py \
+            tests/test_everyday_wisdom_feedback.py \
+            tests/test_wisdom_recovery.py

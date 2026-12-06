@@ -11,6 +11,8 @@ from pathlib import Path
 from datetime import datetime, timezone
 
 import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 from google import genai
 from google.genai import types
 from googleapiclient.discovery import build
@@ -23,6 +25,24 @@ VIDEO_DIR = RUN_ROOT / "stock"
 VIDEO_DIR.mkdir(parents=True, exist_ok=True)
 
 PEXELS_URL = "https://api.pexels.com/videos/search"
+
+# Pexels occasionally returns 429/5xx responses or drops a media connection.
+# Retry GETs centrally so a temporary network wobble does not waste a full render.
+HTTP = requests.Session()
+_HTTP_RETRY = Retry(
+    total=4,
+    connect=4,
+    read=4,
+    status=4,
+    backoff_factor=1.0,
+    status_forcelist=(429, 500, 502, 503, 504),
+    allowed_methods=frozenset({"GET"}),
+    respect_retry_after_header=True,
+    raise_on_status=False,
+)
+_HTTP_ADAPTER = HTTPAdapter(max_retries=_HTTP_RETRY, pool_connections=8, pool_maxsize=16)
+HTTP.mount("https://", _HTTP_ADAPTER)
+HTTP.mount("http://", _HTTP_ADAPTER)
 # Keep Everyday Wisdom on the same Gemini model as Publish Shorts, but isolated to this workflow.
 MODEL = os.getenv("MINT_GEMINI_MODEL", "gemini-3.8-flash")
 MODEL_CHAIN = tuple(dict.fromkeys(
@@ -731,14 +751,36 @@ def search_videos(query):
     key = os.getenv("PEXELS_API_KEY", "").strip()
     if not key:
         raise RuntimeError("PEXELS_API_KEY is missing")
-    response = requests.get(
+    response = HTTP.get(
         PEXELS_URL,
         headers={"Authorization": key},
         params={"query": query, "orientation": "portrait", "size": "medium", "per_page": 12},
-        timeout=30,
+        timeout=(10, 45),
     )
     response.raise_for_status()
-    return response.json().get("videos", [])
+    payload = response.json()
+    if not isinstance(payload, dict):
+        raise RuntimeError("Pexels returned an invalid search response")
+    return payload.get("videos", []) if isinstance(payload.get("videos"), list) else []
+
+def _stock_search_variants(query):
+    """Keep fallback searches semantically close while removing fragile modifiers."""
+    query = clean(query, 100)
+    variants = [query]
+    simplified = re.sub(
+        r"\\b(?:close[- ]?up|wide[- ]?shot|detailed|cinematic|warm|quiet|"
+        r"evening|morning|vertical|portrait)\\b",
+        " ",
+        query,
+        flags=re.I,
+    )
+    simplified = re.sub(r"\\s+", " ", simplified).strip()
+    if simplified and simplified.lower() != query.lower():
+        variants.append(simplified)
+    vertical = f"{query} vertical"
+    if vertical.lower() not in {item.lower() for item in variants}:
+        variants.append(vertical)
+    return variants[:3]
 
 def video_duration(path):
     return float(subprocess.check_output(
@@ -774,11 +816,20 @@ def download_stock(queries, required_duration):
 
     for beat_index, query in enumerate(queries[:beat_count]):
         candidates = []
-        for search_query in (query, f"{query} vertical"):
+        for search_query in _stock_search_variants(query):
             try:
-                candidates.extend(search_videos(search_query))
+                found = search_videos(search_query)
+                candidates.extend(found)
+                if found:
+                    print(
+                        f"Visual search returned {len(found)} candidates for beat "
+                        f"{beat_index + 1}: {search_query}"
+                    )
             except Exception as exc:
-                print(f"Visual search failed for beat {beat_index + 1}: {search_query} | {exc}")
+                print(
+                    f"Visual search failed for beat {beat_index + 1}: "
+                    f"{search_query} | {type(exc).__name__}: {exc}"
+                )
         selected = None
         for item in candidates:
             vid = str(item.get("id") or "")
@@ -802,7 +853,7 @@ def download_stock(queries, required_duration):
 
         vid, media = selected
         path = VIDEO_DIR / f"{beat_index:02d}.mp4"
-        with requests.get(media["link"], stream=True, timeout=60) as dl:
+        with HTTP.get(media["link"], stream=True, timeout=(10, 90)) as dl:
             dl.raise_for_status()
             with path.open("wb") as handle:
                 for chunk in dl.iter_content(1024 * 1024):

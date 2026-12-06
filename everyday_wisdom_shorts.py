@@ -768,13 +768,13 @@ def _stock_search_variants(query):
     query = clean(query, 100)
     variants = [query]
     simplified = re.sub(
-        r"\\b(?:close[- ]?up|wide[- ]?shot|detailed|cinematic|warm|quiet|"
+        r"\b(?:close[- ]?up|wide[- ]?shot|detailed|cinematic|warm|quiet|"
         r"evening|morning|vertical|portrait)\\b",
         " ",
         query,
         flags=re.I,
     )
-    simplified = re.sub(r"\\s+", " ", simplified).strip()
+    simplified = re.sub(r"\s+", " ", simplified).strip()
     if simplified and simplified.lower() != query.lower():
         variants.append(simplified)
     vertical = f"{query} vertical"

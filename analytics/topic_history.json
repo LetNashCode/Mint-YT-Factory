@@ -3480,48 +3480,12 @@
     "published_at": 1791413984
   },
   {
-    "topic": "Why do car tires thump rhythmically",
-    "normalized": "why do car tires thump rhythmically",
+    "topic": "Why cast iron pans turn sticky",
+    "normalized": "why cast iron pans turn sticky",
     "workflow": "publish",
     "status": "reserved",
-    "reserved_at": 1796187197,
-    "recorded_at": 1796187197,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
-    "topic": "Why do wool socks itch bare skin",
-    "normalized": "why do wool socks itch bare skin",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1796203499,
-    "recorded_at": 1796203499,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
-    "topic": "Why do envelopes stick shut tightly",
-    "normalized": "why do envelopes stick shut tightly",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1796212720,
-    "recorded_at": 1796212720,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
-    "topic": "Why do wooden spoons stain dark",
-    "normalized": "why do wooden spoons stain dark",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1796241454,
-    "recorded_at": 1796241454,
+    "reserved_at": 1796535584,
+    "recorded_at": 1796535584,
     "metadata": {
       "source": "publish_topic_selector",
       "attempt": 1

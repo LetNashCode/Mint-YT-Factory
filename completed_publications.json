@@ -1,11 +1,5 @@
 [
   {
-    "workdir": "output/1790842345",
-    "video_id": "0Pk3sVpM7k0",
-    "topic": "Why do door knobs get loose",
-    "completed_at": 1790843850
-  },
-  {
     "workdir": "output/1790865706",
     "video_id": "A6V8O31FBek",
     "topic": "Why do sponges get smelly",
@@ -598,5 +592,11 @@
     "video_id": "aTiWY1GfGRc",
     "topic": "Why do wooden spoons stain dark",
     "completed_at": 1796242808
+  },
+  {
+    "workdir": "output/1796535655",
+    "video_id": "4vD5zj9wdp0",
+    "topic": "Why cast iron pans turn sticky",
+    "completed_at": 1796537869
   }
 ]

@@ -1,11 +1,5 @@
 [
   {
-    "workdir": "output/1790882106",
-    "video_id": "YjxPvRbR-iM",
-    "topic": "Why do envelopes taste sweet",
-    "completed_at": 1790883784
-  },
-  {
     "workdir": "output/1790927586",
     "video_id": "5i0Z2ZCCdqI",
     "topic": "Why does ketchup resist pouring",
@@ -598,5 +592,11 @@
     "video_id": "CKVXL7CkCBw",
     "topic": "Why do plastic straws float in soda",
     "completed_at": 1796576883
+  },
+  {
+    "workdir": "output/1796592569",
+    "video_id": "t_eQS90LRCY",
+    "topic": "Why do butter knives bend slightly",
+    "completed_at": 1796594133
   }
 ]

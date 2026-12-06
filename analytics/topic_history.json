@@ -3502,5 +3502,17 @@
       "source": "publish_topic_selector",
       "attempt": 1
     }
+  },
+  {
+    "topic": "Why do butter knives bend slightly",
+    "normalized": "why do butter knives bend slightly",
+    "workflow": "publish",
+    "status": "reserved",
+    "reserved_at": 1796592507,
+    "recorded_at": 1796592507,
+    "metadata": {
+      "source": "publish_topic_selector",
+      "attempt": 1
+    }
   }
 ]

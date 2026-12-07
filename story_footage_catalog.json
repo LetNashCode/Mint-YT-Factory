@@ -4,223 +4,6 @@
     {
       "person": "Steve Wozniak",
       "source": {
-        "id": "archive:steve-wozniak-computing",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/steve-wozniak-computing/Rare%20video%20of%20Steve%20Wozniak%20from%201984%20talking%20about%20computing%2C%20joining%20Apple%20and%20the%20Mac.mp4",
-        "source_url": "https://archive.org/details/steve-wozniak-computing",
-        "title": "Steve Wozniak talking about computing, etc",
-        "description": "steve wozniak at the cleveland apple club, from 1984 ['apple', 'computing', 'steve wozniak', 'apple computer', 'interview', 'video']",
-        "creator": "",
-        "license": "",
-        "subject": "['apple', 'computing', 'steve wozniak', 'apple computer', 'interview', 'video']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 6581.975,
-        "identity_score": 13.0,
-        "archival_signal": 2
-      },
-      "start": 3541.6,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The video features genuine archival footage of Steve Wozniak speaking at the Cleveland Apple Club in 1984, making it relevant biographical illustration material.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "6d6dc757e7a6ae75f205bc6411a5b1ac913246656d629d7315bb71f759f12fc7",
-      "reviewed_at": 1793119986.2533944
-    },
-    {
-      "person": "Steve Wozniak",
-      "source": {
-        "id": "archive:Give_it_a_name_with_Jennylyn_-_Interview_with_Mr._Steve_Wozniak_Co-Founder_Of_Apple_Computer",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/Give_it_a_name_with_Jennylyn_-_Interview_with_Mr._Steve_Wozniak_Co-Founder_Of_Apple_Computer/Give_it_a_name_with_Jennylyn_-_Interview_with_Mr._Steve_Wozniak_Co-Founder_Of_Apple_Computer.mp4",
-        "source_url": "https://archive.org/details/Give_it_a_name_with_Jennylyn_-_Interview_with_Mr._Steve_Wozniak_Co-Founder_Of_Apple_Computer",
-        "title": "Give it a name with Jennylyn - Interview with Mr. Steve Wozniak Co-Founder Of Apple Computer",
-        "description": "A dynamic interview with Mr Steve Wozniak Co-Founder of Apple Computer. ['California', 'Mountain View', 'KMVT15 Community Media', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'KMVT', 'Give it a name with Jennylyn', 'Steve Wozniak', 'Apple computer', 'circuits', 'lights', 'books', 'chip boards', 'integrated circuits', 'dancing with the stars', 'dancing', 'Sunnyvale', 'San Jose', 'parts', 'HP', 'growing up', 'apple', 'Jennylyn Gleave', 'Steve Jobs', 'and success.', '2011']",
-        "creator": "KMVT15 Community Media",
-        "license": "",
-        "subject": "['California', 'Mountain View', 'KMVT15 Community Media', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'KMVT', 'Give it a name with Jennylyn', 'Steve Wozniak', 'Apple computer', 'circuits', 'lights', 'books', 'chip boards', 'integrated circuits', 'dancing with the stars', 'dancing', 'Sunnyvale', 'San Jose', 'parts', 'HP', 'growing up', 'apple', 'Jennylyn Gleave', 'Steve Jobs', 'and success.', '2011']",
-        "runtime": "00:28:49",
-        "direct_subject": true,
-        "duration_hint": 1728.628629,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 928.26,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The video segment features real interview footage of Steve Wozniak, clearly visible and speaking, serving as valid biographical illustration for a short about his life.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "98357c9553ed5b17bc9a45e9ec32620ecff69c852c10bdc56f000b87eab45ef7",
-      "reviewed_at": 1793120007.351732
-    },
-    {
-      "person": "Steve Wozniak",
-      "source": {
-        "id": "archive:steve-wozniak-computing",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/steve-wozniak-computing/Rare%20video%20of%20Steve%20Wozniak%20from%201984%20talking%20about%20computing%2C%20joining%20Apple%20and%20the%20Mac.mp4",
-        "source_url": "https://archive.org/details/steve-wozniak-computing",
-        "title": "Steve Wozniak talking about computing, etc",
-        "description": "steve wozniak at the cleveland apple club, from 1984 ['apple', 'computing', 'steve wozniak', 'apple computer', 'interview', 'video']",
-        "creator": "",
-        "license": "",
-        "subject": "['apple', 'computing', 'steve wozniak', 'apple computer', 'interview', 'video']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 6581.975,
-        "identity_score": 13.0,
-        "archival_signal": 2
-      },
-      "start": 510.23,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8.5,
-        "reason": "The video segment features real archival footage of Steve Wozniak speaking at a podium in 1984, making it relevant biographical illustration material.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "226f35e30dee3941ba82238f39f7b4f8ae8fe0a70189d0606d4c20cedbf088ab",
-      "reviewed_at": 1793120035.9742656
-    },
-    {
-      "person": "Steve Wozniak",
-      "source": {
-        "id": "archive:Give_it_a_name_with_Jennylyn_-_Interview_with_Mr._Steve_Wozniak_Co-Founder_Of_Apple_Computer",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/Give_it_a_name_with_Jennylyn_-_Interview_with_Mr._Steve_Wozniak_Co-Founder_Of_Apple_Computer/Give_it_a_name_with_Jennylyn_-_Interview_with_Mr._Steve_Wozniak_Co-Founder_Of_Apple_Computer.mp4",
-        "source_url": "https://archive.org/details/Give_it_a_name_with_Jennylyn_-_Interview_with_Mr._Steve_Wozniak_Co-Founder_Of_Apple_Computer",
-        "title": "Give it a name with Jennylyn - Interview with Mr. Steve Wozniak Co-Founder Of Apple Computer",
-        "description": "A dynamic interview with Mr Steve Wozniak Co-Founder of Apple Computer. ['California', 'Mountain View', 'KMVT15 Community Media', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'KMVT', 'Give it a name with Jennylyn', 'Steve Wozniak', 'Apple computer', 'circuits', 'lights', 'books', 'chip boards', 'integrated circuits', 'dancing with the stars', 'dancing', 'Sunnyvale', 'San Jose', 'parts', 'HP', 'growing up', 'apple', 'Jennylyn Gleave', 'Steve Jobs', 'and success.', '2011']",
-        "creator": "KMVT15 Community Media",
-        "license": "",
-        "subject": "['California', 'Mountain View', 'KMVT15 Community Media', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'KMVT', 'Give it a name with Jennylyn', 'Steve Wozniak', 'Apple computer', 'circuits', 'lights', 'books', 'chip boards', 'integrated circuits', 'dancing with the stars', 'dancing', 'Sunnyvale', 'San Jose', 'parts', 'HP', 'growing up', 'apple', 'Jennylyn Gleave', 'Steve Jobs', 'and success.', '2011']",
-        "runtime": "00:28:49",
-        "direct_subject": true,
-        "duration_hint": 1728.628629,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 136.89,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 7,
-        "reason": "The video features real interview footage of Steve Wozniak, clearly identifiable across all sampled frames, making it suitable for biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "048df459937f6859509230b56a8508e6c5e7e0909d4a17cf3e87adde576fc3ed",
-      "reviewed_at": 1793120082.668606
-    },
-    {
-      "person": "Steve Wozniak",
-      "source": {
-        "id": "archive:steve-wozniak-computing",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/steve-wozniak-computing/Rare%20video%20of%20Steve%20Wozniak%20from%201984%20talking%20about%20computing%2C%20joining%20Apple%20and%20the%20Mac.mp4",
-        "source_url": "https://archive.org/details/steve-wozniak-computing",
-        "title": "Steve Wozniak talking about computing, etc",
-        "description": "steve wozniak at the cleveland apple club, from 1984 ['apple', 'computing', 'steve wozniak', 'apple computer', 'interview', 'video']",
-        "creator": "",
-        "license": "",
-        "subject": "['apple', 'computing', 'steve wozniak', 'apple computer', 'interview', 'video']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 6581.975,
-        "identity_score": 13.0,
-        "archival_signal": 2
-      },
-      "start": 1015.46,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The video features archival footage of Steve Wozniak speaking at the Cleveland Apple Club in 1984, making it relevant biographical illustration for a Short about his life.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "4a379f320b9c8d0b6c47792224f262eb5677c52d5e8c10a70fb84e7f9ea17010",
-      "reviewed_at": 1793120148.2656133
-    },
-    {
-      "person": "Steve Wozniak",
-      "source": {
-        "id": "archive:Give_it_a_name_with_Jennylyn_-_Interview_with_Mr._Steve_Wozniak_Co-Founder_Of_Apple_Computer",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/Give_it_a_name_with_Jennylyn_-_Interview_with_Mr._Steve_Wozniak_Co-Founder_Of_Apple_Computer/Give_it_a_name_with_Jennylyn_-_Interview_with_Mr._Steve_Wozniak_Co-Founder_Of_Apple_Computer.mp4",
-        "source_url": "https://archive.org/details/Give_it_a_name_with_Jennylyn_-_Interview_with_Mr._Steve_Wozniak_Co-Founder_Of_Apple_Computer",
-        "title": "Give it a name with Jennylyn - Interview with Mr. Steve Wozniak Co-Founder Of Apple Computer",
-        "description": "A dynamic interview with Mr Steve Wozniak Co-Founder of Apple Computer. ['California', 'Mountain View', 'KMVT15 Community Media', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'KMVT', 'Give it a name with Jennylyn', 'Steve Wozniak', 'Apple computer', 'circuits', 'lights', 'books', 'chip boards', 'integrated circuits', 'dancing with the stars', 'dancing', 'Sunnyvale', 'San Jose', 'parts', 'HP', 'growing up', 'apple', 'Jennylyn Gleave', 'Steve Jobs', 'and success.', '2011']",
-        "creator": "KMVT15 Community Media",
-        "license": "",
-        "subject": "['California', 'Mountain View', 'KMVT15 Community Media', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'KMVT', 'Give it a name with Jennylyn', 'Steve Wozniak', 'Apple computer', 'circuits', 'lights', 'books', 'chip boards', 'integrated circuits', 'dancing with the stars', 'dancing', 'Sunnyvale', 'San Jose', 'parts', 'HP', 'growing up', 'apple', 'Jennylyn Gleave', 'Steve Jobs', 'and success.', '2011']",
-        "runtime": "00:28:49",
-        "direct_subject": true,
-        "duration_hint": 1728.628629,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 5.0,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 7,
-        "reason": "The video segment features a genuine interview with Steve Wozniak, who is clearly visible and identifiable in several sampled frames. It provides useful biographical illustration footage of him talking.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "e56c8d7ac5a91e2098e7b5bb338e072be9797c86fdef6eca62c964dd7f0f417a",
-      "reviewed_at": 1793120167.106828
-    },
-    {
-      "person": "Steve Wozniak",
-      "source": {
-        "id": "archive:steve-wozniak-computing",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/steve-wozniak-computing/Rare%20video%20of%20Steve%20Wozniak%20from%201984%20talking%20about%20computing%2C%20joining%20Apple%20and%20the%20Mac.mp4",
-        "source_url": "https://archive.org/details/steve-wozniak-computing",
-        "title": "Steve Wozniak talking about computing, etc",
-        "description": "steve wozniak at the cleveland apple club, from 1984 ['apple', 'computing', 'steve wozniak', 'apple computer', 'interview', 'video']",
-        "creator": "",
-        "license": "",
-        "subject": "['apple', 'computing', 'steve wozniak', 'apple computer', 'interview', 'video']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 6581.975,
-        "identity_score": 13.0,
-        "archival_signal": 2
-      },
-      "start": 1520.69,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The footage shows Steve Wozniak speaking at the Cleveland Apple Club in 1984, providing authentic biographical illustration material.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "e93be464fecffed826a95d4bd39639584cec17cf8eb20aa5b01ed6735e4eeb8d",
-      "reviewed_at": 1793120186.6464198
-    },
-    {
-      "person": "Steve Wozniak",
-      "source": {
         "id": "archive:Give_it_a_name_with_Jennylyn_-_Interview_with_Mr._Steve_Wozniak_Co-Founder_Of_Apple_Computer",
         "provider": "Internet Archive",
         "url": "https://archive.org/download/Give_it_a_name_with_Jennylyn_-_Interview_with_Mr._Steve_Wozniak_Co-Founder_Of_Apple_Computer/Give_it_a_name_with_Jennylyn_-_Interview_with_Mr._Steve_Wozniak_Co-Founder_Of_Apple_Computer.mp4",
@@ -19170,6 +18953,230 @@
       },
       "review_key": "535e79a0f194d250faa9f2b74f181409d794704d5823c7fc65aa7f2261625780",
       "reviewed_at": 1796569287.358892
+    },
+    {
+      "person": "Julia Child",
+      "source": {
+        "id": "archive:grtvco-Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/grtvco-Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989/Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989.mp4",
+        "source_url": "https://archive.org/details/grtvco-Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989",
+        "title": "Julia Child with Richard Roth at the Hotel Jerome, 1989",
+        "description": "Step back in time to 1989 at the Aspen Food & Wine Classic! Join legendary chef Julia Child at the iconic Hotel Jerome for a delightful, candid conversation with Richard Roth. In this rare archival interview from GrassRoots Community Network TV, Julia shares her timeless wisdom on conquering America's \"fear of food,\" the joy of moderation (yes, butter and cream included!), French vs. American food culture, and why enjoying every bite matters. Watch as she tastes wines, reflects on launching The French Chef on public TV, discusses the American Institute of Wine & Food, her mentors like Escoffier, new cuisine trends, and offers inspiring advice for aspiring chefs. Full of warmth, humor, and gastronomic insight — a must for food lovers, wine enthusiasts, and Julia Child fans! Perfect for anyone interested in classic cooking, food history, Aspen events, or healthy enjoyment of great meals. Know Aspen. Watch GrassRoots. GrassRoots programming is made possible by the producers' creativity itself, direct contributions from viewers, members of the Roaring Fork Valley community, and through grants from the Pitkin County Healthy Community Fund, The Town of Snowmass Village, the City of Aspen Community Non-Profit Grant Program, and The Aspen Thrift Shop. Founded by citizens of Aspen, Colorado in 1972, GrassRoots TV is the first and oldest community operated and programmed open-source media center and television station in the United States. Virtually all of the programming is created by local residents, occasionally with world renown guests. In partnership with the American Archive of ['Colorado', 'Aspen', 'Grassroots Community Network', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'grassroots tv', 'roaring fork valley', 'community television', 'aspen colorado', 'grassroots community network', 'grassrootstv', 'Julia Child', 'Aspen Food and Wine Classic 1989', 'Julia Child interview', 'Hotel Jerome Aspen', 'The French Chef', 'food and wine', 'American Institute of Wine and Food', 'cooking wisdom', 'Julia Child wine tasting', 'GrassRoots TV', 'Aspen history', 'classic French cooking', 'Richard Roth', 'public television', 'gastronomy', '2026']",
+        "creator": "Grassroots Community Network",
+        "license": "",
+        "subject": "['Colorado', 'Aspen', 'Grassroots Community Network', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'grassroots tv', 'roaring fork valley', 'community television', 'aspen colorado', 'grassroots community network', 'grassrootstv', 'Julia Child', 'Aspen Food and Wine Classic 1989', 'Julia Child interview', 'Hotel Jerome Aspen', 'The French Chef', 'food and wine', 'American Institute of Wine and Food', 'cooking wisdom', 'Julia Child wine tasting', 'GrassRoots TV', 'Aspen history', 'classic French cooking', 'Richard Roth', 'public television', 'gastronomy', '2026']",
+        "runtime": "00:34:35",
+        "direct_subject": true,
+        "duration_hint": 2074.908242,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": []
+      },
+      "start": 1114.72,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "Julia Child is clearly visible and speaking in this authentic 1989 archival interview footage.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "e42807669b166cb773ca0f0c814bef0d7f5ed0b564ec5cf6d266da7993dfdb49",
+      "reviewed_at": 1796662117.6875894
+    },
+    {
+      "person": "Julia Child",
+      "source": {
+        "id": "archive:sc21wa-Art_Zone_-_Bon_Appetit_Actor_Anne_Allgood_takes_on_Julia_Child",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/sc21wa-Art_Zone_-_Bon_Appetit_Actor_Anne_Allgood_takes_on_Julia_Child/Art_Zone_-_Bon_Appetit_Actor_Anne_Allgood_takes_on_Julia_Child.mp4",
+        "source_url": "https://archive.org/details/sc21wa-Art_Zone_-_Bon_Appetit_Actor_Anne_Allgood_takes_on_Julia_Child",
+        "title": "Art Zone: Bon Appetit! Actor Anne Allgood takes on Julia Child",
+        "description": "Beloved Seattle actor Anne Allgood takes on the iconic Julia Child in the culinary stage production of \"Bon Appetit!: the Julia Child operetta.\" ['Washington', 'Seattle', 'City of Seattle', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Seattle Channel', 'Anne Allgood', 'Julia Child', '2018']",
+        "creator": "City of Seattle",
+        "license": "",
+        "subject": "['Washington', 'Seattle', 'City of Seattle', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Seattle Channel', 'Anne Allgood', 'Julia Child', '2018']",
+        "runtime": "00:07:42",
+        "direct_subject": true,
+        "duration_hint": 461.718098,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 349.4,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8.5,
+        "reason": "The segment contains authentic archival footage of Julia Child in the first two frames, followed by commentary from an interviewee.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "6869851a934daee6bf9f8d46036153ae04e8b13f56bbcc6f278dc441ede883c9",
+      "reviewed_at": 1796662207.4377902
+    },
+    {
+      "person": "Julia Child",
+      "source": {
+        "id": "archive:grtvco-Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/grtvco-Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989/Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989.mp4",
+        "source_url": "https://archive.org/details/grtvco-Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989",
+        "title": "Julia Child with Richard Roth at the Hotel Jerome, 1989",
+        "description": "Step back in time to 1989 at the Aspen Food & Wine Classic! Join legendary chef Julia Child at the iconic Hotel Jerome for a delightful, candid conversation with Richard Roth. In this rare archival interview from GrassRoots Community Network TV, Julia shares her timeless wisdom on conquering America's \"fear of food,\" the joy of moderation (yes, butter and cream included!), French vs. American food culture, and why enjoying every bite matters. Watch as she tastes wines, reflects on launching The French Chef on public TV, discusses the American Institute of Wine & Food, her mentors like Escoffier, new cuisine trends, and offers inspiring advice for aspiring chefs. Full of warmth, humor, and gastronomic insight — a must for food lovers, wine enthusiasts, and Julia Child fans! Perfect for anyone interested in classic cooking, food history, Aspen events, or healthy enjoyment of great meals. Know Aspen. Watch GrassRoots. GrassRoots programming is made possible by the producers' creativity itself, direct contributions from viewers, members of the Roaring Fork Valley community, and through grants from the Pitkin County Healthy Community Fund, The Town of Snowmass Village, the City of Aspen Community Non-Profit Grant Program, and The Aspen Thrift Shop. Founded by citizens of Aspen, Colorado in 1972, GrassRoots TV is the first and oldest community operated and programmed open-source media center and television station in the United States. Virtually all of the programming is created by local residents, occasionally with world renown guests. In partnership with the American Archive of ['Colorado', 'Aspen', 'Grassroots Community Network', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'grassroots tv', 'roaring fork valley', 'community television', 'aspen colorado', 'grassroots community network', 'grassrootstv', 'Julia Child', 'Aspen Food and Wine Classic 1989', 'Julia Child interview', 'Hotel Jerome Aspen', 'The French Chef', 'food and wine', 'American Institute of Wine and Food', 'cooking wisdom', 'Julia Child wine tasting', 'GrassRoots TV', 'Aspen history', 'classic French cooking', 'Richard Roth', 'public television', 'gastronomy', '2026']",
+        "creator": "Grassroots Community Network",
+        "license": "",
+        "subject": "['Colorado', 'Aspen', 'Grassroots Community Network', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'grassroots tv', 'roaring fork valley', 'community television', 'aspen colorado', 'grassroots community network', 'grassrootstv', 'Julia Child', 'Aspen Food and Wine Classic 1989', 'Julia Child interview', 'Hotel Jerome Aspen', 'The French Chef', 'food and wine', 'American Institute of Wine and Food', 'cooking wisdom', 'Julia Child wine tasting', 'GrassRoots TV', 'Aspen history', 'classic French cooking', 'Richard Roth', 'public television', 'gastronomy', '2026']",
+        "runtime": "00:34:35",
+        "direct_subject": true,
+        "duration_hint": 2074.908242,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": []
+      },
+      "start": 5.0,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "Julia Child is clearly visible and speaking in authentic 1989 archival interview footage, well-centered for a portrait crop.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "333949dfeb7e4417267ba54a649f0d1dea297e186563bfb7c8cd89629396944a",
+      "reviewed_at": 1796662217.436714
+    },
+    {
+      "person": "Julia Child",
+      "source": {
+        "id": "archive:grtvco-Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/grtvco-Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989/Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989.mp4",
+        "source_url": "https://archive.org/details/grtvco-Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989",
+        "title": "Julia Child with Richard Roth at the Hotel Jerome, 1989",
+        "description": "Step back in time to 1989 at the Aspen Food & Wine Classic! Join legendary chef Julia Child at the iconic Hotel Jerome for a delightful, candid conversation with Richard Roth. In this rare archival interview from GrassRoots Community Network TV, Julia shares her timeless wisdom on conquering America's \"fear of food,\" the joy of moderation (yes, butter and cream included!), French vs. American food culture, and why enjoying every bite matters. Watch as she tastes wines, reflects on launching The French Chef on public TV, discusses the American Institute of Wine & Food, her mentors like Escoffier, new cuisine trends, and offers inspiring advice for aspiring chefs. Full of warmth, humor, and gastronomic insight — a must for food lovers, wine enthusiasts, and Julia Child fans! Perfect for anyone interested in classic cooking, food history, Aspen events, or healthy enjoyment of great meals. Know Aspen. Watch GrassRoots. GrassRoots programming is made possible by the producers' creativity itself, direct contributions from viewers, members of the Roaring Fork Valley community, and through grants from the Pitkin County Healthy Community Fund, The Town of Snowmass Village, the City of Aspen Community Non-Profit Grant Program, and The Aspen Thrift Shop. Founded by citizens of Aspen, Colorado in 1972, GrassRoots TV is the first and oldest community operated and programmed open-source media center and television station in the United States. Virtually all of the programming is created by local residents, occasionally with world renown guests. In partnership with the American Archive of ['Colorado', 'Aspen', 'Grassroots Community Network', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'grassroots tv', 'roaring fork valley', 'community television', 'aspen colorado', 'grassroots community network', 'grassrootstv', 'Julia Child', 'Aspen Food and Wine Classic 1989', 'Julia Child interview', 'Hotel Jerome Aspen', 'The French Chef', 'food and wine', 'American Institute of Wine and Food', 'cooking wisdom', 'Julia Child wine tasting', 'GrassRoots TV', 'Aspen history', 'classic French cooking', 'Richard Roth', 'public television', 'gastronomy', '2026']",
+        "creator": "Grassroots Community Network",
+        "license": "",
+        "subject": "['Colorado', 'Aspen', 'Grassroots Community Network', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'grassroots tv', 'roaring fork valley', 'community television', 'aspen colorado', 'grassroots community network', 'grassrootstv', 'Julia Child', 'Aspen Food and Wine Classic 1989', 'Julia Child interview', 'Hotel Jerome Aspen', 'The French Chef', 'food and wine', 'American Institute of Wine and Food', 'cooking wisdom', 'Julia Child wine tasting', 'GrassRoots TV', 'Aspen history', 'classic French cooking', 'Richard Roth', 'public television', 'gastronomy', '2026']",
+        "runtime": "00:34:35",
+        "direct_subject": true,
+        "duration_hint": 2074.908242,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": []
+      },
+      "start": 163.53,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The frames show authentic archival interview footage of Julia Child, who is clearly visible and recognizable throughout.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "573b8188961190cea4375e84897ec6be90e5a5bfafa6709e614268e96bd6506e",
+      "reviewed_at": 1796662296.9913285
+    },
+    {
+      "person": "Julia Child",
+      "source": {
+        "id": "archive:grtvco-Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/grtvco-Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989/Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989.mp4",
+        "source_url": "https://archive.org/details/grtvco-Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989",
+        "title": "Julia Child with Richard Roth at the Hotel Jerome, 1989",
+        "description": "Step back in time to 1989 at the Aspen Food & Wine Classic! Join legendary chef Julia Child at the iconic Hotel Jerome for a delightful, candid conversation with Richard Roth. In this rare archival interview from GrassRoots Community Network TV, Julia shares her timeless wisdom on conquering America's \"fear of food,\" the joy of moderation (yes, butter and cream included!), French vs. American food culture, and why enjoying every bite matters. Watch as she tastes wines, reflects on launching The French Chef on public TV, discusses the American Institute of Wine & Food, her mentors like Escoffier, new cuisine trends, and offers inspiring advice for aspiring chefs. Full of warmth, humor, and gastronomic insight — a must for food lovers, wine enthusiasts, and Julia Child fans! Perfect for anyone interested in classic cooking, food history, Aspen events, or healthy enjoyment of great meals. Know Aspen. Watch GrassRoots. GrassRoots programming is made possible by the producers' creativity itself, direct contributions from viewers, members of the Roaring Fork Valley community, and through grants from the Pitkin County Healthy Community Fund, The Town of Snowmass Village, the City of Aspen Community Non-Profit Grant Program, and The Aspen Thrift Shop. Founded by citizens of Aspen, Colorado in 1972, GrassRoots TV is the first and oldest community operated and programmed open-source media center and television station in the United States. Virtually all of the programming is created by local residents, occasionally with world renown guests. In partnership with the American Archive of ['Colorado', 'Aspen', 'Grassroots Community Network', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'grassroots tv', 'roaring fork valley', 'community television', 'aspen colorado', 'grassroots community network', 'grassrootstv', 'Julia Child', 'Aspen Food and Wine Classic 1989', 'Julia Child interview', 'Hotel Jerome Aspen', 'The French Chef', 'food and wine', 'American Institute of Wine and Food', 'cooking wisdom', 'Julia Child wine tasting', 'GrassRoots TV', 'Aspen history', 'classic French cooking', 'Richard Roth', 'public television', 'gastronomy', '2026']",
+        "creator": "Grassroots Community Network",
+        "license": "",
+        "subject": "['Colorado', 'Aspen', 'Grassroots Community Network', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'grassroots tv', 'roaring fork valley', 'community television', 'aspen colorado', 'grassroots community network', 'grassrootstv', 'Julia Child', 'Aspen Food and Wine Classic 1989', 'Julia Child interview', 'Hotel Jerome Aspen', 'The French Chef', 'food and wine', 'American Institute of Wine and Food', 'cooking wisdom', 'Julia Child wine tasting', 'GrassRoots TV', 'Aspen history', 'classic French cooking', 'Richard Roth', 'public television', 'gastronomy', '2026']",
+        "runtime": "00:34:35",
+        "direct_subject": true,
+        "duration_hint": 2074.908242,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": []
+      },
+      "start": 322.06,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "Julia Child is clearly identifiable in multiple frames during an authentic 1989 archival interview segment.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "eb5347747cd6802b99a4198093f1701ba37793dd4bba8b75e4210ec989a153ef",
+      "reviewed_at": 1796662307.0276446
+    },
+    {
+      "person": "Julia Child",
+      "source": {
+        "id": "archive:grtvco-Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/grtvco-Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989/Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989.mp4",
+        "source_url": "https://archive.org/details/grtvco-Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989",
+        "title": "Julia Child with Richard Roth at the Hotel Jerome, 1989",
+        "description": "Step back in time to 1989 at the Aspen Food & Wine Classic! Join legendary chef Julia Child at the iconic Hotel Jerome for a delightful, candid conversation with Richard Roth. In this rare archival interview from GrassRoots Community Network TV, Julia shares her timeless wisdom on conquering America's \"fear of food,\" the joy of moderation (yes, butter and cream included!), French vs. American food culture, and why enjoying every bite matters. Watch as she tastes wines, reflects on launching The French Chef on public TV, discusses the American Institute of Wine & Food, her mentors like Escoffier, new cuisine trends, and offers inspiring advice for aspiring chefs. Full of warmth, humor, and gastronomic insight — a must for food lovers, wine enthusiasts, and Julia Child fans! Perfect for anyone interested in classic cooking, food history, Aspen events, or healthy enjoyment of great meals. Know Aspen. Watch GrassRoots. GrassRoots programming is made possible by the producers' creativity itself, direct contributions from viewers, members of the Roaring Fork Valley community, and through grants from the Pitkin County Healthy Community Fund, The Town of Snowmass Village, the City of Aspen Community Non-Profit Grant Program, and The Aspen Thrift Shop. Founded by citizens of Aspen, Colorado in 1972, GrassRoots TV is the first and oldest community operated and programmed open-source media center and television station in the United States. Virtually all of the programming is created by local residents, occasionally with world renown guests. In partnership with the American Archive of ['Colorado', 'Aspen', 'Grassroots Community Network', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'grassroots tv', 'roaring fork valley', 'community television', 'aspen colorado', 'grassroots community network', 'grassrootstv', 'Julia Child', 'Aspen Food and Wine Classic 1989', 'Julia Child interview', 'Hotel Jerome Aspen', 'The French Chef', 'food and wine', 'American Institute of Wine and Food', 'cooking wisdom', 'Julia Child wine tasting', 'GrassRoots TV', 'Aspen history', 'classic French cooking', 'Richard Roth', 'public television', 'gastronomy', '2026']",
+        "creator": "Grassroots Community Network",
+        "license": "",
+        "subject": "['Colorado', 'Aspen', 'Grassroots Community Network', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'grassroots tv', 'roaring fork valley', 'community television', 'aspen colorado', 'grassroots community network', 'grassrootstv', 'Julia Child', 'Aspen Food and Wine Classic 1989', 'Julia Child interview', 'Hotel Jerome Aspen', 'The French Chef', 'food and wine', 'American Institute of Wine and Food', 'cooking wisdom', 'Julia Child wine tasting', 'GrassRoots TV', 'Aspen history', 'classic French cooking', 'Richard Roth', 'public television', 'gastronomy', '2026']",
+        "runtime": "00:34:35",
+        "direct_subject": true,
+        "duration_hint": 2074.908242,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": []
+      },
+      "start": 480.59,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "Julia Child is clearly identifiable across all frames in authentic archival interview footage from 1989.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "21cab5246af8263988cd74bfb2a3458e1725a2ec8a9df2196d8aacffd861ab0f",
+      "reviewed_at": 1796662320.5616496
+    },
+    {
+      "person": "Julia Child",
+      "source": {
+        "id": "archive:grtvco-Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/grtvco-Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989/Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989.mp4",
+        "source_url": "https://archive.org/details/grtvco-Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989",
+        "title": "Julia Child with Richard Roth at the Hotel Jerome, 1989",
+        "description": "Step back in time to 1989 at the Aspen Food & Wine Classic! Join legendary chef Julia Child at the iconic Hotel Jerome for a delightful, candid conversation with Richard Roth. In this rare archival interview from GrassRoots Community Network TV, Julia shares her timeless wisdom on conquering America's \"fear of food,\" the joy of moderation (yes, butter and cream included!), French vs. American food culture, and why enjoying every bite matters. Watch as she tastes wines, reflects on launching The French Chef on public TV, discusses the American Institute of Wine & Food, her mentors like Escoffier, new cuisine trends, and offers inspiring advice for aspiring chefs. Full of warmth, humor, and gastronomic insight — a must for food lovers, wine enthusiasts, and Julia Child fans! Perfect for anyone interested in classic cooking, food history, Aspen events, or healthy enjoyment of great meals. Know Aspen. Watch GrassRoots. GrassRoots programming is made possible by the producers' creativity itself, direct contributions from viewers, members of the Roaring Fork Valley community, and through grants from the Pitkin County Healthy Community Fund, The Town of Snowmass Village, the City of Aspen Community Non-Profit Grant Program, and The Aspen Thrift Shop. Founded by citizens of Aspen, Colorado in 1972, GrassRoots TV is the first and oldest community operated and programmed open-source media center and television station in the United States. Virtually all of the programming is created by local residents, occasionally with world renown guests. In partnership with the American Archive of ['Colorado', 'Aspen', 'Grassroots Community Network', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'grassroots tv', 'roaring fork valley', 'community television', 'aspen colorado', 'grassroots community network', 'grassrootstv', 'Julia Child', 'Aspen Food and Wine Classic 1989', 'Julia Child interview', 'Hotel Jerome Aspen', 'The French Chef', 'food and wine', 'American Institute of Wine and Food', 'cooking wisdom', 'Julia Child wine tasting', 'GrassRoots TV', 'Aspen history', 'classic French cooking', 'Richard Roth', 'public television', 'gastronomy', '2026']",
+        "creator": "Grassroots Community Network",
+        "license": "",
+        "subject": "['Colorado', 'Aspen', 'Grassroots Community Network', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'grassroots tv', 'roaring fork valley', 'community television', 'aspen colorado', 'grassroots community network', 'grassrootstv', 'Julia Child', 'Aspen Food and Wine Classic 1989', 'Julia Child interview', 'Hotel Jerome Aspen', 'The French Chef', 'food and wine', 'American Institute of Wine and Food', 'cooking wisdom', 'Julia Child wine tasting', 'GrassRoots TV', 'Aspen history', 'classic French cooking', 'Richard Roth', 'public television', 'gastronomy', '2026']",
+        "runtime": "00:34:35",
+        "direct_subject": true,
+        "duration_hint": 2074.908242,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": []
+      },
+      "start": 639.13,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The sampled frames feature genuine archival footage of Julia Child speaking during an interview in 1989, making it highly suitable for illustrating her life.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "d0b66565023008cce96c85c61700ee8c7612e700aad924a8a260f4269708c38b",
+      "reviewed_at": 1796662335.4362874
     }
   ]
 }

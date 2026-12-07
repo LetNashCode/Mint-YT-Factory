@@ -7905,8 +7905,8 @@
       "source_url": "https://archive.org/details/Bon_Appetit_The_Life_and_Times_of_Julia_Child",
       "person": "Julia Child",
       "start": 1893.31,
-      "reason": "The footage features Sharon Hudgins (the speaker/biographer) giving a lecture about Julia Child, but Julia Child herself is not visible in any of the sampled frames.",
-      "reviewed_at": 1792779478.732516
+      "reason": "The sampled frames show presenter Sharon Hudgins speaking at a podium, not Julia Child. The footage does not depict archival events or historical actions from Julia Child's life.",
+      "reviewed_at": 1796662176.2318385
     },
     "ca3d3d8f62605e56999f2a4a": {
       "kind": "segment_rejection",
@@ -7959,8 +7959,8 @@
       "source_url": "https://archive.org/details/sc21wa-Art_Zone_-_Bon_Appetit_Actor_Anne_Allgood_takes_on_Julia_Child",
       "person": "Julia Child",
       "start": 246.08,
-      "reason": "The footage shows an interview/segment with actor Anne Allgood portraying Julia Child in a stage production, not Julia Child herself.",
-      "reviewed_at": 1792779810.7142007
+      "reason": "Julia Child is not visible in any frame. The video shows actor Anne Allgood being interviewed about a stage production, which does not materially depict historical events from Julia Child's life.",
+      "reviewed_at": 1796662200.1400347
     },
     "c2ff0d28788012781b884007": {
       "kind": "segment_rejection",
@@ -7968,8 +7968,8 @@
       "source_url": "https://archive.org/details/sc21wa-Art_Zone_-_Bon_Appetit_Actor_Anne_Allgood_takes_on_Julia_Child",
       "person": "Julia Child",
       "start": 5.0,
-      "reason": "The video features actor Anne Allgood portraying Julia Child in a stage production, not the actual Julia Child. Therefore, it does not show the named subject and is not suitable archival footage for her biography.",
-      "reviewed_at": 1792779846.0797343
+      "reason": "The frames depict actor Anne Allgood performing in a stage production about Julia Child rather than actual archival footage of Julia Child.",
+      "reviewed_at": 1796662267.3066754
     },
     "0c0746a20c6c0142f3d2f228": {
       "kind": "segment_rejection",
@@ -7977,8 +7977,8 @@
       "source_url": "https://archive.org/details/sc21wa-Art_Zone_-_Bon_Appetit_Actor_Anne_Allgood_takes_on_Julia_Child",
       "person": "Julia Child",
       "start": 39.44,
-      "reason": "The video features an interview with actress Anne Allgood discussing her stage role portraying Julia Child, but Julia Child herself is not present in the footage (only appearing in promotional graphics/posters in the opening frames). Therefore, the subject Julia Child is not visible.",
-      "reviewed_at": 1792779888.9652877
+      "reason": "Julia Child is not visibly present in the footage. The segment consists of promotional graphics and an interview with actor Anne Allgood about a stage operetta, rather than genuine archival footage of Julia Child's life.",
+      "reviewed_at": 1796662292.733917
     },
     "53ba1de43391dc71c675eba2": {
       "kind": "segment_rejection",
@@ -17226,6 +17226,15 @@
       "start": 64.45,
       "reason": "The frames show static photographs and a slideshow-style presentation rather than actual moving filmed footage, violating the criteria.",
       "reviewed_at": 1796568371.2508209
+    },
+    "6b541ad3e944f1a293e2a3d1": {
+      "kind": "segment_rejection",
+      "source_id": "archive:Bon_Appetit_The_Life_and_Times_of_Julia_Child",
+      "source_url": "https://archive.org/details/Bon_Appetit_The_Life_and_Times_of_Julia_Child",
+      "person": "Julia Child",
+      "start": 2702.58,
+      "reason": "The named target, Julia Child, is not visible in the footage. The video shows presenter Sharon Hudgins delivering a lecture about Julia Child, which does not constitute direct archival footage or a historical event involving Julia Child.",
+      "reviewed_at": 1796662187.6871388
     }
   }
 }

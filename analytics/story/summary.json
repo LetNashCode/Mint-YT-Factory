@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T19:08:13.397458+00:00",
-  "refresh_attempted_at": "2026-12-06T19:08:13.397458+00:00",
+  "generated_at": "2026-12-07T16:53:27.510894+00:00",
+  "refresh_attempted_at": "2026-12-07T16:53:27.510894+00:00",
   "refresh_status": "success",
   "video_count": 49,
   "optimization_ready": true,
@@ -8,15 +8,15 @@
   "advanced_metrics_videos": 48,
   "reason": "",
   "totals": {
-    "views": 14883,
+    "views": 14921,
     "likes": 310,
     "comments": 9
   },
   "averages": {
-    "views": 303.73,
+    "views": 304.51,
     "likes": 6.33,
     "comments": 0.18,
-    "average_view_percentage": 65.45,
+    "average_view_percentage": 65.46,
     "subscribers_gained": 0.37,
     "shares": 0.02
   },
@@ -39,7 +39,7 @@
       "resolution": "",
       "creative_strategy": "",
       "views": 1428,
-      "views_after_24h": 1417,
+      "views_after_24h": 1425,
       "views_after_7d": 1428,
       "likes": 53,
       "comments": 2,
@@ -331,7 +331,7 @@
       "resolution": "",
       "creative_strategy": "",
       "views": 1428,
-      "views_after_24h": 1417,
+      "views_after_24h": 1425,
       "views_after_7d": 1428,
       "likes": 53,
       "comments": 2,
@@ -684,8 +684,8 @@
       "likes": 1,
       "comments": 0,
       "shares": 0,
-      "average_view_duration": 12.0,
-      "average_view_percentage": 43.0,
+      "average_view_duration": 13.0,
+      "average_view_percentage": 43.61,
       "subscribers_gained": 0,
       "subscribers_lost": 0,
       "engagement_rate": 0.303
@@ -1068,6 +1068,35 @@
       "engagement_rate": 0.0
     },
     {
+      "topic": "Orson Welles: Before revolutionizing Hollywood with Citizen Kane, a twenty-three-year-old theater prodigy sent a nation into panic with a radio drama.",
+      "video_id": "eLtLV6dtU2c",
+      "title": "Before the Fame: Orson Welles's Untold Struggle",
+      "workflow": "story",
+      "published_at": "2026-12-06T15:12:10Z",
+      "hook_text": "",
+      "hook_type": "",
+      "hook_score": null,
+      "hook_score_components": {},
+      "script_word_count": null,
+      "planned_duration_seconds": null,
+      "actual_duration_seconds": null,
+      "video_width": null,
+      "video_height": null,
+      "resolution": "",
+      "creative_strategy": "",
+      "views": 101,
+      "views_after_24h": 101,
+      "views_after_7d": null,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "average_view_duration": 0.0,
+      "average_view_percentage": 0.0,
+      "subscribers_gained": 0,
+      "subscribers_lost": 0,
+      "engagement_rate": 0.0
+    },
+    {
       "topic": "Amitabh Bachchan: Facing persistent rejection from All India Radio due to his deep voice before becoming the defining star of Indian cinema.",
       "video_id": "OMXqyVG5lnw",
       "title": "Amitabh Bachchan Was Rejected... Then Everything Changed",
@@ -1240,35 +1269,6 @@
       "subscribers_gained": 1,
       "subscribers_lost": 0,
       "engagement_rate": 3.0303
-    },
-    {
-      "topic": "Orson Welles: Before revolutionizing Hollywood with Citizen Kane, a twenty-three-year-old theater prodigy sent a nation into panic with a radio drama.",
-      "video_id": "eLtLV6dtU2c",
-      "title": "Before the Fame: Orson Welles's Untold Struggle",
-      "workflow": "story",
-      "published_at": "2026-12-06T15:12:10Z",
-      "hook_text": "",
-      "hook_type": "",
-      "hook_score": null,
-      "hook_score_components": {},
-      "script_word_count": null,
-      "planned_duration_seconds": null,
-      "actual_duration_seconds": null,
-      "video_width": null,
-      "video_height": null,
-      "resolution": "",
-      "creative_strategy": "",
-      "views": 65,
-      "views_after_24h": null,
-      "views_after_7d": null,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "average_view_duration": 0.0,
-      "average_view_percentage": 0.0,
-      "subscribers_gained": 0,
-      "subscribers_lost": 0,
-      "engagement_rate": 0.0
     },
     {
       "topic": "Desmond Doss: Serving as a combat medic in World War II while refusing to touch a weapon due to religious convictions.",
@@ -1693,7 +1693,7 @@
       "video_height": null,
       "resolution": "",
       "creative_strategy": "",
-      "views": 11,
+      "views": 13,
       "views_after_24h": 11,
       "views_after_7d": 11,
       "likes": 0,
@@ -1742,7 +1742,7 @@
     "immature_or_missing_metric_count": 1,
     "videos_meeting_target_count": 9,
     "target_hit_rate_percentage": 18.75,
-    "average_view_percentage": 66.81,
+    "average_view_percentage": 66.82,
     "videos_needing_improvement": [
       {
         "video_id": "RVBp08uabW0",
@@ -1752,7 +1752,7 @@
         "average_view_percentage": 22.02,
         "average_view_duration": 9.0,
         "views": 25,
-        "age_hours": 863.9,
+        "age_hours": 885.6,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1764,7 +1764,7 @@
         "average_view_percentage": 26.56,
         "average_view_duration": 10.0,
         "views": 16,
-        "age_hours": 959.3,
+        "age_hours": 981.0,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1776,7 +1776,7 @@
         "average_view_percentage": 28.13,
         "average_view_duration": 12.0,
         "views": 194,
-        "age_hours": 1291.9,
+        "age_hours": 1313.7,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1788,7 +1788,7 @@
         "average_view_percentage": 33.66,
         "average_view_duration": 15.0,
         "views": 24,
-        "age_hours": 981.7,
+        "age_hours": 1003.4,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1800,7 +1800,7 @@
         "average_view_percentage": 35.87,
         "average_view_duration": 13.0,
         "views": 107,
-        "age_hours": 1080.0,
+        "age_hours": 1101.7,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1812,7 +1812,7 @@
         "average_view_percentage": 37.76,
         "average_view_duration": 16.0,
         "views": 14,
-        "age_hours": 2035.6,
+        "age_hours": 2057.4,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1824,7 +1824,7 @@
         "average_view_percentage": 37.94,
         "average_view_duration": 17.0,
         "views": 52,
-        "age_hours": 196.5,
+        "age_hours": 218.3,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1836,7 +1836,7 @@
         "average_view_percentage": 38.03,
         "average_view_duration": 15.0,
         "views": 376,
-        "age_hours": 2060.7,
+        "age_hours": 2082.4,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1848,7 +1848,7 @@
         "average_view_percentage": 38.94,
         "average_view_duration": 17.0,
         "views": 118,
-        "age_hours": 1177.6,
+        "age_hours": 1199.3,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1860,7 +1860,7 @@
         "average_view_percentage": 40.42,
         "average_view_duration": 13.0,
         "views": 297,
-        "age_hours": 1151.1,
+        "age_hours": 1172.8,
         "target_met": false,
         "status": "needs_improvement"
       }
@@ -1874,7 +1874,7 @@
         "average_view_percentage": 597.81,
         "average_view_duration": 221.0,
         "views": 109,
-        "age_hours": 888.6,
+        "age_hours": 910.4,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1886,7 +1886,7 @@
         "average_view_percentage": 220.1,
         "average_view_duration": 99.0,
         "views": 150,
-        "age_hours": 172.8,
+        "age_hours": 194.6,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1898,7 +1898,7 @@
         "average_view_percentage": 118.77,
         "average_view_duration": 49.0,
         "views": 78,
-        "age_hours": 1274.7,
+        "age_hours": 1296.4,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1910,7 +1910,7 @@
         "average_view_percentage": 86.52,
         "average_view_duration": 38.0,
         "views": 1041,
-        "age_hours": 1345.9,
+        "age_hours": 1367.6,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1921,8 +1921,8 @@
         "workflow": "story",
         "average_view_percentage": 81.18,
         "average_view_duration": 30.0,
-        "views": 11,
-        "age_hours": 962.0,
+        "views": 13,
+        "age_hours": 983.7,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1934,7 +1934,7 @@
         "average_view_percentage": 79.17,
         "average_view_duration": 33.0,
         "views": 1428,
-        "age_hours": 529.9,
+        "age_hours": 551.6,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1946,7 +1946,7 @@
         "average_view_percentage": 76.78,
         "average_view_duration": 33.0,
         "views": 9,
-        "age_hours": 243.5,
+        "age_hours": 265.2,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1958,7 +1958,7 @@
         "average_view_percentage": 74.66,
         "average_view_duration": 28.0,
         "views": 66,
-        "age_hours": 1184.6,
+        "age_hours": 1206.3,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1970,7 +1970,7 @@
         "average_view_percentage": 71.81,
         "average_view_duration": 32.0,
         "views": 35,
-        "age_hours": 1376.5,
+        "age_hours": 1398.3,
         "target_met": true,
         "status": "goal_met"
       }

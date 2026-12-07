@@ -756,18 +756,5 @@
     "video_id": "b_eRYByXzHk",
     "workdir": "",
     "published_at": 1796201817
-  },
-  {
-    "topic": "Orson Welles: Before revolutionizing Hollywood with Citizen Kane, a twenty-three-year-old theater prodigy sent a nation into panic with a radio drama.",
-    "normalized": "orson welles before revolutionizing hollywood with citizen kane a twenty three year old theater prodigy sent a nation into panic with a radio drama",
-    "workflow": "story",
-    "status": "reserved",
-    "reserved_at": 1796568852,
-    "recorded_at": 1796568852,
-    "metadata": {
-      "person": "Orson Welles",
-      "pillar": "before_they_were_famous",
-      "source": "story_topic_selection"
-    }
   }
 ]

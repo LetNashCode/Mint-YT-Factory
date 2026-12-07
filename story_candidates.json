@@ -1,18 +1,6 @@
 [
   {
     "format": "rise_from_nothing",
-    "person": "Dhyan Chand",
-    "premise": "A regular soldier in the British Indian Army who practiced hockey under moonlight rose to become the most dominant field hockey forward in history.",
-    "hook": "He practiced his stickwork on rail tracks at night because military duties took up his entire day.",
-    "key_facts": [
-      "Chand enlisted as a Sepoy in the 1st Brahmans regiment of the British Indian Army in 1922.",
-      "He earned the nickname 'Chand' (Moon) because he waited for the moon to rise to practice after military drills.",
-      "He led India to three consecutive Olympic gold medals in 1928, 1932, and 1936, scoring hundreds of international goals."
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "rise_from_nothing",
     "person": "Louis Armstrong",
     "premise": "Sent to a home for troubled youths at age eleven, Louis Armstrong picked up a cornet and completely altered the direction of American music.",
     "hook": "An arrest for firing a pistol into the air on New Year's Eve introduced him to his first musical instrument.",
@@ -85,19 +73,6 @@
   },
   {
     "format": "rise_from_nothing",
-    "person": "A. P. J. Abdul Kalam",
-    "premise": "A boy who distributed newspapers in a small coastal town rose to lead India's satellite launch vehicle program and space initiatives.",
-    "hook": "Before launching India into the space age, he was selling newspapers at dawn just to fund his schoolbooks.",
-    "key_facts": [
-      "Grew up in Rameswaram, Tamil Nadu, helping support his family through newspaper distribution.",
-      "Graduated in aeronautical engineering from the Madras Institute of Technology.",
-      "Served as project director for SLV-III, India's first indigenous satellite launch vehicle, successfully deploying Rohini in 1980.",
-      "Led the Integrated Guided Missile Development Programme at DRDO."
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "rise_from_nothing",
     "person": "Milkha Singh",
     "premise": "After losing his family during Partition, an orphaned refugee joined the army and became one of Asia's most dominant sprinters.",
     "hook": "Orphaned and living on Delhi railway platforms, his only goal in joining the army was finding regular meals.",
@@ -162,19 +137,6 @@
     "source": "gemini_original"
   },
   {
-    "format": "before_they_were_famous",
-    "person": "Julia Child",
-    "premise": "Before introducing French culinary techniques to American television, an OSS clerk discovered cooking in her late thirties.",
-    "hook": "She worked as an intelligence researcher during World War II and could barely boil water until she moved to Paris at thirty-six.",
-    "key_facts": [
-      "Served in the Office of Strategic Services (OSS) in Washington, Ceylon, and China from 1942 to 1945.",
-      "Enrolled in the Cordon Bleu cooking school in Paris in 1949 after marrying diplomat Paul Child.",
-      "Spent a decade co-authoring the 734-page 'Mastering the Art of French Cooking', published in 1961.",
-      "Landed her first TV series, 'The French Chef', after demonstrating an omelette on a Boston public television book interview in 1962."
-    ],
-    "source": "gemini_original"
-  },
-  {
     "format": "impossible_odds",
     "person": "Chuck Yeager",
     "premise": "A test pilot secretly strapped into an experimental rocket plane with two broken ribs to chase the sound barrier.",
@@ -223,19 +185,6 @@
       "Met multi-instrumentalist Allauddin Khan during a 1935 European tour and resolved to become his disciple.",
       "Gave up his performance career in 1938, moved to the rural town of Maihar, and underwent intensive sitar training under the guru-shishya tradition.",
       "Became the primary ambassador of Indian classical music to the West, performing at the Monterey Pop Festival in 1967."
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "strange_turning_point",
-    "person": "Soichiro Honda",
-    "premise": "After Toyota rejected his piston rings for failing basic quality tests, an eccentric mechanic returned to school to master metallurgy.",
-    "hook": "Toyota rejected 48 of his first 50 piston rings, so he swallowed his pride and enrolled in technical school at thirty-one.",
-    "key_facts": [
-      "Ran an auto repair workshop called Art Shokai before founding Tokai Seiki in 1937 to manufacture piston rings.",
-      "Lost an early supplier contract when Toyota rejected nearly all of his sample rings due to inadequate metal elasticity.",
-      "Attended Hamamatsu Advanced Industrial School without seeking a degree, focusing solely on metallurgical engineering.",
-      "Re-engineered the production process to supply Toyota, later attaching surplus war generator engines to bicycles to launch Honda Motor Co. in 1948."
     ],
     "source": "gemini_original"
   }

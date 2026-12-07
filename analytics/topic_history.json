@@ -3480,18 +3480,6 @@
     "published_at": 1791413984
   },
   {
-    "topic": "Why do plastic straws float in soda",
-    "normalized": "why do plastic straws float in soda",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1796574761,
-    "recorded_at": 1796574761,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
     "topic": "Why do butter knives bend slightly",
     "normalized": "why do butter knives bend slightly",
     "workflow": "publish",
@@ -3510,6 +3498,18 @@
     "status": "reserved",
     "reserved_at": 1796623228,
     "recorded_at": 1796623228,
+    "metadata": {
+      "source": "publish_topic_selector",
+      "attempt": 1
+    }
+  },
+  {
+    "topic": "Why do steel wool pads rust fast",
+    "normalized": "why do steel wool pads rust fast",
+    "workflow": "publish",
+    "status": "reserved",
+    "reserved_at": 1796677139,
+    "recorded_at": 1796677139,
     "metadata": {
       "source": "publish_topic_selector",
       "attempt": 1

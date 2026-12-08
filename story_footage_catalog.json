@@ -2,781 +2,6 @@
   "schema_version": 1,
   "segments": [
     {
-      "person": "Sylvia Earle",
-      "source": {
-        "id": "archive:nctv18ma-Sylvia_Earle_with_Schulder_Blue_Hope_on_6_15_19_at_the_Methodist_Church",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/nctv18ma-Sylvia_Earle_with_Schulder_Blue_Hope_on_6_15_19_at_the_Methodist_Church/Sylvia_Earle_with_Schulder_Blue_Hope_on_6_15_19_at_the_Methodist_Church.mp4",
-        "source_url": "https://archive.org/details/nctv18ma-Sylvia_Earle_with_Schulder_Blue_Hope_on_6_15_19_at_the_Methodist_Church",
-        "title": "Sylvia Earle with Schulder \"Blue Hope\" on 6/15/19 at the Methodist Church",
-        "description": " ['Massachusetts', 'Nantucket', 'Nantucket Community Television', 'NCTV18', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2019']",
-        "creator": "NCTV18",
-        "license": "",
-        "subject": "['Massachusetts', 'Nantucket', 'Nantucket Community Television', 'NCTV18', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2019']",
-        "runtime": "00:46:08",
-        "direct_subject": true,
-        "duration_hint": 2767.634301,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 1487.73,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 7.0,
-        "reason": "The footage shows Sylvia Earle speaking at an event in 2019, providing valid biographical illustration of her later life and public appearances.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "50ab6f12f858f1ef413abb62a46729bdd7ad43afb971e9493a2a22e9fa8a64f0",
-      "reviewed_at": 1793130206.6986773
-    },
-    {
-      "person": "Sylvia Earle",
-      "source": {
-        "id": "archive:linktv_earth2011093018",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/linktv_earth2011093018/earth2011093018_1_5Mbps.mp4",
-        "source_url": "https://archive.org/details/linktv_earth2011093018",
-        "title": "Sylvia Earle on the Future of the Oceans",
-        "description": "Renowned oceanographer, explorer, and author Dr. Sylvia Earle, shares her insights with Earth Focus correspondent Miles Benson. ",
-        "creator": "Link Media, Inc.",
-        "license": "",
-        "subject": "",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 588.988989,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 49.23,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The sampled frames clearly feature Dr. Sylvia Earle being interviewed in authentic video footage, making it highly relevant and usable as biographical illustration for a short about her life.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "1926770309953c851194b3dffab6973875e96f17a4082a470f257569a8b847f4",
-      "reviewed_at": 1793130216.550189
-    },
-    {
-      "person": "Sylvia Earle",
-      "source": {
-        "id": "archive:nctv18ma-Sylvia_Earle_with_Schulder_Blue_Hope_on_6_15_19_at_the_Methodist_Church",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/nctv18ma-Sylvia_Earle_with_Schulder_Blue_Hope_on_6_15_19_at_the_Methodist_Church/Sylvia_Earle_with_Schulder_Blue_Hope_on_6_15_19_at_the_Methodist_Church.mp4",
-        "source_url": "https://archive.org/details/nctv18ma-Sylvia_Earle_with_Schulder_Blue_Hope_on_6_15_19_at_the_Methodist_Church",
-        "title": "Sylvia Earle with Schulder \"Blue Hope\" on 6/15/19 at the Methodist Church",
-        "description": " ['Massachusetts', 'Nantucket', 'Nantucket Community Television', 'NCTV18', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2019']",
-        "creator": "NCTV18",
-        "license": "",
-        "subject": "['Massachusetts', 'Nantucket', 'Nantucket Community Television', 'NCTV18', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2019']",
-        "runtime": "00:46:08",
-        "direct_subject": true,
-        "duration_hint": 2767.634301,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 5.0,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6,
-        "reason": "The segment features genuine video footage of Sylvia Earle participating in an interview/discussion panel (specifically at the 2019 Book Fest). While it is not direct action footage of her underwater work, it provides valid biographical illustration showing the subject speaking about her life and work.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "b6e0d9c871c2bda276f467ac8c0bdc0dc27dcfc9f67bf9de7e930a596e57db53",
-      "reviewed_at": 1793130222.5333414
-    },
-    {
-      "person": "Sylvia Earle",
-      "source": {
-        "id": "archive:linktv_earth2011093018",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/linktv_earth2011093018/earth2011093018_1_5Mbps.mp4",
-        "source_url": "https://archive.org/details/linktv_earth2011093018",
-        "title": "Sylvia Earle on the Future of the Oceans",
-        "description": "Renowned oceanographer, explorer, and author Dr. Sylvia Earle, shares her insights with Earth Focus correspondent Miles Benson. ",
-        "creator": "Link Media, Inc.",
-        "license": "",
-        "subject": "",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 588.988989,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 93.46,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The sampled frames feature real documentary footage, including a clear and identifiable appearance of Sylvia Earle herself in frame 3, accompanied by authentic underwater and marine environment footage illustrating her life's work as an oceanographer.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "51db4492a40a79d348c3760841d47a3da1b6b77c5cd50b47ab48468f4558fbde",
-      "reviewed_at": 1793130229.0767057
-    },
-    {
-      "person": "Sylvia Earle",
-      "source": {
-        "id": "archive:nctv18ma-Sylvia_Earle_with_Schulder_Blue_Hope_on_6_15_19_at_the_Methodist_Church",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/nctv18ma-Sylvia_Earle_with_Schulder_Blue_Hope_on_6_15_19_at_the_Methodist_Church/Sylvia_Earle_with_Schulder_Blue_Hope_on_6_15_19_at_the_Methodist_Church.mp4",
-        "source_url": "https://archive.org/details/nctv18ma-Sylvia_Earle_with_Schulder_Blue_Hope_on_6_15_19_at_the_Methodist_Church",
-        "title": "Sylvia Earle with Schulder \"Blue Hope\" on 6/15/19 at the Methodist Church",
-        "description": " ['Massachusetts', 'Nantucket', 'Nantucket Community Television', 'NCTV18', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2019']",
-        "creator": "NCTV18",
-        "license": "",
-        "subject": "['Massachusetts', 'Nantucket', 'Nantucket Community Television', 'NCTV18', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2019']",
-        "runtime": "00:46:08",
-        "direct_subject": true,
-        "duration_hint": 2767.634301,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 216.82,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 7,
-        "reason": "The video shows Sylvia Earle participating in an interview event/talk, making her clearly visible and providing biographical illustration context.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "3490292d40c28baa4c4e9bf15a3ce33fde692fa8aa747f14e5a05d5f0a5b8c47",
-      "reviewed_at": 1793130236.231971
-    },
-    {
-      "person": "Sylvia Earle",
-      "source": {
-        "id": "archive:linktv_earth2011093018",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/linktv_earth2011093018/earth2011093018_1_5Mbps.mp4",
-        "source_url": "https://archive.org/details/linktv_earth2011093018",
-        "title": "Sylvia Earle on the Future of the Oceans",
-        "description": "Renowned oceanographer, explorer, and author Dr. Sylvia Earle, shares her insights with Earth Focus correspondent Miles Benson. ",
-        "creator": "Link Media, Inc.",
-        "license": "",
-        "subject": "",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 588.988989,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 137.69,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The first frame clearly shows Sylvia Earle being interviewed, while the subsequent frames provide relevant microscopic marine life footage illustrating her work as an oceanographer.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "776665711485a5749969b640ee8e86d7fc64a646bd28e1a19096bc53d0b75b46",
-      "reviewed_at": 1793130241.746007
-    },
-    {
-      "person": "Sylvia Earle",
-      "source": {
-        "id": "archive:nctv18ma-Sylvia_Earle_with_Schulder_Blue_Hope_on_6_15_19_at_the_Methodist_Church",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/nctv18ma-Sylvia_Earle_with_Schulder_Blue_Hope_on_6_15_19_at_the_Methodist_Church/Sylvia_Earle_with_Schulder_Blue_Hope_on_6_15_19_at_the_Methodist_Church.mp4",
-        "source_url": "https://archive.org/details/nctv18ma-Sylvia_Earle_with_Schulder_Blue_Hope_on_6_15_19_at_the_Methodist_Church",
-        "title": "Sylvia Earle with Schulder \"Blue Hope\" on 6/15/19 at the Methodist Church",
-        "description": " ['Massachusetts', 'Nantucket', 'Nantucket Community Television', 'NCTV18', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2019']",
-        "creator": "NCTV18",
-        "license": "",
-        "subject": "['Massachusetts', 'Nantucket', 'Nantucket Community Television', 'NCTV18', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2019']",
-        "runtime": "00:46:08",
-        "direct_subject": true,
-        "duration_hint": 2767.634301,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 428.64,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6,
-        "reason": "The video features real archival footage of Sylvia Earle participating in an interview/panel discussion at the Nantucket Book Festival in 2019. She is clearly visible and speaking in all frames. While it is a discussion rather than direct event footage of her underwater marine work, it is valid biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "869195e569cc05c37133c65d1adad2b802c89315413726fefc457e55dbe94821",
-      "reviewed_at": 1793130249.654924
-    },
-    {
-      "person": "Sylvia Earle",
-      "source": {
-        "id": "archive:linktv_earth2011093018",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/linktv_earth2011093018/earth2011093018_1_5Mbps.mp4",
-        "source_url": "https://archive.org/details/linktv_earth2011093018",
-        "title": "Sylvia Earle on the Future of the Oceans",
-        "description": "Renowned oceanographer, explorer, and author Dr. Sylvia Earle, shares her insights with Earth Focus correspondent Miles Benson. ",
-        "creator": "Link Media, Inc.",
-        "license": "",
-        "subject": "",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 588.988989,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 181.92,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The video segment features archival interview footage of oceanographer Sylvia Earle speaking about ocean conservation, with her clearly identifiable in multiple frames.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "44290455d1ae3f879bd82d62b4893f7df3df4c9d079857b6c843f05709e8a4fa",
-      "reviewed_at": 1793130255.3512506
-    },
-    {
-      "person": "Sylvia Earle",
-      "source": {
-        "id": "archive:nctv18ma-Sylvia_Earle_with_Schulder_Blue_Hope_on_6_15_19_at_the_Methodist_Church",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/nctv18ma-Sylvia_Earle_with_Schulder_Blue_Hope_on_6_15_19_at_the_Methodist_Church/Sylvia_Earle_with_Schulder_Blue_Hope_on_6_15_19_at_the_Methodist_Church.mp4",
-        "source_url": "https://archive.org/details/nctv18ma-Sylvia_Earle_with_Schulder_Blue_Hope_on_6_15_19_at_the_Methodist_Church",
-        "title": "Sylvia Earle with Schulder \"Blue Hope\" on 6/15/19 at the Methodist Church",
-        "description": " ['Massachusetts', 'Nantucket', 'Nantucket Community Television', 'NCTV18', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2019']",
-        "creator": "NCTV18",
-        "license": "",
-        "subject": "['Massachusetts', 'Nantucket', 'Nantucket Community Television', 'NCTV18', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2019']",
-        "runtime": "00:46:08",
-        "direct_subject": true,
-        "duration_hint": 2767.634301,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 640.45,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6,
-        "reason": "The footage shows Sylvia Earle seated at an event or panel in 2019, serving as valid biographical illustration footage of the subject later in life, though it does not depict any specific historical event from her career.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "97b7dba3e7167dea8fe159a93e6b044437e0be72ef7367361d05d0d1e5233859",
-      "reviewed_at": 1793130261.9268975
-    },
-    {
-      "person": "Sylvia Earle",
-      "source": {
-        "id": "archive:linktv_earth2011093018",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/linktv_earth2011093018/earth2011093018_1_5Mbps.mp4",
-        "source_url": "https://archive.org/details/linktv_earth2011093018",
-        "title": "Sylvia Earle on the Future of the Oceans",
-        "description": "Renowned oceanographer, explorer, and author Dr. Sylvia Earle, shares her insights with Earth Focus correspondent Miles Benson. ",
-        "creator": "Link Media, Inc.",
-        "license": "",
-        "subject": "",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 588.988989,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 226.15,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The video segment features the named subject Sylvia Earle speaking in an interview format in the first four frames, and archival ocean footage in the fifth frame. The subject is clearly identifiable and the clip is suitable for biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "428d17a940558c79515a013b13b67a3806560790ac4cd1844608982fb8503204",
-      "reviewed_at": 1793130267.7268322
-    },
-    {
-      "person": "Sylvia Earle",
-      "source": {
-        "id": "archive:nctv18ma-Sylvia_Earle_with_Schulder_Blue_Hope_on_6_15_19_at_the_Methodist_Church",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/nctv18ma-Sylvia_Earle_with_Schulder_Blue_Hope_on_6_15_19_at_the_Methodist_Church/Sylvia_Earle_with_Schulder_Blue_Hope_on_6_15_19_at_the_Methodist_Church.mp4",
-        "source_url": "https://archive.org/details/nctv18ma-Sylvia_Earle_with_Schulder_Blue_Hope_on_6_15_19_at_the_Methodist_Church",
-        "title": "Sylvia Earle with Schulder \"Blue Hope\" on 6/15/19 at the Methodist Church",
-        "description": " ['Massachusetts', 'Nantucket', 'Nantucket Community Television', 'NCTV18', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2019']",
-        "creator": "NCTV18",
-        "license": "",
-        "subject": "['Massachusetts', 'Nantucket', 'Nantucket Community Television', 'NCTV18', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2019']",
-        "runtime": "00:46:08",
-        "direct_subject": true,
-        "duration_hint": 2767.634301,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 852.27,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 7,
-        "reason": "The footage features Sylvia Earle speaking on stage during an event, making it usable as biographical illustration footage for her life and career.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "37360fc5e34a7993c3a938260eca72c9cb96cf53da5a7483230e5269151e293b",
-      "reviewed_at": 1793130273.211619
-    },
-    {
-      "person": "Sylvia Earle",
-      "source": {
-        "id": "archive:linktv_earth2011093018",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/linktv_earth2011093018/earth2011093018_1_5Mbps.mp4",
-        "source_url": "https://archive.org/details/linktv_earth2011093018",
-        "title": "Sylvia Earle on the Future of the Oceans",
-        "description": "Renowned oceanographer, explorer, and author Dr. Sylvia Earle, shares her insights with Earth Focus correspondent Miles Benson. ",
-        "creator": "Link Media, Inc.",
-        "license": "",
-        "subject": "",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 588.988989,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 270.38,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The video features actual interview footage of Sylvia Earle discussing oceanography and marine conservation, followed by relevant B-roll of a ship at sea, making it usable for biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "a11008f4f4c24133ab801f1c07ff98e499f0a303d2afdf1715c82a1cd5d00f36",
-      "reviewed_at": 1793130279.0008981
-    },
-    {
-      "person": "Sylvia Earle",
-      "source": {
-        "id": "archive:nctv18ma-Sylvia_Earle_with_Schulder_Blue_Hope_on_6_15_19_at_the_Methodist_Church",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/nctv18ma-Sylvia_Earle_with_Schulder_Blue_Hope_on_6_15_19_at_the_Methodist_Church/Sylvia_Earle_with_Schulder_Blue_Hope_on_6_15_19_at_the_Methodist_Church.mp4",
-        "source_url": "https://archive.org/details/nctv18ma-Sylvia_Earle_with_Schulder_Blue_Hope_on_6_15_19_at_the_Methodist_Church",
-        "title": "Sylvia Earle with Schulder \"Blue Hope\" on 6/15/19 at the Methodist Church",
-        "description": " ['Massachusetts', 'Nantucket', 'Nantucket Community Television', 'NCTV18', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2019']",
-        "creator": "NCTV18",
-        "license": "",
-        "subject": "['Massachusetts', 'Nantucket', 'Nantucket Community Television', 'NCTV18', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2019']",
-        "runtime": "00:46:08",
-        "direct_subject": true,
-        "duration_hint": 2767.634301,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 1064.09,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 7,
-        "reason": "The video features real archival footage of Sylvia Earle participating in an interview/panel discussion in 2019. She is clearly identifiable throughout the sampled frames, making it suitable biographical illustration footage.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "0c8a44a12dee2c9899da3f620ffac4e607b219a6543f6c7669223e03b5907337",
-      "reviewed_at": 1793130303.6011615
-    },
-    {
-      "person": "Sachin Tendulkar",
-      "source": {
-        "id": "archive:sachinmrindia-scn",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/sachinmrindia-scn/SACHINMRINDIA_SCN.mp4",
-        "source_url": "https://archive.org/details/sachinmrindia-scn",
-        "title": "Sachin Tendulkar The making of a legend",
-        "description": "Cricket, a passion of the nation, witnessed the stroke of a genius over a decade ago. The Little Master had arrived. Barely over 16, ready to take on the world, hammering away the toughest balls, dazzling bowlers and spectators alike. Sacghin Tendulkar. The man, the run machine, the don of the cricketing fraternity. Relentless and ever hungry for runs, the legend ontinues. Watch the legacy of a trailblazing cricketing career unfold ['Sachin Tendulkar', 'biography', 'cricket player', 'India']",
-        "creator": "Professional Management Group",
-        "license": "",
-        "subject": "['Sachin Tendulkar', 'biography', 'cricket player', 'India']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 2422.155489,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 375.49,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The sampled frames clearly feature archival photographs and footage of a young Sachin Tendulkar playing cricket, followed by a documentary interview segment discussing his early career. This provides relevant biographical illustration for a video about him.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "6d64e1df852c434c0259044abd122243970a5ac45f3f407db369f82e7a56bb20",
-      "reviewed_at": 1793215846.2349787
-    },
-    {
-      "person": "Sachin Tendulkar",
-      "source": {
-        "id": "archive:sachinmrindia-scn",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/sachinmrindia-scn/SACHINMRINDIA_SCN.mp4",
-        "source_url": "https://archive.org/details/sachinmrindia-scn",
-        "title": "Sachin Tendulkar The making of a legend",
-        "description": "Cricket, a passion of the nation, witnessed the stroke of a genius over a decade ago. The Little Master had arrived. Barely over 16, ready to take on the world, hammering away the toughest balls, dazzling bowlers and spectators alike. Sacghin Tendulkar. The man, the run machine, the don of the cricketing fraternity. Relentless and ever hungry for runs, the legend ontinues. Watch the legacy of a trailblazing cricketing career unfold ['Sachin Tendulkar', 'biography', 'cricket player', 'India']",
-        "creator": "Professional Management Group",
-        "license": "",
-        "subject": "['Sachin Tendulkar', 'biography', 'cricket player', 'India']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 2422.155489,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 560.73,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The segment features archival footage of Sachin Tendulkar in his early cricket days, visible in the first two sampled frames, followed by historical context of his tours and career beginnings, making it relevant biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "1ed49018a1681d45491bcc0f6672b968766fb7d31b16193e5110c844b6de208a",
-      "reviewed_at": 1793215882.2053576
-    },
-    {
-      "person": "Sachin Tendulkar",
-      "source": {
-        "id": "archive:sachinmrindia-scn",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/sachinmrindia-scn/SACHINMRINDIA_SCN.mp4",
-        "source_url": "https://archive.org/details/sachinmrindia-scn",
-        "title": "Sachin Tendulkar The making of a legend",
-        "description": "Cricket, a passion of the nation, witnessed the stroke of a genius over a decade ago. The Little Master had arrived. Barely over 16, ready to take on the world, hammering away the toughest balls, dazzling bowlers and spectators alike. Sacghin Tendulkar. The man, the run machine, the don of the cricketing fraternity. Relentless and ever hungry for runs, the legend ontinues. Watch the legacy of a trailblazing cricketing career unfold ['Sachin Tendulkar', 'biography', 'cricket player', 'India']",
-        "creator": "Professional Management Group",
-        "license": "",
-        "subject": "['Sachin Tendulkar', 'biography', 'cricket player', 'India']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 2422.155489,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 745.97,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The video clip features archival match footage from the 1990 India vs England Test in Manchester, showing Sachin Tendulkar batting and celebrating his historic century on the field, directly depicting the subject and event narrated in the biography.",
-        "usage": "direct_event"
-      },
-      "review_key": "b5b4d94393c77f2fc56b64063874e4c9236e797f00a6f317022b376336bbd4e8",
-      "reviewed_at": 1793215888.815757
-    },
-    {
-      "person": "Sachin Tendulkar",
-      "source": {
-        "id": "archive:sachinmrindia-scn",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/sachinmrindia-scn/SACHINMRINDIA_SCN.mp4",
-        "source_url": "https://archive.org/details/sachinmrindia-scn",
-        "title": "Sachin Tendulkar The making of a legend",
-        "description": "Cricket, a passion of the nation, witnessed the stroke of a genius over a decade ago. The Little Master had arrived. Barely over 16, ready to take on the world, hammering away the toughest balls, dazzling bowlers and spectators alike. Sacghin Tendulkar. The man, the run machine, the don of the cricketing fraternity. Relentless and ever hungry for runs, the legend ontinues. Watch the legacy of a trailblazing cricketing career unfold ['Sachin Tendulkar', 'biography', 'cricket player', 'India']",
-        "creator": "Professional Management Group",
-        "license": "",
-        "subject": "['Sachin Tendulkar', 'biography', 'cricket player', 'India']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 2422.155489,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 931.21,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8.0,
-        "reason": "The video segment features archival footage of Sachin Tendulkar himself during an interview/appearance on a cricket ground, directly illustrating his biographical documentary.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "637b96eb2c6fb9b6e9af3aa4b78392f1e9abf41f250def05c37ee31e1c4ecd9e",
-      "reviewed_at": 1793215924.3991058
-    },
-    {
-      "person": "Sachin Tendulkar",
-      "source": {
-        "id": "archive:sachinmrindia-scn",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/sachinmrindia-scn/SACHINMRINDIA_SCN.mp4",
-        "source_url": "https://archive.org/details/sachinmrindia-scn",
-        "title": "Sachin Tendulkar The making of a legend",
-        "description": "Cricket, a passion of the nation, witnessed the stroke of a genius over a decade ago. The Little Master had arrived. Barely over 16, ready to take on the world, hammering away the toughest balls, dazzling bowlers and spectators alike. Sacghin Tendulkar. The man, the run machine, the don of the cricketing fraternity. Relentless and ever hungry for runs, the legend ontinues. Watch the legacy of a trailblazing cricketing career unfold ['Sachin Tendulkar', 'biography', 'cricket player', 'India']",
-        "creator": "Professional Management Group",
-        "license": "",
-        "subject": "['Sachin Tendulkar', 'biography', 'cricket player', 'India']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 2422.155489,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 1116.46,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The sampled frames show genuine historical archival footage of Sachin Tendulkar on the cricket field during the 1993-94 Hero Cup, depicting his early career as narrated.",
-        "usage": "direct_event"
-      },
-      "review_key": "c40a667c5d6fdf804154c980117dfe3af1b5b91cb4bc07843b85a3d1291e7bd0",
-      "reviewed_at": 1793215933.139479
-    },
-    {
-      "person": "Sachin Tendulkar",
-      "source": {
-        "id": "archive:sachinmrindia-scn",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/sachinmrindia-scn/SACHINMRINDIA_SCN.mp4",
-        "source_url": "https://archive.org/details/sachinmrindia-scn",
-        "title": "Sachin Tendulkar The making of a legend",
-        "description": "Cricket, a passion of the nation, witnessed the stroke of a genius over a decade ago. The Little Master had arrived. Barely over 16, ready to take on the world, hammering away the toughest balls, dazzling bowlers and spectators alike. Sacghin Tendulkar. The man, the run machine, the don of the cricketing fraternity. Relentless and ever hungry for runs, the legend ontinues. Watch the legacy of a trailblazing cricketing career unfold ['Sachin Tendulkar', 'biography', 'cricket player', 'India']",
-        "creator": "Professional Management Group",
-        "license": "",
-        "subject": "['Sachin Tendulkar', 'biography', 'cricket player', 'India']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 2422.155489,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 1672.18,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video segment contains authentic archival match footage of Sachin Tendulkar playing in an ODI match, clearly showing him in cricket gear and batting.",
-        "usage": "direct_event"
-      },
-      "review_key": "a164e6f4fc5f3e96b9a030125631a86ef74def4a45b561f152ca23e3e13d3bf6",
-      "reviewed_at": 1793215960.086242
-    },
-    {
-      "person": "Stanislov Petrov",
-      "source": {
-        "id": "archive:nps-video-mimi-stanislov-petrov-1983",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/nps-video-mimi-stanislov-petrov-1983/mimi-MIMITV1428FeatureFilmClip3Subtitled_1280x720.mp4",
-        "source_url": "https://archive.org/details/nps-video-mimi-stanislov-petrov-1983",
-        "title": "Stanislov Petrov, 1983 (Minuteman Missile National Historic Site, NPS video)",
-        "description": "Stanislov Petrov, 1983 SUMMARY (from the NPS AudioVideo record) This excerpt from the park film tells the story of a once secret near miss incident in 1983 and how a Soviet missile officer refused to follow orders and launch a counter-strike when radar detected American Minuteman Missiles on their way to Russia. MORE FROM MINUTEMAN MISSILE NATIONAL HISTORIC SITE IN THIS MIRROR (8 other titles) https://archive.org/details/nps-video-mimi-atomic-a-to-z https://archive.org/details/nps-video-mimi-delta-01-audio-described-tour https://archive.org/details/nps-video-mimi-delta-09-audio-described-tour https://archive.org/details/nps-video-mimi-in-plain-sight https://archive.org/details/nps-video-mimi-interview-clips-and-b-roll https://archive.org/details/nps-video-mimi-mutually-assured-destruction https://archive.org/details/nps-video-mimi-norad-1979 https://archive.org/details/nps-video-mimi-visitor-center-audio-described-tour CREDIT (as published by NPS) NPS/Minuteman Missile National Historic Site SOURCE https://www.nps.gov/media/video/view.htm?id=E8978823-090B-4BE9-A6E1-45B3889EAA4C Direct file: https://www.nps.gov/nps-audiovideo/legacy/mimi/DFBAAB1D-05AF-DE44-04A370B0442FF768/mimi-MIMITV1428FeatureFilmClip3Subtitled_1280x720.mp4 RIGHTS No U.S. copyright. Federal work produced by or for the National Park Service as part of official duties (17 U.S.C. sec. 105). Basis for this mirror: the NPS-published credit line \"NPS/Minuteman Missile National Historic Site\" on the source record. No endorsement of this mirror by NPS is implied. PROVENANCE (this copy) Mirrored from the NPS AudioV ['Minuteman Missile National Historic Site', 'National Park Service', 'public domain video', 'NPS']",
-        "creator": "NPS/Minuteman Missile National Historic Site",
-        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "subject": "['Minuteman Missile National Historic Site', 'National Park Service', 'public domain video', 'NPS']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 137.595792,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 71.55,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video features genuine archival footage of Stanislov Petrov being interviewed in later life, making him clearly identifiable and relevant to his biographical narrative.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "01fc5626e72196d41d471bc760df6e33dc941a64ef4d1e5c5d1b90d75100f4ec",
-      "reviewed_at": 1793216025.2779613
-    },
-    {
-      "person": "Stanislov Petrov",
-      "source": {
-        "id": "archive:nps-video-mimi-stanislov-petrov-1983",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/nps-video-mimi-stanislov-petrov-1983/mimi-MIMITV1428FeatureFilmClip3Subtitled_1280x720.mp4",
-        "source_url": "https://archive.org/details/nps-video-mimi-stanislov-petrov-1983",
-        "title": "Stanislov Petrov, 1983 (Minuteman Missile National Historic Site, NPS video)",
-        "description": "Stanislov Petrov, 1983 SUMMARY (from the NPS AudioVideo record) This excerpt from the park film tells the story of a once secret near miss incident in 1983 and how a Soviet missile officer refused to follow orders and launch a counter-strike when radar detected American Minuteman Missiles on their way to Russia. MORE FROM MINUTEMAN MISSILE NATIONAL HISTORIC SITE IN THIS MIRROR (8 other titles) https://archive.org/details/nps-video-mimi-atomic-a-to-z https://archive.org/details/nps-video-mimi-delta-01-audio-described-tour https://archive.org/details/nps-video-mimi-delta-09-audio-described-tour https://archive.org/details/nps-video-mimi-in-plain-sight https://archive.org/details/nps-video-mimi-interview-clips-and-b-roll https://archive.org/details/nps-video-mimi-mutually-assured-destruction https://archive.org/details/nps-video-mimi-norad-1979 https://archive.org/details/nps-video-mimi-visitor-center-audio-described-tour CREDIT (as published by NPS) NPS/Minuteman Missile National Historic Site SOURCE https://www.nps.gov/media/video/view.htm?id=E8978823-090B-4BE9-A6E1-45B3889EAA4C Direct file: https://www.nps.gov/nps-audiovideo/legacy/mimi/DFBAAB1D-05AF-DE44-04A370B0442FF768/mimi-MIMITV1428FeatureFilmClip3Subtitled_1280x720.mp4 RIGHTS No U.S. copyright. Federal work produced by or for the National Park Service as part of official duties (17 U.S.C. sec. 105). Basis for this mirror: the NPS-published credit line \"NPS/Minuteman Missile National Historic Site\" on the source record. No endorsement of this mirror by NPS is implied. PROVENANCE (this copy) Mirrored from the NPS AudioV ['Minuteman Missile National Historic Site', 'National Park Service', 'public domain video', 'NPS']",
-        "creator": "NPS/Minuteman Missile National Historic Site",
-        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "subject": "['Minuteman Missile National Historic Site', 'National Park Service', 'public domain video', 'NPS']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 137.595792,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 14.51,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video features real archival interview footage of Stanislav Petrov himself speaking about the 1983 incident, making it highly relevant and usable as biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "31a4decee058fa0953c9dac5adeaa9588200f9703f27441e03bd7283eca758a6",
-      "reviewed_at": 1793216038.8314433
-    },
-    {
-      "person": "Stanislov Petrov",
-      "source": {
-        "id": "archive:nps-video-mimi-stanislov-petrov-1983",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/nps-video-mimi-stanislov-petrov-1983/mimi-MIMITV1428FeatureFilmClip3Subtitled_1280x720.mp4",
-        "source_url": "https://archive.org/details/nps-video-mimi-stanislov-petrov-1983",
-        "title": "Stanislov Petrov, 1983 (Minuteman Missile National Historic Site, NPS video)",
-        "description": "Stanislov Petrov, 1983 SUMMARY (from the NPS AudioVideo record) This excerpt from the park film tells the story of a once secret near miss incident in 1983 and how a Soviet missile officer refused to follow orders and launch a counter-strike when radar detected American Minuteman Missiles on their way to Russia. MORE FROM MINUTEMAN MISSILE NATIONAL HISTORIC SITE IN THIS MIRROR (8 other titles) https://archive.org/details/nps-video-mimi-atomic-a-to-z https://archive.org/details/nps-video-mimi-delta-01-audio-described-tour https://archive.org/details/nps-video-mimi-delta-09-audio-described-tour https://archive.org/details/nps-video-mimi-in-plain-sight https://archive.org/details/nps-video-mimi-interview-clips-and-b-roll https://archive.org/details/nps-video-mimi-mutually-assured-destruction https://archive.org/details/nps-video-mimi-norad-1979 https://archive.org/details/nps-video-mimi-visitor-center-audio-described-tour CREDIT (as published by NPS) NPS/Minuteman Missile National Historic Site SOURCE https://www.nps.gov/media/video/view.htm?id=E8978823-090B-4BE9-A6E1-45B3889EAA4C Direct file: https://www.nps.gov/nps-audiovideo/legacy/mimi/DFBAAB1D-05AF-DE44-04A370B0442FF768/mimi-MIMITV1428FeatureFilmClip3Subtitled_1280x720.mp4 RIGHTS No U.S. copyright. Federal work produced by or for the National Park Service as part of official duties (17 U.S.C. sec. 105). Basis for this mirror: the NPS-published credit line \"NPS/Minuteman Missile National Historic Site\" on the source record. No endorsement of this mirror by NPS is implied. PROVENANCE (this copy) Mirrored from the NPS AudioV ['Minuteman Missile National Historic Site', 'National Park Service', 'public domain video', 'NPS']",
-        "creator": "NPS/Minuteman Missile National Historic Site",
-        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "subject": "['Minuteman Missile National Historic Site', 'National Park Service', 'public domain video', 'NPS']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 137.595792,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 24.01,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video segment features real archival interview footage of Stanislav Petrov (identified with captions and matching historical appearance) talking about the 1983 incident, interspersed with relevant military commentary, making it highly usable and directly relevant as biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "cfd049ae152566bb2f036faac7e1db6e17c844511004aaad14aecbc514c86afd",
-      "reviewed_at": 1793216048.1418345
-    },
-    {
-      "person": "Stanislov Petrov",
-      "source": {
-        "id": "archive:nps-video-mimi-stanislov-petrov-1983",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/nps-video-mimi-stanislov-petrov-1983/mimi-MIMITV1428FeatureFilmClip3Subtitled_1280x720.mp4",
-        "source_url": "https://archive.org/details/nps-video-mimi-stanislov-petrov-1983",
-        "title": "Stanislov Petrov, 1983 (Minuteman Missile National Historic Site, NPS video)",
-        "description": "Stanislov Petrov, 1983 SUMMARY (from the NPS AudioVideo record) This excerpt from the park film tells the story of a once secret near miss incident in 1983 and how a Soviet missile officer refused to follow orders and launch a counter-strike when radar detected American Minuteman Missiles on their way to Russia. MORE FROM MINUTEMAN MISSILE NATIONAL HISTORIC SITE IN THIS MIRROR (8 other titles) https://archive.org/details/nps-video-mimi-atomic-a-to-z https://archive.org/details/nps-video-mimi-delta-01-audio-described-tour https://archive.org/details/nps-video-mimi-delta-09-audio-described-tour https://archive.org/details/nps-video-mimi-in-plain-sight https://archive.org/details/nps-video-mimi-interview-clips-and-b-roll https://archive.org/details/nps-video-mimi-mutually-assured-destruction https://archive.org/details/nps-video-mimi-norad-1979 https://archive.org/details/nps-video-mimi-visitor-center-audio-described-tour CREDIT (as published by NPS) NPS/Minuteman Missile National Historic Site SOURCE https://www.nps.gov/media/video/view.htm?id=E8978823-090B-4BE9-A6E1-45B3889EAA4C Direct file: https://www.nps.gov/nps-audiovideo/legacy/mimi/DFBAAB1D-05AF-DE44-04A370B0442FF768/mimi-MIMITV1428FeatureFilmClip3Subtitled_1280x720.mp4 RIGHTS No U.S. copyright. Federal work produced by or for the National Park Service as part of official duties (17 U.S.C. sec. 105). Basis for this mirror: the NPS-published credit line \"NPS/Minuteman Missile National Historic Site\" on the source record. No endorsement of this mirror by NPS is implied. PROVENANCE (this copy) Mirrored from the NPS AudioV ['Minuteman Missile National Historic Site', 'National Park Service', 'public domain video', 'NPS']",
-        "creator": "NPS/Minuteman Missile National Historic Site",
-        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "subject": "['Minuteman Missile National Historic Site', 'National Park Service', 'public domain video', 'NPS']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 137.595792,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 33.52,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The segment features real documentary footage showing archival interviews, including Stanislav Petrov himself in later frames (frames 4 and 5) along with US missile experts, directly illustrating his life and the 1983 incident.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "aee85a8bd311b14be45ee6bbb823bc51dd43f5c4e68cecb7a321bb7f201e7a4e",
-      "reviewed_at": 1793216055.3858407
-    },
-    {
-      "person": "Stanislov Petrov",
-      "source": {
-        "id": "archive:nps-video-mimi-stanislov-petrov-1983",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/nps-video-mimi-stanislov-petrov-1983/mimi-MIMITV1428FeatureFilmClip3Subtitled_1280x720.mp4",
-        "source_url": "https://archive.org/details/nps-video-mimi-stanislov-petrov-1983",
-        "title": "Stanislov Petrov, 1983 (Minuteman Missile National Historic Site, NPS video)",
-        "description": "Stanislov Petrov, 1983 SUMMARY (from the NPS AudioVideo record) This excerpt from the park film tells the story of a once secret near miss incident in 1983 and how a Soviet missile officer refused to follow orders and launch a counter-strike when radar detected American Minuteman Missiles on their way to Russia. MORE FROM MINUTEMAN MISSILE NATIONAL HISTORIC SITE IN THIS MIRROR (8 other titles) https://archive.org/details/nps-video-mimi-atomic-a-to-z https://archive.org/details/nps-video-mimi-delta-01-audio-described-tour https://archive.org/details/nps-video-mimi-delta-09-audio-described-tour https://archive.org/details/nps-video-mimi-in-plain-sight https://archive.org/details/nps-video-mimi-interview-clips-and-b-roll https://archive.org/details/nps-video-mimi-mutually-assured-destruction https://archive.org/details/nps-video-mimi-norad-1979 https://archive.org/details/nps-video-mimi-visitor-center-audio-described-tour CREDIT (as published by NPS) NPS/Minuteman Missile National Historic Site SOURCE https://www.nps.gov/media/video/view.htm?id=E8978823-090B-4BE9-A6E1-45B3889EAA4C Direct file: https://www.nps.gov/nps-audiovideo/legacy/mimi/DFBAAB1D-05AF-DE44-04A370B0442FF768/mimi-MIMITV1428FeatureFilmClip3Subtitled_1280x720.mp4 RIGHTS No U.S. copyright. Federal work produced by or for the National Park Service as part of official duties (17 U.S.C. sec. 105). Basis for this mirror: the NPS-published credit line \"NPS/Minuteman Missile National Historic Site\" on the source record. No endorsement of this mirror by NPS is implied. PROVENANCE (this copy) Mirrored from the NPS AudioV ['Minuteman Missile National Historic Site', 'National Park Service', 'public domain video', 'NPS']",
-        "creator": "NPS/Minuteman Missile National Historic Site",
-        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "subject": "['Minuteman Missile National Historic Site', 'National Park Service', 'public domain video', 'NPS']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 137.595792,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 43.03,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The footage features real interview and documentary footage of Stanislav Petrov, clearly showing him in uniform and discussing his historical role, which directly illustrates his life and biographical background.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "6859f7473afe1b0b483df201c31226b26a57e03c61c5d21ac196a1b24f20bc93",
-      "reviewed_at": 1793216157.9819121
-    },
-    {
-      "person": "Stanislov Petrov",
-      "source": {
-        "id": "archive:nps-video-mimi-stanislov-petrov-1983",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/nps-video-mimi-stanislov-petrov-1983/mimi-MIMITV1428FeatureFilmClip3Subtitled_1280x720.mp4",
-        "source_url": "https://archive.org/details/nps-video-mimi-stanislov-petrov-1983",
-        "title": "Stanislov Petrov, 1983 (Minuteman Missile National Historic Site, NPS video)",
-        "description": "Stanislov Petrov, 1983 SUMMARY (from the NPS AudioVideo record) This excerpt from the park film tells the story of a once secret near miss incident in 1983 and how a Soviet missile officer refused to follow orders and launch a counter-strike when radar detected American Minuteman Missiles on their way to Russia. MORE FROM MINUTEMAN MISSILE NATIONAL HISTORIC SITE IN THIS MIRROR (8 other titles) https://archive.org/details/nps-video-mimi-atomic-a-to-z https://archive.org/details/nps-video-mimi-delta-01-audio-described-tour https://archive.org/details/nps-video-mimi-delta-09-audio-described-tour https://archive.org/details/nps-video-mimi-in-plain-sight https://archive.org/details/nps-video-mimi-interview-clips-and-b-roll https://archive.org/details/nps-video-mimi-mutually-assured-destruction https://archive.org/details/nps-video-mimi-norad-1979 https://archive.org/details/nps-video-mimi-visitor-center-audio-described-tour CREDIT (as published by NPS) NPS/Minuteman Missile National Historic Site SOURCE https://www.nps.gov/media/video/view.htm?id=E8978823-090B-4BE9-A6E1-45B3889EAA4C Direct file: https://www.nps.gov/nps-audiovideo/legacy/mimi/DFBAAB1D-05AF-DE44-04A370B0442FF768/mimi-MIMITV1428FeatureFilmClip3Subtitled_1280x720.mp4 RIGHTS No U.S. copyright. Federal work produced by or for the National Park Service as part of official duties (17 U.S.C. sec. 105). Basis for this mirror: the NPS-published credit line \"NPS/Minuteman Missile National Historic Site\" on the source record. No endorsement of this mirror by NPS is implied. PROVENANCE (this copy) Mirrored from the NPS AudioV ['Minuteman Missile National Historic Site', 'National Park Service', 'public domain video', 'NPS']",
-        "creator": "NPS/Minuteman Missile National Historic Site",
-        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "subject": "['Minuteman Missile National Historic Site', 'National Park Service', 'public domain video', 'NPS']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 137.595792,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 52.54,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video segment features archival footage clearly showing Stanislav Petrov, the subject of the biography, along with establishing historical context of Moscow, making it highly usable and relevant.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "3403dae08d507ac751f3bcc73be012605f74311ce16840ac2bdce5d1a82b0f18",
-      "reviewed_at": 1793216167.0232708
-    },
-    {
       "person": "Stanislov Petrov",
       "source": {
         "id": "archive:nps-video-mimi-stanislov-petrov-1983",
@@ -17322,264 +16547,6 @@
     {
       "person": "Jesse Owens",
       "source": {
-        "id": "archive:jesseowensadolfhitler",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/jesseowensadolfhitler/American%20National%20Socialism%20-%20Jesse%20Owens.ia.mp4",
-        "source_url": "https://archive.org/details/jesseowensadolfhitler",
-        "title": "Jesse Owens & Adolf Hitler (The True Story - History Documentary)",
-        "description": "Created by https://www.bitchute.com/channel/adolfhitlerthegreateststoryevertold/ ['tgsnt', 'the greatest story never told', 'adolf hitler', 'hitler', 'jesse owens', 'movies', 'the movie', 'documentary', 'nazis', 'nazi germany', 'conspiracy', 'story', 'narrative', 'news', 'holohoax', 'national socialism', 'national socialist', 'nationalism', 'third reich', 'olympics', 'olympic history', 'awards', 'freedom fighters']",
-        "creator": "",
-        "license": "",
-        "subject": "['tgsnt', 'the greatest story never told', 'adolf hitler', 'hitler', 'jesse owens', 'movies', 'the movie', 'documentary', 'nazis', 'nazi germany', 'conspiracy', 'story', 'narrative', 'news', 'holohoax', 'national socialism', 'national socialist', 'nationalism', 'third reich', 'olympics', 'olympic history', 'awards', 'freedom fighters']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 542.866667,
-        "identity_score": 13.0,
-        "archival_signal": 2,
-        "alternate_urls": [
-          "https://archive.org/download/jesseowensadolfhitler/American%20National%20Socialism%20-%20Jesse%20Owens.mp4"
-        ]
-      },
-      "start": 45.68,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The segment features authentic archival footage of Jesse Owens standing on the Olympic podium at the 1936 Berlin Games, making it directly relevant and high quality.",
-        "usage": "direct_event"
-      },
-      "review_key": "c904395d0b9c844046daaa8f01e79237180e68dc7c6c71fa811e96190ee83369",
-      "reviewed_at": 1796200926.0278978
-    },
-    {
-      "person": "Jesse Owens",
-      "source": {
-        "id": "archive:tvrec0003_202004",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/tvrec0003_202004/TVREC0003.mp4",
-        "source_url": "https://archive.org/details/tvrec0003_202004",
-        "title": "Jesse Owens - American Experience (VHS Recording)",
-        "description": "Taken from a VHS Recording (Small glitch at 11:53) Documentary",
-        "creator": "",
-        "license": "",
-        "subject": "Documentary",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 3119.2,
-        "identity_score": 13.0,
-        "archival_signal": 1,
-        "alternate_urls": []
-      },
-      "start": 2393.62,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The first frame clearly shows Jesse Owens in archival footage wearing a USA uniform, while subsequent frames show a documentary historian discussing the subject. This provides valid biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "fae00d64c3eb91f6b98dd2be93274e6aaef2833cf70527040de7bedeea6c1921",
-      "reviewed_at": 1796200934.3999846
-    },
-    {
-      "person": "Jesse Owens",
-      "source": {
-        "id": "archive:wptvca-Black_History_Month_-_Jesse_Owens",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/wptvca-Black_History_Month_-_Jesse_Owens/Black_History_Month_-_Jesse_Owens.mp4",
-        "source_url": "https://archive.org/details/wptvca-Black_History_Month_-_Jesse_Owens",
-        "title": "Black History Month - Jesse Owens",
-        "description": "As part of Black History Month, the COHS Black Student Union honor Jesse Ownes. ------------------------------------------------------------------------------------------------------------ § 107 . Limitations on exclusive rights: Fair use The fair use of a copyrighted work, for purposes such as criticism, comment, news reporting, teaching, scholarship, or research, is not an infringement of copyright. (http://www.copyright.gov/title17/92chap1.html#107) ['California', 'Elk Grove', 'Wolfpack TV', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Cohs', 'wptv', 'Wolfpacktv', 'cosumnes oaks high school', 'egusd', 'elk grove unified school district', '2026']",
-        "creator": "Wolfpack TV",
-        "license": "",
-        "subject": "['California', 'Elk Grove', 'Wolfpack TV', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Cohs', 'wptv', 'Wolfpacktv', 'cosumnes oaks high school', 'egusd', 'elk grove unified school district', '2026']",
-        "runtime": "00:00:38",
-        "direct_subject": true,
-        "duration_hint": 38.073394,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": []
-      },
-      "start": 16.04,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The segment features authentic historical archival footage of Jesse Owens competing and on the podium at the 1936 Olympic Games in Berlin, directly matching the biographical narration.",
-        "usage": "direct_event"
-      },
-      "review_key": "19ecd9ebee1fd75c08644ee8009cb01be89284672d08eb3c0f779f41c844c7c3",
-      "reviewed_at": 1796200954.9347308
-    },
-    {
-      "person": "Jesse Owens",
-      "source": {
-        "id": "archive:wptvca-Black_History_Month_-_Jesse_Owens",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/wptvca-Black_History_Month_-_Jesse_Owens/Black_History_Month_-_Jesse_Owens.mp4",
-        "source_url": "https://archive.org/details/wptvca-Black_History_Month_-_Jesse_Owens",
-        "title": "Black History Month - Jesse Owens",
-        "description": "As part of Black History Month, the COHS Black Student Union honor Jesse Ownes. ------------------------------------------------------------------------------------------------------------ § 107 . Limitations on exclusive rights: Fair use The fair use of a copyrighted work, for purposes such as criticism, comment, news reporting, teaching, scholarship, or research, is not an infringement of copyright. (http://www.copyright.gov/title17/92chap1.html#107) ['California', 'Elk Grove', 'Wolfpack TV', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Cohs', 'wptv', 'Wolfpacktv', 'cosumnes oaks high school', 'egusd', 'elk grove unified school district', '2026']",
-        "creator": "Wolfpack TV",
-        "license": "",
-        "subject": "['California', 'Elk Grove', 'Wolfpack TV', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Cohs', 'wptv', 'Wolfpacktv', 'cosumnes oaks high school', 'egusd', 'elk grove unified school district', '2026']",
-        "runtime": "00:00:38",
-        "direct_subject": true,
-        "duration_hint": 38.073394,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": []
-      },
-      "start": 29.07,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The segment features genuine archival footage of Jesse Owens in the starting blocks, clearly showing the subject, alongside introductory student presentation footage suitable for biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "47641a470c6f99541a94a341a387122c0fc6202ab6e2869e747d14411f4a7063",
-      "reviewed_at": 1796200960.3688898
-    },
-    {
-      "person": "Jesse Owens",
-      "source": {
-        "id": "archive:hctv23va-HCTV_Celebrates_Black_History_Month_-_Jesse_Owens",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/hctv23va-HCTV_Celebrates_Black_History_Month_-_Jesse_Owens/HCTV_Celebrates_Black_History_Month_-_Jesse_Owens.mp4",
-        "source_url": "https://archive.org/details/hctv23va-HCTV_Celebrates_Black_History_Month_-_Jesse_Owens",
-        "title": "HCTV Celebrates Black History Month: Jesse Owens",
-        "description": "With Gigi Smith & Casey Molina Produced by Herndon Community Television www.hctv.org HCTV: Fairfax County Cox Channel 23 Fairfax County Verizon Channel 28 Worldwide at http://hctv.org/livestream © HCTV 2014 Funding provided by a grant from the Town of Herndon ['Virginia', 'Herndon', 'Herndon Community TV', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'hctv', 'herndon community television', 'Jesse Owens (Olympic Athlete)', 'Gigi Smith', 'Casey Molina', 'Herndon Live', 'Black History Month (Quotation Subject)', '2015']",
-        "creator": "Herndon Community TV",
-        "license": "",
-        "subject": "['Virginia', 'Herndon', 'Herndon Community TV', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'hctv', 'herndon community television', 'Jesse Owens (Olympic Athlete)', 'Gigi Smith', 'Casey Molina', 'Herndon Live', 'Black History Month (Quotation Subject)', '2015']",
-        "runtime": "00:00:57",
-        "direct_subject": true,
-        "duration_hint": 57.290624,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": []
-      },
-      "start": 4.93,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The sampled frames clearly feature archival footage of Jesse Owens running, alongside commentary hosts discussing his life for Black History Month, making it suitable as biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "9672d0e8dff47dfab35fd92250c321f14c17d2138694bce7e6bcf62264d1bc5b",
-      "reviewed_at": 1796200968.3967047
-    },
-    {
-      "person": "Jesse Owens",
-      "source": {
-        "id": "archive:cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix/Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix.mp4",
-        "source_url": "https://archive.org/details/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
-        "title": "Black History Month - Jesse Owens and His Lasting Impact on Phoenix",
-        "description": "#JesseOwens was a legendary track and field athlete and #humanitarian. He moved to #Phoenix in 1972 and left a lasting impact. Jesse's four olympic gold medals are often showcased at local track meets to inspire student athletes. Please Subscribe to this YouTube Channel! Stay connected with us: Latest News: http://www.phoenix.gov/newsroom Web: Phoenix.gov Social: @CityofPhoenixAZ on Facebook, Twitter and Instagram 24/7 Live and on-demand programming: https://www.Phoenix.gov/PHXTV *Please note: The city does not have control over the ads that are played on this platform by YouTube. *Please be aware of our terms of use before commenting: Phoenix.gov/Social/Terms ['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
-        "creator": "City of Phoenix",
-        "license": "",
-        "subject": "['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
-        "runtime": "00:01:17",
-        "direct_subject": true,
-        "duration_hint": 76.476476,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": []
-      },
-      "start": 36.24,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video segment contains authentic archival footage of Jesse Owens competing in track and field events (likely the 1936 Olympics), matching the biographical subject and narration.",
-        "usage": "direct_event"
-      },
-      "review_key": "07b0aa0f06769de665a9871a60ef644e6a5637ac0da14de3a7d9f1d0b35326a4",
-      "reviewed_at": 1796200976.4113846
-    },
-    {
-      "person": "Jesse Owens",
-      "source": {
-        "id": "archive:cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix/Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix.mp4",
-        "source_url": "https://archive.org/details/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
-        "title": "Black History Month - Jesse Owens and His Lasting Impact on Phoenix",
-        "description": "#JesseOwens was a legendary track and field athlete and #humanitarian. He moved to #Phoenix in 1972 and left a lasting impact. Jesse's four olympic gold medals are often showcased at local track meets to inspire student athletes. Please Subscribe to this YouTube Channel! Stay connected with us: Latest News: http://www.phoenix.gov/newsroom Web: Phoenix.gov Social: @CityofPhoenixAZ on Facebook, Twitter and Instagram 24/7 Live and on-demand programming: https://www.Phoenix.gov/PHXTV *Please note: The city does not have control over the ads that are played on this platform by YouTube. *Please be aware of our terms of use before commenting: Phoenix.gov/Social/Terms ['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
-        "creator": "City of Phoenix",
-        "license": "",
-        "subject": "['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
-        "runtime": "00:01:17",
-        "direct_subject": true,
-        "duration_hint": 76.476476,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": []
-      },
-      "start": 15.41,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The segment features genuine archival footage of Jesse Owens competing in track and field events, directly illustrating his athletic career and historical achievements as narrated.",
-        "usage": "direct_event"
-      },
-      "review_key": "07c669ecde8199109b023d3a6fba07aa814a16bdd92f2d371172367147c681be",
-      "reviewed_at": 1796200982.60916
-    },
-    {
-      "person": "Jesse Owens",
-      "source": {
-        "id": "archive:cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix/Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix.mp4",
-        "source_url": "https://archive.org/details/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
-        "title": "Black History Month - Jesse Owens and His Lasting Impact on Phoenix",
-        "description": "#JesseOwens was a legendary track and field athlete and #humanitarian. He moved to #Phoenix in 1972 and left a lasting impact. Jesse's four olympic gold medals are often showcased at local track meets to inspire student athletes. Please Subscribe to this YouTube Channel! Stay connected with us: Latest News: http://www.phoenix.gov/newsroom Web: Phoenix.gov Social: @CityofPhoenixAZ on Facebook, Twitter and Instagram 24/7 Live and on-demand programming: https://www.Phoenix.gov/PHXTV *Please note: The city does not have control over the ads that are played on this platform by YouTube. *Please be aware of our terms of use before commenting: Phoenix.gov/Social/Terms ['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
-        "creator": "City of Phoenix",
-        "license": "",
-        "subject": "['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
-        "runtime": "00:01:17",
-        "direct_subject": true,
-        "duration_hint": 76.476476,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": []
-      },
-      "start": 25.83,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10.0,
-        "reason": "The segment features genuine archival footage of Jesse Owens participating in track and field events, clearly showing him competing and smiling in multiple frames.",
-        "usage": "direct_event"
-      },
-      "review_key": "01d20735f9296ab977a25d812534b842aaf4fba95329617c35364db563d62e4d",
-      "reviewed_at": 1796200989.4991143
-    },
-    {
-      "person": "Jesse Owens",
-      "source": {
         "id": "archive:qatvma-Black_History_Month_-_Jesse_Owens",
         "provider": "Internet Archive",
         "url": "https://archive.org/download/qatvma-Black_History_Month_-_Jesse_Owens/Black_History_Month_-_Jesse_Owens.mp4",
@@ -19213,6 +18180,1105 @@
       },
       "review_key": "31e4af6a63993b0d8a8c86aac60adad9c9596e943c81eb42898c46658d3b3d22",
       "reviewed_at": 1796689978.4540646
+    },
+    {
+      "person": "Jesse Owens",
+      "source": {
+        "id": "archive:jesseowensadolfhitler",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/jesseowensadolfhitler/American%20National%20Socialism%20-%20Jesse%20Owens.ia.mp4",
+        "source_url": "https://archive.org/details/jesseowensadolfhitler",
+        "title": "Jesse Owens & Adolf Hitler (The True Story - History Documentary)",
+        "description": "Created by https://www.bitchute.com/channel/adolfhitlerthegreateststoryevertold/ ['tgsnt', 'the greatest story never told', 'adolf hitler', 'hitler', 'jesse owens', 'movies', 'the movie', 'documentary', 'nazis', 'nazi germany', 'conspiracy', 'story', 'narrative', 'news', 'holohoax', 'national socialism', 'national socialist', 'nationalism', 'third reich', 'olympics', 'olympic history', 'awards', 'freedom fighters']",
+        "creator": "",
+        "license": "",
+        "subject": "['tgsnt', 'the greatest story never told', 'adolf hitler', 'hitler', 'jesse owens', 'movies', 'the movie', 'documentary', 'nazis', 'nazi germany', 'conspiracy', 'story', 'narrative', 'news', 'holohoax', 'national socialism', 'national socialist', 'nationalism', 'third reich', 'olympics', 'olympic history', 'awards', 'freedom fighters']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 542.866667,
+        "identity_score": 13.0,
+        "archival_signal": 2,
+        "alternate_urls": [
+          "https://archive.org/download/jesseowensadolfhitler/American%20National%20Socialism%20-%20Jesse%20Owens.mp4"
+        ]
+      },
+      "start": 45.68,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The segment features authentic archival moving footage of Jesse Owens on the podium at the 1936 Berlin Olympics, perfectly matching the narration.",
+        "usage": "direct_event"
+      },
+      "review_key": "cd782fc2a9c21313527e3bd59e1f32cd986987de9a98cb1d7f38f5a1e50e58fb",
+      "reviewed_at": 1796747382.6029022
+    },
+    {
+      "person": "Jesse Owens",
+      "source": {
+        "id": "archive:tvrec0003_202004",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/tvrec0003_202004/TVREC0003.mp4",
+        "source_url": "https://archive.org/details/tvrec0003_202004",
+        "title": "Jesse Owens - American Experience (VHS Recording)",
+        "description": "Taken from a VHS Recording (Small glitch at 11:53) Documentary",
+        "creator": "",
+        "license": "",
+        "subject": "Documentary",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 3119.2,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": []
+      },
+      "start": 2393.62,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The segment includes genuine archival footage showing Jesse Owens clearly in the first frame, followed by documentary interview commentary discussing him.",
+        "usage": "direct_event"
+      },
+      "review_key": "efe01da4f280b99c75a236ddcaf8f5df89600f1740c4204f90eb466affd61c57",
+      "reviewed_at": 1796747551.5439487
+    },
+    {
+      "person": "Jesse Owens",
+      "source": {
+        "id": "archive:tvrec0003_202004",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/tvrec0003_202004/TVREC0003.mp4",
+        "source_url": "https://archive.org/details/tvrec0003_202004",
+        "title": "Jesse Owens - American Experience (VHS Recording)",
+        "description": "Taken from a VHS Recording (Small glitch at 11:53) Documentary",
+        "creator": "",
+        "license": "",
+        "subject": "Documentary",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 3119.2,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": []
+      },
+      "start": 1915.89,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The segment shows archival footage and contemporary newspaper clippings depicting Jesse Owens and historical events related to his athletic career, making it suitable as biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "b4c7c2b334309f59c9923c5cdce42554ea89825e3e0316b875e6aa87e30f477c",
+      "reviewed_at": 1796747568.2834973
+    },
+    {
+      "person": "Jesse Owens",
+      "source": {
+        "id": "archive:wptvca-Black_History_Month_-_Jesse_Owens",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/wptvca-Black_History_Month_-_Jesse_Owens/Black_History_Month_-_Jesse_Owens.mp4",
+        "source_url": "https://archive.org/details/wptvca-Black_History_Month_-_Jesse_Owens",
+        "title": "Black History Month - Jesse Owens",
+        "description": "As part of Black History Month, the COHS Black Student Union honor Jesse Ownes. ------------------------------------------------------------------------------------------------------------ § 107 . Limitations on exclusive rights: Fair use The fair use of a copyrighted work, for purposes such as criticism, comment, news reporting, teaching, scholarship, or research, is not an infringement of copyright. (http://www.copyright.gov/title17/92chap1.html#107) ['California', 'Elk Grove', 'Wolfpack TV', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Cohs', 'wptv', 'Wolfpacktv', 'cosumnes oaks high school', 'egusd', 'elk grove unified school district', '2026']",
+        "creator": "Wolfpack TV",
+        "license": "",
+        "subject": "['California', 'Elk Grove', 'Wolfpack TV', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Cohs', 'wptv', 'Wolfpacktv', 'cosumnes oaks high school', 'egusd', 'elk grove unified school district', '2026']",
+        "runtime": "00:00:38",
+        "direct_subject": true,
+        "duration_hint": 38.073394,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 16.04,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The video segment clearly shows archival footage and photographs of Jesse Owens participating in track and field events and at the 1936 Olympics, directly supporting the biographical narration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "b262fbc36dae3490c5e973698739911a4d00333883c441d2610d4310e358eda2",
+      "reviewed_at": 1796747667.5701547
+    },
+    {
+      "person": "Jesse Owens",
+      "source": {
+        "id": "archive:wptvca-Black_History_Month_-_Jesse_Owens",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/wptvca-Black_History_Month_-_Jesse_Owens/Black_History_Month_-_Jesse_Owens.mp4",
+        "source_url": "https://archive.org/details/wptvca-Black_History_Month_-_Jesse_Owens",
+        "title": "Black History Month - Jesse Owens",
+        "description": "As part of Black History Month, the COHS Black Student Union honor Jesse Ownes. ------------------------------------------------------------------------------------------------------------ § 107 . Limitations on exclusive rights: Fair use The fair use of a copyrighted work, for purposes such as criticism, comment, news reporting, teaching, scholarship, or research, is not an infringement of copyright. (http://www.copyright.gov/title17/92chap1.html#107) ['California', 'Elk Grove', 'Wolfpack TV', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Cohs', 'wptv', 'Wolfpacktv', 'cosumnes oaks high school', 'egusd', 'elk grove unified school district', '2026']",
+        "creator": "Wolfpack TV",
+        "license": "",
+        "subject": "['California', 'Elk Grove', 'Wolfpack TV', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Cohs', 'wptv', 'Wolfpacktv', 'cosumnes oaks high school', 'egusd', 'elk grove unified school district', '2026']",
+        "runtime": "00:00:38",
+        "direct_subject": true,
+        "duration_hint": 38.073394,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 29.07,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The first frame clearly shows archival footage of Jesse Owens in his track uniform, directly relevant to the narration and subject, while subsequent frames show student presentation elements.",
+        "usage": "direct_event"
+      },
+      "review_key": "914f4134a2e968beab969ca4fb31103abc76cc6c83734aea96c6700ae564f0e6",
+      "reviewed_at": 1796747690.0383768
+    },
+    {
+      "person": "Jesse Owens",
+      "source": {
+        "id": "archive:hctv23va-HCTV_Celebrates_Black_History_Month_-_Jesse_Owens",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/hctv23va-HCTV_Celebrates_Black_History_Month_-_Jesse_Owens/HCTV_Celebrates_Black_History_Month_-_Jesse_Owens.mp4",
+        "source_url": "https://archive.org/details/hctv23va-HCTV_Celebrates_Black_History_Month_-_Jesse_Owens",
+        "title": "HCTV Celebrates Black History Month: Jesse Owens",
+        "description": "With Gigi Smith & Casey Molina Produced by Herndon Community Television www.hctv.org HCTV: Fairfax County Cox Channel 23 Fairfax County Verizon Channel 28 Worldwide at http://hctv.org/livestream © HCTV 2014 Funding provided by a grant from the Town of Herndon ['Virginia', 'Herndon', 'Herndon Community TV', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'hctv', 'herndon community television', 'Jesse Owens (Olympic Athlete)', 'Gigi Smith', 'Casey Molina', 'Herndon Live', 'Black History Month (Quotation Subject)', '2015']",
+        "creator": "Herndon Community TV",
+        "license": "",
+        "subject": "['Virginia', 'Herndon', 'Herndon Community TV', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'hctv', 'herndon community television', 'Jesse Owens (Olympic Athlete)', 'Gigi Smith', 'Casey Molina', 'Herndon Live', 'Black History Month (Quotation Subject)', '2015']",
+        "runtime": "00:00:57",
+        "direct_subject": true,
+        "duration_hint": 57.290624,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 4.93,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The segment includes archival footage of Jesse Owens running on a track, alongside interview hosts discussing him. Jesse Owens is clearly identifiable in the historical footage shown in frames 1 through 3.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "7164cc1b44fd97592281d3ccba78e42606223805fc9dfc70e4a63f3a8f786fc1",
+      "reviewed_at": 1796747696.9818637
+    },
+    {
+      "person": "Jesse Owens",
+      "source": {
+        "id": "archive:cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix/Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix.mp4",
+        "source_url": "https://archive.org/details/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
+        "title": "Black History Month - Jesse Owens and His Lasting Impact on Phoenix",
+        "description": "#JesseOwens was a legendary track and field athlete and #humanitarian. He moved to #Phoenix in 1972 and left a lasting impact. Jesse's four olympic gold medals are often showcased at local track meets to inspire student athletes. Please Subscribe to this YouTube Channel! Stay connected with us: Latest News: http://www.phoenix.gov/newsroom Web: Phoenix.gov Social: @CityofPhoenixAZ on Facebook, Twitter and Instagram 24/7 Live and on-demand programming: https://www.Phoenix.gov/PHXTV *Please note: The city does not have control over the ads that are played on this platform by YouTube. *Please be aware of our terms of use before commenting: Phoenix.gov/Social/Terms ['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
+        "creator": "City of Phoenix",
+        "license": "",
+        "subject": "['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
+        "runtime": "00:01:17",
+        "direct_subject": true,
+        "duration_hint": 76.476476,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 36.24,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10.0,
+        "reason": "The footage features genuine historical archival moving images of Jesse Owens competing in track and field events (specifically the 1936 Olympics), clearly showing him running and visible across multiple sampled frames. It directly depicts the historical events relevant to his athletic career and biography.",
+        "usage": "direct_event"
+      },
+      "review_key": "0e7d42eda0cb791aad97d69a57ac339cc99418eeafcc786396a0c22327a1ed43",
+      "reviewed_at": 1796747721.9623206
+    },
+    {
+      "person": "Jesse Owens",
+      "source": {
+        "id": "archive:cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix/Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix.mp4",
+        "source_url": "https://archive.org/details/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
+        "title": "Black History Month - Jesse Owens and His Lasting Impact on Phoenix",
+        "description": "#JesseOwens was a legendary track and field athlete and #humanitarian. He moved to #Phoenix in 1972 and left a lasting impact. Jesse's four olympic gold medals are often showcased at local track meets to inspire student athletes. Please Subscribe to this YouTube Channel! Stay connected with us: Latest News: http://www.phoenix.gov/newsroom Web: Phoenix.gov Social: @CityofPhoenixAZ on Facebook, Twitter and Instagram 24/7 Live and on-demand programming: https://www.Phoenix.gov/PHXTV *Please note: The city does not have control over the ads that are played on this platform by YouTube. *Please be aware of our terms of use before commenting: Phoenix.gov/Social/Terms ['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
+        "creator": "City of Phoenix",
+        "license": "",
+        "subject": "['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
+        "runtime": "00:01:17",
+        "direct_subject": true,
+        "duration_hint": 76.476476,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 15.41,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The video features authentic archival footage of Jesse Owens competing in track and field events, clearly showing him running and jumping, which perfectly matches the biographical narration.",
+        "usage": "direct_event"
+      },
+      "review_key": "bfc96723c40dda47f9bef9ef8f6badd7b5f692224ef12e2bb3d96f3caeed768b",
+      "reviewed_at": 1796747760.88149
+    },
+    {
+      "person": "Jesse Owens",
+      "source": {
+        "id": "archive:cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix/Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix.mp4",
+        "source_url": "https://archive.org/details/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
+        "title": "Black History Month - Jesse Owens and His Lasting Impact on Phoenix",
+        "description": "#JesseOwens was a legendary track and field athlete and #humanitarian. He moved to #Phoenix in 1972 and left a lasting impact. Jesse's four olympic gold medals are often showcased at local track meets to inspire student athletes. Please Subscribe to this YouTube Channel! Stay connected with us: Latest News: http://www.phoenix.gov/newsroom Web: Phoenix.gov Social: @CityofPhoenixAZ on Facebook, Twitter and Instagram 24/7 Live and on-demand programming: https://www.Phoenix.gov/PHXTV *Please note: The city does not have control over the ads that are played on this platform by YouTube. *Please be aware of our terms of use before commenting: Phoenix.gov/Social/Terms ['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
+        "creator": "City of Phoenix",
+        "license": "",
+        "subject": "['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
+        "runtime": "00:01:17",
+        "direct_subject": true,
+        "duration_hint": 76.476476,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 25.83,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The segment features genuine archival footage of Jesse Owens participating in track and field events (such as long jump and running), directly illustrating his athletic career as described in the narration.",
+        "usage": "direct_event"
+      },
+      "review_key": "1588f21d85a0f0c6b0c70f5d5e2d6d570cf2199c590e7f1ad980b88f4f08e6c6",
+      "reviewed_at": 1796747787.9215016
+    },
+    {
+      "person": "Muhammad Ali",
+      "source": {
+        "id": "archive:muhammad-ali-2021",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/muhammad-ali-2021/Muhammad%20Ali%20Round%20One%20-%20The%20Greatest.mp4",
+        "source_url": "https://archive.org/details/muhammad-ali-2021",
+        "title": "Muhammad Ali: a film by Ken Burns, Sarah Burns and David McMahon",
+        "description": "From Florentine Films (The Civil War, The Vietnam War, The West), a four-part, seven and a half hour biography of the greatest sporting figure of the 20th Century. ['documentary', 'biography', 'boxing', 'Muhammad Ali']",
+        "creator": "Ken Burns, Sarah Burns, David McMahon",
+        "license": "",
+        "subject": "['documentary', 'biography', 'boxing', 'Muhammad Ali']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 7765.137615,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/muhammad-ali-2021/Muhammad%20Ali%20Round%201%20-%20The%20Greatest.mp4",
+          "https://archive.org/download/muhammad-ali-2021/Muhammad%20Ali%20Round%20Two%20-%20What%27s%20My%20Name.mp4"
+        ]
+      },
+      "start": 4178.69,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The frames show archival historical footage/photographs clearly depicting a young Muhammad Ali, fitting the biographical narrative well.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "a2716136a5965c269296a19696fb53d6ba3bd14cf106a32f19fcc7e461aa3800",
+      "reviewed_at": 1796747984.6447983
+    },
+    {
+      "person": "Muhammad Ali",
+      "source": {
+        "id": "archive:reel-2-1966",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/reel-2-1966/REEL%202%20%271966.mp4",
+        "source_url": "https://archive.org/details/reel-2-1966",
+        "title": "MUHAMMAD ALI WORKOUT/INTERVIEW FROM 1966",
+        "description": "MUHAMMAD ALI TRAINING INTERVIEW ON HIS DIVORCE AND MORE…. muhammad ali joe frazier mike tyson boxing",
+        "creator": "HEFOUNDITRARE",
+        "license": "",
+        "subject": "muhammad ali joe frazier mike tyson boxing",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 98.708333,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/reel-2-1966/REEL%202%20%271966.ia.mp4"
+        ]
+      },
+      "start": 52.06,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The frames show authentic archival footage of Muhammad Ali during an interview, clearly visible and identifiable, making it useful as biographical illustration for a video about his life.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "5520b5d3b9e8bdc2cc22cc2ef24ccfbd266a4a02beb9771c0e69ee7b00dd8beb",
+      "reviewed_at": 1796748287.2454028
+    },
+    {
+      "person": "Muhammad Ali",
+      "source": {
+        "id": "archive:reel-2-1966",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/reel-2-1966/REEL%202%20%271966.mp4",
+        "source_url": "https://archive.org/details/reel-2-1966",
+        "title": "MUHAMMAD ALI WORKOUT/INTERVIEW FROM 1966",
+        "description": "MUHAMMAD ALI TRAINING INTERVIEW ON HIS DIVORCE AND MORE…. muhammad ali joe frazier mike tyson boxing",
+        "creator": "HEFOUNDITRARE",
+        "license": "",
+        "subject": "muhammad ali joe frazier mike tyson boxing",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 98.708333,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/reel-2-1966/REEL%202%20%271966.ia.mp4"
+        ]
+      },
+      "start": 5.0,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The footage clearly shows Muhammad Ali training in the gym, punching the speed bag, which directly and authentically illustrates his athletic career and life.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "478e62206632ddc0ce358c8b7193118c301a4e7822d36ee0ff93343d8e971b42",
+      "reviewed_at": 1796748373.5844572
+    },
+    {
+      "person": "Muhammad Ali",
+      "source": {
+        "id": "archive:reel-2-1966",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/reel-2-1966/REEL%202%20%271966.mp4",
+        "source_url": "https://archive.org/details/reel-2-1966",
+        "title": "MUHAMMAD ALI WORKOUT/INTERVIEW FROM 1966",
+        "description": "MUHAMMAD ALI TRAINING INTERVIEW ON HIS DIVORCE AND MORE…. muhammad ali joe frazier mike tyson boxing",
+        "creator": "HEFOUNDITRARE",
+        "license": "",
+        "subject": "muhammad ali joe frazier mike tyson boxing",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 98.708333,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/reel-2-1966/REEL%202%20%271966.ia.mp4"
+        ]
+      },
+      "start": 14.41,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The sampled frames clearly feature genuine archival footage of Muhammad Ali training and being interviewed in 1966, perfectly matching the biographical context and narration.",
+        "usage": "direct_event"
+      },
+      "review_key": "06c99cf46c9173cd65bb8d21a85d9093daf634d9b74e7e78198b05465f1d9c71",
+      "reviewed_at": 1796748391.9433126
+    },
+    {
+      "person": "Muhammad Ali",
+      "source": {
+        "id": "archive:reel-2-1966",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/reel-2-1966/REEL%202%20%271966.mp4",
+        "source_url": "https://archive.org/details/reel-2-1966",
+        "title": "MUHAMMAD ALI WORKOUT/INTERVIEW FROM 1966",
+        "description": "MUHAMMAD ALI TRAINING INTERVIEW ON HIS DIVORCE AND MORE…. muhammad ali joe frazier mike tyson boxing",
+        "creator": "HEFOUNDITRARE",
+        "license": "",
+        "subject": "muhammad ali joe frazier mike tyson boxing",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 98.708333,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/reel-2-1966/REEL%202%20%271966.ia.mp4"
+        ]
+      },
+      "start": 23.82,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The footage clearly shows Muhammad Ali being interviewed in 1966, perfectly illustrating his life and career for a biographical short.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "75b6201833a6c2e318e4ce3c0c3a7e18e5620bde2f965ee7b8aa6738d6d1e572",
+      "reviewed_at": 1796748431.278807
+    },
+    {
+      "person": "Muhammad Ali",
+      "source": {
+        "id": "archive:reel-2-1966",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/reel-2-1966/REEL%202%20%271966.mp4",
+        "source_url": "https://archive.org/details/reel-2-1966",
+        "title": "MUHAMMAD ALI WORKOUT/INTERVIEW FROM 1966",
+        "description": "MUHAMMAD ALI TRAINING INTERVIEW ON HIS DIVORCE AND MORE…. muhammad ali joe frazier mike tyson boxing",
+        "creator": "HEFOUNDITRARE",
+        "license": "",
+        "subject": "muhammad ali joe frazier mike tyson boxing",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 98.708333,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/reel-2-1966/REEL%202%20%271966.ia.mp4"
+        ]
+      },
+      "start": 33.24,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The sampled frames clearly show Muhammad Ali during a 1966 interview. The footage is authentic archival material that directly illustrates his life and career, making it highly usable for a biography short.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "9efe41ba2adb5403597c283eceb8053310a5b43508fddd37e9f3d1bd4a199d9c",
+      "reviewed_at": 1796748453.367333
+    },
+    {
+      "person": "Muhammad Ali",
+      "source": {
+        "id": "archive:reel-2-1966",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/reel-2-1966/REEL%202%20%271966.mp4",
+        "source_url": "https://archive.org/details/reel-2-1966",
+        "title": "MUHAMMAD ALI WORKOUT/INTERVIEW FROM 1966",
+        "description": "MUHAMMAD ALI TRAINING INTERVIEW ON HIS DIVORCE AND MORE…. muhammad ali joe frazier mike tyson boxing",
+        "creator": "HEFOUNDITRARE",
+        "license": "",
+        "subject": "muhammad ali joe frazier mike tyson boxing",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 98.708333,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/reel-2-1966/REEL%202%20%271966.ia.mp4"
+        ]
+      },
+      "start": 42.65,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The sampled frames clearly feature archival interview footage of Muhammad Ali from 1966, providing authentic biographical illustration of his life and career.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "20cb5804f66e3635a66085415ae5e5a97c7ecfe916d6c0b055f144efc74de9c5",
+      "reviewed_at": 1796748490.1776888
+    },
+    {
+      "person": "Muhammad Ali",
+      "source": {
+        "id": "archive:reel-2-1966",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/reel-2-1966/REEL%202%20%271966.mp4",
+        "source_url": "https://archive.org/details/reel-2-1966",
+        "title": "MUHAMMAD ALI WORKOUT/INTERVIEW FROM 1966",
+        "description": "MUHAMMAD ALI TRAINING INTERVIEW ON HIS DIVORCE AND MORE…. muhammad ali joe frazier mike tyson boxing",
+        "creator": "HEFOUNDITRARE",
+        "license": "",
+        "subject": "muhammad ali joe frazier mike tyson boxing",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 98.708333,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/reel-2-1966/REEL%202%20%271966.ia.mp4"
+        ]
+      },
+      "start": 61.47,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The video segment clearly shows archival footage of Muhammad Ali being interviewed in 1966, matching the subject and providing valid biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "82d42c28a3c94d38e24f936134a3dc9b263a79860d1f4fd3c688704e8c97e54c",
+      "reviewed_at": 1796748507.1780221
+    },
+    {
+      "person": "Muhammad Ali",
+      "source": {
+        "id": "archive:reel-2-1966",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/reel-2-1966/REEL%202%20%271966.mp4",
+        "source_url": "https://archive.org/details/reel-2-1966",
+        "title": "MUHAMMAD ALI WORKOUT/INTERVIEW FROM 1966",
+        "description": "MUHAMMAD ALI TRAINING INTERVIEW ON HIS DIVORCE AND MORE…. muhammad ali joe frazier mike tyson boxing",
+        "creator": "HEFOUNDITRARE",
+        "license": "",
+        "subject": "muhammad ali joe frazier mike tyson boxing",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 98.708333,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/reel-2-1966/REEL%202%20%271966.ia.mp4"
+        ]
+      },
+      "start": 70.88,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The sampled frames clearly feature genuine archival footage of Muhammad Ali during an interview/training session in 1966, matching the subject and narrative requirements.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "58dc4aa972f39f325c3999d9c18db3ad99cbf6fc84b1129795b89b4a50a99481",
+      "reviewed_at": 1796748528.216904
+    },
+    {
+      "person": "Muhammad Ali",
+      "source": {
+        "id": "archive:reel-2-1966",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/reel-2-1966/REEL%202%20%271966.mp4",
+        "source_url": "https://archive.org/details/reel-2-1966",
+        "title": "MUHAMMAD ALI WORKOUT/INTERVIEW FROM 1966",
+        "description": "MUHAMMAD ALI TRAINING INTERVIEW ON HIS DIVORCE AND MORE…. muhammad ali joe frazier mike tyson boxing",
+        "creator": "HEFOUNDITRARE",
+        "license": "",
+        "subject": "muhammad ali joe frazier mike tyson boxing",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 98.708333,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/reel-2-1966/REEL%202%20%271966.ia.mp4"
+        ]
+      },
+      "start": 80.3,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The sampled frames clearly feature archival interview footage of Muhammad Ali from 1966, perfectly matching the biographical subject and providing authentic historical context.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "4c3ab68f0100c98bce4cce7aadc9a68358c211cab78c44b67429384587bbf9fa",
+      "reviewed_at": 1796748565.3121643
+    },
+    {
+      "person": "Douglas Engelbart",
+      "source": {
+        "id": "archive:XD314_2000DEngelbartInt",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/XD314_2000DEngelbartInt/XD314_2000DEngelbartInt_512kb.mp4",
+        "source_url": "https://archive.org/details/XD314_2000DEngelbartInt",
+        "title": "2000 Douglas Engelbart Interview",
+        "description": " Interview",
+        "creator": "Lorraine Yglesias, CA Adventuring & Channel 19",
+        "license": "",
+        "subject": "Interview",
+        "runtime": "21:29",
+        "direct_subject": true,
+        "duration_hint": 1294.294294,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/XD314_2000DEngelbartInt/XD314_2000DEngelbartInt.ogv"
+        ]
+      },
+      "start": 694.39,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The video features real archival interview footage of Douglas Engelbart clearly visible across the frames, making it suitable for biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "7f56e9352941562b7a2de2e0d4fa0dd4a14c4074026d89f9d8a9081a4e9a3174",
+      "reviewed_at": 1796748677.4925144
+    },
+    {
+      "person": "Douglas Engelbart",
+      "source": {
+        "id": "archive:douglas-engelbart-demonstrates-the-keyset",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/douglas-engelbart-demonstrates-the-keyset/Douglas%20Engelbart%20demonstrates%20the%20Keyset.mp4",
+        "source_url": "https://archive.org/details/douglas-engelbart-demonstrates-the-keyset",
+        "title": "Douglas Engelbart Demonstrates The Keyset",
+        "description": "A short video of Douglas Engelbart demonstrating a chord keyboard. Downloaded from: https://vimeo.com/117550732/9bb91f16c2 ['Douglas Engelbart', 'computer science', 'computing', 'chord keyboard']",
+        "creator": "",
+        "license": "",
+        "subject": "['Douglas Engelbart', 'computer science', 'computing', 'chord keyboard']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 98.133333,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 51.74,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The video features Douglas Engelbart himself demonstrating the chord keyboard and computer setup, providing genuine archival footage relevant to his life and work in computer science.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "49b2069a6032d146da6fd2f5ee4a29ae16e43a4449ca524972d84d45d295ef9c",
+      "reviewed_at": 1796748688.2064278
+    },
+    {
+      "person": "Douglas Engelbart",
+      "source": {
+        "id": "archive:XD314_2000DEngelbartInt",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/XD314_2000DEngelbartInt/XD314_2000DEngelbartInt_512kb.mp4",
+        "source_url": "https://archive.org/details/XD314_2000DEngelbartInt",
+        "title": "2000 Douglas Engelbart Interview",
+        "description": " Interview",
+        "creator": "Lorraine Yglesias, CA Adventuring & Channel 19",
+        "license": "",
+        "subject": "Interview",
+        "runtime": "21:29",
+        "direct_subject": true,
+        "duration_hint": 1294.294294,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/XD314_2000DEngelbartInt/XD314_2000DEngelbartInt.ogv"
+        ]
+      },
+      "start": 5.0,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The video segment shows real archival footage of Douglas Engelbart being interviewed later in life, making it valid biographical illustration footage.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "a093b37b3559d5e9f5aa0131b88a4c60f55bf9b0e67858aeaae52c52bfb673cd",
+      "reviewed_at": 1796748692.7154574
+    },
+    {
+      "person": "Douglas Engelbart",
+      "source": {
+        "id": "archive:douglas-engelbart-demonstrates-the-keyset",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/douglas-engelbart-demonstrates-the-keyset/Douglas%20Engelbart%20demonstrates%20the%20Keyset.mp4",
+        "source_url": "https://archive.org/details/douglas-engelbart-demonstrates-the-keyset",
+        "title": "Douglas Engelbart Demonstrates The Keyset",
+        "description": "A short video of Douglas Engelbart demonstrating a chord keyboard. Downloaded from: https://vimeo.com/117550732/9bb91f16c2 ['Douglas Engelbart', 'computer science', 'computing', 'chord keyboard']",
+        "creator": "",
+        "license": "",
+        "subject": "['Douglas Engelbart', 'computer science', 'computing', 'chord keyboard']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 98.133333,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 5.0,
+      "length": 8.0,
+      "verification": {
+        "person_visible": false,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 7,
+        "reason": "The video shows close-up archival footage of someone using the chord keyboard invented by Douglas Engelbart, matching the historical context and narration. However, Engelbart's face is not visible in the frames, making it usable historical context rather than direct identity footage.",
+        "usage": "direct_event"
+      },
+      "review_key": "4c561c4b71a2d365ea573b63f5a679741a79eb237d98dd7a2e414beca679d086",
+      "reviewed_at": 1796748700.6286564
+    },
+    {
+      "person": "Douglas Engelbart",
+      "source": {
+        "id": "archive:XD314_2000DEngelbartInt",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/XD314_2000DEngelbartInt/XD314_2000DEngelbartInt_512kb.mp4",
+        "source_url": "https://archive.org/details/XD314_2000DEngelbartInt",
+        "title": "2000 Douglas Engelbart Interview",
+        "description": " Interview",
+        "creator": "Lorraine Yglesias, CA Adventuring & Channel 19",
+        "license": "",
+        "subject": "Interview",
+        "runtime": "21:29",
+        "direct_subject": true,
+        "duration_hint": 1294.294294,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/XD314_2000DEngelbartInt/XD314_2000DEngelbartInt.ogv"
+        ]
+      },
+      "start": 103.48,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The video shows Douglas Engelbart being interviewed in an archival recording, providing valid biographical illustration of his later life.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "1298682da7beb8f45379ee5748cd5f2da2ab2af15394ba450210107b30d2c38a",
+      "reviewed_at": 1796748705.5358756
+    },
+    {
+      "person": "Douglas Engelbart",
+      "source": {
+        "id": "archive:douglas-engelbart-demonstrates-the-keyset",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/douglas-engelbart-demonstrates-the-keyset/Douglas%20Engelbart%20demonstrates%20the%20Keyset.mp4",
+        "source_url": "https://archive.org/details/douglas-engelbart-demonstrates-the-keyset",
+        "title": "Douglas Engelbart Demonstrates The Keyset",
+        "description": "A short video of Douglas Engelbart demonstrating a chord keyboard. Downloaded from: https://vimeo.com/117550732/9bb91f16c2 ['Douglas Engelbart', 'computer science', 'computing', 'chord keyboard']",
+        "creator": "",
+        "license": "",
+        "subject": "['Douglas Engelbart', 'computer science', 'computing', 'chord keyboard']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 98.133333,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 14.35,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The footage features Douglas Engelbart himself demonstrating the chord keyset, making it direct and relevant historical material for his biography.",
+        "usage": "direct_event"
+      },
+      "review_key": "8359040944dd9647ba2f4fb92d8596fcf28df10bae5620986cb74fb070b7ed36",
+      "reviewed_at": 1796748714.463859
+    },
+    {
+      "person": "Douglas Engelbart",
+      "source": {
+        "id": "archive:XD314_2000DEngelbartInt",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/XD314_2000DEngelbartInt/XD314_2000DEngelbartInt_512kb.mp4",
+        "source_url": "https://archive.org/details/XD314_2000DEngelbartInt",
+        "title": "2000 Douglas Engelbart Interview",
+        "description": " Interview",
+        "creator": "Lorraine Yglesias, CA Adventuring & Channel 19",
+        "license": "",
+        "subject": "Interview",
+        "runtime": "21:29",
+        "direct_subject": true,
+        "duration_hint": 1294.294294,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/XD314_2000DEngelbartInt/XD314_2000DEngelbartInt.ogv"
+        ]
+      },
+      "start": 201.97,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The sampled frames clearly feature archival interview footage of Douglas Engelbart speaking and gesturing outdoors, providing valid biographical illustration for a video about his life.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "e7e26645bc07bf2e6f60bc1f474f8e409f13774a70ae47a24f7f62ff4fa7879f",
+      "reviewed_at": 1796748750.6851568
+    },
+    {
+      "person": "Douglas Engelbart",
+      "source": {
+        "id": "archive:douglas-engelbart-demonstrates-the-keyset",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/douglas-engelbart-demonstrates-the-keyset/Douglas%20Engelbart%20demonstrates%20the%20Keyset.mp4",
+        "source_url": "https://archive.org/details/douglas-engelbart-demonstrates-the-keyset",
+        "title": "Douglas Engelbart Demonstrates The Keyset",
+        "description": "A short video of Douglas Engelbart demonstrating a chord keyboard. Downloaded from: https://vimeo.com/117550732/9bb91f16c2 ['Douglas Engelbart', 'computer science', 'computing', 'chord keyboard']",
+        "creator": "",
+        "license": "",
+        "subject": "['Douglas Engelbart', 'computer science', 'computing', 'chord keyboard']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 98.133333,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 33.04,
+      "length": 8.0,
+      "verification": {
+        "person_visible": false,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The footage shows a close-up of hands demonstrating Douglas Engelbart's chord keyboard (keyset), which is directly relevant historical context for his life and inventions, even though his face/person is not clearly identifiable.",
+        "usage": "direct_event"
+      },
+      "review_key": "0dbb48c1c54b70e68d1faf098bdf2fe3fead3b03691af2aad8e070701b0e24b5",
+      "reviewed_at": 1796748778.0619445
+    },
+    {
+      "person": "Douglas Engelbart",
+      "source": {
+        "id": "archive:XD314_2000DEngelbartInt",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/XD314_2000DEngelbartInt/XD314_2000DEngelbartInt_512kb.mp4",
+        "source_url": "https://archive.org/details/XD314_2000DEngelbartInt",
+        "title": "2000 Douglas Engelbart Interview",
+        "description": " Interview",
+        "creator": "Lorraine Yglesias, CA Adventuring & Channel 19",
+        "license": "",
+        "subject": "Interview",
+        "runtime": "21:29",
+        "direct_subject": true,
+        "duration_hint": 1294.294294,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/XD314_2000DEngelbartInt/XD314_2000DEngelbartInt.ogv"
+        ]
+      },
+      "start": 300.45,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The clip features archival interview footage of Douglas Engelbart visible in the later frames, making it suitable for biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "eecb6a7a0565a35d251360b526b1a1557487dcbc37e356eb42c046e31f157fd8",
+      "reviewed_at": 1796748795.517685
+    },
+    {
+      "person": "Douglas Engelbart",
+      "source": {
+        "id": "archive:XD314_2000DEngelbartInt",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/XD314_2000DEngelbartInt/XD314_2000DEngelbartInt_512kb.mp4",
+        "source_url": "https://archive.org/details/XD314_2000DEngelbartInt",
+        "title": "2000 Douglas Engelbart Interview",
+        "description": " Interview",
+        "creator": "Lorraine Yglesias, CA Adventuring & Channel 19",
+        "license": "",
+        "subject": "Interview",
+        "runtime": "21:29",
+        "direct_subject": true,
+        "duration_hint": 1294.294294,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/XD314_2000DEngelbartInt/XD314_2000DEngelbartInt.ogv"
+        ]
+      },
+      "start": 398.94,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The video features genuine archival interview footage of Douglas Engelbart (seated on the left) speaking during a 2000 interview. The subject is clearly visible across all sampled frames, making it suitable as biographical illustration for a Short.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "2ce91194a9fb2b04b3ec384e3b86f7cdede32184a452a00ced82e4d1faaaa003",
+      "reviewed_at": 1796748839.0548108
+    },
+    {
+      "person": "Douglas Engelbart",
+      "source": {
+        "id": "archive:XD314_2000DEngelbartInt",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/XD314_2000DEngelbartInt/XD314_2000DEngelbartInt_512kb.mp4",
+        "source_url": "https://archive.org/details/XD314_2000DEngelbartInt",
+        "title": "2000 Douglas Engelbart Interview",
+        "description": " Interview",
+        "creator": "Lorraine Yglesias, CA Adventuring & Channel 19",
+        "license": "",
+        "subject": "Interview",
+        "runtime": "21:29",
+        "direct_subject": true,
+        "duration_hint": 1294.294294,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/XD314_2000DEngelbartInt/XD314_2000DEngelbartInt.ogv"
+        ]
+      },
+      "start": 497.42,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 6,
+        "reason": "The sampled frames clearly feature Douglas Engelbart in an interview setting, providing valid biographical illustration footage, though it is a talking head interview rather than direct historical event footage.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "2f528568343d90d6ad72f0811dd831a113505ce7eb7460b2282bfd0c14d30f64",
+      "reviewed_at": 1796748850.8840888
+    },
+    {
+      "person": "Douglas Engelbart",
+      "source": {
+        "id": "archive:XD314_2000DEngelbartInt",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/XD314_2000DEngelbartInt/XD314_2000DEngelbartInt_512kb.mp4",
+        "source_url": "https://archive.org/details/XD314_2000DEngelbartInt",
+        "title": "2000 Douglas Engelbart Interview",
+        "description": " Interview",
+        "creator": "Lorraine Yglesias, CA Adventuring & Channel 19",
+        "license": "",
+        "subject": "Interview",
+        "runtime": "21:29",
+        "direct_subject": true,
+        "duration_hint": 1294.294294,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/XD314_2000DEngelbartInt/XD314_2000DEngelbartInt.ogv"
+        ]
+      },
+      "start": 595.91,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The video segment clearly shows archival interview footage of Douglas Engelbart outdoors, making him fully identifiable and providing good biographical illustration material.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "588e68c58c56ced9568598c41a1e50dfa856243abce5d27693b1d0dcc5134a25",
+      "reviewed_at": 1796748892.8267531
+    },
+    {
+      "person": "Douglas Engelbart",
+      "source": {
+        "id": "archive:XD314_2000DEngelbartInt",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/XD314_2000DEngelbartInt/XD314_2000DEngelbartInt_512kb.mp4",
+        "source_url": "https://archive.org/details/XD314_2000DEngelbartInt",
+        "title": "2000 Douglas Engelbart Interview",
+        "description": " Interview",
+        "creator": "Lorraine Yglesias, CA Adventuring & Channel 19",
+        "license": "",
+        "subject": "Interview",
+        "runtime": "21:29",
+        "direct_subject": true,
+        "duration_hint": 1294.294294,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/XD314_2000DEngelbartInt/XD314_2000DEngelbartInt.ogv"
+        ]
+      },
+      "start": 792.87,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The video features real archival footage of Douglas Engelbart being interviewed, clearly showing him throughout the sampled frames.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "68cb15d4a43783bea1c25270c3458b9b3b4c13b693de31bb24012b97ca1aaa5f",
+      "reviewed_at": 1796748908.3726041
+    },
+    {
+      "person": "Douglas Engelbart",
+      "source": {
+        "id": "archive:XD314_2000DEngelbartInt",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/XD314_2000DEngelbartInt/XD314_2000DEngelbartInt_512kb.mp4",
+        "source_url": "https://archive.org/details/XD314_2000DEngelbartInt",
+        "title": "2000 Douglas Engelbart Interview",
+        "description": " Interview",
+        "creator": "Lorraine Yglesias, CA Adventuring & Channel 19",
+        "license": "",
+        "subject": "Interview",
+        "runtime": "21:29",
+        "direct_subject": true,
+        "duration_hint": 1294.294294,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/XD314_2000DEngelbartInt/XD314_2000DEngelbartInt.ogv"
+        ]
+      },
+      "start": 891.36,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The video features real archival interview footage of Douglas Engelbart speaking, which serves as valid biographical illustration for a Short about him.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "99813f4a0d8c5e72da2ede27138ed07920170804b56b95df1d50240f3240c4db",
+      "reviewed_at": 1796748929.4589097
     }
   ]
 }

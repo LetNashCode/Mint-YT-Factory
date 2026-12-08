@@ -1,20 +1,7 @@
 {
-  "status": "complete",
-  "video_id": "41u0EZttBiU",
-  "youtube_url": "https://www.youtube.com/shorts/41u0EZttBiU",
-  "platforms": {
-    "youtube": {
-      "status": "published",
-      "video_id": "41u0EZttBiU"
-    },
-    "instagram": {
-      "status": "published",
-      "media_id": "18044232854647235",
-      "container_id": "18510457003097136"
-    },
-    "facebook": {
-      "status": "published",
-      "video_id": "1630097451760779"
-    }
-  }
+  "status": "youtube_uploaded",
+  "video_id": "JTnw0RazeEo",
+  "youtube_url": "https://www.youtube.com/shorts/JTnw0RazeEo",
+  "reason": "",
+  "updated_at": 1796749386
 }

@@ -772,5 +772,18 @@
     "video_id": "41u0EZttBiU",
     "workdir": "",
     "published_at": 1796690813
+  },
+  {
+    "topic": "Douglas Engelbart: A computer scientist bet his reputation on a single live presentation to prove computers were tools for human collaboration.",
+    "normalized": "douglas engelbart a computer scientist bet his reputation on a single live presentation to prove computers were tools for human collaboration",
+    "workflow": "story",
+    "status": "reserved",
+    "reserved_at": 1796748673,
+    "recorded_at": 1796748673,
+    "metadata": {
+      "person": "Douglas Engelbart",
+      "pillar": "one_decision",
+      "source": "story_topic_selection"
+    }
   }
 ]

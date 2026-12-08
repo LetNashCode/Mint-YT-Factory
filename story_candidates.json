@@ -1,29 +1,5 @@
 [
   {
-    "format": "rise_from_nothing",
-    "person": "Louis Armstrong",
-    "premise": "Sent to a home for troubled youths at age eleven, Louis Armstrong picked up a cornet and completely altered the direction of American music.",
-    "hook": "An arrest for firing a pistol into the air on New Year's Eve introduced him to his first musical instrument.",
-    "key_facts": [
-      "Armstrong grew up in an impoverished section of New Orleans called 'The Battlefield'.",
-      "In 1912, he was sent to the Colored Waif's Home for Boys, where band director Peter Davis handed him a bugle and cornet.",
-      "Within a decade, his Hot Five and Hot Seven recordings established solo improvisation as the core of modern jazz."
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "one_decision",
-    "person": "Muhammad Ali",
-    "premise": "Facing the seemingly invincible power-puncher George Foreman in 1974, Ali decided mid-fight to abandon footwork and absorb blows against the ropes.",
-    "hook": "In the sweltering heat of Zaire, Muhammad Ali leaned against loose ring ropes and invented the 'rope-a-dope'.",
-    "key_facts": [
-      "Fought heavyweight champion George Foreman in Kinshasa, Zaire, on October 30, 1974.",
-      "Foreman entered the ring undefeated with 40 wins, 37 by knockout.",
-      "Ali leaned back against elastic ropes to absorb body blows, exhausting Foreman before landing a decisive eighth-round knockout."
-    ],
-    "source": "gemini_original"
-  },
-  {
     "format": "impossible_odds",
     "person": "Satyajit Ray",
     "premise": "Satyajit Ray struggled for nearly three years to complete his debut film Pather Panchali, halting production repeatedly due to a lack of funds until pawning family assets.",
@@ -32,18 +8,6 @@
       "Began shooting Pather Panchali in 1952 with an amateur crew and self-funded savings.",
       "Production stopped for months when his money ran out entirely.",
       "The West Bengal government provided a loan after reviewing rough footage, allowing him to complete the film that won at Cannes in 1956."
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "one_decision",
-    "person": "Jesse Owens",
-    "premise": "On the verge of fouling out in the long jump qualifiers at the 1936 Berlin Olympics, Owens took advice from his German rival to adjust his takeoff mark.",
-    "hook": "One foot fault away from elimination, Jesse Owens listened to his German competitor and secured Olympic history.",
-    "key_facts": [
-      "Fouled his first two attempts in the long jump qualifying round at the 1936 Berlin Games.",
-      "German competitor Luz Long suggested he place a towel inches behind the board and take off well behind the foul line.",
-      "Owens qualified comfortably on his third leap and won the gold medal with an 8.06-meter jump."
     ],
     "source": "gemini_original"
   },
@@ -107,32 +71,6 @@
       "Announced the successful field trial results involving 1.8 million children on April 12, 1955.",
       "Chose not to patent the formulation, forfeiting an estimated billions in commercial royalties.",
       "Founded the Salk Institute for Biological Studies in La Jolla, California, in 1960."
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "one_decision",
-    "person": "Douglas Engelbart",
-    "premise": "A computer scientist bet his reputation on a single live presentation to prove computers were tools for human collaboration.",
-    "hook": "In 1968, he walked onto a San Francisco stage to demonstrate a wooden box with two metal wheels—the world's first computer mouse.",
-    "key_facts": [
-      "Conducted a 90-minute live demonstration at the Fall Joint Computer Conference on December 9, 1968.",
-      "Demonstrated the computer mouse, hypertext links, dynamic windowed screens, and video conferencing in one session.",
-      "Utilized custom microwave links to communicate between the auditorium and his lab at SRI in Menlo Park.",
-      "The presentation became known in computing history as 'The Mother of All Demos.'"
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "one_decision",
-    "person": "Homi J. Bhabha",
-    "premise": "A prominent physicist at Cambridge chose to abandon his European academic post to establish atomic research institutions in India.",
-    "hook": "Stranded in India by the outbreak of World War II, he chose never to return to his Cambridge fellowship.",
-    "key_facts": [
-      "Conducted fundamental cosmic-ray research at Cambridge, contributing to the formulation of Bhabha scattering.",
-      "Stayed in India after 1939 and persuaded the Sir Dorabji Tata Trust to found the Tata Institute of Fundamental Research (TIFR).",
-      "Drafted India's three-stage nuclear power program relying on domestic thorium reserves.",
-      "Directed the establishment of the Atomic Energy Establishment, Trombay (now BARC)."
     ],
     "source": "gemini_original"
   },

@@ -17325,6 +17325,159 @@
       "start": 966.43,
       "reason": "The sampled frames consist entirely of static photographs of documents, certificates, and newspaper clippings rather than actual moving footage of the subject, making it unsuitable for a dynamic video segment.",
       "reviewed_at": 1796689968.460677
+    },
+    "5dd69c2113b5381a0b206d7f": {
+      "kind": "segment_rejection",
+      "source_id": "archive:tvrec0003_202004",
+      "source_url": "https://archive.org/details/tvrec0003_202004",
+      "person": "Jesse Owens",
+      "start": 1438.17,
+      "reason": "The footage shows archival shots of the ocean and an ocean liner, which provides generic historical context or illustration for travel, but Jesse Owens is not visible in any frame.",
+      "reviewed_at": 1796747563.9844258
+    },
+    "a75024522f22eef168df2394": {
+      "kind": "segment_rejection",
+      "source_id": "archive:tvrec0003_202004",
+      "source_url": "https://archive.org/details/tvrec0003_202004",
+      "person": "Jesse Owens",
+      "start": 2154.75,
+      "reason": "The sampled frames show archival crowd footage and a talking head interview with writer Guy Walters, but Jesse Owens is not visible in any of the frames.",
+      "reviewed_at": 1796747617.0740058
+    },
+    "35a9a81dca8338c4cae42681": {
+      "kind": "segment_rejection",
+      "source_id": "archive:tvrec0003_202004",
+      "source_url": "https://archive.org/details/tvrec0003_202004",
+      "person": "Jesse Owens",
+      "start": 2632.48,
+      "reason": "The sampled frames show archival footage and an unidentified talking head commenting on the subject, but Jesse Owens is not visible in any of the frames.",
+      "reviewed_at": 1796747662.2419016
+    },
+    "1f51138dd9ada151d64415cc": {
+      "kind": "segment_rejection",
+      "source_id": "archive:qatvma-Black_History_Month_-_Jesse_Owens",
+      "source_url": "https://archive.org/details/qatvma-Black_History_Month_-_Jesse_Owens",
+      "person": "Jesse Owens",
+      "start": 21.06,
+      "reason": "The segment consists of static graphic title cards and still photographs with added text overlay rather than actual moving archival footage, making it unsuitable for use as video clips.",
+      "reviewed_at": 1796747829.8028958
+    },
+    "110d2b0340f1be3907aad0e2": {
+      "kind": "segment_rejection",
+      "source_id": "archive:life-is-short-muhammad-ali-speech",
+      "source_url": "https://archive.org/details/life-is-short-muhammad-ali-speech",
+      "person": "Muhammad Ali",
+      "start": 62.1,
+      "reason": "The footage shows generic B-roll of London (Big Ben) and a movie theatre marquee unrelated to Muhammad Ali, with heavy watermarks and text overlays.",
+      "reviewed_at": 1796747999.274213
+    },
+    "587db4a99b2af3e8209402f4": {
+      "kind": "segment_rejection",
+      "source_id": "archive:life-is-short-muhammad-ali-speech",
+      "source_url": "https://archive.org/details/life-is-short-muhammad-ali-speech",
+      "person": "Muhammad Ali",
+      "start": 90.65,
+      "reason": "The footage shows generic B-roll of men praying in a mosque, completely unrelated to Muhammad Ali's actual life or identity footage, making it unsuitable for a biography.",
+      "reviewed_at": 1796748086.477604
+    },
+    "77d9de9af0fad1081175a2b6": {
+      "kind": "segment_rejection",
+      "source_id": "archive:reel-5-1967",
+      "source_url": "https://archive.org/details/reel-5-1967",
+      "person": "Muhammad Ali",
+      "start": 97.41,
+      "reason": "The footage shows Joe Louis discussing Muhammad Ali in archival interview footage from 1967. While Muhammad Ali himself is not visible in the frames, the footage provides relevant historical context about Ali's draft refusal as discussed by Joe Louis.",
+      "reviewed_at": 1796748103.5856469
+    },
+    "1df10fceb19c2660f0de3f39": {
+      "kind": "segment_rejection",
+      "source_id": "archive:reel-5-1967",
+      "source_url": "https://archive.org/details/reel-5-1967",
+      "person": "Muhammad Ali",
+      "start": 137.02,
+      "reason": "The footage shows Joe Louis discussing Muhammad Ali, but Muhammad Ali himself is not visible in any of the sampled frames. Therefore, it does not meet the requirement for identity footage of the named subject.",
+      "reviewed_at": 1796748231.2691221
+    },
+    "09954e7c8e5d24b1b4018cf7": {
+      "kind": "segment_rejection",
+      "source_id": "archive:jinnahs-speech-you-must-listen._202205",
+      "source_url": "https://archive.org/details/jinnahs-speech-you-must-listen._202205",
+      "person": "Muhammad Ali",
+      "start": 149.14,
+      "reason": "The video segment contains archival footage and audio of Muhammad Ali Jinnah, a completely different historical figure, whereas the subject of the biography short is Muhammad Ali (the boxer). Therefore, the footage is entirely irrelevant.",
+      "reviewed_at": 1796748242.3769405
+    },
+    "113d6e349efee565f5ec3a6c": {
+      "kind": "segment_rejection",
+      "source_id": "archive:jinnahs-speech-you-must-listen._202205",
+      "source_url": "https://archive.org/details/jinnahs-speech-you-must-listen._202205",
+      "person": "Muhammad Ali",
+      "start": 210.91,
+      "reason": "The video shows fighter jets and the Pakistani flag with unrelated quotes about martyrdom, and the subject in the metadata is Muhammad Ali Jinnah, whereas the requested biography is for Muhammad Ali (the boxer). There is no connection to the correct subject.",
+      "reviewed_at": 1796748268.3090034
+    },
+    "c59bcdbccb34a5c648e57be1": {
+      "kind": "segment_rejection",
+      "source_id": "archive:muhammad-ali-2021",
+      "source_url": "https://archive.org/details/muhammad-ali-2021",
+      "person": "Muhammad Ali",
+      "start": 5.0,
+      "reason": "The clip features genuine archival footage of Muhammad Ali, but contains a prominent distracting watermark ('David M. Rubenstein') across the frames, making it unusable for a professional biography short.",
+      "reviewed_at": 1796748336.879455
+    },
+    "d245864e7e1d24bf91c41a08": {
+      "kind": "segment_rejection",
+      "source_id": "archive:muhammad-ali-2021",
+      "source_url": "https://archive.org/details/muhammad-ali-2021",
+      "person": "Muhammad Ali",
+      "start": 601.24,
+      "reason": "The sampled frames show interviewees and archival footage of another individual (Mahalia Jackson), but the named subject Muhammad Ali is not visible in any of the frames.",
+      "reviewed_at": 1796748352.5515513
+    },
+    "a5a9792193e7d69d395fe41e": {
+      "kind": "segment_rejection",
+      "source_id": "commons:83032173",
+      "source_url": "https://commons.wikimedia.org/wiki/File:En.Wikipedia-VideoWiki-Homi_J._Bhabha.webm",
+      "person": "Homi J. Bhabha",
+      "start": 84.26,
+      "reason": "The frames show static diagrams of cosmic ray energy spectra and a portrait of Isaac Newton, none of which depict Homi J. Bhabha or relate directly to his biography.",
+      "reviewed_at": 1796748633.7455728
+    },
+    "b0e0310b71a79f808bfb015d": {
+      "kind": "segment_rejection",
+      "source_id": "commons:83032173",
+      "source_url": "https://commons.wikimedia.org/wiki/File:En.Wikipedia-VideoWiki-Homi_J._Bhabha.webm",
+      "person": "Homi J. Bhabha",
+      "start": 123.9,
+      "reason": "The frames consist of static diagrams and photo collages depicting general World War II historical scenes rather than actual moving footage of Homi J. Bhabha, making it unusable.",
+      "reviewed_at": 1796748650.2208025
+    },
+    "45467976aece20e28a2aac5b": {
+      "kind": "segment_rejection",
+      "source_id": "archive:douglas-engelbart-demonstrates-the-keyset",
+      "source_url": "https://archive.org/details/douglas-engelbart-demonstrates-the-keyset",
+      "person": "Douglas Engelbart",
+      "start": 23.7,
+      "reason": "The footage only shows hands and a computer setup, and the subject's face is never visible in any of the sampled frames.",
+      "reviewed_at": 1796748771.238317
+    },
+    "d05a1930ab7799b8a2a53aea": {
+      "kind": "segment_rejection",
+      "source_id": "archive:douglas-engelbart-demonstrates-the-keyset",
+      "source_url": "https://archive.org/details/douglas-engelbart-demonstrates-the-keyset",
+      "person": "Douglas Engelbart",
+      "start": 42.39,
+      "reason": "The video shows actual archival footage of Douglas Engelbart's invention, the chord keyboard (keyset), in use. Although his face is not visible in these specific frames, the footage directly and authentically illustrates his work and historical contributions in computing, fitting the biographical illustration category.",
+      "reviewed_at": 1796748812.1348462
+    },
+    "95a0911d3bcabcad579a01f8": {
+      "kind": "segment_rejection",
+      "source_id": "archive:douglas-engelbart-demonstrates-the-keyset",
+      "source_url": "https://archive.org/details/douglas-engelbart-demonstrates-the-keyset",
+      "person": "Douglas Engelbart",
+      "start": 61.09,
+      "reason": "The video shows actual footage of a computer monitor and setup demonstrating the keyset/chord keyboard associated with Douglas Engelbart, but Engelbart himself is not visible in any of the frames. Therefore, person_visible is false and usage is biographical_illustration.",
+      "reviewed_at": 1796748835.8781354
     }
   }
 }

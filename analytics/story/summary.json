@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-08T17:12:18.723798+00:00",
-  "refresh_attempted_at": "2026-12-08T17:12:18.723798+00:00",
+  "generated_at": "2026-12-08T22:23:47.470100+00:00",
+  "refresh_attempted_at": "2026-12-08T22:23:47.470100+00:00",
   "refresh_status": "success",
   "video_count": 50,
   "optimization_ready": true,
   "live_metrics_ready": true,
-  "advanced_metrics_videos": 48,
+  "advanced_metrics_videos": 49,
   "reason": "",
   "totals": {
-    "views": 15185,
-    "likes": 315,
+    "views": 15235,
+    "likes": 317,
     "comments": 9
   },
   "averages": {
-    "views": 303.7,
-    "likes": 6.3,
+    "views": 304.7,
+    "likes": 6.34,
     "comments": 0.18,
-    "average_view_percentage": 64.15,
+    "average_view_percentage": 65.2,
     "subscribers_gained": 0.36,
     "shares": 0.02
   },
@@ -39,7 +39,7 @@
       "resolution": "",
       "creative_strategy": "",
       "views": 1429,
-      "views_after_24h": 1425,
+      "views_after_24h": 1430,
       "views_after_7d": 1428,
       "likes": 53,
       "comments": 2,
@@ -331,7 +331,7 @@
       "resolution": "",
       "creative_strategy": "",
       "views": 1429,
-      "views_after_24h": 1425,
+      "views_after_24h": 1430,
       "views_after_7d": 1428,
       "likes": 53,
       "comments": 2,
@@ -720,6 +720,35 @@
       "engagement_rate": 1.5773
     },
     {
+      "topic": "Ravi Shankar: A touring dancer in his brother's troupe shaved his head, abandoned Parisian stage life, and returned to India for years of rigorous sitar study.",
+      "video_id": "41u0EZttBiU",
+      "title": "The Untold Turning Point in Ravi Shankar's Story",
+      "workflow": "story",
+      "published_at": "2026-12-08T00:44:18Z",
+      "hook_text": "",
+      "hook_type": "",
+      "hook_score": null,
+      "hook_score_components": {},
+      "script_word_count": null,
+      "planned_duration_seconds": null,
+      "actual_duration_seconds": null,
+      "video_width": null,
+      "video_height": null,
+      "resolution": "",
+      "creative_strategy": "",
+      "views": 305,
+      "views_after_24h": null,
+      "views_after_7d": null,
+      "likes": 7,
+      "comments": 0,
+      "shares": 0,
+      "average_view_duration": 0.0,
+      "average_view_percentage": 0.0,
+      "subscribers_gained": 0,
+      "subscribers_lost": 0,
+      "engagement_rate": 2.2951
+    },
+    {
       "topic": "Diana Nyad: Attempting a historic 110-mile open-ocean swim from Cuba to Florida at the age of 64 after multiple prior failures.",
       "video_id": "MPBaQ6ywruY",
       "title": "Diana Nyad Was Rejected... Then Everything Changed",
@@ -794,7 +823,7 @@
       "video_height": null,
       "resolution": "",
       "creative_strategy": "",
-      "views": 270,
+      "views": 271,
       "views_after_24h": 253,
       "views_after_7d": 269,
       "likes": 8,
@@ -804,36 +833,7 @@
       "average_view_percentage": 41.28,
       "subscribers_gained": 0,
       "subscribers_lost": 0,
-      "engagement_rate": 3.3333
-    },
-    {
-      "topic": "Ravi Shankar: A touring dancer in his brother's troupe shaved his head, abandoned Parisian stage life, and returned to India for years of rigorous sitar study.",
-      "video_id": "41u0EZttBiU",
-      "title": "The Untold Turning Point in Ravi Shankar's Story",
-      "workflow": "story",
-      "published_at": "2026-12-08T00:44:18Z",
-      "hook_text": "",
-      "hook_type": "",
-      "hook_score": null,
-      "hook_score_components": {},
-      "script_word_count": null,
-      "planned_duration_seconds": null,
-      "actual_duration_seconds": null,
-      "video_width": null,
-      "video_height": null,
-      "resolution": "",
-      "creative_strategy": "",
-      "views": 256,
-      "views_after_24h": null,
-      "views_after_7d": null,
-      "likes": 5,
-      "comments": 0,
-      "shares": 0,
-      "average_view_duration": 0.0,
-      "average_view_percentage": 0.0,
-      "subscribers_gained": 0,
-      "subscribers_lost": 0,
-      "engagement_rate": 1.9531
+      "engagement_rate": 3.321
     },
     {
       "topic": "Boman Irani: A journey from working at a family bakery and running a photographic studio to finding major acting success in Hindi cinema at a mature age.",
@@ -1119,8 +1119,8 @@
       "likes": 0,
       "comments": 0,
       "shares": 0,
-      "average_view_duration": 0.0,
-      "average_view_percentage": 0.0,
+      "average_view_duration": 23.0,
+      "average_view_percentage": 52.5,
       "subscribers_gained": 0,
       "subscribers_lost": 0,
       "engagement_rate": 0.0
@@ -1767,11 +1767,11 @@
   "retention_objective": {
     "target_average_view_percentage": 70.0,
     "metric": "average_view_percentage",
-    "eligible_video_count": 48,
-    "immature_or_missing_metric_count": 2,
+    "eligible_video_count": 49,
+    "immature_or_missing_metric_count": 1,
     "videos_meeting_target_count": 9,
-    "target_hit_rate_percentage": 18.75,
-    "average_view_percentage": 66.82,
+    "target_hit_rate_percentage": 18.37,
+    "average_view_percentage": 66.53,
     "videos_needing_improvement": [
       {
         "video_id": "RVBp08uabW0",
@@ -1781,7 +1781,7 @@
         "average_view_percentage": 22.02,
         "average_view_duration": 9.0,
         "views": 25,
-        "age_hours": 910.0,
+        "age_hours": 915.2,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1793,7 +1793,7 @@
         "average_view_percentage": 26.56,
         "average_view_duration": 10.0,
         "views": 16,
-        "age_hours": 1005.3,
+        "age_hours": 1010.5,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1805,7 +1805,7 @@
         "average_view_percentage": 28.13,
         "average_view_duration": 12.0,
         "views": 194,
-        "age_hours": 1338.0,
+        "age_hours": 1343.2,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1817,7 +1817,7 @@
         "average_view_percentage": 33.66,
         "average_view_duration": 15.0,
         "views": 24,
-        "age_hours": 1027.7,
+        "age_hours": 1032.9,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1829,7 +1829,7 @@
         "average_view_percentage": 35.87,
         "average_view_duration": 13.0,
         "views": 107,
-        "age_hours": 1126.0,
+        "age_hours": 1131.2,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1841,7 +1841,7 @@
         "average_view_percentage": 37.76,
         "average_view_duration": 16.0,
         "views": 14,
-        "age_hours": 2081.7,
+        "age_hours": 2086.9,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1853,7 +1853,7 @@
         "average_view_percentage": 37.94,
         "average_view_duration": 17.0,
         "views": 52,
-        "age_hours": 242.6,
+        "age_hours": 247.8,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1865,7 +1865,7 @@
         "average_view_percentage": 38.03,
         "average_view_duration": 15.0,
         "views": 376,
-        "age_hours": 2106.7,
+        "age_hours": 2111.9,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1877,7 +1877,7 @@
         "average_view_percentage": 38.94,
         "average_view_duration": 17.0,
         "views": 118,
-        "age_hours": 1223.6,
+        "age_hours": 1228.8,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1889,7 +1889,7 @@
         "average_view_percentage": 40.42,
         "average_view_duration": 13.0,
         "views": 297,
-        "age_hours": 1197.2,
+        "age_hours": 1202.4,
         "target_met": false,
         "status": "needs_improvement"
       }
@@ -1903,7 +1903,7 @@
         "average_view_percentage": 597.81,
         "average_view_duration": 221.0,
         "views": 109,
-        "age_hours": 934.7,
+        "age_hours": 939.9,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1915,7 +1915,7 @@
         "average_view_percentage": 220.1,
         "average_view_duration": 99.0,
         "views": 150,
-        "age_hours": 218.9,
+        "age_hours": 224.1,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1927,7 +1927,7 @@
         "average_view_percentage": 118.77,
         "average_view_duration": 49.0,
         "views": 78,
-        "age_hours": 1320.8,
+        "age_hours": 1325.9,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1939,7 +1939,7 @@
         "average_view_percentage": 86.52,
         "average_view_duration": 38.0,
         "views": 1041,
-        "age_hours": 1391.9,
+        "age_hours": 1397.1,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1951,7 +1951,7 @@
         "average_view_percentage": 81.18,
         "average_view_duration": 30.0,
         "views": 13,
-        "age_hours": 1008.0,
+        "age_hours": 1013.2,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1963,7 +1963,7 @@
         "average_view_percentage": 79.17,
         "average_view_duration": 33.0,
         "views": 1429,
-        "age_hours": 576.0,
+        "age_hours": 581.2,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1975,7 +1975,7 @@
         "average_view_percentage": 76.78,
         "average_view_duration": 33.0,
         "views": 9,
-        "age_hours": 289.5,
+        "age_hours": 294.7,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1987,7 +1987,7 @@
         "average_view_percentage": 74.66,
         "average_view_duration": 28.0,
         "views": 66,
-        "age_hours": 1230.6,
+        "age_hours": 1235.8,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1999,7 +1999,7 @@
         "average_view_percentage": 71.81,
         "average_view_duration": 32.0,
         "views": 35,
-        "age_hours": 1422.6,
+        "age_hours": 1427.8,
         "target_met": true,
         "status": "goal_met"
       }

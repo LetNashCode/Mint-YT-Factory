@@ -756,5 +756,21 @@
     "video_id": "b_eRYByXzHk",
     "workdir": "",
     "published_at": 1796201817
+  },
+  {
+    "topic": "Ravi Shankar: A touring dancer in his brother's troupe shaved his head, abandoned Parisian stage life, and returned to India for years of rigorous sitar study.",
+    "normalized": "ravi shankar a touring dancer in his brother s troupe shaved his head abandoned parisian stage life and returned to india for years of rigorous sitar study",
+    "workflow": "story",
+    "status": "published",
+    "reserved_at": 1796689869,
+    "recorded_at": 1796689869,
+    "metadata": {
+      "person": "Ravi Shankar",
+      "pillar": "strange_turning_point"
+    },
+    "title": "Ravi Shankar: A touring dancer in his brother's troupe shaved his head, abandoned Parisian stage life, and returned to India for years of rigorous sitar study.",
+    "video_id": "41u0EZttBiU",
+    "workdir": "",
+    "published_at": 1796690813
   }
 ]

@@ -2,440 +2,6 @@
   "schema_version": 1,
   "segments": [
     {
-      "person": "Steve Wozniak",
-      "source": {
-        "id": "archive:Give_it_a_name_with_Jennylyn_-_Interview_with_Mr._Steve_Wozniak_Co-Founder_Of_Apple_Computer",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/Give_it_a_name_with_Jennylyn_-_Interview_with_Mr._Steve_Wozniak_Co-Founder_Of_Apple_Computer/Give_it_a_name_with_Jennylyn_-_Interview_with_Mr._Steve_Wozniak_Co-Founder_Of_Apple_Computer.mp4",
-        "source_url": "https://archive.org/details/Give_it_a_name_with_Jennylyn_-_Interview_with_Mr._Steve_Wozniak_Co-Founder_Of_Apple_Computer",
-        "title": "Give it a name with Jennylyn - Interview with Mr. Steve Wozniak Co-Founder Of Apple Computer",
-        "description": "A dynamic interview with Mr Steve Wozniak Co-Founder of Apple Computer. ['California', 'Mountain View', 'KMVT15 Community Media', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'KMVT', 'Give it a name with Jennylyn', 'Steve Wozniak', 'Apple computer', 'circuits', 'lights', 'books', 'chip boards', 'integrated circuits', 'dancing with the stars', 'dancing', 'Sunnyvale', 'San Jose', 'parts', 'HP', 'growing up', 'apple', 'Jennylyn Gleave', 'Steve Jobs', 'and success.', '2011']",
-        "creator": "KMVT15 Community Media",
-        "license": "",
-        "subject": "['California', 'Mountain View', 'KMVT15 Community Media', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'KMVT', 'Give it a name with Jennylyn', 'Steve Wozniak', 'Apple computer', 'circuits', 'lights', 'books', 'chip boards', 'integrated circuits', 'dancing with the stars', 'dancing', 'Sunnyvale', 'San Jose', 'parts', 'HP', 'growing up', 'apple', 'Jennylyn Gleave', 'Steve Jobs', 'and success.', '2011']",
-        "runtime": "00:28:49",
-        "direct_subject": true,
-        "duration_hint": 1728.628629,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 268.79,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 7,
-        "reason": "The video segment shows genuine interview footage of Steve Wozniak, making it suitable as biographical illustration for a documentary short.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "e064f4154f637f3a2759162b5b5a4d84752ac60f58e1ecc79667d0b1e389c52f",
-      "reviewed_at": 1793120204.7357585
-    },
-    {
-      "person": "Steve Wozniak",
-      "source": {
-        "id": "archive:steve-wozniak-computing",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/steve-wozniak-computing/Rare%20video%20of%20Steve%20Wozniak%20from%201984%20talking%20about%20computing%2C%20joining%20Apple%20and%20the%20Mac.mp4",
-        "source_url": "https://archive.org/details/steve-wozniak-computing",
-        "title": "Steve Wozniak talking about computing, etc",
-        "description": "steve wozniak at the cleveland apple club, from 1984 ['apple', 'computing', 'steve wozniak', 'apple computer', 'interview', 'video']",
-        "creator": "",
-        "license": "",
-        "subject": "['apple', 'computing', 'steve wozniak', 'apple computer', 'interview', 'video']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 6581.975,
-        "identity_score": 13.0,
-        "archival_signal": 2
-      },
-      "start": 2025.92,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video shows actual archival footage of Steve Wozniak speaking at the Cleveland Apple Club in 1984, making it highly relevant and usable as biographical illustration for a documentary short.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "c1c01f000c94e4978e86096995480506abc64c5c92760709078d2392c088c541",
-      "reviewed_at": 1793120237.488547
-    },
-    {
-      "person": "Steve Wozniak",
-      "source": {
-        "id": "archive:Give_it_a_name_with_Jennylyn_-_Interview_with_Mr._Steve_Wozniak_Co-Founder_Of_Apple_Computer",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/Give_it_a_name_with_Jennylyn_-_Interview_with_Mr._Steve_Wozniak_Co-Founder_Of_Apple_Computer/Give_it_a_name_with_Jennylyn_-_Interview_with_Mr._Steve_Wozniak_Co-Founder_Of_Apple_Computer.mp4",
-        "source_url": "https://archive.org/details/Give_it_a_name_with_Jennylyn_-_Interview_with_Mr._Steve_Wozniak_Co-Founder_Of_Apple_Computer",
-        "title": "Give it a name with Jennylyn - Interview with Mr. Steve Wozniak Co-Founder Of Apple Computer",
-        "description": "A dynamic interview with Mr Steve Wozniak Co-Founder of Apple Computer. ['California', 'Mountain View', 'KMVT15 Community Media', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'KMVT', 'Give it a name with Jennylyn', 'Steve Wozniak', 'Apple computer', 'circuits', 'lights', 'books', 'chip boards', 'integrated circuits', 'dancing with the stars', 'dancing', 'Sunnyvale', 'San Jose', 'parts', 'HP', 'growing up', 'apple', 'Jennylyn Gleave', 'Steve Jobs', 'and success.', '2011']",
-        "creator": "KMVT15 Community Media",
-        "license": "",
-        "subject": "['California', 'Mountain View', 'KMVT15 Community Media', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'KMVT', 'Give it a name with Jennylyn', 'Steve Wozniak', 'Apple computer', 'circuits', 'lights', 'books', 'chip boards', 'integrated circuits', 'dancing with the stars', 'dancing', 'Sunnyvale', 'San Jose', 'parts', 'HP', 'growing up', 'apple', 'Jennylyn Gleave', 'Steve Jobs', 'and success.', '2011']",
-        "runtime": "00:28:49",
-        "direct_subject": true,
-        "duration_hint": 1728.628629,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 400.68,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The video segment features real interview footage of Steve Wozniak discussing his life and career, clearly identifiable and suitable as biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "61fb279623626d9e6434eb156cacfe287b7cd9e0011b2f402659a132d7077e91",
-      "reviewed_at": 1793120260.2876718
-    },
-    {
-      "person": "Steve Wozniak",
-      "source": {
-        "id": "archive:steve-wozniak-computing",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/steve-wozniak-computing/Rare%20video%20of%20Steve%20Wozniak%20from%201984%20talking%20about%20computing%2C%20joining%20Apple%20and%20the%20Mac.mp4",
-        "source_url": "https://archive.org/details/steve-wozniak-computing",
-        "title": "Steve Wozniak talking about computing, etc",
-        "description": "steve wozniak at the cleveland apple club, from 1984 ['apple', 'computing', 'steve wozniak', 'apple computer', 'interview', 'video']",
-        "creator": "",
-        "license": "",
-        "subject": "['apple', 'computing', 'steve wozniak', 'apple computer', 'interview', 'video']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 6581.975,
-        "identity_score": 13.0,
-        "archival_signal": 2
-      },
-      "start": 2531.14,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The footage clearly shows Steve Wozniak speaking at a podium during a 1984 event (Cleveland Apple Club), providing authentic biographical material for a documentary or short.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "e674608dd3afcd9b368f58ddbf7da54465836aa70f592a133cd7218f03ace8af",
-      "reviewed_at": 1793120280.1212559
-    },
-    {
-      "person": "Steve Wozniak",
-      "source": {
-        "id": "archive:Give_it_a_name_with_Jennylyn_-_Interview_with_Mr._Steve_Wozniak_Co-Founder_Of_Apple_Computer",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/Give_it_a_name_with_Jennylyn_-_Interview_with_Mr._Steve_Wozniak_Co-Founder_Of_Apple_Computer/Give_it_a_name_with_Jennylyn_-_Interview_with_Mr._Steve_Wozniak_Co-Founder_Of_Apple_Computer.mp4",
-        "source_url": "https://archive.org/details/Give_it_a_name_with_Jennylyn_-_Interview_with_Mr._Steve_Wozniak_Co-Founder_Of_Apple_Computer",
-        "title": "Give it a name with Jennylyn - Interview with Mr. Steve Wozniak Co-Founder Of Apple Computer",
-        "description": "A dynamic interview with Mr Steve Wozniak Co-Founder of Apple Computer. ['California', 'Mountain View', 'KMVT15 Community Media', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'KMVT', 'Give it a name with Jennylyn', 'Steve Wozniak', 'Apple computer', 'circuits', 'lights', 'books', 'chip boards', 'integrated circuits', 'dancing with the stars', 'dancing', 'Sunnyvale', 'San Jose', 'parts', 'HP', 'growing up', 'apple', 'Jennylyn Gleave', 'Steve Jobs', 'and success.', '2011']",
-        "creator": "KMVT15 Community Media",
-        "license": "",
-        "subject": "['California', 'Mountain View', 'KMVT15 Community Media', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'KMVT', 'Give it a name with Jennylyn', 'Steve Wozniak', 'Apple computer', 'circuits', 'lights', 'books', 'chip boards', 'integrated circuits', 'dancing with the stars', 'dancing', 'Sunnyvale', 'San Jose', 'parts', 'HP', 'growing up', 'apple', 'Jennylyn Gleave', 'Steve Jobs', 'and success.', '2011']",
-        "runtime": "00:28:49",
-        "direct_subject": true,
-        "duration_hint": 1728.628629,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 664.47,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 7,
-        "reason": "The video features real interview footage of Steve Wozniak sitting and speaking with an interviewer, making it useful as biographical illustration material for a biography short.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "db196e1cfcc82588bbf0543e960a1a0cb336c292d910bde0d55272989b829218",
-      "reviewed_at": 1793120329.324911
-    },
-    {
-      "person": "Steve Wozniak",
-      "source": {
-        "id": "archive:steve-wozniak-computing",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/steve-wozniak-computing/Rare%20video%20of%20Steve%20Wozniak%20from%201984%20talking%20about%20computing%2C%20joining%20Apple%20and%20the%20Mac.mp4",
-        "source_url": "https://archive.org/details/steve-wozniak-computing",
-        "title": "Steve Wozniak talking about computing, etc",
-        "description": "steve wozniak at the cleveland apple club, from 1984 ['apple', 'computing', 'steve wozniak', 'apple computer', 'interview', 'video']",
-        "creator": "",
-        "license": "",
-        "subject": "['apple', 'computing', 'steve wozniak', 'apple computer', 'interview', 'video']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 6581.975,
-        "identity_score": 13.0,
-        "archival_signal": 2
-      },
-      "start": 3036.37,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video shows actual archival footage of Steve Wozniak speaking at the Cleveland Apple Club in 1984, making it highly relevant and usable as biographical illustration for a short about his life.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "34a1e988c024ebb14451cef285f18e41af1439bf738e83ed4af246bc6ff2906b",
-      "reviewed_at": 1793120348.763557
-    },
-    {
-      "person": "Steve Wozniak",
-      "source": {
-        "id": "archive:Give_it_a_name_with_Jennylyn_-_Interview_with_Mr._Steve_Wozniak_Co-Founder_Of_Apple_Computer",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/Give_it_a_name_with_Jennylyn_-_Interview_with_Mr._Steve_Wozniak_Co-Founder_Of_Apple_Computer/Give_it_a_name_with_Jennylyn_-_Interview_with_Mr._Steve_Wozniak_Co-Founder_Of_Apple_Computer.mp4",
-        "source_url": "https://archive.org/details/Give_it_a_name_with_Jennylyn_-_Interview_with_Mr._Steve_Wozniak_Co-Founder_Of_Apple_Computer",
-        "title": "Give it a name with Jennylyn - Interview with Mr. Steve Wozniak Co-Founder Of Apple Computer",
-        "description": "A dynamic interview with Mr Steve Wozniak Co-Founder of Apple Computer. ['California', 'Mountain View', 'KMVT15 Community Media', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'KMVT', 'Give it a name with Jennylyn', 'Steve Wozniak', 'Apple computer', 'circuits', 'lights', 'books', 'chip boards', 'integrated circuits', 'dancing with the stars', 'dancing', 'Sunnyvale', 'San Jose', 'parts', 'HP', 'growing up', 'apple', 'Jennylyn Gleave', 'Steve Jobs', 'and success.', '2011']",
-        "creator": "KMVT15 Community Media",
-        "license": "",
-        "subject": "['California', 'Mountain View', 'KMVT15 Community Media', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'KMVT', 'Give it a name with Jennylyn', 'Steve Wozniak', 'Apple computer', 'circuits', 'lights', 'books', 'chip boards', 'integrated circuits', 'dancing with the stars', 'dancing', 'Sunnyvale', 'San Jose', 'parts', 'HP', 'growing up', 'apple', 'Jennylyn Gleave', 'Steve Jobs', 'and success.', '2011']",
-        "runtime": "00:28:49",
-        "direct_subject": true,
-        "duration_hint": 1728.628629,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 796.37,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6,
-        "reason": "The video segment features real, usable interview footage of Steve Wozniak discussing his background and Apple, making it suitable as biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "e392a6c13e0ca8cedb40fc1fc4c0808f06f997fbe2d2e4c021bbb59e83329bf8",
-      "reviewed_at": 1793120369.9242256
-    },
-    {
-      "person": "Ernest Shackleton",
-      "source": {
-        "id": "archive:ernest-shackleton-to-the-end-of-the-earth_202601",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/ernest-shackleton-to-the-end-of-the-earth_202601/Ernest%20Shackleton%20%20To%20The%20End%20of%20The%20Earth.mp4",
-        "source_url": "https://archive.org/details/ernest-shackleton-to-the-end-of-the-earth_202601",
-        "title": "Ernest Shackleton To The End Of The Earth",
-        "description": "Shackleton Documentary Shackleton",
-        "creator": "",
-        "license": "",
-        "subject": "Shackleton",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 2860.32,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 1756.58,
-      "length": 8.0,
-      "verification": {
-        "person_visible": false,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The footage shows authentic historical archival material of the ship Endurance trapped in pack ice during the Imperial Trans-Antarctic Expedition, serving as strong direct historical context for Ernest Shackleton's life, though Shackleton himself is not definitively identifiable among the crew figures.",
-        "usage": "direct_event"
-      },
-      "review_key": "aec722341d42829f7298ba31f193a3a4b4765eb813118db8b529eb901a7858cd",
-      "reviewed_at": 1793129127.3957741
-    },
-    {
-      "person": "Ernest Shackleton",
-      "source": {
-        "id": "archive:ernest-shackleton-to-the-end-of-the-earth_202601",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/ernest-shackleton-to-the-end-of-the-earth_202601/Ernest%20Shackleton%20%20To%20The%20End%20of%20The%20Earth.mp4",
-        "source_url": "https://archive.org/details/ernest-shackleton-to-the-end-of-the-earth_202601",
-        "title": "Ernest Shackleton To The End Of The Earth",
-        "description": "Shackleton Documentary Shackleton",
-        "creator": "",
-        "license": "",
-        "subject": "Shackleton",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 2860.32,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 2413.42,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The sampled frames show archival footage depicting Ernest Shackleton (likely during his Antarctic expeditions) with his men in extreme cold weather gear, matching the biographical context.",
-        "usage": "direct_event"
-      },
-      "review_key": "b49ef3afb004ff72430a3e9a1d72726d3b6e97c9746443f64bd5854e820df4a0",
-      "reviewed_at": 1793129131.7926157
-    },
-    {
-      "person": "J.K. Rowling",
-      "source": {
-        "id": "archive:NimrodTrollsJKRowling",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/NimrodTrollsJKRowling/Nimrod%20Trolls%20JK%20Rowling%20%5BS9OXplAb6Vk%5D.mp4",
-        "source_url": "https://archive.org/details/NimrodTrollsJKRowling",
-        "title": "Nimrod Trolls JK Rowling",
-        "description": "VICE's resident trolling mastermind Nimrod Kamer messes with J.K. Rowling at her own book signing. Created by Nimrod Kamer (@nnimrodd) & William Pine. Check out more Nimrod here: [URL REMOVED] Follow Nimrod on Twitter: [URL REMOVED] Check out the Best of VICE here: [URL REMOVED] Subscribe to VICE here! [URL REMOVED] Check out our full video catalog: [URL REMOVED] Videos, daily editorial and more: [URL REMOVED] Like VICE on Facebook: [URL REMOVED] Follow VICE on Twitter: [URL REMOVED] Read our tumblr: [URL REMOVED] ",
-        "creator": "VICE",
-        "license": "",
-        "subject": "",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 216.64,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 114.11,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6,
-        "reason": "The video features real archival footage of J.K. Rowling interacting with a prankster at an event, making her clearly visible and usable for biographical illustration, though the context is comedic/trolling rather than a formal interview or standard biographical event.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "16a769a0a8ff3fefd8d233f890264bf1ba6f617594b490137bce781b10425ec2",
-      "reviewed_at": 1793129650.0454118
-    },
-    {
-      "person": "J.K. Rowling",
-      "source": {
-        "id": "archive:NimrodTrollsJKRowling",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/NimrodTrollsJKRowling/Nimrod%20Trolls%20JK%20Rowling%20%5BS9OXplAb6Vk%5D.mp4",
-        "source_url": "https://archive.org/details/NimrodTrollsJKRowling",
-        "title": "Nimrod Trolls JK Rowling",
-        "description": "VICE's resident trolling mastermind Nimrod Kamer messes with J.K. Rowling at her own book signing. Created by Nimrod Kamer (@nnimrodd) & William Pine. Check out more Nimrod here: [URL REMOVED] Follow Nimrod on Twitter: [URL REMOVED] Check out the Best of VICE here: [URL REMOVED] Subscribe to VICE here! [URL REMOVED] Check out our full video catalog: [URL REMOVED] Videos, daily editorial and more: [URL REMOVED] Like VICE on Facebook: [URL REMOVED] Follow VICE on Twitter: [URL REMOVED] Read our tumblr: [URL REMOVED] ",
-        "creator": "VICE",
-        "license": "",
-        "subject": "",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 216.64,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 82.94,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6,
-        "reason": "The sampled frames feature genuine archival footage of J.K. Rowling speaking at an event, making her clearly identifiable, alongside some prank footage related to her book release.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "829cd84a4553644d81c8d2c223192d659af1d37aea581adddf2f524c679dca9e",
-      "reviewed_at": 1793129669.3227813
-    },
-    {
-      "person": "J.K. Rowling",
-      "source": {
-        "id": "archive:NimrodTrollsJKRowling",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/NimrodTrollsJKRowling/Nimrod%20Trolls%20JK%20Rowling%20%5BS9OXplAb6Vk%5D.mp4",
-        "source_url": "https://archive.org/details/NimrodTrollsJKRowling",
-        "title": "Nimrod Trolls JK Rowling",
-        "description": "VICE's resident trolling mastermind Nimrod Kamer messes with J.K. Rowling at her own book signing. Created by Nimrod Kamer (@nnimrodd) & William Pine. Check out more Nimrod here: [URL REMOVED] Follow Nimrod on Twitter: [URL REMOVED] Check out the Best of VICE here: [URL REMOVED] Subscribe to VICE here! [URL REMOVED] Check out our full video catalog: [URL REMOVED] Videos, daily editorial and more: [URL REMOVED] Like VICE on Facebook: [URL REMOVED] Follow VICE on Twitter: [URL REMOVED] Read our tumblr: [URL REMOVED] ",
-        "creator": "VICE",
-        "license": "",
-        "subject": "",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 216.64,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 145.29,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 7,
-        "reason": "The video features real archival footage of J.K. Rowling at a book signing interacting with the prankster Nimrod Kamer, making her clearly visible and identifiable in the frames.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "860f59ede43b8132c513a43b7e11016780f051738663864b869a509956fe9a8d",
-      "reviewed_at": 1793129676.4111812
-    },
-    {
-      "person": "Nadia Comaneci",
-      "source": {
-        "id": "archive:nadia-comaneci-die-turnerin-und-der-diktator-arte",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/nadia-comaneci-die-turnerin-und-der-diktator-arte/Nadia%20Comaneci%20-%20Die%20Turnerin%20und%20der%20Diktator%20-%20ARTE.ia.mp4",
-        "source_url": "https://archive.org/details/nadia-comaneci-die-turnerin-und-der-diktator-arte",
-        "title": "Nadia Comaneci - Die Turnerin und der Diktator",
-        "description": "Nadia Comaneci - Die Turnerin und der Diktator Nadia Comaneci - Die Turnerin und der Diktator",
-        "creator": "ARTE",
-        "license": "",
-        "subject": "Nadia Comaneci - Die Turnerin und der Diktator",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 3369.28,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 263.1,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6,
-        "reason": "The segment includes archival footage of political and historical context (tanks, crowds, officials) alongside a contemporary interview frame featuring Nadia Comaneci herself, making it usable as biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "7d43b6ecb3949c96a4d7f7adf7d6d02e3dbdcecdfa185a1cdba619bfc7718e3a",
-      "reviewed_at": 1793129890.2797291
-    },
-    {
-      "person": "Sylvia Earle",
-      "source": {
-        "id": "archive:linktv_earth2011093018",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/linktv_earth2011093018/earth2011093018_1_5Mbps.mp4",
-        "source_url": "https://archive.org/details/linktv_earth2011093018",
-        "title": "Sylvia Earle on the Future of the Oceans",
-        "description": "Renowned oceanographer, explorer, and author Dr. Sylvia Earle, shares her insights with Earth Focus correspondent Miles Benson. ",
-        "creator": "Link Media, Inc.",
-        "license": "",
-        "subject": "",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 588.988989,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 447.3,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The footage features Dr. Sylvia Earle speaking directly in an interview setting, providing valid biographical illustration of her life and insights.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "76fc6b129acdd13938fb10b153658702aeb96b960777a2da81200f37c913b926",
-      "reviewed_at": 1793130198.7687037
-    },
-    {
       "person": "Sylvia Earle",
       "source": {
         "id": "archive:nctv18ma-Sylvia_Earle_with_Schulder_Blue_Hope_on_6_15_19_at_the_Methodist_Church",
@@ -18989,38 +18555,6 @@
     {
       "person": "Julia Child",
       "source": {
-        "id": "archive:sc21wa-Art_Zone_-_Bon_Appetit_Actor_Anne_Allgood_takes_on_Julia_Child",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/sc21wa-Art_Zone_-_Bon_Appetit_Actor_Anne_Allgood_takes_on_Julia_Child/Art_Zone_-_Bon_Appetit_Actor_Anne_Allgood_takes_on_Julia_Child.mp4",
-        "source_url": "https://archive.org/details/sc21wa-Art_Zone_-_Bon_Appetit_Actor_Anne_Allgood_takes_on_Julia_Child",
-        "title": "Art Zone: Bon Appetit! Actor Anne Allgood takes on Julia Child",
-        "description": "Beloved Seattle actor Anne Allgood takes on the iconic Julia Child in the culinary stage production of \"Bon Appetit!: the Julia Child operetta.\" ['Washington', 'Seattle', 'City of Seattle', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Seattle Channel', 'Anne Allgood', 'Julia Child', '2018']",
-        "creator": "City of Seattle",
-        "license": "",
-        "subject": "['Washington', 'Seattle', 'City of Seattle', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Seattle Channel', 'Anne Allgood', 'Julia Child', '2018']",
-        "runtime": "00:07:42",
-        "direct_subject": true,
-        "duration_hint": 461.718098,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": []
-      },
-      "start": 349.4,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8.5,
-        "reason": "The segment contains authentic archival footage of Julia Child in the first two frames, followed by commentary from an interviewee.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "6869851a934daee6bf9f8d46036153ae04e8b13f56bbcc6f278dc441ede883c9",
-      "reviewed_at": 1796662207.4377902
-    },
-    {
-      "person": "Julia Child",
-      "source": {
         "id": "archive:grtvco-Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989",
         "provider": "Internet Archive",
         "url": "https://archive.org/download/grtvco-Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989/Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989.mp4",
@@ -19177,6 +18711,508 @@
       },
       "review_key": "d0b66565023008cce96c85c61700ee8c7612e700aad924a8a260f4269708c38b",
       "reviewed_at": 1796662335.4362874
+    },
+    {
+      "person": "Julia Child",
+      "source": {
+        "id": "archive:Bon_Appetit_The_Life_and_Times_of_Julia_Child",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/Bon_Appetit_The_Life_and_Times_of_Julia_Child/Bon_Appetit_The_Life_and_Times_of_Julia_Child.mp4",
+        "source_url": "https://archive.org/details/Bon_Appetit_The_Life_and_Times_of_Julia_Child",
+        "title": "Bon Appetit! The Life and Times of Julia Child",
+        "description": "Award-winning food writer Sharon Hudgins presents the life and times of Julia Child, who, at nearly 60 years of age, gained fame as \"America's French Chef.\" Sharon also shares personal recollections of her encounters with this legendary chef, whom she met in Paris during a 1984 interview for \"The Stars and Stripes.\" ['Texas', 'Allen', 'Allen City TV', 'ACTV', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'allen public library', 'texas', 'lecture', 'julia child', 'chef', 'french chef', 'bon appetit', '2017']",
+        "creator": "Allen City TV",
+        "license": "",
+        "subject": "['Texas', 'Allen', 'Allen City TV', 'ACTV', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'allen public library', 'texas', 'lecture', 'julia child', 'chef', 'french chef', 'bon appetit', '2017']",
+        "runtime": "00:58:41",
+        "direct_subject": true,
+        "duration_hint": 3520.854188,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/Bon_Appetit_The_Life_and_Times_of_Julia_Child/Bon_Appetit_The_Life_and_Times_of_Julia_Child.ogv"
+        ]
+      },
+      "start": 5.0,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The video features real archival footage of Julia Child clearly visible in the later frames, serving as biographical illustration for her life and career.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "a0e8775108a165880b2688df3a0c626956f23f937e0d7bbfc85a4766c0d0ef10",
+      "reviewed_at": 1796689477.9767654
+    },
+    {
+      "person": "Julia Child",
+      "source": {
+        "id": "archive:grtvco-Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/grtvco-Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989/Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989.mp4",
+        "source_url": "https://archive.org/details/grtvco-Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989",
+        "title": "Julia Child with Richard Roth at the Hotel Jerome, 1989",
+        "description": "Step back in time to 1989 at the Aspen Food & Wine Classic! Join legendary chef Julia Child at the iconic Hotel Jerome for a delightful, candid conversation with Richard Roth. In this rare archival interview from GrassRoots Community Network TV, Julia shares her timeless wisdom on conquering America's \"fear of food,\" the joy of moderation (yes, butter and cream included!), French vs. American food culture, and why enjoying every bite matters. Watch as she tastes wines, reflects on launching The French Chef on public TV, discusses the American Institute of Wine & Food, her mentors like Escoffier, new cuisine trends, and offers inspiring advice for aspiring chefs. Full of warmth, humor, and gastronomic insight — a must for food lovers, wine enthusiasts, and Julia Child fans! Perfect for anyone interested in classic cooking, food history, Aspen events, or healthy enjoyment of great meals. Know Aspen. Watch GrassRoots. GrassRoots programming is made possible by the producers' creativity itself, direct contributions from viewers, members of the Roaring Fork Valley community, and through grants from the Pitkin County Healthy Community Fund, The Town of Snowmass Village, the City of Aspen Community Non-Profit Grant Program, and The Aspen Thrift Shop. Founded by citizens of Aspen, Colorado in 1972, GrassRoots TV is the first and oldest community operated and programmed open-source media center and television station in the United States. Virtually all of the programming is created by local residents, occasionally with world renown guests. In partnership with the American Archive of ['Colorado', 'Aspen', 'Grassroots Community Network', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'grassroots tv', 'roaring fork valley', 'community television', 'aspen colorado', 'grassroots community network', 'grassrootstv', 'Julia Child', 'Aspen Food and Wine Classic 1989', 'Julia Child interview', 'Hotel Jerome Aspen', 'The French Chef', 'food and wine', 'American Institute of Wine and Food', 'cooking wisdom', 'Julia Child wine tasting', 'GrassRoots TV', 'Aspen history', 'classic French cooking', 'Richard Roth', 'public television', 'gastronomy', '2026']",
+        "creator": "Grassroots Community Network",
+        "license": "",
+        "subject": "['Colorado', 'Aspen', 'Grassroots Community Network', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'grassroots tv', 'roaring fork valley', 'community television', 'aspen colorado', 'grassroots community network', 'grassrootstv', 'Julia Child', 'Aspen Food and Wine Classic 1989', 'Julia Child interview', 'Hotel Jerome Aspen', 'The French Chef', 'food and wine', 'American Institute of Wine and Food', 'cooking wisdom', 'Julia Child wine tasting', 'GrassRoots TV', 'Aspen history', 'classic French cooking', 'Richard Roth', 'public television', 'gastronomy', '2026']",
+        "runtime": "00:34:35",
+        "direct_subject": true,
+        "duration_hint": 2074.908242,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": []
+      },
+      "start": 797.66,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The footage features genuine archival interview video of Julia Child clearly visible across all sampled frames, making it highly relevant and usable as biographical illustration for a Short about her life.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "c88d19b0e0c816976d5d9271cf4ae4121e8ae13450770347dc4fa83b4fc5d288",
+      "reviewed_at": 1796689702.4465065
+    },
+    {
+      "person": "Julia Child",
+      "source": {
+        "id": "archive:grtvco-Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/grtvco-Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989/Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989.mp4",
+        "source_url": "https://archive.org/details/grtvco-Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989",
+        "title": "Julia Child with Richard Roth at the Hotel Jerome, 1989",
+        "description": "Step back in time to 1989 at the Aspen Food & Wine Classic! Join legendary chef Julia Child at the iconic Hotel Jerome for a delightful, candid conversation with Richard Roth. In this rare archival interview from GrassRoots Community Network TV, Julia shares her timeless wisdom on conquering America's \"fear of food,\" the joy of moderation (yes, butter and cream included!), French vs. American food culture, and why enjoying every bite matters. Watch as she tastes wines, reflects on launching The French Chef on public TV, discusses the American Institute of Wine & Food, her mentors like Escoffier, new cuisine trends, and offers inspiring advice for aspiring chefs. Full of warmth, humor, and gastronomic insight — a must for food lovers, wine enthusiasts, and Julia Child fans! Perfect for anyone interested in classic cooking, food history, Aspen events, or healthy enjoyment of great meals. Know Aspen. Watch GrassRoots. GrassRoots programming is made possible by the producers' creativity itself, direct contributions from viewers, members of the Roaring Fork Valley community, and through grants from the Pitkin County Healthy Community Fund, The Town of Snowmass Village, the City of Aspen Community Non-Profit Grant Program, and The Aspen Thrift Shop. Founded by citizens of Aspen, Colorado in 1972, GrassRoots TV is the first and oldest community operated and programmed open-source media center and television station in the United States. Virtually all of the programming is created by local residents, occasionally with world renown guests. In partnership with the American Archive of ['Colorado', 'Aspen', 'Grassroots Community Network', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'grassroots tv', 'roaring fork valley', 'community television', 'aspen colorado', 'grassroots community network', 'grassrootstv', 'Julia Child', 'Aspen Food and Wine Classic 1989', 'Julia Child interview', 'Hotel Jerome Aspen', 'The French Chef', 'food and wine', 'American Institute of Wine and Food', 'cooking wisdom', 'Julia Child wine tasting', 'GrassRoots TV', 'Aspen history', 'classic French cooking', 'Richard Roth', 'public television', 'gastronomy', '2026']",
+        "creator": "Grassroots Community Network",
+        "license": "",
+        "subject": "['Colorado', 'Aspen', 'Grassroots Community Network', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'grassroots tv', 'roaring fork valley', 'community television', 'aspen colorado', 'grassroots community network', 'grassrootstv', 'Julia Child', 'Aspen Food and Wine Classic 1989', 'Julia Child interview', 'Hotel Jerome Aspen', 'The French Chef', 'food and wine', 'American Institute of Wine and Food', 'cooking wisdom', 'Julia Child wine tasting', 'GrassRoots TV', 'Aspen history', 'classic French cooking', 'Richard Roth', 'public television', 'gastronomy', '2026']",
+        "runtime": "00:34:35",
+        "direct_subject": true,
+        "duration_hint": 2074.908242,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": []
+      },
+      "start": 956.19,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The video segment features real archival footage of Julia Child being interviewed in 1989 at the Hotel Jerome. Julia Child is clearly visible and identifiable throughout the sampled frames, making it excellent biographical illustration footage.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "1740241c254dee01cbd40e38b12b2e9e759deb95685e7ed3efe19bcb52545231",
+      "reviewed_at": 1796689707.9336352
+    },
+    {
+      "person": "Julia Child",
+      "source": {
+        "id": "archive:grtvco-Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/grtvco-Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989/Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989.mp4",
+        "source_url": "https://archive.org/details/grtvco-Julia_Child_with_Richard_Roth_at_the_Hotel_Jerome_1989",
+        "title": "Julia Child with Richard Roth at the Hotel Jerome, 1989",
+        "description": "Step back in time to 1989 at the Aspen Food & Wine Classic! Join legendary chef Julia Child at the iconic Hotel Jerome for a delightful, candid conversation with Richard Roth. In this rare archival interview from GrassRoots Community Network TV, Julia shares her timeless wisdom on conquering America's \"fear of food,\" the joy of moderation (yes, butter and cream included!), French vs. American food culture, and why enjoying every bite matters. Watch as she tastes wines, reflects on launching The French Chef on public TV, discusses the American Institute of Wine & Food, her mentors like Escoffier, new cuisine trends, and offers inspiring advice for aspiring chefs. Full of warmth, humor, and gastronomic insight — a must for food lovers, wine enthusiasts, and Julia Child fans! Perfect for anyone interested in classic cooking, food history, Aspen events, or healthy enjoyment of great meals. Know Aspen. Watch GrassRoots. GrassRoots programming is made possible by the producers' creativity itself, direct contributions from viewers, members of the Roaring Fork Valley community, and through grants from the Pitkin County Healthy Community Fund, The Town of Snowmass Village, the City of Aspen Community Non-Profit Grant Program, and The Aspen Thrift Shop. Founded by citizens of Aspen, Colorado in 1972, GrassRoots TV is the first and oldest community operated and programmed open-source media center and television station in the United States. Virtually all of the programming is created by local residents, occasionally with world renown guests. In partnership with the American Archive of ['Colorado', 'Aspen', 'Grassroots Community Network', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'grassroots tv', 'roaring fork valley', 'community television', 'aspen colorado', 'grassroots community network', 'grassrootstv', 'Julia Child', 'Aspen Food and Wine Classic 1989', 'Julia Child interview', 'Hotel Jerome Aspen', 'The French Chef', 'food and wine', 'American Institute of Wine and Food', 'cooking wisdom', 'Julia Child wine tasting', 'GrassRoots TV', 'Aspen history', 'classic French cooking', 'Richard Roth', 'public television', 'gastronomy', '2026']",
+        "creator": "Grassroots Community Network",
+        "license": "",
+        "subject": "['Colorado', 'Aspen', 'Grassroots Community Network', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'grassroots tv', 'roaring fork valley', 'community television', 'aspen colorado', 'grassroots community network', 'grassrootstv', 'Julia Child', 'Aspen Food and Wine Classic 1989', 'Julia Child interview', 'Hotel Jerome Aspen', 'The French Chef', 'food and wine', 'American Institute of Wine and Food', 'cooking wisdom', 'Julia Child wine tasting', 'GrassRoots TV', 'Aspen history', 'classic French cooking', 'Richard Roth', 'public television', 'gastronomy', '2026']",
+        "runtime": "00:34:35",
+        "direct_subject": true,
+        "duration_hint": 2074.908242,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": []
+      },
+      "start": 1273.25,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The sampled frames clearly feature Julia Child in a 1989 archival interview, perfectly matching her biography and providing genuine historical visual context.",
+        "usage": "direct_event"
+      },
+      "review_key": "4d9f2e338f7a2b7c99dd223e9b366e9d8d7bc8210507c2baf705ddfe4ea8a327",
+      "reviewed_at": 1796689717.354846
+    },
+    {
+      "person": "Julia Child",
+      "source": {
+        "id": "archive:sc21wa-Art_Zone_-_Bon_Appetit_Actor_Anne_Allgood_takes_on_Julia_Child",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/sc21wa-Art_Zone_-_Bon_Appetit_Actor_Anne_Allgood_takes_on_Julia_Child/Art_Zone_-_Bon_Appetit_Actor_Anne_Allgood_takes_on_Julia_Child.mp4",
+        "source_url": "https://archive.org/details/sc21wa-Art_Zone_-_Bon_Appetit_Actor_Anne_Allgood_takes_on_Julia_Child",
+        "title": "Art Zone: Bon Appetit! Actor Anne Allgood takes on Julia Child",
+        "description": "Beloved Seattle actor Anne Allgood takes on the iconic Julia Child in the culinary stage production of \"Bon Appetit!: the Julia Child operetta.\" ['Washington', 'Seattle', 'City of Seattle', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Seattle Channel', 'Anne Allgood', 'Julia Child', '2018']",
+        "creator": "City of Seattle",
+        "license": "",
+        "subject": "['Washington', 'Seattle', 'City of Seattle', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Seattle Channel', 'Anne Allgood', 'Julia Child', '2018']",
+        "runtime": "00:07:42",
+        "direct_subject": true,
+        "duration_hint": 461.718098,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 349.4,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The segment includes archival footage of Julia Child in the first two frames, followed by an interview discussing her life and work, providing valid biographical context.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "a098546f73543e317a5ef9981963a8728957acbba3dacff160a463782783bd59",
+      "reviewed_at": 1796689742.3112133
+    },
+    {
+      "person": "Ravi Shankar",
+      "source": {
+        "id": "archive:RaviShankarTalksAboutIndianMusic",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/RaviShankarTalksAboutIndianMusic/PanditRaviShankarTalksAboutSitar360p_h.264-aac.mp4",
+        "source_url": "https://archive.org/details/RaviShankarTalksAboutIndianMusic",
+        "title": "Ravi Shankar talks about indian music",
+        "description": "Little interview with sitarist Pandit Ravi Shankar sitar ravi shankar pandit indian music",
+        "creator": "",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "subject": "sitar ravi shankar pandit indian music",
+        "runtime": "19:00",
+        "direct_subject": true,
+        "duration_hint": 1140.32,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/RaviShankarTalksAboutIndianMusic/PanditRaviShankarTalksAboutSitar360p_h.264-aac.ogv"
+        ]
+      },
+      "start": 264.92,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The footage clearly shows Pandit Ravi Shankar playing the sitar during an interview, making it authentic and highly relevant archival material for his biography.",
+        "usage": "direct_event"
+      },
+      "review_key": "3f624009e234ae11ce246770bd53a155db28218c35e4fcd0601fce652ef35b19",
+      "reviewed_at": 1796689907.1660767
+    },
+    {
+      "person": "Ravi Shankar",
+      "source": {
+        "id": "archive:RaviShankarTalksAboutIndianMusic",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/RaviShankarTalksAboutIndianMusic/PanditRaviShankarTalksAboutSitar360p_h.264-aac.mp4",
+        "source_url": "https://archive.org/details/RaviShankarTalksAboutIndianMusic",
+        "title": "Ravi Shankar talks about indian music",
+        "description": "Little interview with sitarist Pandit Ravi Shankar sitar ravi shankar pandit indian music",
+        "creator": "",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "subject": "sitar ravi shankar pandit indian music",
+        "runtime": "19:00",
+        "direct_subject": true,
+        "duration_hint": 1140.32,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/RaviShankarTalksAboutIndianMusic/PanditRaviShankarTalksAboutSitar360p_h.264-aac.ogv"
+        ]
+      },
+      "start": 351.56,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The footage features Ravi Shankar himself playing the sitar in archival interview footage, directly illustrating his musical career and life.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "44caa101389bf8b5d29fe90f33a3f1494bd67d8f49526288f6fda531cdd1fd01",
+      "reviewed_at": 1796689917.7141716
+    },
+    {
+      "person": "Ravi Shankar",
+      "source": {
+        "id": "archive:dli.MoI.RaviShankar_Eng",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/dli.MoI.RaviShankar_Eng/RaviShankar_Eng.mp4",
+        "source_url": "https://archive.org/details/dli.MoI.RaviShankar_Eng",
+        "title": "Ravi Shankar",
+        "description": "From the Government of India, Ministry of Information, Films Division. “Ravi Shankar” is a film portrait of the Sitar Maestro, depicting through a series of interviews and recitals his versatile personality as a well-known classical performer and a creative composer of Indian Music. ['Persons of Eminence', 'GoI Films', 'Documentary']",
+        "creator": "Ministry of Information, Films Division",
+        "license": "",
+        "subject": "['Persons of Eminence', 'GoI Films', 'Documentary']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1576.32,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/dli.MoI.RaviShankar_Eng/RaviShankar_Eng.ogv"
+        ]
+      },
+      "start": 485.71,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The footage clearly shows Ravi Shankar playing the sitar in archival documentary footage matching the biographical subject.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "cf105d46b0215de2c727eeb3dea0073bb46c38470829c0e55e9afb00fe15c941",
+      "reviewed_at": 1796689925.0598383
+    },
+    {
+      "person": "Ravi Shankar",
+      "source": {
+        "id": "archive:RaviShankarTalksAboutIndianMusic",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/RaviShankarTalksAboutIndianMusic/PanditRaviShankarTalksAboutSitar360p_h.264-aac.mp4",
+        "source_url": "https://archive.org/details/RaviShankarTalksAboutIndianMusic",
+        "title": "Ravi Shankar talks about indian music",
+        "description": "Little interview with sitarist Pandit Ravi Shankar sitar ravi shankar pandit indian music",
+        "creator": "",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "subject": "sitar ravi shankar pandit indian music",
+        "runtime": "19:00",
+        "direct_subject": true,
+        "duration_hint": 1140.32,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/RaviShankarTalksAboutIndianMusic/PanditRaviShankarTalksAboutSitar360p_h.264-aac.ogv"
+        ]
+      },
+      "start": 438.2,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The video shows authentic archival footage of Ravi Shankar playing the sitar, matching the subject and biographical context.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "0fb9a30f525a952e389a38bd537fe4cf3a2eedb8da85937cb9351fac0436a383",
+      "reviewed_at": 1796689930.0929751
+    },
+    {
+      "person": "Ravi Shankar",
+      "source": {
+        "id": "archive:dli.MoI.RaviShankar_Eng",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/dli.MoI.RaviShankar_Eng/RaviShankar_Eng.mp4",
+        "source_url": "https://archive.org/details/dli.MoI.RaviShankar_Eng",
+        "title": "Ravi Shankar",
+        "description": "From the Government of India, Ministry of Information, Films Division. “Ravi Shankar” is a film portrait of the Sitar Maestro, depicting through a series of interviews and recitals his versatile personality as a well-known classical performer and a creative composer of Indian Music. ['Persons of Eminence', 'GoI Films', 'Documentary']",
+        "creator": "Ministry of Information, Films Division",
+        "license": "",
+        "subject": "['Persons of Eminence', 'GoI Films', 'Documentary']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1576.32,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/dli.MoI.RaviShankar_Eng/RaviShankar_Eng.ogv"
+        ]
+      },
+      "start": 605.89,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The footage clearly shows Ravi Shankar playing the sitar in archival documentary footage matching the biographical subject.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "1df290640d6962ea6397ccac574c204f09574fedce31edc5303d1ece9455d461",
+      "reviewed_at": 1796689938.0316784
+    },
+    {
+      "person": "Ravi Shankar",
+      "source": {
+        "id": "archive:RaviShankarTalksAboutIndianMusic",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/RaviShankarTalksAboutIndianMusic/PanditRaviShankarTalksAboutSitar360p_h.264-aac.mp4",
+        "source_url": "https://archive.org/details/RaviShankarTalksAboutIndianMusic",
+        "title": "Ravi Shankar talks about indian music",
+        "description": "Little interview with sitarist Pandit Ravi Shankar sitar ravi shankar pandit indian music",
+        "creator": "",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "subject": "sitar ravi shankar pandit indian music",
+        "runtime": "19:00",
+        "direct_subject": true,
+        "duration_hint": 1140.32,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/RaviShankarTalksAboutIndianMusic/PanditRaviShankarTalksAboutSitar360p_h.264-aac.ogv"
+        ]
+      },
+      "start": 524.84,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The footage features Ravi Shankar speaking in an interview setting, providing direct biographical illustration as he is clearly identifiable and discussing Indian music.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "8db73b83647c2b75669a8198c21a1c75641bd63d925bdd89df63651e4cdadc5a",
+      "reviewed_at": 1796689942.798607
+    },
+    {
+      "person": "Ravi Shankar",
+      "source": {
+        "id": "archive:dli.MoI.RaviShankar_Eng",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/dli.MoI.RaviShankar_Eng/RaviShankar_Eng.mp4",
+        "source_url": "https://archive.org/details/dli.MoI.RaviShankar_Eng",
+        "title": "Ravi Shankar",
+        "description": "From the Government of India, Ministry of Information, Films Division. “Ravi Shankar” is a film portrait of the Sitar Maestro, depicting through a series of interviews and recitals his versatile personality as a well-known classical performer and a creative composer of Indian Music. ['Persons of Eminence', 'GoI Films', 'Documentary']",
+        "creator": "Ministry of Information, Films Division",
+        "license": "",
+        "subject": "['Persons of Eminence', 'GoI Films', 'Documentary']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1576.32,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/dli.MoI.RaviShankar_Eng/RaviShankar_Eng.ogv"
+        ]
+      },
+      "start": 726.07,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The sampled frames clearly show archival footage of Ravi Shankar performing, making it highly relevant and usable as direct biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "ab78ba59272c39347181f2261e03eb1bb8e46a4c74ded28e49f12111474b654e",
+      "reviewed_at": 1796689949.9694104
+    },
+    {
+      "person": "Ravi Shankar",
+      "source": {
+        "id": "archive:RaviShankarTalksAboutIndianMusic",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/RaviShankarTalksAboutIndianMusic/PanditRaviShankarTalksAboutSitar360p_h.264-aac.mp4",
+        "source_url": "https://archive.org/details/RaviShankarTalksAboutIndianMusic",
+        "title": "Ravi Shankar talks about indian music",
+        "description": "Little interview with sitarist Pandit Ravi Shankar sitar ravi shankar pandit indian music",
+        "creator": "",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "subject": "sitar ravi shankar pandit indian music",
+        "runtime": "19:00",
+        "direct_subject": true,
+        "duration_hint": 1140.32,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/RaviShankarTalksAboutIndianMusic/PanditRaviShankarTalksAboutSitar360p_h.264-aac.ogv"
+        ]
+      },
+      "start": 698.12,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The sampled frames clearly feature Ravi Shankar speaking in an interview, making it highly relevant biographical illustration footage.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "aeebc646904fd39c4383284c85823801fae5f519584ee1ee47a4fad758f9593f",
+      "reviewed_at": 1796689956.4118946
+    },
+    {
+      "person": "Ravi Shankar",
+      "source": {
+        "id": "archive:dli.MoI.RaviShankar_Eng",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/dli.MoI.RaviShankar_Eng/RaviShankar_Eng.mp4",
+        "source_url": "https://archive.org/details/dli.MoI.RaviShankar_Eng",
+        "title": "Ravi Shankar",
+        "description": "From the Government of India, Ministry of Information, Films Division. “Ravi Shankar” is a film portrait of the Sitar Maestro, depicting through a series of interviews and recitals his versatile personality as a well-known classical performer and a creative composer of Indian Music. ['Persons of Eminence', 'GoI Films', 'Documentary']",
+        "creator": "Ministry of Information, Films Division",
+        "license": "",
+        "subject": "['Persons of Eminence', 'GoI Films', 'Documentary']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1576.32,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/dli.MoI.RaviShankar_Eng/RaviShankar_Eng.ogv"
+        ]
+      },
+      "start": 1086.61,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The footage clearly shows Ravi Shankar playing the sitar in a genuine archival documentary performance, making it highly suitable for biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "a549e2c0283d7e65abc6a913ae23e06f6e12b36cff8f975270637b0ec07af042",
+      "reviewed_at": 1796689973.3919935
+    },
+    {
+      "person": "Ravi Shankar",
+      "source": {
+        "id": "archive:RaviShankarTalksAboutIndianMusic",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/RaviShankarTalksAboutIndianMusic/PanditRaviShankarTalksAboutSitar360p_h.264-aac.mp4",
+        "source_url": "https://archive.org/details/RaviShankarTalksAboutIndianMusic",
+        "title": "Ravi Shankar talks about indian music",
+        "description": "Little interview with sitarist Pandit Ravi Shankar sitar ravi shankar pandit indian music",
+        "creator": "",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "subject": "sitar ravi shankar pandit indian music",
+        "runtime": "19:00",
+        "direct_subject": true,
+        "duration_hint": 1140.32,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/RaviShankarTalksAboutIndianMusic/PanditRaviShankarTalksAboutSitar360p_h.264-aac.ogv"
+        ]
+      },
+      "start": 784.76,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The video shows actual archival footage of Ravi Shankar playing the sitar, perfectly matching the biographical context.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "31e4af6a63993b0d8a8c86aac60adad9c9596e943c81eb42898c46658d3b3d22",
+      "reviewed_at": 1796689978.4540646
     }
   ]
 }

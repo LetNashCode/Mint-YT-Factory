@@ -7915,7 +7915,7 @@
       "person": "Julia Child",
       "start": 1431.78,
       "reason": "static frames/no detectable motion",
-      "reviewed_at": 1792779739.7452478
+      "reviewed_at": 1796689723.0427387
     },
     "dcd75cdaa0c60adbba52afa8": {
       "kind": "segment_rejection",
@@ -7924,7 +7924,7 @@
       "person": "Julia Child",
       "start": 1590.31,
       "reason": "static frames/no detectable motion",
-      "reviewed_at": 1792779743.698736
+      "reviewed_at": 1796689726.323817
     },
     "7becc8b47b6ca48535b31c59": {
       "kind": "segment_rejection",
@@ -7933,7 +7933,7 @@
       "person": "Julia Child",
       "start": 1748.85,
       "reason": "static frames/no detectable motion",
-      "reviewed_at": 1792779747.605876
+      "reviewed_at": 1796689729.3694727
     },
     "2f3b43f1a75342009b2d7fc9": {
       "kind": "segment_rejection",
@@ -7942,7 +7942,7 @@
       "person": "Julia Child",
       "start": 1907.38,
       "reason": "static frames/no detectable motion",
-      "reviewed_at": 1792779751.300329
+      "reviewed_at": 1796689732.35125
     },
     "1be4d5c2fb734c061550e1bf": {
       "kind": "segment_rejection",
@@ -7951,7 +7951,7 @@
       "person": "Julia Child",
       "start": 2065.91,
       "reason": "static frames/no detectable motion",
-      "reviewed_at": 1792779755.0554066
+      "reviewed_at": 1796689736.0307682
     },
     "7eb78303ceb9f4f575f637ef": {
       "kind": "segment_rejection",
@@ -7986,8 +7986,8 @@
       "source_url": "https://archive.org/details/Rcdanek-JuliaPart1482-2",
       "person": "Julia Child",
       "start": 1210.09,
-      "reason": "The footage shows a contemporary cooking demonstration by a third party (Pam) in a modern kitchen discussing Julia Child, rather than archival footage of Julia Child herself.",
-      "reviewed_at": 1792779913.2536583
+      "reason": "The video segment features a third-party chef/host preparing food in a kitchen, not Julia Child. Julia Child is not visible in any of the sampled frames, and the footage represents a tribute discussion/cooking demonstration by others rather than genuine archival identity footage of Julia Child.",
+      "reviewed_at": 1796689764.00112
     },
     "20c0b7bf6ca40f56975c9bae": {
       "kind": "segment_rejection",
@@ -7995,8 +7995,8 @@
       "source_url": "https://archive.org/details/Rcdanek-JuliaPart1482-2",
       "person": "Julia Child",
       "start": 1726.55,
-      "reason": "The footage shows Pam preparing a recipe in a kitchen, discussing Julia Child, but Julia Child herself is not present in the video clip or frames, making it unsuitable as identity footage for Julia Child.",
-      "reviewed_at": 1792779952.6199274
+      "reason": "The video shows another person (Pam) cooking in a kitchen, not Julia Child. Julia Child is not visible in the footage.",
+      "reviewed_at": 1796689768.3258758
     },
     "e7394990a6a72af42a6c6981": {
       "kind": "segment_rejection",
@@ -8004,8 +8004,8 @@
       "source_url": "https://archive.org/details/WETA_20010915_160000_Julia_Child_Master_Chefs",
       "person": "Julia Child",
       "start": 969.62,
-      "reason": "The footage shows hands preparing and peeling seafood (shrimp and clams) in a cooking context, fitting archival cooking footage of Julia Child's style, but Julia Child's face/person is not visible in the frames.",
-      "reviewed_at": 1792779976.5059056
+      "reason": "The sampled frames only show food prep (hands handling seafood), with Julia Child completely absent and unrecognizable throughout the entire segment.",
+      "reviewed_at": 1796689775.7355134
     },
     "90df5f17b7103438317ec898": {
       "kind": "segment_rejection",
@@ -17235,6 +17235,96 @@
       "start": 2702.58,
       "reason": "The named target, Julia Child, is not visible in the footage. The video shows presenter Sharon Hudgins delivering a lecture about Julia Child, which does not constitute direct archival footage or a historical event involving Julia Child.",
       "reviewed_at": 1796662187.6871388
+    },
+    "e5e5b09054b441b184da84e9": {
+      "kind": "segment_rejection",
+      "source_id": "archive:Bon_Appetit_The_Life_and_Times_of_Julia_Child",
+      "source_url": "https://archive.org/details/Bon_Appetit_The_Life_and_Times_of_Julia_Child",
+      "person": "Julia Child",
+      "start": 274.76,
+      "reason": "static frames/no detectable motion",
+      "reviewed_at": 1796689668.792173
+    },
+    "c3440eb02b75f3a1147c5412": {
+      "kind": "segment_rejection",
+      "source_id": "archive:Bon_Appetit_The_Life_and_Times_of_Julia_Child",
+      "source_url": "https://archive.org/details/Bon_Appetit_The_Life_and_Times_of_Julia_Child",
+      "person": "Julia Child",
+      "start": 544.52,
+      "reason": "The video shows a lecture about Julia Child by Sharon Hudgins, featuring historical photos of Julia Child on the screen, but Julia Child herself is not visibly present as living footage in the clip.",
+      "reviewed_at": 1796689674.302072
+    },
+    "cfa9765997c616d7a2afb496": {
+      "kind": "segment_rejection",
+      "source_id": "archive:Bon_Appetit_The_Life_and_Times_of_Julia_Child",
+      "source_url": "https://archive.org/details/Bon_Appetit_The_Life_and_Times_of_Julia_Child",
+      "person": "Julia Child",
+      "start": 814.27,
+      "reason": "The footage shows a speaker at a podium giving a lecture with slide projections of houses and book covers, but Julia Child herself is not visible in any of the sampled frames, making it unsuitable as identity or direct event footage for a biography short.",
+      "reviewed_at": 1796689682.34378
+    },
+    "6e00d728fa7d48e6dbd1e3b5": {
+      "kind": "segment_rejection",
+      "source_id": "archive:sc21wa-Art_Zone_-_Bon_Appetit_Actor_Anne_Allgood_takes_on_Julia_Child",
+      "source_url": "https://archive.org/details/sc21wa-Art_Zone_-_Bon_Appetit_Actor_Anne_Allgood_takes_on_Julia_Child",
+      "person": "Julia Child",
+      "start": 73.88,
+      "reason": "The video consists of a static collage containing a photograph of Julia Child alongside a young child and a cookbook, and is not real filmed archival footage.",
+      "reviewed_at": 1796689749.8899934
+    },
+    "602dc99ad99d7b94edd11c18": {
+      "kind": "segment_rejection",
+      "source_id": "archive:sc21wa-Art_Zone_-_Bon_Appetit_Actor_Anne_Allgood_takes_on_Julia_Child",
+      "source_url": "https://archive.org/details/sc21wa-Art_Zone_-_Bon_Appetit_Actor_Anne_Allgood_takes_on_Julia_Child",
+      "person": "Julia Child",
+      "start": 108.32,
+      "reason": "The footage shows Anne Allgood, an actor portraying Julia Child in a stage production, rather than Julia Child herself.",
+      "reviewed_at": 1796689755.3360417
+    },
+    "cdc3a32218ab898a49fc376a": {
+      "kind": "segment_rejection",
+      "source_id": "archive:WETA_20010915_160000_Julia_Child_Master_Chefs",
+      "source_url": "https://archive.org/details/WETA_20010915_160000_Julia_Child_Master_Chefs",
+      "person": "Julia Child",
+      "start": 1383.03,
+      "reason": "The sampled frames show cooking footage from a television cooking program associated with Julia Child, serving as valid biographical illustration of her culinary work, though Julia Child herself is not visible in these frames.",
+      "reviewed_at": 1796689780.9189775
+    },
+    "7e295453d44cf7668ab0e9e1": {
+      "kind": "segment_rejection",
+      "source_id": "archive:btvnj-Visiting_Writers_Series_Interviews_with_Ravi_Shankar_and_James_Hoch",
+      "source_url": "https://archive.org/details/btvnj-Visiting_Writers_Series_Interviews_with_Ravi_Shankar_and_James_Hoch",
+      "person": "Ravi Shankar",
+      "start": 5.0,
+      "reason": "The sampled segment only shows the title card and the interviewer (Suzanne Parker), while the named subject Ravi Shankar is not visible in any of the frames.",
+      "reviewed_at": 1796689875.6505032
+    },
+    "434c1165de60c04a29d115e5": {
+      "kind": "segment_rejection",
+      "source_id": "archive:btvnj-Visiting_Writers_Series_Interviews_with_Ravi_Shankar_and_James_Hoch",
+      "source_url": "https://archive.org/details/btvnj-Visiting_Writers_Series_Interviews_with_Ravi_Shankar_and_James_Hoch",
+      "person": "Ravi Shankar",
+      "start": 123.9,
+      "reason": "The sampled frames clearly show Ravi Shankar participating in an interview, providing biographical illustration footage for a video about his life.",
+      "reviewed_at": 1796689883.8830585
+    },
+    "2d061be2ab03c3a8d0bd23cf": {
+      "kind": "segment_rejection",
+      "source_id": "archive:RaviShankarTalksAboutIndianMusic",
+      "source_url": "https://archive.org/details/RaviShankarTalksAboutIndianMusic",
+      "person": "Ravi Shankar",
+      "start": 178.28,
+      "reason": "The footage shows a sitar being played closely, which illustrates Ravi Shankar's musical craft and identity as a master sitarist, though his face is not clearly visible in the sampled frames.",
+      "reviewed_at": 1796689904.3632488
+    },
+    "438ee09de058ec5f23a562ce": {
+      "kind": "segment_rejection",
+      "source_id": "archive:dli.MoI.RaviShankar_Eng",
+      "source_url": "https://archive.org/details/dli.MoI.RaviShankar_Eng",
+      "person": "Ravi Shankar",
+      "start": 966.43,
+      "reason": "The sampled frames consist entirely of static photographs of documents, certificates, and newspaper clippings rather than actual moving footage of the subject, making it unsuitable for a dynamic video segment.",
+      "reviewed_at": 1796689968.460677
     }
   }
 }

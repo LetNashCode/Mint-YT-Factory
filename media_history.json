@@ -24749,6 +24749,86 @@
       "shot": 2,
       "query": "water drops bead drop static",
       "recorded_at": 1796699836
+    },
+    {
+      "asset_key": "pexels:video:8926011",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/8926011/8926011-hd_720_1366_25fps.mp4",
+      "scene": 1,
+      "shot": 1,
+      "query": "bathroom tiles steam your expensive ceramic",
+      "recorded_at": 1796723072
+    },
+    {
+      "asset_key": "pexels:video:6808124",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/6808124/6808124-hd_720_1280_50fps.mp4",
+      "scene": 1,
+      "shot": 2,
+      "query": "bathroom tiles steam enthusiastically turns into frosted",
+      "recorded_at": 1796723077
+    },
+    {
+      "asset_key": "pexels:video:9166284",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/9166284/9166284-hd_720_1366_25fps.mp4",
+      "scene": 2,
+      "shot": 2,
+      "query": "bathroom tiles steam immediately trapping moisture like",
+      "recorded_at": 1796723086
+    },
+    {
+      "asset_key": "pexels:video:5041387",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/5041387/5041387-hd_1280_720_60fps.mp4",
+      "scene": 4,
+      "shot": 1,
+      "query": "bathroom tiles steam invisible water vapor molecules",
+      "recorded_at": 1796723101
+    },
+    {
+      "asset_key": "pixabay:video:267",
+      "provider": "Pixabay",
+      "type": "video",
+      "source_url": "https://cdn.pixabay.com/video/2015/08/10/267-135875613_medium.mp4",
+      "scene": 4,
+      "shot": 2,
+      "query": "bathroom tiles steam until they slam into",
+      "recorded_at": 1796723103
+    },
+    {
+      "asset_key": "pixabay:video:333819",
+      "provider": "Pixabay",
+      "type": "video",
+      "source_url": "https://cdn.pixabay.com/video/2026/02/10/333819_medium.mp4",
+      "scene": 5,
+      "shot": 2,
+      "query": "bathroom tiles steam freezing because refuses share",
+      "recorded_at": 1796723113
+    },
+    {
+      "asset_key": "pixabay:video:164360",
+      "provider": "Pixabay",
+      "type": "video",
+      "source_url": "https://cdn.pixabay.com/video/2023/05/24/164360-830461265_medium.mp4",
+      "scene": 6,
+      "shot": 1,
+      "query": "bathroom tiles steam fog airborne water mist",
+      "recorded_at": 1796723117
+    },
+    {
+      "asset_key": "pixabay:video:348057",
+      "provider": "Pixabay",
+      "type": "video",
+      "source_url": "https://cdn.pixabay.com/video/2026/04/21/348057_medium.mp4",
+      "scene": 6,
+      "shot": 2,
+      "query": "bathroom tiles steam surrendering solid stubborn masonry",
+      "recorded_at": 1796723123
     }
   ]
 }

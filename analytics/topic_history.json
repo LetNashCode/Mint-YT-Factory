@@ -3480,18 +3480,6 @@
     "published_at": 1791413984
   },
   {
-    "topic": "Why do metal keys rattle in pockets",
-    "normalized": "why do metal keys rattle in pockets",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1796623228,
-    "recorded_at": 1796623228,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
     "topic": "Why do steel wool pads rust fast",
     "normalized": "why do steel wool pads rust fast",
     "workflow": "publish",
@@ -3510,6 +3498,18 @@
     "status": "reserved",
     "reserved_at": 1796699424,
     "recorded_at": 1796699424,
+    "metadata": {
+      "source": "publish_topic_selector",
+      "attempt": 1
+    }
+  },
+  {
+    "topic": "Why do bathroom tiles steam fog",
+    "normalized": "why do bathroom tiles steam fog",
+    "workflow": "publish",
+    "status": "reserved",
+    "reserved_at": 1796722952,
+    "recorded_at": 1796722952,
     "metadata": {
       "source": "publish_topic_selector",
       "attempt": 1

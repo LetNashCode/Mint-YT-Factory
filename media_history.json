@@ -24689,6 +24689,66 @@
       "shot": 1,
       "query": "metal keys rattle every step you take",
       "recorded_at": 1796623456
+    },
+    {
+      "asset_key": "pexels:video:33981609",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/33981609/14416771_1280_720_24fps.mp4",
+      "scene": 2,
+      "shot": 2,
+      "query": "water drops bead yet acts like wearing",
+      "recorded_at": 1796699741
+    },
+    {
+      "asset_key": "pexels:video:5583795",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/5583795/5583795-hd_1366_720_25fps.mp4",
+      "scene": 3,
+      "shot": 2,
+      "query": "water drops bead inward toward each other",
+      "recorded_at": 1796699765
+    },
+    {
+      "asset_key": "pexels:video:11682735",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/11682735/11682735-hd_1280_720_30fps.mp4",
+      "scene": 4,
+      "shot": 1,
+      "query": "water drops bead molecules buried deep inside",
+      "recorded_at": 1796699768
+    },
+    {
+      "asset_key": "pexels:video:7034349",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/7034349/7034349-hd_720_1280_25fps.mp4",
+      "scene": 5,
+      "shot": 2,
+      "query": "water drops bead inward creating microscopic forcefield",
+      "recorded_at": 1796699788
+    },
+    {
+      "asset_key": "pexels:video:8516552",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/8516552/8516552-hd_720_1280_30fps.mp4",
+      "scene": 6,
+      "shot": 1,
+      "query": "water drops bead itself into tiny sphere",
+      "recorded_at": 1796699796
+    },
+    {
+      "asset_key": "pexels:video:5210320",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/5210320/5210320-hd_1280_720_24fps.mp4",
+      "scene": 6,
+      "shot": 2,
+      "query": "water drops bead drop static",
+      "recorded_at": 1796699836
     }
   ]
 }

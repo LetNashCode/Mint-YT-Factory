@@ -1,11 +1,5 @@
 [
   {
-    "workdir": "output/1790978924",
-    "video_id": "5BrAGgesQF8",
-    "topic": "Why do car tires roar",
-    "completed_at": 1790980258
-  },
-  {
     "workdir": "output/1791012503",
     "video_id": "pjp796PSOs0",
     "topic": "Why does soda fizz",
@@ -598,5 +592,11 @@
     "video_id": "xwxrovv6N3E",
     "topic": "Why do metal keys rattle in pockets",
     "completed_at": 1796625118
+  },
+  {
+    "workdir": "output/1796699658",
+    "video_id": "zhpQ6J9OEjs",
+    "topic": "How do water drops bead",
+    "completed_at": 1796700612
   }
 ]

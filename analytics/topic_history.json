@@ -3480,18 +3480,6 @@
     "published_at": 1791413984
   },
   {
-    "topic": "Why do butter knives bend slightly",
-    "normalized": "why do butter knives bend slightly",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1796592507,
-    "recorded_at": 1796592507,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
     "topic": "Why do metal keys rattle in pockets",
     "normalized": "why do metal keys rattle in pockets",
     "workflow": "publish",
@@ -3510,6 +3498,18 @@
     "status": "reserved",
     "reserved_at": 1796677139,
     "recorded_at": 1796677139,
+    "metadata": {
+      "source": "publish_topic_selector",
+      "attempt": 1
+    }
+  },
+  {
+    "topic": "How do water drops bead",
+    "normalized": "how do water drops bead",
+    "workflow": "publish",
+    "status": "reserved",
+    "reserved_at": 1796699424,
+    "recorded_at": 1796699424,
     "metadata": {
       "source": "publish_topic_selector",
       "attempt": 1

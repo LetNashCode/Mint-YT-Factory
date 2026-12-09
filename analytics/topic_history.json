@@ -3480,18 +3480,6 @@
     "published_at": 1791413984
   },
   {
-    "topic": "How do water drops bead",
-    "normalized": "how do water drops bead",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1796699424,
-    "recorded_at": 1796699424,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
     "topic": "Why do bathroom tiles steam fog",
     "normalized": "why do bathroom tiles steam fog",
     "workflow": "publish",
@@ -3522,6 +3510,18 @@
     "status": "reserved",
     "reserved_at": 1796775424,
     "recorded_at": 1796775424,
+    "metadata": {
+      "source": "publish_topic_selector",
+      "attempt": 1
+    }
+  },
+  {
+    "topic": "Why do apples squeak when washed",
+    "normalized": "why do apples squeak when washed",
+    "workflow": "publish",
+    "status": "reserved",
+    "reserved_at": 1796808318,
+    "recorded_at": 1796808318,
     "metadata": {
       "source": "publish_topic_selector",
       "attempt": 1

@@ -1,11 +1,5 @@
 [
   {
-    "workdir": "output/1791099745",
-    "video_id": "LVnEtYGmdLo",
-    "topic": "Why does static make hair rise",
-    "completed_at": 1791101332
-  },
-  {
     "workdir": "output/1791120159",
     "video_id": "KLiJjAmDBq0",
     "topic": "Why does mustard stain",
@@ -598,5 +592,11 @@
     "video_id": "UG3soFrPVyA",
     "topic": "Why cut apples turn brown so fast",
     "completed_at": 1796776741
+  },
+  {
+    "workdir": "output/1796808389",
+    "video_id": "KHKsDYROuxY",
+    "topic": "Why do apples squeak when washed",
+    "completed_at": 1796809500
   }
 ]

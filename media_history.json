@@ -24989,6 +24989,66 @@
       "shot": 2,
       "query": "cut apples aggressively scabbed over protect",
       "recorded_at": 1796775647
+    },
+    {
+      "asset_key": "pexels:video:39123023",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/39123023/16647973_720_1280_55fps.mp4",
+      "scene": 1,
+      "shot": 2,
+      "query": "apples squeak washed second you wash apple",
+      "recorded_at": 1796808440
+    },
+    {
+      "asset_key": "pexels:video:4124059",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/4124059/4124059-hd_1280_720_30fps.mp4",
+      "scene": 2,
+      "shot": 1,
+      "query": "apples squeak washed you wanted healthy snack",
+      "recorded_at": 1796808443
+    },
+    {
+      "asset_key": "pexels:video:8568653",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/8568653/8568653-hd_1366_720_25fps.mp4",
+      "scene": 2,
+      "shot": 2,
+      "query": "apples squeak washed not high-pitched acoustic concert",
+      "recorded_at": 1796808447
+    },
+    {
+      "asset_key": "pixabay:video:39116",
+      "provider": "Pixabay",
+      "type": "video",
+      "source_url": "https://cdn.pixabay.com/video/2020/05/15/39116-420985147_medium.mp4",
+      "scene": 3,
+      "shot": 2,
+      "query": "apples squeak washed secrete natural protective",
+      "recorded_at": 1796808451
+    },
+    {
+      "asset_key": "pixabay:video:139",
+      "provider": "Pixabay",
+      "type": "video",
+      "source_url": "https://cdn.pixabay.com/video/2015/08/08/139-135737102_medium.mp4",
+      "scene": 6,
+      "shot": 1,
+      "query": "apples squeak washed your hand accidentally playing",
+      "recorded_at": 1796808470
+    },
+    {
+      "asset_key": "pixabay:video:15811",
+      "provider": "Pixabay",
+      "type": "video",
+      "source_url": "https://cdn.pixabay.com/video/2018/04/25/15811-266811419_medium.mp4",
+      "scene": 6,
+      "shot": 2,
+      "query": "apples squeak washed apple botanical armor skin",
+      "recorded_at": 1796808472
     }
   ]
 }

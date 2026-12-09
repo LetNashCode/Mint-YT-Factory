@@ -25049,6 +25049,56 @@
       "shot": 2,
       "query": "apples squeak washed apple botanical armor skin",
       "recorded_at": 1796808472
+    },
+    {
+      "asset_key": "pexels:video:14898347",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/14898347/14898347-hd_1280_720_60fps.mp4",
+      "scene": 2,
+      "shot": 2,
+      "query": "candle wicks crackle flame close up",
+      "recorded_at": 1796856382
+    },
+    {
+      "asset_key": "pexels:video:6748364",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/6748364/6748364-hd_1280_720_50fps.mp4",
+      "scene": 3,
+      "shot": 1,
+      "query": "candle wicks crackle blame trapped water wooden",
+      "recorded_at": 1796856383
+    },
+    {
+      "asset_key": "pexels:video:7615796",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/7615796/7615796-hd_1280_720_24fps.mp4",
+      "scene": 4,
+      "shot": 1,
+      "query": "candle wicks crackle you carve wood into",
+      "recorded_at": 1796856385
+    },
+    {
+      "asset_key": "pexels:video:7233773",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/7233773/7233773-hd_1280_720_25fps.mp4",
+      "scene": 6,
+      "shot": 1,
+      "query": "candle wicks crackle explodes open miniature wooden",
+      "recorded_at": 1796856391
+    },
+    {
+      "asset_key": "pexels:video:35185177",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/35185177/14906562_720_1280_30fps.mp4",
+      "scene": 6,
+      "shot": 2,
+      "query": "candle wicks crackle giving you delightful fireplace",
+      "recorded_at": 1796856393
     }
   ]
 }

@@ -3480,30 +3480,6 @@
     "published_at": 1791413984
   },
   {
-    "topic": "Why do bathroom tiles steam fog",
-    "normalized": "why do bathroom tiles steam fog",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1796722952,
-    "recorded_at": 1796722952,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
-    "topic": "Why iron skillets rust overnight",
-    "normalized": "why iron skillets rust overnight",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1796759000,
-    "recorded_at": 1796759000,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
     "topic": "Why cut apples turn brown so fast",
     "normalized": "why cut apples turn brown so fast",
     "workflow": "publish",
@@ -3522,6 +3498,18 @@
     "status": "reserved",
     "reserved_at": 1796808318,
     "recorded_at": 1796808318,
+    "metadata": {
+      "source": "publish_topic_selector",
+      "attempt": 1
+    }
+  },
+  {
+    "topic": "Why do candle wicks crackle while burning",
+    "normalized": "why do candle wicks crackle while burning",
+    "workflow": "publish",
+    "status": "reserved",
+    "reserved_at": 1796856206,
+    "recorded_at": 1796856206,
     "metadata": {
       "source": "publish_topic_selector",
       "attempt": 1

@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-09T09:45:04.121371+00:00",
+  "generated_at": "2026-12-09T23:17:58.959721+00:00",
   "video_count": 247,
-  "learning_sample_size": 213,
+  "learning_sample_size": 215,
   "learning_ready": true,
   "metrics_available": true,
   "comparative_learning_ready": true,
-  "advanced_metrics_videos": 213,
+  "advanced_metrics_videos": 215,
   "creative_learning_version": "v6",
   "objective": "maximize viral growth signals — retention, sustainable views, shares and subscriber growth — while preserving originality",
   "strategy": {

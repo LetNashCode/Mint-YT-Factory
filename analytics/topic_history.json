@@ -3480,18 +3480,6 @@
     "published_at": 1791413984
   },
   {
-    "topic": "Why do steel wool pads rust fast",
-    "normalized": "why do steel wool pads rust fast",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1796677139,
-    "recorded_at": 1796677139,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
     "topic": "How do water drops bead",
     "normalized": "how do water drops bead",
     "workflow": "publish",
@@ -3522,6 +3510,18 @@
     "status": "reserved",
     "reserved_at": 1796759000,
     "recorded_at": 1796759000,
+    "metadata": {
+      "source": "publish_topic_selector",
+      "attempt": 1
+    }
+  },
+  {
+    "topic": "Why cut apples turn brown so fast",
+    "normalized": "why cut apples turn brown so fast",
+    "workflow": "publish",
+    "status": "reserved",
+    "reserved_at": 1796775424,
+    "recorded_at": 1796775424,
     "metadata": {
       "source": "publish_topic_selector",
       "attempt": 1

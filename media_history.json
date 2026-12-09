@@ -24889,6 +24889,106 @@
       "shot": 2,
       "query": "iron skillets rust demands tiny layer oil",
       "recorded_at": 1796759339
+    },
+    {
+      "asset_key": "pixabay:video:58193",
+      "provider": "Pixabay",
+      "type": "video",
+      "source_url": "https://cdn.pixabay.com/video/2020/12/03/58193-487176852_medium.mp4",
+      "scene": 1,
+      "shot": 2,
+      "query": "cut apples immediately like rusted nineties",
+      "recorded_at": 1796775629
+    },
+    {
+      "asset_key": "pexels:video:3209013",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/3209013/3209013-hd_1280_720_25fps.mp4",
+      "scene": 2,
+      "shot": 1,
+      "query": "cut apples leave steak out takes",
+      "recorded_at": 1796775636
+    },
+    {
+      "asset_key": "pixabay:video:127737",
+      "provider": "Pixabay",
+      "type": "video",
+      "source_url": "https://cdn.pixabay.com/video/2022/08/13/127737-739309170_medium.mp4",
+      "scene": 2,
+      "shot": 2,
+      "query": "cut apples leave apple slice out",
+      "recorded_at": 1796775637
+    },
+    {
+      "asset_key": "pexels:video:37188024",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/37188024/15754179_1280_720_50fps.mp4",
+      "scene": 3,
+      "shot": 1,
+      "query": "cut apples inside apple cells defensive",
+      "recorded_at": 1796775638
+    },
+    {
+      "asset_key": "pexels:video:37230000",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/37230000/15772394_720_1280_60fps.mp4",
+      "scene": 3,
+      "shot": 2,
+      "query": "cut apples totally separated like roommates",
+      "recorded_at": 1796775639
+    },
+    {
+      "asset_key": "pixabay:video:11610",
+      "provider": "Pixabay",
+      "type": "video",
+      "source_url": "https://cdn.pixabay.com/video/2017/08/29/11610-231571879_medium.mp4",
+      "scene": 4,
+      "shot": 1,
+      "query": "cut apples your knife breaks cellular",
+      "recorded_at": 1796775640
+    },
+    {
+      "asset_key": "pixabay:video:245932",
+      "provider": "Pixabay",
+      "type": "video",
+      "source_url": "https://cdn.pixabay.com/video/2024/12/09/245932_medium.mp4",
+      "scene": 4,
+      "shot": 2,
+      "query": "cut apples forcing them together right",
+      "recorded_at": 1796775642
+    },
+    {
+      "asset_key": "pixabay:video:63241",
+      "provider": "Pixabay",
+      "type": "video",
+      "source_url": "https://cdn.pixabay.com/video/2021/01/28/63241-505964153_medium.mp4",
+      "scene": 5,
+      "shot": 2,
+      "query": "cut apples into dark protective rust",
+      "recorded_at": 1796775644
+    },
+    {
+      "asset_key": "pixabay:video:176489",
+      "provider": "Pixabay",
+      "type": "video",
+      "source_url": "https://cdn.pixabay.com/video/2023/08/17/176489-855554923_medium.mp4",
+      "scene": 6,
+      "shot": 1,
+      "query": "cut apples your apple isn rotting",
+      "recorded_at": 1796775645
+    },
+    {
+      "asset_key": "pexels:video:4061785",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/4061785/4061785-hd_1280_720_24fps.mp4",
+      "scene": 6,
+      "shot": 2,
+      "query": "cut apples aggressively scabbed over protect",
+      "recorded_at": 1796775647
     }
   ]
 }

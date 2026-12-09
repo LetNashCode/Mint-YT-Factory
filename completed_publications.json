@@ -1,11 +1,5 @@
 [
   {
-    "workdir": "output/1791048855",
-    "video_id": "iCM6OgMrSlc",
-    "topic": "Why do bananas turn brown",
-    "completed_at": 1791050266
-  },
-  {
     "workdir": "output/1791099745",
     "video_id": "LVnEtYGmdLo",
     "topic": "Why does static make hair rise",
@@ -598,5 +592,11 @@
     "video_id": "ElODAzkcjYk",
     "topic": "Why iron skillets rust overnight",
     "completed_at": 1796760542
+  },
+  {
+    "workdir": "output/1796775483",
+    "video_id": "UG3soFrPVyA",
+    "topic": "Why cut apples turn brown so fast",
+    "completed_at": 1796776741
   }
 ]

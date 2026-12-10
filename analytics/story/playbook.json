@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-09T18:55:32.266384+00:00",
-  "video_count": 50,
-  "learning_sample_size": 36,
+  "generated_at": "2026-12-10T01:22:15.490497+00:00",
+  "video_count": 51,
+  "learning_sample_size": 37,
   "learning_ready": true,
   "metrics_available": true,
   "comparative_learning_ready": true,
-  "advanced_metrics_videos": 36,
+  "advanced_metrics_videos": 37,
   "creative_learning_version": "v6",
   "objective": "maximize viral growth signals — retention, sustainable views, shares and subscriber growth — while preserving originality",
   "strategy": {
@@ -17,8 +17,8 @@
   "weak_patterns": [
     {
       "pattern": "hook_type:curiosity_claim_hook + story_format:seven_scene_story + payoff_position:mid + explanation_position:mid + script_length:short + narration_pace:natural",
-      "score": 21.075,
-      "sample_size": 9
+      "score": 21.319,
+      "sample_size": 10
     }
   ],
   "winning_combinations": [],
@@ -33,9 +33,11 @@
     "Sylvester Stallone: Writing the script for Rocky while living in extreme poverty and refusing to sell it unless he played the lead role.",
     "Dolly Parton: Growing up in a one-room cabin with twelve siblings in the Great Smoky Mountains before becoming a global country music icon.",
     "Jim Henson: Innovating early television puppetry for local Washington D.C. shows years before creating the Muppets.",
-    "Luciano Pavarotti: Overcoming a severe pulmonary illness and years of rejection before becoming the world's most famous tenor."
+    "Luciano Pavarotti: Overcoming a severe pulmonary illness and years of rejection before becoming the world's most famous tenor.",
+    "Phil Knight: A College Track Athlete Who Borrowed $50 to Import Japanese Running Shoes."
   ],
   "avoid_topics": [
+    "Buster Keaton: During the filming of 'Steamboat Bill, Jr.', Keaton risked his life on a single unrepeatable physical stunt with zero safety nets.",
     "Pelé: How a young Brazilian boy practicing with a stuffed sock because he could not afford a football became a global icon.",
     "Jim Carrey: Dropping Out at Age 15 to Work as a Factory Janitor in Canada.",
     "Harland Sanders: A Failed Highway Business Led to a Global Fried Chicken Empire at Age 65.",
@@ -46,7 +48,7 @@
     "Valentina Tereshkova: A textile factory worker and amateur parachutist selected to become the first woman in space.",
     "Boman Irani: A journey from working at a family bakery and running a photographic studio to finding major acting success in Hindi cinema at a mature age."
   ],
-  "used_topic_count": 50,
+  "used_topic_count": 51,
   "rules": [
     "Learn combinations, not templates; never copy winning topics literally.",
     "Only repeated creative evidence with n>=2 is considered a proven pattern.",

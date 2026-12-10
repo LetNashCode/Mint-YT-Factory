@@ -39111,5 +39111,17 @@
     "hook_type": "strange_turning_point",
     "story_format": "before_they_were_famous",
     "published_at": "2026-12-08T00:44:18Z"
+  },
+  {
+    "video_id": "JTnw0RazeEo",
+    "topic": "Douglas Engelbart: A computer scientist bet his reputation on a single live presentation to prove computers were tools for human collaboration.",
+    "pillar": "one_decision",
+    "person": "Douglas Engelbart",
+    "title": "The Decision That Changed Everything: Douglas Engelbart",
+    "workdir": "output/interactive/1796748965",
+    "latest": {},
+    "snapshots": [],
+    "hook_type": "one_decision",
+    "story_format": "one_decision"
   }
 ]

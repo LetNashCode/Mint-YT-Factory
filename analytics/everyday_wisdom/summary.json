@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-09T18:43:59.910191+00:00",
-  "refresh_attempted_at": "2026-12-09T18:43:59.910191+00:00",
+  "generated_at": "2026-12-10T20:08:15.076267+00:00",
+  "refresh_attempted_at": "2026-12-10T20:08:15.076267+00:00",
   "refresh_status": "success",
-  "video_count": 52,
+  "video_count": 53,
   "optimization_ready": true,
   "live_metrics_ready": true,
-  "advanced_metrics_videos": 50,
+  "advanced_metrics_videos": 51,
   "reason": "",
   "totals": {
-    "views": 21799,
-    "likes": 178,
+    "views": 22762,
+    "likes": 183,
     "comments": 6
   },
   "averages": {
-    "views": 419.21,
-    "likes": 3.42,
-    "comments": 0.12,
-    "average_view_percentage": 55.8,
-    "subscribers_gained": 0.29,
+    "views": 429.47,
+    "likes": 3.45,
+    "comments": 0.11,
+    "average_view_percentage": 55.59,
+    "subscribers_gained": 0.28,
     "shares": 0.19
   },
   "top_videos": [
@@ -67,7 +67,7 @@
       "video_height": null,
       "resolution": "",
       "creative_strategy": "",
-      "views": 1030,
+      "views": 1032,
       "views_after_24h": 1010,
       "views_after_7d": 1023,
       "likes": 8,
@@ -77,7 +77,7 @@
       "average_view_percentage": 30.91,
       "subscribers_gained": 0,
       "subscribers_lost": 0,
-      "engagement_rate": 1.165
+      "engagement_rate": 1.1628
     },
     {
       "topic": "The family household rule of knocking before entering someone's private bedroom, rooted in personal boundaries, mutual respect, and developing individual autonomy in shared living spaces.",
@@ -96,7 +96,7 @@
       "video_height": null,
       "resolution": "",
       "creative_strategy": "",
-      "views": 1027,
+      "views": 1028,
       "views_after_24h": 977,
       "views_after_7d": 1024,
       "likes": 17,
@@ -106,7 +106,7 @@
       "average_view_percentage": 55.00000000000001,
       "subscribers_gained": 3,
       "subscribers_lost": 0,
-      "engagement_rate": 1.85
+      "engagement_rate": 1.8482
     },
     {
       "topic": "The traditional family rule of waiting until everyone at the table has their food before eating, and its practical roots in hospitality and household pacing.",
@@ -184,7 +184,7 @@
       "resolution": "",
       "creative_strategy": "",
       "views": 1015,
-      "views_after_24h": 1006,
+      "views_after_24h": 1010,
       "views_after_7d": 1010,
       "likes": 9,
       "comments": 0,
@@ -359,7 +359,7 @@
       "video_height": null,
       "resolution": "",
       "creative_strategy": "",
-      "views": 1030,
+      "views": 1032,
       "views_after_24h": 1010,
       "views_after_7d": 1023,
       "likes": 8,
@@ -369,7 +369,7 @@
       "average_view_percentage": 30.91,
       "subscribers_gained": 0,
       "subscribers_lost": 0,
-      "engagement_rate": 1.165
+      "engagement_rate": 1.1628
     },
     {
       "topic": "The family household rule of knocking before entering someone's private bedroom, rooted in personal boundaries, mutual respect, and developing individual autonomy in shared living spaces.",
@@ -388,7 +388,7 @@
       "video_height": null,
       "resolution": "",
       "creative_strategy": "",
-      "views": 1027,
+      "views": 1028,
       "views_after_24h": 977,
       "views_after_7d": 1024,
       "likes": 17,
@@ -398,7 +398,7 @@
       "average_view_percentage": 55.00000000000001,
       "subscribers_gained": 3,
       "subscribers_lost": 0,
-      "engagement_rate": 1.85
+      "engagement_rate": 1.8482
     },
     {
       "topic": "The traditional family rule of waiting until everyone at the table has their food before eating, and its practical roots in hospitality and household pacing.",
@@ -476,7 +476,7 @@
       "resolution": "",
       "creative_strategy": "",
       "views": 1015,
-      "views_after_24h": 1006,
+      "views_after_24h": 1010,
       "views_after_7d": 1010,
       "likes": 9,
       "comments": 0,
@@ -604,6 +604,35 @@
       "engagement_rate": 0.516
     },
     {
+      "topic": "The household routine of folding laundry immediately out of the dryer while warm, rooted in fabric physics, preventing wrinkles, and avoiding ironing.",
+      "video_id": "SXOuiSruUxQ",
+      "title": "Why We Had to Fold Laundry Right Out of the Dryer",
+      "workflow": "everyday_wisdom",
+      "published_at": "2026-12-09T18:42:50Z",
+      "hook_text": "Whenever the dryer buzzed growing up, my mom rushed us to dump the warm laundry onto the bed and fold it right away",
+      "hook_type": "first_person_personal_discovery",
+      "hook_score": null,
+      "hook_score_components": {},
+      "script_word_count": 83,
+      "planned_duration_seconds": 45.0,
+      "actual_duration_seconds": null,
+      "video_width": null,
+      "video_height": null,
+      "resolution": "",
+      "creative_strategy": "",
+      "views": 960,
+      "views_after_24h": 960,
+      "views_after_7d": null,
+      "likes": 5,
+      "comments": 0,
+      "shares": 0,
+      "average_view_duration": 0.0,
+      "average_view_percentage": 0.0,
+      "subscribers_gained": 0,
+      "subscribers_lost": 0,
+      "engagement_rate": 0.5208
+    },
+    {
       "topic": "being a guest: bringing a dish, taking leftovers politely, helping clean up",
       "video_id": "eNHuI8vm-pY",
       "title": "Why Guests Always Cleared Their Plate",
@@ -684,8 +713,8 @@
       "likes": 3,
       "comments": 0,
       "shares": 0,
-      "average_view_duration": 0.0,
-      "average_view_percentage": 0.0,
+      "average_view_duration": 12.0,
+      "average_view_percentage": 45.24,
       "subscribers_gained": 0,
       "subscribers_lost": 0,
       "engagement_rate": 0.3417
@@ -830,7 +859,7 @@
       "comments": 0,
       "shares": 0,
       "average_view_duration": 11.0,
-      "average_view_percentage": 39.43,
+      "average_view_percentage": 39.83,
       "subscribers_gained": 0,
       "subscribers_lost": 0,
       "engagement_rate": 0.1946
@@ -1317,13 +1346,13 @@
       "resolution": "",
       "creative_strategy": "",
       "views": 118,
-      "views_after_24h": 110,
-      "views_after_7d": 110,
+      "views_after_24h": 111,
+      "views_after_7d": 111,
       "likes": 2,
       "comments": 0,
       "shares": 0,
       "average_view_duration": 14.0,
-      "average_view_percentage": 42.41,
+      "average_view_percentage": 42.66,
       "subscribers_gained": 0,
       "subscribers_lost": 0,
       "engagement_rate": 1.6949
@@ -1612,8 +1641,8 @@
       "likes": 1,
       "comments": 0,
       "shares": 0,
-      "average_view_duration": 19.0,
-      "average_view_percentage": 82.71,
+      "average_view_duration": 18.0,
+      "average_view_percentage": 81.84,
       "subscribers_gained": 0,
       "subscribers_lost": 0,
       "engagement_rate": 4.3478
@@ -1733,45 +1762,16 @@
       "subscribers_gained": 0,
       "subscribers_lost": 0,
       "engagement_rate": 0.0
-    },
-    {
-      "topic": "The polite US social custom of seeking out and saying a direct goodbye to the host before leaving a gathering, rooted in respect, acknowledging hospitality, and closing social loops.",
-      "video_id": "D5Ct-hRl6eU",
-      "title": "Why We Always Had to Say Goodbye to the Host",
-      "workflow": "everyday_wisdom",
-      "published_at": "2026-11-27T14:13:04Z",
-      "hook_text": "Whenever we finally packed up to leave a family gathering, my parents never let us just slip out the door",
-      "hook_type": "first_person_personal_discovery",
-      "hook_score": null,
-      "hook_score_components": {},
-      "script_word_count": 81,
-      "planned_duration_seconds": 45.0,
-      "actual_duration_seconds": null,
-      "video_width": null,
-      "video_height": null,
-      "resolution": "",
-      "creative_strategy": "",
-      "views": 3,
-      "views_after_24h": 3,
-      "views_after_7d": 3,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "average_view_duration": 0.0,
-      "average_view_percentage": 0.0,
-      "subscribers_gained": 0,
-      "subscribers_lost": 0,
-      "engagement_rate": 0.0
     }
   ],
   "retention_objective": {
     "target_average_view_percentage": 70.0,
     "metric": "average_view_percentage",
-    "eligible_video_count": 48,
+    "eligible_video_count": 49,
     "immature_or_missing_metric_count": 4,
     "videos_meeting_target_count": 10,
-    "target_hit_rate_percentage": 20.83,
-    "average_view_percentage": 60.44,
+    "target_hit_rate_percentage": 20.41,
+    "average_view_percentage": 60.13,
     "videos_needing_improvement": [
       {
         "video_id": "AM2BidPvnTg",
@@ -1781,7 +1781,7 @@
         "average_view_percentage": 18.88,
         "average_view_duration": 4.0,
         "views": 1,
-        "age_hours": 322.4,
+        "age_hours": 347.8,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1793,7 +1793,7 @@
         "average_view_percentage": 23.3,
         "average_view_duration": 6.0,
         "views": 43,
-        "age_hours": 269.2,
+        "age_hours": 294.6,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1804,8 +1804,8 @@
         "workflow": "everyday_wisdom",
         "average_view_percentage": 30.91,
         "average_view_duration": 10.0,
-        "views": 1030,
-        "age_hours": 700.6,
+        "views": 1032,
+        "age_hours": 726.0,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1817,7 +1817,7 @@
         "average_view_percentage": 38.96,
         "average_view_duration": 14.0,
         "views": 1014,
-        "age_hours": 696.7,
+        "age_hours": 722.1,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1829,7 +1829,7 @@
         "average_view_percentage": 38.97,
         "average_view_duration": 10.0,
         "views": 294,
-        "age_hours": 245.0,
+        "age_hours": 270.4,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1841,7 +1841,7 @@
         "average_view_percentage": 39.24,
         "average_view_duration": 14.0,
         "views": 969,
-        "age_hours": 967.6,
+        "age_hours": 993.0,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1850,10 +1850,10 @@
         "title": "Why We Never Opened Someone Else's Mail",
         "topic": "The family household rule of not opening someone else's mail, rooted in personal privacy, postal laws, and respecting individual boundaries within a shared home.",
         "workflow": "everyday_wisdom",
-        "average_view_percentage": 39.43,
+        "average_view_percentage": 39.83,
         "average_view_duration": 11.0,
         "views": 514,
-        "age_hours": 75.6,
+        "age_hours": 101.0,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1862,10 +1862,10 @@
         "title": "Why Do We Have an Orange Warning Light on Microwaves?",
         "topic": "The historical safety regulations behind the amber indicator light on kitchen microwaves.",
         "workflow": "everyday_wisdom",
-        "average_view_percentage": 42.41,
+        "average_view_percentage": 42.66,
         "average_view_duration": 14.0,
         "views": 118,
-        "age_hours": 1250.6,
+        "age_hours": 1276.0,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1877,7 +1877,7 @@
         "average_view_percentage": 43.75,
         "average_view_duration": 15.0,
         "views": 649,
-        "age_hours": 1248.4,
+        "age_hours": 1273.8,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1889,7 +1889,7 @@
         "average_view_percentage": 44.13,
         "average_view_duration": 12.0,
         "views": 939,
-        "age_hours": 484.9,
+        "age_hours": 510.3,
         "target_met": false,
         "status": "needs_improvement"
       }
@@ -1903,7 +1903,7 @@
         "average_view_percentage": 242.14,
         "average_view_duration": 72.0,
         "views": 503,
-        "age_hours": 668.6,
+        "age_hours": 694.0,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1915,7 +1915,7 @@
         "average_view_percentage": 136.89,
         "average_view_duration": 53.0,
         "views": 399,
-        "age_hours": 1221.9,
+        "age_hours": 1247.3,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1927,7 +1927,7 @@
         "average_view_percentage": 109.89,
         "average_view_duration": 32.0,
         "views": 43,
-        "age_hours": 607.0,
+        "age_hours": 632.4,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1939,7 +1939,7 @@
         "average_view_percentage": 108.86,
         "average_view_duration": 40.0,
         "views": 160,
-        "age_hours": 960.4,
+        "age_hours": 985.9,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1951,7 +1951,7 @@
         "average_view_percentage": 93.96,
         "average_view_duration": 26.0,
         "views": 127,
-        "age_hours": 316.2,
+        "age_hours": 341.6,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1960,10 +1960,10 @@
         "title": "Why We Had to Iron Our Paper Money",
         "topic": "The old-fashioned household habit of flattening and ironing paper money before storing it in a wallet, rooted in mid-century care for belongings and wallet neatness.",
         "workflow": "everyday_wisdom",
-        "average_view_percentage": 82.71,
-        "average_view_duration": 19.0,
+        "average_view_percentage": 81.84,
+        "average_view_duration": 18.0,
         "views": 23,
-        "age_hours": 690.9,
+        "age_hours": 716.3,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1975,7 +1975,7 @@
         "average_view_percentage": 77.24,
         "average_view_duration": 20.0,
         "views": 116,
-        "age_hours": 630.2,
+        "age_hours": 655.6,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1987,7 +1987,7 @@
         "average_view_percentage": 71.34,
         "average_view_duration": 19.0,
         "views": 1016,
-        "age_hours": 413.8,
+        "age_hours": 439.2,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1999,7 +1999,7 @@
         "average_view_percentage": 70.5,
         "average_view_duration": 24.0,
         "views": 258,
-        "age_hours": 1256.3,
+        "age_hours": 1281.7,
         "target_met": true,
         "status": "goal_met"
       },
@@ -2011,7 +2011,7 @@
         "average_view_percentage": 70.46,
         "average_view_duration": 23.0,
         "views": 83,
-        "age_hours": 884.7,
+        "age_hours": 910.1,
         "target_met": true,
         "status": "goal_met"
       }

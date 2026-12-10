@@ -774,16 +774,19 @@
     "published_at": 1796690813
   },
   {
-    "topic": "Douglas Engelbart: A computer scientist bet his reputation on a single live presentation to prove computers were tools for human collaboration.",
-    "normalized": "douglas engelbart a computer scientist bet his reputation on a single live presentation to prove computers were tools for human collaboration",
+    "topic": "Muhammad Ali: Facing an undefeated, younger power-puncher in the 1974 African heat, an aging former champion deliberately leaned against the ring ropes to absorb punishment.",
+    "normalized": "muhammad ali facing an undefeated younger power puncher in the 1974 african heat an aging former champion deliberately leaned against the ring ropes to absorb punishment",
     "workflow": "story",
-    "status": "reserved",
-    "reserved_at": 1796748673,
-    "recorded_at": 1796748673,
+    "status": "published",
+    "reserved_at": 1796937095,
+    "recorded_at": 1796937095,
     "metadata": {
-      "person": "Douglas Engelbart",
-      "pillar": "one_decision",
-      "source": "story_topic_selection"
-    }
+      "person": "Muhammad Ali",
+      "pillar": "one_decision"
+    },
+    "title": "Muhammad Ali: Facing an undefeated, younger power-puncher in the 1974 African heat, an aging former champion deliberately leaned against the ring ropes to absorb punishment.",
+    "video_id": "hvKcnGenE7w",
+    "workdir": "",
+    "published_at": 1796938572
   }
 ]

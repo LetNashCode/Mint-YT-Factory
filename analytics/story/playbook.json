@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T01:22:15.490497+00:00",
-  "video_count": 51,
+  "generated_at": "2026-12-10T21:36:15.723797+00:00",
+  "video_count": 52,
   "learning_sample_size": 37,
   "learning_ready": true,
   "metrics_available": true,
@@ -17,7 +17,7 @@
   "weak_patterns": [
     {
       "pattern": "hook_type:curiosity_claim_hook + story_format:seven_scene_story + payoff_position:mid + explanation_position:mid + script_length:short + narration_pace:natural",
-      "score": 21.319,
+      "score": 21.317,
       "sample_size": 10
     }
   ],
@@ -48,7 +48,7 @@
     "Valentina Tereshkova: A textile factory worker and amateur parachutist selected to become the first woman in space.",
     "Boman Irani: A journey from working at a family bakery and running a photographic studio to finding major acting success in Hindi cinema at a mature age."
   ],
-  "used_topic_count": 51,
+  "used_topic_count": 52,
   "rules": [
     "Learn combinations, not templates; never copy winning topics literally.",
     "Only repeated creative evidence with n>=2 is considered a proven pattern.",

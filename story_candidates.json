@@ -1,18 +1,6 @@
 [
   {
     "format": "impossible_odds",
-    "person": "Satyajit Ray",
-    "premise": "Satyajit Ray struggled for nearly three years to complete his debut film Pather Panchali, halting production repeatedly due to a lack of funds until pawning family assets.",
-    "hook": "To finish his first movie, Satyajit Ray had to pawn his wife's jewelry and show unfinished rushes to government officials.",
-    "key_facts": [
-      "Began shooting Pather Panchali in 1952 with an amateur crew and self-funded savings.",
-      "Production stopped for months when his money ran out entirely.",
-      "The West Bengal government provided a loan after reviewing rough footage, allowing him to complete the film that won at Cannes in 1956."
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "impossible_odds",
     "person": "Jim Thorpe",
     "premise": "On the morning of his decisive Olympic track events in 1912, Thorpe discovered his shoes had been stolen, forcing him to compete in discarded footwear.",
     "hook": "He won two Olympic gold medals wearing mismatched shoes pulled from an athletic garbage can.",
@@ -32,19 +20,6 @@
       "Made his Test debut in the second Test of the 1971 West Indies tour after missing the first due to infection.",
       "Batted without a helmet against legendary West Indian fast bowlers.",
       "Scored 774 runs in four Tests at an average of 154.80, a world record for a debut series."
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "rise_from_nothing",
-    "person": "Milkha Singh",
-    "premise": "After losing his family during Partition, an orphaned refugee joined the army and became one of Asia's most dominant sprinters.",
-    "hook": "Orphaned and living on Delhi railway platforms, his only goal in joining the army was finding regular meals.",
-    "key_facts": [
-      "Escaped to Delhi during the 1947 Partition after his parents were killed in Punjab.",
-      "Enlisted in the Indian Army on his fourth attempt in 1951, where his running talent was identified.",
-      "Won gold medals in the 200m and 400m at the 1958 Asian Games.",
-      "Became independent India's first individual Commonwealth Games gold medalist in 1958."
     ],
     "source": "gemini_original"
   },
@@ -110,6 +85,71 @@
       "Met vaudeville impresario Martin Beck in 1899, who advised him to drop card magic and focus exclusively on escapes.",
       "Issued open challenges to police forces across Europe to restrain him using local regulation handcuffs.",
       "Achieved international fame through publicized jailbreaks and outdoor suspended straitjacket escapes recorded on newsreels."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "impossible_odds",
+    "person": "Jesse Owens",
+    "premise": "Competing inside the 1936 Berlin Olympic stadium built to display state-sponsored racial supremacy, an African American track star secured four gold medals.",
+    "hook": "Under the watchful eye of a regime dedicated to proving racial superiority, one sprinter shattered Olympic records in four distinct events.",
+    "key_facts": [
+      "Overcame severe childhood poverty and chronic pneumonia as the son of an Alabama sharecropper.",
+      "Won gold in the 100m, 200m, 4x100m relay, and the long jump at the 1936 Berlin Games.",
+      "Set a world record in the long jump that stood unbroken for 25 years.",
+      "Returned to the United States to face continued racial segregation and zero official White House recognition."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "strange_turning_point",
+    "person": "Grace Hopper",
+    "premise": "When early computer programmers relied on manual binary code sheets, a Navy mathematician had the radical idea that machines could translate human words directly into code.",
+    "hook": "Her fellow scientists warned her that computers were designed solely for arithmetic, not language, until she proved them wrong by inventing the first compiler.",
+    "key_facts": [
+      "Joined the US Naval Reserve during World War II and was assigned to the Harvard Mark I computing team.",
+      "Developed the A-0 System in 1952, recognized as the earliest practical computer compiler.",
+      "Pioneered the design principles that led directly to COBOL, one of the first high-level programming languages.",
+      "Retired from the US Navy at age 79 as a rear admiral."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "one_decision",
+    "person": "Billie Jean King",
+    "premise": "Faced with stark prize-money disparities between male and female tennis players, a world-ranked champion accepted a televised winner-take-all challenge match.",
+    "hook": "She knew that losing to an outspoken former men's champion on live national television could set back women's professional sports by decades.",
+    "key_facts": [
+      "Led the 'Original 9' women players in 1970 to break away and form an independent professional tour.",
+      "Accepted a challenge match against 55-year-old former Wimbledon champion Bobby Riggs in 1973.",
+      "Defeated Riggs in straight sets (6-4, 6-3, 6-3) in front of an estimated 90 million television viewers worldwide.",
+      "Helped establish the Women's Tennis Association (WTA) and secure equal prize money at the US Open in 1973."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "impossible_odds",
+    "person": "Viswanathan Anand",
+    "premise": "Hailing from a nation without a single chess Grandmaster, a lightning-fast teenager learned tactics without computer engines to conquer the world chess throne.",
+    "hook": "In 1987, India had zero chess Grandmasters; one quiet teenager from Chennai decided to challenge Soviet dominance single-handedly.",
+    "key_facts": [
+      "Learned chess rules from his mother and developed his rapid play at the Tal Chess Club in Chennai.",
+      "Became India's first Grandmaster in 1988 after earning his final norm at age eighteen.",
+      "Broke decades of Soviet and Russian monopoly over undisputed classical chess world championships.",
+      "Won the World Chess Championship five times across multiple competitive formats."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "strange_turning_point",
+    "person": "Homi Bhabha",
+    "premise": "While on a brief home holiday from Cambridge University, the sudden outbreak of World War II trapped a brilliant theoretical physicist in India, redirecting his life's mission.",
+    "hook": "A brief family visit in 1939 was meant to last only a few weeks, until World War II sealed international borders and forced him to build Indian nuclear science from scratch.",
+    "key_facts": [
+      "Conducted groundbreaking cosmic ray research alongside Paul Dirac and Niels Bohr at Cambridge University.",
+      "Stranded in India in 1939 due to the outbreak of World War II in Europe.",
+      "Accepted a newly created cosmic ray research position at the Indian Institute of Science under C.V. Raman.",
+      "Founded the Tata Institute of Fundamental Research (TIFR) in 1945, laying the cornerstone of India's atomic energy program."
     ],
     "source": "gemini_original"
   }

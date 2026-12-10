@@ -2,316 +2,6 @@
   "schema_version": 1,
   "segments": [
     {
-      "person": "Stanislov Petrov",
-      "source": {
-        "id": "archive:nps-video-mimi-stanislov-petrov-1983",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/nps-video-mimi-stanislov-petrov-1983/mimi-MIMITV1428FeatureFilmClip3Subtitled_1280x720.mp4",
-        "source_url": "https://archive.org/details/nps-video-mimi-stanislov-petrov-1983",
-        "title": "Stanislov Petrov, 1983 (Minuteman Missile National Historic Site, NPS video)",
-        "description": "Stanislov Petrov, 1983 SUMMARY (from the NPS AudioVideo record) This excerpt from the park film tells the story of a once secret near miss incident in 1983 and how a Soviet missile officer refused to follow orders and launch a counter-strike when radar detected American Minuteman Missiles on their way to Russia. MORE FROM MINUTEMAN MISSILE NATIONAL HISTORIC SITE IN THIS MIRROR (8 other titles) https://archive.org/details/nps-video-mimi-atomic-a-to-z https://archive.org/details/nps-video-mimi-delta-01-audio-described-tour https://archive.org/details/nps-video-mimi-delta-09-audio-described-tour https://archive.org/details/nps-video-mimi-in-plain-sight https://archive.org/details/nps-video-mimi-interview-clips-and-b-roll https://archive.org/details/nps-video-mimi-mutually-assured-destruction https://archive.org/details/nps-video-mimi-norad-1979 https://archive.org/details/nps-video-mimi-visitor-center-audio-described-tour CREDIT (as published by NPS) NPS/Minuteman Missile National Historic Site SOURCE https://www.nps.gov/media/video/view.htm?id=E8978823-090B-4BE9-A6E1-45B3889EAA4C Direct file: https://www.nps.gov/nps-audiovideo/legacy/mimi/DFBAAB1D-05AF-DE44-04A370B0442FF768/mimi-MIMITV1428FeatureFilmClip3Subtitled_1280x720.mp4 RIGHTS No U.S. copyright. Federal work produced by or for the National Park Service as part of official duties (17 U.S.C. sec. 105). Basis for this mirror: the NPS-published credit line \"NPS/Minuteman Missile National Historic Site\" on the source record. No endorsement of this mirror by NPS is implied. PROVENANCE (this copy) Mirrored from the NPS AudioV ['Minuteman Missile National Historic Site', 'National Park Service', 'public domain video', 'NPS']",
-        "creator": "NPS/Minuteman Missile National Historic Site",
-        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "subject": "['Minuteman Missile National Historic Site', 'National Park Service', 'public domain video', 'NPS']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 137.595792,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 81.06,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The sampled frames clearly feature Stanislov Petrov speaking in an archival interview segment, making it suitable biographical illustration footage of the subject.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "7605437df840c4139f6ccab771cbb877a00d87d1a5d70e4f16f47cb243dba3d4",
-      "reviewed_at": 1793216228.4688933
-    },
-    {
-      "person": "Stanislov Petrov",
-      "source": {
-        "id": "archive:nps-video-mimi-stanislov-petrov-1983",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/nps-video-mimi-stanislov-petrov-1983/mimi-MIMITV1428FeatureFilmClip3Subtitled_1280x720.mp4",
-        "source_url": "https://archive.org/details/nps-video-mimi-stanislov-petrov-1983",
-        "title": "Stanislov Petrov, 1983 (Minuteman Missile National Historic Site, NPS video)",
-        "description": "Stanislov Petrov, 1983 SUMMARY (from the NPS AudioVideo record) This excerpt from the park film tells the story of a once secret near miss incident in 1983 and how a Soviet missile officer refused to follow orders and launch a counter-strike when radar detected American Minuteman Missiles on their way to Russia. MORE FROM MINUTEMAN MISSILE NATIONAL HISTORIC SITE IN THIS MIRROR (8 other titles) https://archive.org/details/nps-video-mimi-atomic-a-to-z https://archive.org/details/nps-video-mimi-delta-01-audio-described-tour https://archive.org/details/nps-video-mimi-delta-09-audio-described-tour https://archive.org/details/nps-video-mimi-in-plain-sight https://archive.org/details/nps-video-mimi-interview-clips-and-b-roll https://archive.org/details/nps-video-mimi-mutually-assured-destruction https://archive.org/details/nps-video-mimi-norad-1979 https://archive.org/details/nps-video-mimi-visitor-center-audio-described-tour CREDIT (as published by NPS) NPS/Minuteman Missile National Historic Site SOURCE https://www.nps.gov/media/video/view.htm?id=E8978823-090B-4BE9-A6E1-45B3889EAA4C Direct file: https://www.nps.gov/nps-audiovideo/legacy/mimi/DFBAAB1D-05AF-DE44-04A370B0442FF768/mimi-MIMITV1428FeatureFilmClip3Subtitled_1280x720.mp4 RIGHTS No U.S. copyright. Federal work produced by or for the National Park Service as part of official duties (17 U.S.C. sec. 105). Basis for this mirror: the NPS-published credit line \"NPS/Minuteman Missile National Historic Site\" on the source record. No endorsement of this mirror by NPS is implied. PROVENANCE (this copy) Mirrored from the NPS AudioV ['Minuteman Missile National Historic Site', 'National Park Service', 'public domain video', 'NPS']",
-        "creator": "NPS/Minuteman Missile National Historic Site",
-        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "subject": "['Minuteman Missile National Historic Site', 'National Park Service', 'public domain video', 'NPS']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 137.595792,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 90.57,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video features genuine archival interview footage of Stanislav Petrov, clearly visible and speaking in a domestic setting, perfectly illustrating his biography despite containing subtitles.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "c100f9f0a50aaf1323e508997cdc1eb407140bbee0e3f7edbc20dc50cc882505",
-      "reviewed_at": 1793216259.2228088
-    },
-    {
-      "person": "Stanislov Petrov",
-      "source": {
-        "id": "archive:nps-video-mimi-stanislov-petrov-1983",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/nps-video-mimi-stanislov-petrov-1983/mimi-MIMITV1428FeatureFilmClip3Subtitled_1280x720.mp4",
-        "source_url": "https://archive.org/details/nps-video-mimi-stanislov-petrov-1983",
-        "title": "Stanislov Petrov, 1983 (Minuteman Missile National Historic Site, NPS video)",
-        "description": "Stanislov Petrov, 1983 SUMMARY (from the NPS AudioVideo record) This excerpt from the park film tells the story of a once secret near miss incident in 1983 and how a Soviet missile officer refused to follow orders and launch a counter-strike when radar detected American Minuteman Missiles on their way to Russia. MORE FROM MINUTEMAN MISSILE NATIONAL HISTORIC SITE IN THIS MIRROR (8 other titles) https://archive.org/details/nps-video-mimi-atomic-a-to-z https://archive.org/details/nps-video-mimi-delta-01-audio-described-tour https://archive.org/details/nps-video-mimi-delta-09-audio-described-tour https://archive.org/details/nps-video-mimi-in-plain-sight https://archive.org/details/nps-video-mimi-interview-clips-and-b-roll https://archive.org/details/nps-video-mimi-mutually-assured-destruction https://archive.org/details/nps-video-mimi-norad-1979 https://archive.org/details/nps-video-mimi-visitor-center-audio-described-tour CREDIT (as published by NPS) NPS/Minuteman Missile National Historic Site SOURCE https://www.nps.gov/media/video/view.htm?id=E8978823-090B-4BE9-A6E1-45B3889EAA4C Direct file: https://www.nps.gov/nps-audiovideo/legacy/mimi/DFBAAB1D-05AF-DE44-04A370B0442FF768/mimi-MIMITV1428FeatureFilmClip3Subtitled_1280x720.mp4 RIGHTS No U.S. copyright. Federal work produced by or for the National Park Service as part of official duties (17 U.S.C. sec. 105). Basis for this mirror: the NPS-published credit line \"NPS/Minuteman Missile National Historic Site\" on the source record. No endorsement of this mirror by NPS is implied. PROVENANCE (this copy) Mirrored from the NPS AudioV ['Minuteman Missile National Historic Site', 'National Park Service', 'public domain video', 'NPS']",
-        "creator": "NPS/Minuteman Missile National Historic Site",
-        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "subject": "['Minuteman Missile National Historic Site', 'National Park Service', 'public domain video', 'NPS']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 137.595792,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 100.07,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video segment features real archival interview footage of Stanislav Petrov himself speaking about the 1983 incident, accompanied by historical context footage, making it highly relevant and usable for a biographical short.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "fe0e0cef59957970f7be74cac116c8e3aa0800498381ab66501abee61f2dbd84",
-      "reviewed_at": 1793216267.618503
-    },
-    {
-      "person": "Stanislov Petrov",
-      "source": {
-        "id": "archive:nps-video-mimi-stanislov-petrov-1983",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/nps-video-mimi-stanislov-petrov-1983/mimi-MIMITV1428FeatureFilmClip3Subtitled_1280x720.mp4",
-        "source_url": "https://archive.org/details/nps-video-mimi-stanislov-petrov-1983",
-        "title": "Stanislov Petrov, 1983 (Minuteman Missile National Historic Site, NPS video)",
-        "description": "Stanislov Petrov, 1983 SUMMARY (from the NPS AudioVideo record) This excerpt from the park film tells the story of a once secret near miss incident in 1983 and how a Soviet missile officer refused to follow orders and launch a counter-strike when radar detected American Minuteman Missiles on their way to Russia. MORE FROM MINUTEMAN MISSILE NATIONAL HISTORIC SITE IN THIS MIRROR (8 other titles) https://archive.org/details/nps-video-mimi-atomic-a-to-z https://archive.org/details/nps-video-mimi-delta-01-audio-described-tour https://archive.org/details/nps-video-mimi-delta-09-audio-described-tour https://archive.org/details/nps-video-mimi-in-plain-sight https://archive.org/details/nps-video-mimi-interview-clips-and-b-roll https://archive.org/details/nps-video-mimi-mutually-assured-destruction https://archive.org/details/nps-video-mimi-norad-1979 https://archive.org/details/nps-video-mimi-visitor-center-audio-described-tour CREDIT (as published by NPS) NPS/Minuteman Missile National Historic Site SOURCE https://www.nps.gov/media/video/view.htm?id=E8978823-090B-4BE9-A6E1-45B3889EAA4C Direct file: https://www.nps.gov/nps-audiovideo/legacy/mimi/DFBAAB1D-05AF-DE44-04A370B0442FF768/mimi-MIMITV1428FeatureFilmClip3Subtitled_1280x720.mp4 RIGHTS No U.S. copyright. Federal work produced by or for the National Park Service as part of official duties (17 U.S.C. sec. 105). Basis for this mirror: the NPS-published credit line \"NPS/Minuteman Missile National Historic Site\" on the source record. No endorsement of this mirror by NPS is implied. PROVENANCE (this copy) Mirrored from the NPS AudioV ['Minuteman Missile National Historic Site', 'National Park Service', 'public domain video', 'NPS']",
-        "creator": "NPS/Minuteman Missile National Historic Site",
-        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "subject": "['Minuteman Missile National Historic Site', 'National Park Service', 'public domain video', 'NPS']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 137.595792,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 119.09,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video segment features real archival footage containing interviews and biographical context of Stanislav Petrov, clearly showing him in the later frames, making it suitable for a biographical short.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "cd416396f60152ba5f98a7ca7ce1cef089843eb574ad2b67dd43254b19805bc9",
-      "reviewed_at": 1793216286.3908184
-    },
-    {
-      "person": "Bob Ross",
-      "source": {
-        "id": "archive:ttvemi-Classroom_Spotlight_-_Bob_Ross_Project",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/ttvemi-Classroom_Spotlight_-_Bob_Ross_Project/Classroom_Spotlight_-_Bob_Ross_Project.mp4",
-        "source_url": "https://archive.org/details/ttvemi-Classroom_Spotlight_-_Bob_Ross_Project",
-        "title": "Classroom Spotlight: Bob Ross Project",
-        "description": "We talked to Mr. Adair about the Bob Ross project. ['Michigan', 'Traverse City', 'TrojanTv East', 'student run tv', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'yt:cc=on', '2023']",
-        "creator": "TrojanTv East",
-        "license": "",
-        "subject": "['Michigan', 'Traverse City', 'TrojanTv East', 'student run tv', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'yt:cc=on', '2023']",
-        "runtime": "00:01:46",
-        "direct_subject": true,
-        "duration_hint": 106.17284,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 14.22,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The frames clearly show Bob Ross painting in his characteristic style, providing genuine archival footage directly illustrating his life and work, despite a brief cut to a teacher in the final frame.",
-        "usage": "direct_event"
-      },
-      "review_key": "be5adfc068e9314eb5f00833075d8d00da14da65b82e3410d74155a49f4ebd4d",
-      "reviewed_at": 1793216610.9895623
-    },
-    {
-      "person": "Chadwick Boseman",
-      "source": {
-        "id": "archive:twitter-1299759741779030016",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/twitter-1299759741779030016/1299759741779030016.mp4",
-        "source_url": "https://archive.org/details/twitter-1299759741779030016",
-        "title": "Kamala Harris - During his commencement speech at our beloved Howard, my friend Chadwick Boseman said, \"press on with pride and press on with purpose.” In his name, let’s keep fighting.",
-        "description": "During his commencement speech at our beloved Howard, my friend Chadwick Boseman said, \"press on with pride and press on with purpose.” In his name, let’s keep fighting. https://t.co/HU8Q6yQaJ4 Source: https://twitter.com/KamalaHarris/status/1299759741779030016 Uploader: Kamala Harris ['Twitter', 'video']",
-        "creator": "Kamala Harris",
-        "license": "",
-        "subject": "['Twitter', 'video']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 503.769933,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 268.72,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video shows actual footage of Chadwick Boseman giving his commencement speech, clearly identifiable and relevant to his biography, although there are minor news channel overlays.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "0fc3de16be205844fdf7ada2f2546d8c33ca9e6e2066b7cf7f6775449a4a609e",
-      "reviewed_at": 1793217130.877631
-    },
-    {
-      "person": "Chadwick Boseman",
-      "source": {
-        "id": "archive:twitter-1299759741779030016",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/twitter-1299759741779030016/1299759741779030016.mp4",
-        "source_url": "https://archive.org/details/twitter-1299759741779030016",
-        "title": "Kamala Harris - During his commencement speech at our beloved Howard, my friend Chadwick Boseman said, \"press on with pride and press on with purpose.” In his name, let’s keep fighting.",
-        "description": "During his commencement speech at our beloved Howard, my friend Chadwick Boseman said, \"press on with pride and press on with purpose.” In his name, let’s keep fighting. https://t.co/HU8Q6yQaJ4 Source: https://twitter.com/KamalaHarris/status/1299759741779030016 Uploader: Kamala Harris ['Twitter', 'video']",
-        "creator": "Kamala Harris",
-        "license": "",
-        "subject": "['Twitter', 'video']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 503.769933,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 5.0,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video features real archival footage of Chadwick Boseman speaking and appearing at public events, highly relevant for a biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "8439fce6b1cd3e862522e05a70805fd6daa1941793c84fb865869dbb31513137",
-      "reviewed_at": 1793217228.2075696
-    },
-    {
-      "person": "Chadwick Boseman",
-      "source": {
-        "id": "archive:twitter-1299759741779030016",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/twitter-1299759741779030016/1299759741779030016.mp4",
-        "source_url": "https://archive.org/details/twitter-1299759741779030016",
-        "title": "Kamala Harris - During his commencement speech at our beloved Howard, my friend Chadwick Boseman said, \"press on with pride and press on with purpose.” In his name, let’s keep fighting.",
-        "description": "During his commencement speech at our beloved Howard, my friend Chadwick Boseman said, \"press on with pride and press on with purpose.” In his name, let’s keep fighting. https://t.co/HU8Q6yQaJ4 Source: https://twitter.com/KamalaHarris/status/1299759741779030016 Uploader: Kamala Harris ['Twitter', 'video']",
-        "creator": "Kamala Harris",
-        "license": "",
-        "subject": "['Twitter', 'video']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 503.769933,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 42.67,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The footage clearly shows Chadwick Boseman delivering a speech, perfectly matching the biographical subject and narration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "7337eb08f1d0b3675d91a527b0f4560dfc3ff9f05ec54c7d9964f55fc1f2b81c",
-      "reviewed_at": 1793217236.375564
-    },
-    {
-      "person": "Chadwick Boseman",
-      "source": {
-        "id": "archive:twitter-1299759741779030016",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/twitter-1299759741779030016/1299759741779030016.mp4",
-        "source_url": "https://archive.org/details/twitter-1299759741779030016",
-        "title": "Kamala Harris - During his commencement speech at our beloved Howard, my friend Chadwick Boseman said, \"press on with pride and press on with purpose.” In his name, let’s keep fighting.",
-        "description": "During his commencement speech at our beloved Howard, my friend Chadwick Boseman said, \"press on with pride and press on with purpose.” In his name, let’s keep fighting. https://t.co/HU8Q6yQaJ4 Source: https://twitter.com/KamalaHarris/status/1299759741779030016 Uploader: Kamala Harris ['Twitter', 'video']",
-        "creator": "Kamala Harris",
-        "license": "",
-        "subject": "['Twitter', 'video']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 503.769933,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 80.35,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The video features real archival footage of Chadwick Boseman speaking directly to the camera, which serves as biographical illustration for a short about his life, though it has overlaid caption text and lower third watermarks.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "a87cd581c55e6dca5689928c2da68f6348fe1ad8526ab98b4e29569bb394446d",
-      "reviewed_at": 1793217245.9022248
-    },
-    {
-      "person": "Chadwick Boseman",
-      "source": {
-        "id": "archive:twitter-1299759741779030016",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/twitter-1299759741779030016/1299759741779030016.mp4",
-        "source_url": "https://archive.org/details/twitter-1299759741779030016",
-        "title": "Kamala Harris - During his commencement speech at our beloved Howard, my friend Chadwick Boseman said, \"press on with pride and press on with purpose.” In his name, let’s keep fighting.",
-        "description": "During his commencement speech at our beloved Howard, my friend Chadwick Boseman said, \"press on with pride and press on with purpose.” In his name, let’s keep fighting. https://t.co/HU8Q6yQaJ4 Source: https://twitter.com/KamalaHarris/status/1299759741779030016 Uploader: Kamala Harris ['Twitter', 'video']",
-        "creator": "Kamala Harris",
-        "license": "",
-        "subject": "['Twitter', 'video']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 503.769933,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 118.02,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video features real archival footage of Chadwick Boseman speaking at Howard University, matching the biographical subject and narration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "62c6071924be892f8ec3c4051c813e9c6cf32b439931d08de6a813a480184395",
-      "reviewed_at": 1793217253.4882865
-    },
-    {
       "person": "Chadwick Boseman",
       "source": {
         "id": "archive:twitter-1299759741779030016",
@@ -8034,37 +7724,6 @@
     {
       "person": "Satyajit Ray",
       "source": {
-        "id": "archive:dli.MoI.SatyajitRay_Eng",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/dli.MoI.SatyajitRay_Eng/SatyajitRay_Eng.mp4",
-        "source_url": "https://archive.org/details/dli.MoI.SatyajitRay_Eng",
-        "title": "Satyajit Ray",
-        "description": "From the Government of India, Ministry of Information, Films Division. A biographical film is on Satyajit Ray, one of India's most significant film makers, who also attained international acclaim through his cinematographic creations. ['Persons of Eminence', 'GoI Films', 'Documentary']",
-        "creator": "Ministry of Information, Films Division",
-        "license": "",
-        "subject": "['Persons of Eminence', 'GoI Films', 'Documentary']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 7856.68,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 6037.83,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The footage clearly shows filmmaker Satyajit Ray in archival documentary footage discussing or reflecting, providing excellent biographical illustration for his life and work.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "5b110209f2192c79fde0f466853cb79171cf76fd1ac8d97a36e08827bdfab2cc",
-      "reviewed_at": 1794675608.663425
-    },
-    {
-      "person": "Satyajit Ray",
-      "source": {
         "id": "archive:aufstx-Essential_Cinema_-_The_Films_of_Satyajit_Ray_Part_2",
         "provider": "Internet Archive",
         "url": "https://archive.org/download/aufstx-Essential_Cinema_-_The_Films_of_Satyajit_Ray_Part_2/Essential_Cinema_-_The_Films_of_Satyajit_Ray_Part_2.mp4",
@@ -8092,223 +7751,6 @@
       },
       "review_key": "14e26861ed3abfa19ddec663c4478df4c412c52fffd263901ed05e4db762abd5",
       "reviewed_at": 1794675636.487308
-    },
-    {
-      "person": "Satyajit Ray",
-      "source": {
-        "id": "archive:dli.MoI.SatyajitRay_Eng",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/dli.MoI.SatyajitRay_Eng/SatyajitRay_Eng.mp4",
-        "source_url": "https://archive.org/details/dli.MoI.SatyajitRay_Eng",
-        "title": "Satyajit Ray",
-        "description": "From the Government of India, Ministry of Information, Films Division. A biographical film is on Satyajit Ray, one of India's most significant film makers, who also attained international acclaim through his cinematographic creations. ['Persons of Eminence', 'GoI Films', 'Documentary']",
-        "creator": "Ministry of Information, Films Division",
-        "license": "",
-        "subject": "['Persons of Eminence', 'GoI Films', 'Documentary']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 7856.68,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 608.28,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The segment shows archival documentary footage of the legendary filmmaker Satyajit Ray actively working on set with his cast and crew, making it highly relevant and usable as biographical illustration for a short about his life.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "ab92ff4c72ab6c28b4c778b86240c417dba6f2bfc0fc8f016249f74d70d04cfb",
-      "reviewed_at": 1794675643.8294957
-    },
-    {
-      "person": "Satyajit Ray",
-      "source": {
-        "id": "archive:dli.MoI.SatyajitRay_Eng",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/dli.MoI.SatyajitRay_Eng/SatyajitRay_Eng.mp4",
-        "source_url": "https://archive.org/details/dli.MoI.SatyajitRay_Eng",
-        "title": "Satyajit Ray",
-        "description": "From the Government of India, Ministry of Information, Films Division. A biographical film is on Satyajit Ray, one of India's most significant film makers, who also attained international acclaim through his cinematographic creations. ['Persons of Eminence', 'GoI Films', 'Documentary']",
-        "creator": "Ministry of Information, Films Division",
-        "license": "",
-        "subject": "['Persons of Eminence', 'GoI Films', 'Documentary']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 7856.68,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 2418.13,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The footage clearly shows biographical archival interview footage of Satyajit Ray, making it highly relevant and usable for illustrating his life and career.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "61296c4481f91261e294e7d6d2321ad907ebbcfc9de5488b4befb4a60f4139ea",
-      "reviewed_at": 1794675663.4782672
-    },
-    {
-      "person": "Satyajit Ray",
-      "source": {
-        "id": "archive:dli.MoI.SatyajitRay_Eng",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/dli.MoI.SatyajitRay_Eng/SatyajitRay_Eng.mp4",
-        "source_url": "https://archive.org/details/dli.MoI.SatyajitRay_Eng",
-        "title": "Satyajit Ray",
-        "description": "From the Government of India, Ministry of Information, Films Division. A biographical film is on Satyajit Ray, one of India's most significant film makers, who also attained international acclaim through his cinematographic creations. ['Persons of Eminence', 'GoI Films', 'Documentary']",
-        "creator": "Ministry of Information, Films Division",
-        "license": "",
-        "subject": "['Persons of Eminence', 'GoI Films', 'Documentary']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 7856.68,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 3624.7,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The sampled frames clearly show filmmaker Satyajit Ray in archival documentary footage, making it suitable as biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "58222af2aae4fd719471a0efe8a01059f6e151d80c9781b02be5daa32fe09bcb",
-      "reviewed_at": 1794675670.0975072
-    },
-    {
-      "person": "Satyajit Ray",
-      "source": {
-        "id": "archive:dli.MoI.SatyajitRay_Eng",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/dli.MoI.SatyajitRay_Eng/SatyajitRay_Eng.mp4",
-        "source_url": "https://archive.org/details/dli.MoI.SatyajitRay_Eng",
-        "title": "Satyajit Ray",
-        "description": "From the Government of India, Ministry of Information, Films Division. A biographical film is on Satyajit Ray, one of India's most significant film makers, who also attained international acclaim through his cinematographic creations. ['Persons of Eminence', 'GoI Films', 'Documentary']",
-        "creator": "Ministry of Information, Films Division",
-        "license": "",
-        "subject": "['Persons of Eminence', 'GoI Films', 'Documentary']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 7856.68,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 4831.26,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The footage features clear, high-quality archival video of the subject, Satyajit Ray, speaking directly to the camera, perfectly matching the biographical context.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "86354e439e43797e03f8335dcf298e343856118ff07ecb6e972c5e42fd562baa",
-      "reviewed_at": 1794675680.2468855
-    },
-    {
-      "person": "Satyajit Ray",
-      "source": {
-        "id": "archive:Satyajit",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/Satyajit/Satyajit.mp4",
-        "source_url": "https://archive.org/details/Satyajit",
-        "title": "Satyajit Ray",
-        "description": "a famous filmmaker ['India', 'filmmaking', 'movies', 'stars', 'famous', 'master']",
-        "creator": "antonwithagen",
-        "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-        "subject": "['India', 'filmmaking', 'movies', 'stars', 'famous', 'master']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 181.139292,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 69.28,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The segment features authentic archival footage of filmmaker Satyajit Ray behind the camera, as well as clips from his celebrated films like Pather Panchali, perfectly illustrating his life and work.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "f1f916effc5ef6a9975c7bf7385b13b8d913e0daddca0ef490f690cee8b50a2e",
-      "reviewed_at": 1794675727.7837405
-    },
-    {
-      "person": "Satyajit Ray",
-      "source": {
-        "id": "archive:Satyajit",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/Satyajit/Satyajit.mp4",
-        "source_url": "https://archive.org/details/Satyajit",
-        "title": "Satyajit Ray",
-        "description": "a famous filmmaker ['India', 'filmmaking', 'movies', 'stars', 'famous', 'master']",
-        "creator": "antonwithagen",
-        "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-        "subject": "['India', 'filmmaking', 'movies', 'stars', 'famous', 'master']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 181.139292,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 146.43,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The footage features archival moving imagery clearly showing Satyajit Ray during his filmmaking career, making it directly relevant and usable for a biographical short.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "4bdc1c4e79d0df74c5f5621187c6b9ddbef51318fd1b8f66443cafc22b707ba0",
-      "reviewed_at": 1794675734.7490191
-    },
-    {
-      "person": "Satyajit Ray",
-      "source": {
-        "id": "archive:Satyajit",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/Satyajit/Satyajit.mp4",
-        "source_url": "https://archive.org/details/Satyajit",
-        "title": "Satyajit Ray",
-        "description": "a famous filmmaker ['India', 'filmmaking', 'movies', 'stars', 'famous', 'master']",
-        "creator": "antonwithagen",
-        "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-        "subject": "['India', 'filmmaking', 'movies', 'stars', 'famous', 'master']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 181.139292,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 172.14,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The sampled frames clearly feature the renowned filmmaker Satyajit Ray in archival footage, making it directly relevant and usable as biographical illustration for his life and work.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "8c6119e440f5d89d3ec6812a000359b03caecf99699994ccc678ebff2512114d",
-      "reviewed_at": 1794675745.857529
     },
     {
       "person": "Diana, Princess of Wales",
@@ -19279,6 +18721,591 @@
       },
       "review_key": "99813f4a0d8c5e72da2ede27138ed07920170804b56b95df1d50240f3240c4db",
       "reviewed_at": 1796748929.4589097
+    },
+    {
+      "person": "Lata Mangeshkar",
+      "source": {
+        "id": "archive:lata-mangeshkar-on-hindi-film-songs",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/lata-mangeshkar-on-hindi-film-songs/VTS_01_3.mp4",
+        "source_url": "https://archive.org/details/lata-mangeshkar-on-hindi-film-songs",
+        "title": "Lata Mangeshkar on Hindi film songs",
+        "description": "Lata Mangeshkar on Hindi film songs ['Lata Mangeshkar', 'Hindi film songs']",
+        "creator": "",
+        "license": "",
+        "subject": "['Lata Mangeshkar', 'Hindi film songs']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 2834.08,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/lata-mangeshkar-on-hindi-film-songs/VTS_01_2.mp4",
+          "https://archive.org/download/lata-mangeshkar-on-hindi-film-songs/VTS_01_1.mp4"
+        ]
+      },
+      "start": 2174.29,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The footage includes archival interviews and clips of Lata Mangeshkar speaking about Hindi film songs, showing her clearly in multiple frames as requested.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "0a09e341528504c310986249efd6ea79b5886bf52b4de5d9fd222160d00cfef8",
+      "reviewed_at": 1796935981.7580283
+    },
+    {
+      "person": "Lata Mangeshkar",
+      "source": {
+        "id": "archive:lata-mangeshkar-on-hindi-film-songs",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/lata-mangeshkar-on-hindi-film-songs/VTS_01_3.mp4",
+        "source_url": "https://archive.org/details/lata-mangeshkar-on-hindi-film-songs",
+        "title": "Lata Mangeshkar on Hindi film songs",
+        "description": "Lata Mangeshkar on Hindi film songs ['Lata Mangeshkar', 'Hindi film songs']",
+        "creator": "",
+        "license": "",
+        "subject": "['Lata Mangeshkar', 'Hindi film songs']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 2834.08,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/lata-mangeshkar-on-hindi-film-songs/VTS_01_2.mp4",
+          "https://archive.org/download/lata-mangeshkar-on-hindi-film-songs/VTS_01_1.mp4"
+        ]
+      },
+      "start": 5.0,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The first frame shows Lata Mangeshkar speaking in archival interview footage, while subsequent frames show film song sequences, providing relevant biographical illustration for her career.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "387872ee387653cdd8d26012fc659f6459d02ddc22cff59918dd826b0ee56525",
+      "reviewed_at": 1796936092.7576494
+    },
+    {
+      "person": "Lata Mangeshkar",
+      "source": {
+        "id": "archive:lata-mangeshkar-on-hindi-film-songs",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/lata-mangeshkar-on-hindi-film-songs/VTS_01_3.mp4",
+        "source_url": "https://archive.org/details/lata-mangeshkar-on-hindi-film-songs",
+        "title": "Lata Mangeshkar on Hindi film songs",
+        "description": "Lata Mangeshkar on Hindi film songs ['Lata Mangeshkar', 'Hindi film songs']",
+        "creator": "",
+        "license": "",
+        "subject": "['Lata Mangeshkar', 'Hindi film songs']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 2834.08,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/lata-mangeshkar-on-hindi-film-songs/VTS_01_2.mp4",
+          "https://archive.org/download/lata-mangeshkar-on-hindi-film-songs/VTS_01_1.mp4"
+        ]
+      },
+      "start": 221.93,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The sampled frames clearly feature archival footage of Lata Mangeshkar speaking and singing, directly matching the biography subject and narration context.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "de8e6d7c69cba1663323196d958011f5619edf5bd8bd779af0990d3646f30c02",
+      "reviewed_at": 1796936107.5509083
+    },
+    {
+      "person": "Satyajit Ray",
+      "source": {
+        "id": "archive:dli.MoI.SatyajitRay_Eng",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/dli.MoI.SatyajitRay_Eng/SatyajitRay_Eng.mp4",
+        "source_url": "https://archive.org/details/dli.MoI.SatyajitRay_Eng",
+        "title": "Satyajit Ray",
+        "description": "From the Government of India, Ministry of Information, Films Division. A biographical film is on Satyajit Ray, one of India's most significant film makers, who also attained international acclaim through his cinematographic creations. ['Persons of Eminence', 'GoI Films', 'Documentary']",
+        "creator": "Ministry of Information, Films Division",
+        "license": "",
+        "subject": "['Persons of Eminence', 'GoI Films', 'Documentary']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 7856.68,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 6037.83,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The sampled frames clearly feature Satyajit Ray in archival documentary footage discussing his life and work, making it highly relevant and usable for a biographical short.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "9aecb71855bd0d6146f90630a7771f01d5fd36596cc3a188556f384bcec0cf54",
+      "reviewed_at": 1796936665.4516041
+    },
+    {
+      "person": "Satyajit Ray",
+      "source": {
+        "id": "archive:Satyajit",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/Satyajit/Satyajit.mp4",
+        "source_url": "https://archive.org/details/Satyajit",
+        "title": "Satyajit Ray",
+        "description": "a famous filmmaker ['India', 'filmmaking', 'movies', 'stars', 'famous', 'master']",
+        "creator": "antonwithagen",
+        "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "subject": "['India', 'filmmaking', 'movies', 'stars', 'famous', 'master']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 181.139292,
+        "identity_score": 13.0,
+        "archival_signal": 0
+      },
+      "start": 69.28,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The segment features authentic archival footage of filmmaker Satyajit Ray operating a camera as well as clips from his classic films, perfectly illustrating his life and work.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "8a709bebefe22ced611658eeebc91f26209d23d00aaa436af2354cede83de670",
+      "reviewed_at": 1796936739.6177661
+    },
+    {
+      "person": "Satyajit Ray",
+      "source": {
+        "id": "archive:dli.MoI.SatyajitRay_Eng",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/dli.MoI.SatyajitRay_Eng/SatyajitRay_Eng.mp4",
+        "source_url": "https://archive.org/details/dli.MoI.SatyajitRay_Eng",
+        "title": "Satyajit Ray",
+        "description": "From the Government of India, Ministry of Information, Films Division. A biographical film is on Satyajit Ray, one of India's most significant film makers, who also attained international acclaim through his cinematographic creations. ['Persons of Eminence', 'GoI Films', 'Documentary']",
+        "creator": "Ministry of Information, Films Division",
+        "license": "",
+        "subject": "['Persons of Eminence', 'GoI Films', 'Documentary']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 7856.68,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 608.28,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The segment features authentic archival documentary footage showing the renowned filmmaker Satyajit Ray actively directing a scene on set, providing clear and direct historical illustration for a biographical short.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "c3f88cbb0f3370f3d0db2f72ccdab11c31f966cf036dc3c6408c6a66ef8b0ab2",
+      "reviewed_at": 1796936754.4552827
+    },
+    {
+      "person": "Satyajit Ray",
+      "source": {
+        "id": "archive:Satyajit",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/Satyajit/Satyajit.mp4",
+        "source_url": "https://archive.org/details/Satyajit",
+        "title": "Satyajit Ray",
+        "description": "a famous filmmaker ['India', 'filmmaking', 'movies', 'stars', 'famous', 'master']",
+        "creator": "antonwithagen",
+        "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "subject": "['India', 'filmmaking', 'movies', 'stars', 'famous', 'master']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 181.139292,
+        "identity_score": 13.0,
+        "archival_signal": 0
+      },
+      "start": 146.43,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The footage clearly shows Satyajit Ray as a young filmmaker/person in archival moving video, providing excellent biographical illustration for a short about his life.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "fe3d1e7756c5a4e3cd40ea616a1a3394237ba2cbc4e7987c2d5e8e1029792e04",
+      "reviewed_at": 1796936763.5996516
+    },
+    {
+      "person": "Satyajit Ray",
+      "source": {
+        "id": "archive:dli.MoI.SatyajitRay_Eng",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/dli.MoI.SatyajitRay_Eng/SatyajitRay_Eng.mp4",
+        "source_url": "https://archive.org/details/dli.MoI.SatyajitRay_Eng",
+        "title": "Satyajit Ray",
+        "description": "From the Government of India, Ministry of Information, Films Division. A biographical film is on Satyajit Ray, one of India's most significant film makers, who also attained international acclaim through his cinematographic creations. ['Persons of Eminence', 'GoI Films', 'Documentary']",
+        "creator": "Ministry of Information, Films Division",
+        "license": "",
+        "subject": "['Persons of Eminence', 'GoI Films', 'Documentary']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 7856.68,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 2418.13,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The footage clearly shows the biographical subject, Satyajit Ray, seated and participating in an interview/discussion, which serves as excellent archival and biographical illustration for a Short about his life.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "9262009466d65d4f8dc148cb69fd64a4c512ec3f3bb1023d2286ff7daf50e336",
+      "reviewed_at": 1796936775.715413
+    },
+    {
+      "person": "Satyajit Ray",
+      "source": {
+        "id": "archive:Satyajit",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/Satyajit/Satyajit.mp4",
+        "source_url": "https://archive.org/details/Satyajit",
+        "title": "Satyajit Ray",
+        "description": "a famous filmmaker ['India', 'filmmaking', 'movies', 'stars', 'famous', 'master']",
+        "creator": "antonwithagen",
+        "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "subject": "['India', 'filmmaking', 'movies', 'stars', 'famous', 'master']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 181.139292,
+        "identity_score": 13.0,
+        "archival_signal": 0
+      },
+      "start": 172.14,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The footage clearly depicts filmmaker Satyajit Ray sitting at a desk in archival black and white video, perfectly matching the biographical subject and narration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "51184b534e51d4ced322ea6a6f24473569bf68ecf0b44ccdd041f534d33dcfbc",
+      "reviewed_at": 1796936783.2562344
+    },
+    {
+      "person": "Satyajit Ray",
+      "source": {
+        "id": "archive:dli.MoI.SatyajitRay_Eng",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/dli.MoI.SatyajitRay_Eng/SatyajitRay_Eng.mp4",
+        "source_url": "https://archive.org/details/dli.MoI.SatyajitRay_Eng",
+        "title": "Satyajit Ray",
+        "description": "From the Government of India, Ministry of Information, Films Division. A biographical film is on Satyajit Ray, one of India's most significant film makers, who also attained international acclaim through his cinematographic creations. ['Persons of Eminence', 'GoI Films', 'Documentary']",
+        "creator": "Ministry of Information, Films Division",
+        "license": "",
+        "subject": "['Persons of Eminence', 'GoI Films', 'Documentary']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 7856.68,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 3624.7,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The sampled frames clearly show filmmaker Satyajit Ray in archival documentary footage, making it suitable as biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "64ab521cf8a9782fadb9dc47fa01aab5e40d84e885496e51bdd9fd63b2f4875f",
+      "reviewed_at": 1796936792.5375404
+    },
+    {
+      "person": "Satyajit Ray",
+      "source": {
+        "id": "archive:Satyajit",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/Satyajit/Satyajit.mp4",
+        "source_url": "https://archive.org/details/Satyajit",
+        "title": "Satyajit Ray",
+        "description": "a famous filmmaker ['India', 'filmmaking', 'movies', 'stars', 'famous', 'master']",
+        "creator": "antonwithagen",
+        "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "subject": "['India', 'filmmaking', 'movies', 'stars', 'famous', 'master']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 181.139292,
+        "identity_score": 13.0,
+        "archival_signal": 0
+      },
+      "start": 30.71,
+      "length": 8.0,
+      "verification": {
+        "person_visible": false,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8.5,
+        "reason": "Satyajit Ray is not directly visible in the frames, but the video features authentic, high-quality film footage from his iconic cinematic works (such as Charulata and Aparajito), providing direct historical and artistic context of his filmmaking career.",
+        "usage": "direct_event"
+      },
+      "review_key": "3cc048af48c7cae643ef8b2b98e16b2c14ef28c46a90217540d6d0147d3ed702",
+      "reviewed_at": 1796936804.6450539
+    },
+    {
+      "person": "Satyajit Ray",
+      "source": {
+        "id": "archive:dli.MoI.SatyajitRay_Eng",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/dli.MoI.SatyajitRay_Eng/SatyajitRay_Eng.mp4",
+        "source_url": "https://archive.org/details/dli.MoI.SatyajitRay_Eng",
+        "title": "Satyajit Ray",
+        "description": "From the Government of India, Ministry of Information, Films Division. A biographical film is on Satyajit Ray, one of India's most significant film makers, who also attained international acclaim through his cinematographic creations. ['Persons of Eminence', 'GoI Films', 'Documentary']",
+        "creator": "Ministry of Information, Films Division",
+        "license": "",
+        "subject": "['Persons of Eminence', 'GoI Films', 'Documentary']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 7856.68,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 4831.26,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "Satyajit Ray is clearly visible and identifiable throughout all sampled frames in authentic documentary interview footage.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "7f659801727eaa28690fdc7dd748276881c264d931d0cb607eb9e3d5f808d1f6",
+      "reviewed_at": 1796936841.2414682
+    },
+    {
+      "person": "Satyajit Ray",
+      "source": {
+        "id": "archive:Satyajit",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/Satyajit/Satyajit.mp4",
+        "source_url": "https://archive.org/details/Satyajit",
+        "title": "Satyajit Ray",
+        "description": "a famous filmmaker ['India', 'filmmaking', 'movies', 'stars', 'famous', 'master']",
+        "creator": "antonwithagen",
+        "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "subject": "['India', 'filmmaking', 'movies', 'stars', 'famous', 'master']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 181.139292,
+        "identity_score": 13.0,
+        "archival_signal": 0
+      },
+      "start": 43.57,
+      "length": 8.0,
+      "verification": {
+        "person_visible": false,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8.5,
+        "reason": "The sampled frames show scenes from Satyajit Ray's films, including Nayak starring Uttam Kumar. Although Satyajit Ray himself is not visible, the footage materially depicts his famous directorial work as historical context.",
+        "usage": "direct_event"
+      },
+      "review_key": "d4f08a757fac381df54d92c65b19cfc73e1857d5dcdb753355e3674b06fe5214",
+      "reviewed_at": 1796936859.0550115
+    },
+    {
+      "person": "Satyajit Ray",
+      "source": {
+        "id": "archive:dli.MoI.SatyajitRay_Eng",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/dli.MoI.SatyajitRay_Eng/SatyajitRay_Eng.mp4",
+        "source_url": "https://archive.org/details/dli.MoI.SatyajitRay_Eng",
+        "title": "Satyajit Ray",
+        "description": "From the Government of India, Ministry of Information, Films Division. A biographical film is on Satyajit Ray, one of India's most significant film makers, who also attained international acclaim through his cinematographic creations. ['Persons of Eminence', 'GoI Films', 'Documentary']",
+        "creator": "Ministry of Information, Films Division",
+        "license": "",
+        "subject": "['Persons of Eminence', 'GoI Films', 'Documentary']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 7856.68,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 1211.57,
+      "length": 8.0,
+      "verification": {
+        "person_visible": false,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The frames feature scene footage from one of Satyajit Ray's iconic films (from the Apu Trilogy) presented in his biographical documentary. While Ray himself is not on screen, the footage directly represents his cinematic work.",
+        "usage": "direct_event"
+      },
+      "review_key": "d1a349d0ee24089548958ec320b2ce8ab84fc4ad5a0f2c8d644876f9d3167e66",
+      "reviewed_at": 1796936922.8958657
+    },
+    {
+      "person": "Muhammad Ali",
+      "source": {
+        "id": "archive:muhammad-ali-2021",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/muhammad-ali-2021/Muhammad%20Ali%20Round%20One%20-%20The%20Greatest.mp4",
+        "source_url": "https://archive.org/details/muhammad-ali-2021",
+        "title": "Muhammad Ali: a film by Ken Burns, Sarah Burns and David McMahon",
+        "description": "From Florentine Films (The Civil War, The Vietnam War, The West), a four-part, seven and a half hour biography of the greatest sporting figure of the 20th Century. ['documentary', 'biography', 'boxing', 'Muhammad Ali']",
+        "creator": "Ken Burns, Sarah Burns, David McMahon",
+        "license": "",
+        "subject": "['documentary', 'biography', 'boxing', 'Muhammad Ali']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 7765.137615,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/muhammad-ali-2021/Muhammad%20Ali%20Round%201%20-%20The%20Greatest.mp4",
+          "https://archive.org/download/muhammad-ali-2021/Muhammad%20Ali%20Round%20Two%20-%20What%27s%20My%20Name.mp4"
+        ]
+      },
+      "start": 1197.48,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The sampled frames show genuine historical archival footage of young Muhammad Ali clearly visible and centered in the frame.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "22f6a4e2c84c245e88474fcfb0dc8d5eb9de085bfb1375ca780308011012ccaf",
+      "reviewed_at": 1796937234.2905865
+    },
+    {
+      "person": "Muhammad Ali",
+      "source": {
+        "id": "archive:muhammad-ali-2021",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/muhammad-ali-2021/Muhammad%20Ali%20Round%20One%20-%20The%20Greatest.mp4",
+        "source_url": "https://archive.org/details/muhammad-ali-2021",
+        "title": "Muhammad Ali: a film by Ken Burns, Sarah Burns and David McMahon",
+        "description": "From Florentine Films (The Civil War, The Vietnam War, The West), a four-part, seven and a half hour biography of the greatest sporting figure of the 20th Century. ['documentary', 'biography', 'boxing', 'Muhammad Ali']",
+        "creator": "Ken Burns, Sarah Burns, David McMahon",
+        "license": "",
+        "subject": "['documentary', 'biography', 'boxing', 'Muhammad Ali']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 7765.137615,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/muhammad-ali-2021/Muhammad%20Ali%20Round%201%20-%20The%20Greatest.mp4",
+          "https://archive.org/download/muhammad-ali-2021/Muhammad%20Ali%20Round%20Two%20-%20What%27s%20My%20Name.mp4"
+        ]
+      },
+      "start": 2389.97,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The first four frames contain authentic black-and-white archival footage of a young Muhammad Ali training and shadowboxing in a boxing ring, which clearly identifies the subject.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "0201f504fefc2c0bf6fde3c137efe3e89a25ba73509bf86794fa2a0ca64c2547",
+      "reviewed_at": 1796937282.7634184
+    },
+    {
+      "person": "Muhammad Ali",
+      "source": {
+        "id": "archive:muhammad-ali-2021",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/muhammad-ali-2021/Muhammad%20Ali%20Round%20One%20-%20The%20Greatest.mp4",
+        "source_url": "https://archive.org/details/muhammad-ali-2021",
+        "title": "Muhammad Ali: a film by Ken Burns, Sarah Burns and David McMahon",
+        "description": "From Florentine Films (The Civil War, The Vietnam War, The West), a four-part, seven and a half hour biography of the greatest sporting figure of the 20th Century. ['documentary', 'biography', 'boxing', 'Muhammad Ali']",
+        "creator": "Ken Burns, Sarah Burns, David McMahon",
+        "license": "",
+        "subject": "['documentary', 'biography', 'boxing', 'Muhammad Ali']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 7765.137615,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/muhammad-ali-2021/Muhammad%20Ali%20Round%201%20-%20The%20Greatest.mp4",
+          "https://archive.org/download/muhammad-ali-2021/Muhammad%20Ali%20Round%20Two%20-%20What%27s%20My%20Name.mp4"
+        ]
+      },
+      "start": 2986.21,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "Muhammad Ali is clearly identifiable in the first two sampled frames of authentic historical documentary footage.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "2e4c68580dcf87861e11273332dc90413671f700d6645719788ff19a79d12895",
+      "reviewed_at": 1796937314.2517095
+    },
+    {
+      "person": "Muhammad Ali",
+      "source": {
+        "id": "archive:reel-2-1966",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/reel-2-1966/REEL%202%20%271966.mp4",
+        "source_url": "https://archive.org/details/reel-2-1966",
+        "title": "MUHAMMAD ALI WORKOUT/INTERVIEW FROM 1966",
+        "description": "MUHAMMAD ALI TRAINING INTERVIEW ON HIS DIVORCE AND MORE…. muhammad ali joe frazier mike tyson boxing",
+        "creator": "HEFOUNDITRARE",
+        "license": "",
+        "subject": "muhammad ali joe frazier mike tyson boxing",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 98.708333,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/reel-2-1966/REEL%202%20%271966.ia.mp4"
+        ]
+      },
+      "start": 89.71,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The frames show authentic archival interview footage centered on Muhammad Ali speaking, which clearly identifies the subject and fits well within a 9:16 frame format.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "9abca30b84d95237ab38cdcfbfdae503d59a3ceb96d6ec3d9f09e50add5c4073",
+      "reviewed_at": 1796937683.2453141
     }
   ]
 }

@@ -2260,8 +2260,8 @@
       "source_url": "https://archive.org/details/SUKUMARRAY1987DocumentaryBySatyajitRayYouTube360p",
       "person": "Satyajit Ray",
       "start": 5.0,
-      "reason": "The video segment consists entirely of title cards and opening credits text with no actual filmed footage or visual depiction of Satyajit Ray.",
-      "reviewed_at": 1791931463.4393687
+      "reason": "The sampled frames consist entirely of title cards and credits text from a documentary rather than filmed footage or usable historical context.",
+      "reviewed_at": 1796936677.3205504
     },
     "f660fafa5c4c48cd506a96c5": {
       "kind": "segment_rejection",
@@ -2314,8 +2314,8 @@
       "source_url": "https://archive.org/details/aufstx-Essential_Cinema_-_The_Films_of_Satyajit_Ray_Part_1",
       "person": "Satyajit Ray",
       "start": 15.45,
-      "reason": "The footage shows scenes from Satyajit Ray's films (specifically 'Kapurush'), which provides valid biographical illustration for a video about his life and work, even though Satyajit Ray himself is not visible in the frames.",
-      "reviewed_at": 1791931542.523809
+      "reason": "The segment features genuine archival film footage from one of Satyajit Ray's films (featuring actors in character, not Ray himself), which serves as valid biographical illustration for his work as a filmmaker.",
+      "reviewed_at": 1796936732.0601718
     },
     "c14492bf1ed9c27fdc491bd6": {
       "kind": "segment_rejection",
@@ -6851,8 +6851,8 @@
       "source_url": "https://archive.org/details/SUKUMARRAY1987DocumentaryBySatyajitRayYouTube360p",
       "person": "Satyajit Ray",
       "start": 137.08,
-      "reason": "The footage shows archival photographs/portraits of members of Satyajit Ray's family (his grandfather Upendrakishore Ray and relatives) as described in the documentary, serving as biographical illustration rather than depicting Satyajit Ray himself.",
-      "reviewed_at": 1792676078.7213192
+      "reason": "The video segment shows historical photographs of members of Satyajit Ray's family (such as Upendra Kishor Ray Chowdhury and others listed in the subtitles), rather than Satyajit Ray himself. However, it provides genuine historical context about his family background as narrated.",
+      "reviewed_at": 1796936692.726069
     },
     "c34845169bed6b8bdf014f1f": {
       "kind": "segment_rejection",
@@ -6869,8 +6869,8 @@
       "source_url": "https://archive.org/details/aufstx-Essential_Cinema_-_The_Films_of_Satyajit_Ray_Part_2",
       "person": "Satyajit Ray",
       "start": 5.0,
-      "reason": "The footage shows film clips and scenery related to Satyajit Ray's work (specifically scenes from his films like the Apu trilogy/Pather Panchali), but Satyajit Ray himself is not clearly visible in the sampled frames. Therefore, person_visible is false, and usage is biographical_illustration.",
-      "reviewed_at": 1792676138.771436
+      "reason": "The segment shows archival film footage from Satyajit Ray's Apu trilogy, directly illustrating the narration about his films. While Satyajit Ray himself is not visible in the frames (only actors from his films), it qualifies as genuine historical context and film illustration.",
+      "reviewed_at": 1796936709.5070915
     },
     "ce5d0ab83faf39a065a411bc": {
       "kind": "segment_rejection",
@@ -6887,8 +6887,8 @@
       "source_url": "https://archive.org/details/aufstx-Essential_Cinema_-_The_Films_of_Satyajit_Ray_Part_1",
       "person": "Satyajit Ray",
       "start": 5.0,
-      "reason": "The sampled frames show archival film clips and scenes from Satyajit Ray's films, which serve as valid biographical illustration for a video about his life and work, even though Satyajit Ray himself is not visible in the frames.",
-      "reviewed_at": 1792676206.6149285
+      "reason": "The sampled frames contain actual film clips directed by Satyajit Ray, providing valid biographical illustration of his cinematic work, even though the director himself is not visible in the frames.",
+      "reviewed_at": 1796936718.9139552
     },
     "693d2c999f1cb8db0b8d9a3f": {
       "kind": "segment_rejection",
@@ -6941,8 +6941,8 @@
       "source_url": "https://archive.org/details/dli.MoI.SatyajitRay_Eng",
       "person": "Satyajit Ray",
       "start": 5.0,
-      "reason": "The sampled frames show a static certification document title card and subsequent blank/black frames, containing no actual filmed footage of Satyajit Ray or usable historical context.",
-      "reviewed_at": 1792676444.8904028
+      "reason": "The candidate segment consists only of a film certification title card followed by blank black frames, featuring no visible footage or appearance of Satyajit Ray.",
+      "reviewed_at": 1796936906.9991326
     },
     "1c5d05934a94d90dfd49a9b5": {
       "kind": "segment_rejection",
@@ -7607,8 +7607,8 @@
       "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
       "person": "Louis Armstrong",
       "start": 5.0,
-      "reason": "The video clip features archival black-and-white film footage from Paris Blues (1961), showing a crowded jazz club scene with musicians and dancers. However, Louis Armstrong is not clearly identifiable in any of the sampled frames. Therefore, person_visible is false, but it serves as valid biographical illustration for the documentary context.",
-      "reviewed_at": 1792701797.7501643
+      "reason": "The sampled frames show scenes from the film Paris Blues (1961), featuring other actors and musicians (such as Sidney Poitier and Paul Newman), but Louis Armstrong is not visible in any of the five sampled frames.",
+      "reviewed_at": 1796936443.924056
     },
     "48a086311d765b2f2f247baa": {
       "kind": "segment_rejection",
@@ -8292,8 +8292,8 @@
       "source_url": "https://archive.org/details/Mayor_Michael_S._Yenni_welcomes_WWII_veterans_at_the_Louis_Armstrong_International_Airport",
       "person": "Louis Armstrong",
       "start": 5.0,
-      "reason": "The video footage shows modern politicians and events at the Louis Armstrong International Airport, completely unrelated to archival footage illustrating the life of jazz musician Louis Armstrong.",
-      "reviewed_at": 1792785452.2626474
+      "reason": "The video features contemporary footage of local politicians at the Louis Armstrong International Airport and a museum, entirely unrelated to the historical subject Louis Armstrong.",
+      "reviewed_at": 1796936284.365917
     },
     "3faeb280980a4999fec98415": {
       "kind": "segment_rejection",
@@ -8301,8 +8301,8 @@
       "source_url": "https://archive.org/details/Mayor_Michael_S._Yenni_welcomes_WWII_veterans_at_the_Louis_Armstrong_International_Airport",
       "person": "Louis Armstrong",
       "start": 18.47,
-      "reason": "The video features Mayor Michael S. Yenni at the Louis Armstrong International Airport, not Louis Armstrong himself. Louis Armstrong is deceased and not visible in the footage, making it unsuitable for a biographical segment about him.",
-      "reviewed_at": 1792785462.2377079
+      "reason": "The footage shows modern government officials at the Louis Armstrong International Airport, not Louis Armstrong himself. The target person is entirely absent and the video is unrelated to his life.",
+      "reviewed_at": 1796936296.6120217
     },
     "9da0ea80aa58a30677066a8b": {
       "kind": "segment_rejection",
@@ -8328,8 +8328,8 @@
       "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
       "person": "Louis Armstrong",
       "start": 364.83,
-      "reason": "Louis Armstrong is not clearly identifiable or visible in any of the sampled frames (the footage features a crowded club scene and a woman working a cash register, but not Armstrong himself).",
-      "reviewed_at": 1792785664.902479
+      "reason": "The sampled frames show a scene from the film Paris Blues featuring a bartender and a crowd, but Louis Armstrong is not clearly identifiable in any of the frames, making it unsuitable as identity footage for his biography.",
+      "reviewed_at": 1796936458.5290017
     },
     "3b59784b05e0c699e4ef03cd": {
       "kind": "segment_rejection",
@@ -10354,8 +10354,8 @@
       "source_url": "https://archive.org/details/Opera_s_Influence_on_Louis_Armstrong",
       "person": "Louis Armstrong",
       "start": 24.5,
-      "reason": "The video segment features Jon Batiste speaking at the Aspen Ideas Festival, but the named subject of the biography is Louis Armstrong. Therefore, the footage does not show the correct person.",
-      "reviewed_at": 1793383190.8639674
+      "reason": "The video features Jon Batiste speaking at the Aspen Ideas Festival, but the subject of the biography is Louis Armstrong. Therefore, the person visible is not the subject.",
+      "reviewed_at": 1796936243.271662
     },
     "fbf78b42490fab6dbbda04f7": {
       "kind": "segment_rejection",
@@ -10363,8 +10363,8 @@
       "source_url": "https://archive.org/details/Opera_s_Influence_on_Louis_Armstrong",
       "person": "Louis Armstrong",
       "start": 34.26,
-      "reason": "The video features musician Jon Batiste discussing music at a festival, but the narration is about Louis Armstrong. Jon Batiste is not Louis Armstrong, so the person visible does not match the subject of the biography.",
-      "reviewed_at": 1793383196.8558602
+      "reason": "The footage shows Jon Batiste speaking at an event, but the narration is about Louis Armstrong. Therefore, the person visible is not the subject of the biography.",
+      "reviewed_at": 1796936250.6916611
     },
     "0956701f7ceaa7ef740818d7": {
       "kind": "segment_rejection",
@@ -10372,8 +10372,8 @@
       "source_url": "https://archive.org/details/Jon_Batiste_explains_Louis_Armstrong",
       "person": "Louis Armstrong",
       "start": 63.19,
-      "reason": "The video shows Jon Batiste being interviewed about Louis Armstrong, but Louis Armstrong himself is not visible in any of the frames.",
-      "reviewed_at": 1793383204.521204
+      "reason": "The video segment features Jon Batiste discussing Louis Armstrong, but Louis Armstrong is not visible in the footage as the subject is Jon Batiste.",
+      "reviewed_at": 1796936263.9808927
     },
     "efd3e9d04088a9b1a5552e2f": {
       "kind": "segment_rejection",
@@ -10381,8 +10381,8 @@
       "source_url": "https://archive.org/details/Jon_Batiste_explains_Louis_Armstrong",
       "person": "Louis Armstrong",
       "start": 179.57,
-      "reason": "The video features Jon Batiste discussing music at the Aspen Ideas Festival, but Louis Armstrong is neither visible in the frames nor depicted in this modern discussion panel clip.",
-      "reviewed_at": 1793383209.8716097
+      "reason": "The video features Jon Batiste discussing music at the Aspen Ideas Festival, not Louis Armstrong. Louis Armstrong is not visible in any of the frames.",
+      "reviewed_at": 1796936276.2232108
     },
     "6befe885a2f4491def5ee9fd": {
       "kind": "segment_rejection",
@@ -17478,6 +17478,339 @@
       "start": 61.09,
       "reason": "The video shows actual footage of a computer monitor and setup demonstrating the keyset/chord keyboard associated with Douglas Engelbart, but Engelbart himself is not visible in any of the frames. Therefore, person_visible is false and usage is biographical_illustration.",
       "reviewed_at": 1796748835.8781354
+    },
+    "11ae599ba61d2fd7eaa7ae27": {
+      "kind": "segment_rejection",
+      "source_id": "archive:claim-srk-lata-mangeshkar",
+      "source_url": "https://archive.org/details/claim-srk-lata-mangeshkar",
+      "person": "Lata Mangeshkar",
+      "start": 15.97,
+      "reason": "The frames show a screen capture of a Facebook post displaying news broadcast footage of Shah Rukh Khan paying respects at Lata Mangeshkar's funeral. The subject, Lata Mangeshkar, is not visible, and the footage is unusable due to prominent social media interface clutter.",
+      "reviewed_at": 1796935783.6492887
+    },
+    "29c7031cbaf7db46f95d560c": {
+      "kind": "segment_rejection",
+      "source_id": "archive:claim-srk-lata-mangeshkar",
+      "source_url": "https://archive.org/details/claim-srk-lata-mangeshkar",
+      "person": "Lata Mangeshkar",
+      "start": 1.7,
+      "reason": "Lata Mangeshkar is not visible in this footage, which depicts Shah Rukh Khan attending her memorial service. Furthermore, the video is a screen recording of a social media webpage with heavy UI overlays, making it unusable.",
+      "reviewed_at": 1796935814.4820058
+    },
+    "70759da33d05415ac58dc643": {
+      "kind": "segment_rejection",
+      "source_id": "archive:03-lata-75-revised",
+      "source_url": "https://archive.org/details/03-lata-75-revised",
+      "person": "Lata Mangeshkar",
+      "start": 199.25,
+      "reason": "The frames depict actress Madhubala performing 'Pyar Kiya To Darna Kya' in Mughal-e-Azam, for which Lata Mangeshkar provided playback singing. However, Lata Mangeshkar herself is not visible, and the generic narration does not provide the concrete historical context required for contextual footage.",
+      "reviewed_at": 1796935857.2850165
+    },
+    "3d894a3c12655f2c819ff723": {
+      "kind": "segment_rejection",
+      "source_id": "archive:03-lata-75-revised",
+      "source_url": "https://archive.org/details/03-lata-75-revised",
+      "person": "Lata Mangeshkar",
+      "start": 282.49,
+      "reason": "The frames show a film clip (Madhubala and Prithviraj Kapoor in Mughal-e-Azam) featuring a song sung by Lata Mangeshkar as playback singer, but Lata Mangeshkar herself is not visible, nor does the generic narration establish a direct historical event depicted here.",
+      "reviewed_at": 1796935883.4588354
+    },
+    "aa169c122e502e7b86764c31": {
+      "kind": "segment_rejection",
+      "source_id": "archive:lata-mangeshkar-sumiran-02",
+      "source_url": "https://archive.org/details/lata-mangeshkar-sumiran-02",
+      "person": "Lata Mangeshkar",
+      "start": 678.47,
+      "reason": "static frames/no detectable motion",
+      "reviewed_at": 1796935888.5673804
+    },
+    "30207ba3ccff0c510059ac3b": {
+      "kind": "segment_rejection",
+      "source_id": "archive:lata-mangeshkar-sumiran-02",
+      "source_url": "https://archive.org/details/lata-mangeshkar-sumiran-02",
+      "person": "Lata Mangeshkar",
+      "start": 967.1,
+      "reason": "static frames/no detectable motion",
+      "reviewed_at": 1796935892.8016593
+    },
+    "af2dd53523dbf6a31f75be9e": {
+      "kind": "segment_rejection",
+      "source_id": "archive:lata-mangeshkar-sumiran-02",
+      "source_url": "https://archive.org/details/lata-mangeshkar-sumiran-02",
+      "person": "Lata Mangeshkar",
+      "start": 5.0,
+      "reason": "static frames/no detectable motion",
+      "reviewed_at": 1796935896.0710537
+    },
+    "4b2f0427169db81241bf02b3": {
+      "kind": "segment_rejection",
+      "source_id": "archive:lata-mangeshkar-sumiran-02",
+      "source_url": "https://archive.org/details/lata-mangeshkar-sumiran-02",
+      "person": "Lata Mangeshkar",
+      "start": 101.21,
+      "reason": "static frames/no detectable motion",
+      "reviewed_at": 1796935899.912025
+    },
+    "a3716497fc2426704d4155c3": {
+      "kind": "segment_rejection",
+      "source_id": "archive:lata-mangeshkar-sumiran-02",
+      "source_url": "https://archive.org/details/lata-mangeshkar-sumiran-02",
+      "person": "Lata Mangeshkar",
+      "start": 197.42,
+      "reason": "static frames/no detectable motion",
+      "reviewed_at": 1796935903.9461079
+    },
+    "7e2e06c6afa1e17f2b423c74": {
+      "kind": "segment_rejection",
+      "source_id": "archive:lata-mangeshkar-sumiran-02",
+      "source_url": "https://archive.org/details/lata-mangeshkar-sumiran-02",
+      "person": "Lata Mangeshkar",
+      "start": 293.63,
+      "reason": "static frames/no detectable motion",
+      "reviewed_at": 1796935908.062469
+    },
+    "04cd99c6ac74cee0c02df8ad": {
+      "kind": "segment_rejection",
+      "source_id": "archive:lata-mangeshkar-sumiran-02",
+      "source_url": "https://archive.org/details/lata-mangeshkar-sumiran-02",
+      "person": "Lata Mangeshkar",
+      "start": 389.84,
+      "reason": "static frames/no detectable motion",
+      "reviewed_at": 1796935912.98371
+    },
+    "945a06b236e37fe3b2200c65": {
+      "kind": "segment_rejection",
+      "source_id": "archive:lata-mangeshkar-sumiran-02",
+      "source_url": "https://archive.org/details/lata-mangeshkar-sumiran-02",
+      "person": "Lata Mangeshkar",
+      "start": 486.05,
+      "reason": "static frames/no detectable motion",
+      "reviewed_at": 1796935919.1923044
+    },
+    "b131590b597a2c321b495252": {
+      "kind": "segment_rejection",
+      "source_id": "archive:lata-mangeshkar-sumiran-02",
+      "source_url": "https://archive.org/details/lata-mangeshkar-sumiran-02",
+      "person": "Lata Mangeshkar",
+      "start": 582.26,
+      "reason": "static frames/no detectable motion",
+      "reviewed_at": 1796935922.986948
+    },
+    "3a075a672c4e9f1b69fa300f": {
+      "kind": "segment_rejection",
+      "source_id": "archive:lata-mangeshkar-sumiran-02",
+      "source_url": "https://archive.org/details/lata-mangeshkar-sumiran-02",
+      "person": "Lata Mangeshkar",
+      "start": 774.68,
+      "reason": "static frames/no detectable motion",
+      "reviewed_at": 1796935926.8860385
+    },
+    "ec4652642fbbb78506dbfe52": {
+      "kind": "segment_rejection",
+      "source_id": "archive:lata-mangeshkar-sumiran-02",
+      "source_url": "https://archive.org/details/lata-mangeshkar-sumiran-02",
+      "person": "Lata Mangeshkar",
+      "start": 870.89,
+      "reason": "static frames/no detectable motion",
+      "reviewed_at": 1796935931.5253735
+    },
+    "6fa042d4d0a914391427dd54": {
+      "kind": "segment_rejection",
+      "source_id": "archive:lata-mangeshkar-sumiran-02",
+      "source_url": "https://archive.org/details/lata-mangeshkar-sumiran-02",
+      "person": "Lata Mangeshkar",
+      "start": 1063.31,
+      "reason": "static frames/no detectable motion",
+      "reviewed_at": 1796935935.4744327
+    },
+    "96fbb626be758f5b7010e9a6": {
+      "kind": "segment_rejection",
+      "source_id": "archive:lata-mangeshkar-sumiran-02",
+      "source_url": "https://archive.org/details/lata-mangeshkar-sumiran-02",
+      "person": "Lata Mangeshkar",
+      "start": 1159.52,
+      "reason": "static frames/no detectable motion",
+      "reviewed_at": 1796935940.2065291
+    },
+    "6def59dcdd8d25d68a5037ac": {
+      "kind": "segment_rejection",
+      "source_id": "archive:lata-mangeshkar-sumiran-02",
+      "source_url": "https://archive.org/details/lata-mangeshkar-sumiran-02",
+      "person": "Lata Mangeshkar",
+      "start": 1255.73,
+      "reason": "static frames/no detectable motion",
+      "reviewed_at": 1796935944.3190827
+    },
+    "e9340943640a369d3098f0d4": {
+      "kind": "segment_rejection",
+      "source_id": "archive:lata-mangeshkar-on-hindi-film-songs",
+      "source_url": "https://archive.org/details/lata-mangeshkar-on-hindi-film-songs",
+      "person": "Lata Mangeshkar",
+      "start": 1523.5,
+      "reason": "The frames depict an actress in a vintage Hindi film scene rather than playback singer Lata Mangeshkar herself, and do not directly show any specific historical event from her life.",
+      "reviewed_at": 1796935975.4936104
+    },
+    "684e7cf83a549928b8ae86ae": {
+      "kind": "segment_rejection",
+      "source_id": "archive:shree-krishna-bhajans-lata-mangeshkar",
+      "source_url": "https://archive.org/details/shree-krishna-bhajans-lata-mangeshkar",
+      "person": "Lata Mangeshkar",
+      "start": 5341.91,
+      "reason": "blank/near-blank frames",
+      "reviewed_at": 1796936042.8702981
+    },
+    "c8f6fdd88cefe0ed328e15b5": {
+      "kind": "segment_rejection",
+      "source_id": "archive:shree-krishna-bhajans-lata-mangeshkar",
+      "source_url": "https://archive.org/details/shree-krishna-bhajans-lata-mangeshkar",
+      "person": "Lata Mangeshkar",
+      "start": 7629.15,
+      "reason": "blank/near-blank frames",
+      "reviewed_at": 1796936046.313052
+    },
+    "a6aa81ffd006fad0d1060846": {
+      "kind": "segment_rejection",
+      "source_id": "archive:shree-krishna-bhajans-lata-mangeshkar",
+      "source_url": "https://archive.org/details/shree-krishna-bhajans-lata-mangeshkar",
+      "person": "Lata Mangeshkar",
+      "start": 5.0,
+      "reason": "The video segment contains static title card graphics and religious illustrations with text saying 'SHREE KRISHNA BHAJANS'. Lata Mangeshkar is not visible, and the footage is unusable static imagery rather than real filmed archival footage.",
+      "reviewed_at": 1796936053.1589324
+    },
+    "eedb5f214adc6d974fa4385b": {
+      "kind": "segment_rejection",
+      "source_id": "archive:shree-krishna-bhajans-lata-mangeshkar",
+      "source_url": "https://archive.org/details/shree-krishna-bhajans-lata-mangeshkar",
+      "person": "Lata Mangeshkar",
+      "start": 767.42,
+      "reason": "The frames show static religious illustrations and text for 'Shree Krishna Bhajans', completely unrelated to archival or biographical footage of Lata Mangeshkar.",
+      "reviewed_at": 1796936059.573554
+    },
+    "02faf8845612ff59a675c95a": {
+      "kind": "segment_rejection",
+      "source_id": "archive:top-51-lata-mangeshkar-superhit-son-getmp-3.pro",
+      "source_url": "https://archive.org/details/top-51-lata-mangeshkar-superhit-son-getmp-3.pro",
+      "person": "Lata Mangeshkar",
+      "start": 6598.66,
+      "reason": "The footage shows an unidentified actress in a dramatic scene from a music video or film, not Lata Mangeshkar herself.",
+      "reviewed_at": 1796936068.509613
+    },
+    "dc284aed319a666973cb347d": {
+      "kind": "segment_rejection",
+      "source_id": "archive:top-51-lata-mangeshkar-superhit-son-getmp-3.pro",
+      "source_url": "https://archive.org/details/top-51-lata-mangeshkar-superhit-son-getmp-3.pro",
+      "person": "Lata Mangeshkar",
+      "start": 9424.51,
+      "reason": "The footage shows a female actor dancing in a wooded area, but it is not Lata Mangeshkar (who was a playback singer and generally not the actor in such music video scenes, or at least cannot be clearly identified as her in these wide-shot frames). Therefore, person_visible is false.",
+      "reviewed_at": 1796936081.2386968
+    },
+    "4edd506b1a8ae5e82010ce45": {
+      "kind": "segment_rejection",
+      "source_id": "archive:lata-mangeshkar-on-hindi-film-songs",
+      "source_url": "https://archive.org/details/lata-mangeshkar-on-hindi-film-songs",
+      "person": "Lata Mangeshkar",
+      "start": 438.86,
+      "reason": "The footage shows archival musical/dance sequences from a classic Hindi film featuring playback singing by Lata Mangeshkar, providing relevant historical context for her career, although Lata herself is not visually present in the frames.",
+      "reviewed_at": 1796936125.9837518
+    },
+    "87e120da0e2c4779ab00a1b1": {
+      "kind": "segment_rejection",
+      "source_id": "archive:lata-mangeshkar-on-hindi-film-songs",
+      "source_url": "https://archive.org/details/lata-mangeshkar-on-hindi-film-songs",
+      "person": "Lata Mangeshkar",
+      "start": 655.79,
+      "reason": "The footage shows archival black-and-white film clips of an actor/writer working at a desk, but the subject Lata Mangeshkar (a female playback singer) is not visible in the frames. However, it can be used as generic biographical illustration for the era, though relevance is moderate since it does not depict her.",
+      "reviewed_at": 1796936136.2118347
+    },
+    "69e233c8d089bbda4d526b10": {
+      "kind": "segment_rejection",
+      "source_id": "archive:aufstx-Essential_Cinema_-_The_Films_of_Satyajit_Ray_Part_2",
+      "source_url": "https://archive.org/details/aufstx-Essential_Cinema_-_The_Films_of_Satyajit_Ray_Part_2",
+      "person": "Satyajit Ray",
+      "start": 55.55,
+      "reason": "The clip features archival footage related to Indian culture and cinema, but Satyajit Ray is not clearly visible in the sampled frames. It serves as biographical illustration for his life and work.",
+      "reviewed_at": 1796936702.0792048
+    },
+    "38f103b3ddcd9fec27f88e39": {
+      "kind": "segment_rejection",
+      "source_id": "archive:life-is-short-muhammad-ali-speech",
+      "source_url": "https://archive.org/details/life-is-short-muhammad-ali-speech",
+      "person": "Muhammad Ali",
+      "start": 5.0,
+      "reason": "Muhammad Ali is not visible in any of the frames. The video shows generic atmospheric B-roll of London's Tower Bridge and a city street with text overlays, lacking any concrete historical or biographical connection to Muhammad Ali.",
+      "reviewed_at": 1796937126.4332204
+    },
+    "ea25866d4066b83dc5218eb3": {
+      "kind": "segment_rejection",
+      "source_id": "archive:life-is-short-muhammad-ali-speech",
+      "source_url": "https://archive.org/details/life-is-short-muhammad-ali-speech",
+      "person": "Muhammad Ali",
+      "start": 14.52,
+      "reason": "The frames consist of generic stock B-roll footage (city street, subway interior, sleeping child, watching TV, crowd) with text overlays. Muhammad Ali is not visible, and the footage does not depict a specific historical event or context related to his life.",
+      "reviewed_at": 1796937139.542832
+    },
+    "6774d160764290a1ee5f9b24": {
+      "kind": "segment_rejection",
+      "source_id": "archive:reel-5-1967",
+      "source_url": "https://archive.org/details/reel-5-1967",
+      "person": "Muhammad Ali",
+      "start": 5.0,
+      "reason": "The sampled frames depict Joe Louis speaking rather than Muhammad Ali. While the metadata indicates he is discussing Ali, metadata alone cannot establish concrete visual historical context without on-screen textual or event context, so the clip is not usable.",
+      "reviewed_at": 1796937164.4302886
+    },
+    "d769fd60bf5d297cac872ce0": {
+      "kind": "segment_rejection",
+      "source_id": "archive:reel-5-1967",
+      "source_url": "https://archive.org/details/reel-5-1967",
+      "person": "Muhammad Ali",
+      "start": 18.2,
+      "reason": "The named target Muhammad Ali is not visible in any of the frames; instead, boxer Joe Louis is shown speaking in an interview setting. Since metadata naming the subject alone is insufficient to establish direct historical context without visual proof or captions, the clip is not usable.",
+      "reviewed_at": 1796937184.2341824
+    },
+    "4be281e3cbde71a2631f215b": {
+      "kind": "segment_rejection",
+      "source_id": "archive:jinnahs-speech-you-must-listen._202205",
+      "source_url": "https://archive.org/details/jinnahs-speech-you-must-listen._202205",
+      "person": "Muhammad Ali",
+      "start": 5.0,
+      "reason": "The frames consist almost entirely of a black screen with subtitle text regarding Muhammad Ali Jinnah's speeches, which is both visually unusable and completely irrelevant to boxer Muhammad Ali.",
+      "reviewed_at": 1796937201.6579702
+    },
+    "8c030771aca314e63559fbab": {
+      "kind": "segment_rejection",
+      "source_id": "archive:jinnahs-speech-you-must-listen._202205",
+      "source_url": "https://archive.org/details/jinnahs-speech-you-must-listen._202205",
+      "person": "Muhammad Ali",
+      "start": 25.59,
+      "reason": "The sampled frames depict a static graphic card with text reading 'Pakistan Day 14th August' rather than real filmed footage, and the target person is not visible.",
+      "reviewed_at": 1796937209.4830656
+    },
+    "159b31157adfdb36618acb87": {
+      "kind": "segment_rejection",
+      "source_id": "archive:muhammad-ali-2021",
+      "source_url": "https://archive.org/details/muhammad-ali-2021",
+      "person": "Muhammad Ali",
+      "start": 1793.72,
+      "reason": "Muhammad Ali (Cassius Clay) is clearly visible holding his Olympic medal in the first frame, but frames 2 through 5 show footage of an early 20th-century boxing match from a completely different era. The clip is not properly trimmed to the segment where the subject appears.",
+      "reviewed_at": 1796937277.9487898
+    },
+    "8f8e08d243c85688e4c35cd4": {
+      "kind": "segment_rejection",
+      "source_id": "archive:muhammad-ali-2021",
+      "source_url": "https://archive.org/details/muhammad-ali-2021",
+      "person": "Muhammad Ali",
+      "start": 3582.45,
+      "reason": "The sampled frames present a static photograph of an audience rather than moving video footage, and Muhammad Ali is not present.",
+      "reviewed_at": 1796937406.9447997
+    },
+    "820243b365e99731a406344a": {
+      "kind": "segment_rejection",
+      "source_id": "archive:muhammad-ali-2021",
+      "source_url": "https://archive.org/details/muhammad-ali-2021",
+      "person": "Muhammad Ali",
+      "start": 4774.93,
+      "reason": "The frames show a static photograph with camera motion (pan/zoom) rather than actual moving video footage, and named subject Muhammad Ali is not clearly identifiable.",
+      "reviewed_at": 1796937433.3084047
     }
   }
 }

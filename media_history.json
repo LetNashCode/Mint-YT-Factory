@@ -25209,6 +25209,116 @@
       "shot": 2,
       "query": "metal utensils calling cutlery pristine spoon",
       "recorded_at": 1796877169
+    },
+    {
+      "asset_key": "pexels:video:7876234",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/7876234/7876234-hd_1366_720_25fps.mp4",
+      "scene": 1,
+      "shot": 1,
+      "query": "rubber gloves nothing humbles human dignity",
+      "recorded_at": 1796907161
+    },
+    {
+      "asset_key": "pexels:video:4009991",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/4009991/4009991-hd_1280_720_30fps.mp4",
+      "scene": 1,
+      "shot": 2,
+      "query": "rubber gloves quite like fighting",
+      "recorded_at": 1796907164
+    },
+    {
+      "asset_key": "pexels:video:7423532",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/7423532/7423532-hd_1280_720_30fps.mp4",
+      "scene": 2,
+      "shot": 1,
+      "query": "rubber gloves you peel them off",
+      "recorded_at": 1796907166
+    },
+    {
+      "asset_key": "pexels:video:7767327",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/7767327/7767327-hd_720_1366_25fps.mp4",
+      "scene": 2,
+      "shot": 2,
+      "query": "rubber gloves five minutes later interior",
+      "recorded_at": 1796907169
+    },
+    {
+      "asset_key": "pexels:video:5592507",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/5592507/5592507-hd_1280_720_24fps.mp4",
+      "scene": 3,
+      "shot": 1,
+      "query": "rubber gloves you have accidentally created",
+      "recorded_at": 1796907172
+    },
+    {
+      "asset_key": "pexels:video:1793366",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/1793366/1793366-hd_1280_720_30fps.mp4",
+      "scene": 3,
+      "shot": 2,
+      "query": "rubber gloves pulling your hand out",
+      "recorded_at": 1796907174
+    },
+    {
+      "asset_key": "pexels:video:7565399",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/7565399/7565399-hd_1280_720_50fps.mp4",
+      "scene": 4,
+      "shot": 1,
+      "query": "rubber gloves once flexible walls",
+      "recorded_at": 1796907178
+    },
+    {
+      "asset_key": "pexels:video:6843714",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/6843714/6843714-hd_720_1280_50fps.mp4",
+      "scene": 4,
+      "shot": 2,
+      "query": "rubber gloves atmospheric pressure clamps them",
+      "recorded_at": 1796907180
+    },
+    {
+      "asset_key": "pexels:video:10573421",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/10573421/10573421-hd_1366_720_25fps.mp4",
+      "scene": 5,
+      "shot": 1,
+      "query": "rubber gloves you thought was poor",
+      "recorded_at": 1796907183
+    },
+    {
+      "asset_key": "pexels:video:7006043",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/7006043/7006043-hd_1280_720_24fps.mp4",
+      "scene": 5,
+      "shot": 2,
+      "query": "rubber gloves invisible air muscle winning",
+      "recorded_at": 1796907189
+    },
+    {
+      "asset_key": "pexels:video:5973876",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/5973876/5973876-hd_720_1280_30fps.mp4",
+      "scene": 6,
+      "shot": 2,
+      "query": "rubber gloves defeat vacuum before defeats",
+      "recorded_at": 1796907196
     }
   ]
 }

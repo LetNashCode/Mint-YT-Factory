@@ -1,11 +1,5 @@
 [
   {
-    "workdir": "output/1791136168",
-    "video_id": "vLmKGTYHkwY",
-    "topic": "Why does rubber smell",
-    "completed_at": 1791137744
-  },
-  {
     "workdir": "output/1791162562",
     "video_id": "6VfQRi2A2aA",
     "topic": "Why do plastic containers absorb smells",
@@ -598,5 +592,11 @@
     "video_id": "jp9Le9WLi-o",
     "topic": "Why do metal utensils taste metallic",
     "completed_at": 1796877879
+  },
+  {
+    "workdir": "output/1796907036",
+    "video_id": "QW9tbe8X6HQ",
+    "topic": "Why do rubber gloves stick inside",
+    "completed_at": 1796908560
   }
 ]

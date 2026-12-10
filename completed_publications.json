@@ -1,11 +1,5 @@
 [
   {
-    "workdir": "output/1791120159",
-    "video_id": "KLiJjAmDBq0",
-    "topic": "Why does mustard stain",
-    "completed_at": 1791121694
-  },
-  {
     "workdir": "output/1791136168",
     "video_id": "vLmKGTYHkwY",
     "topic": "Why does rubber smell",
@@ -598,5 +592,11 @@
     "video_id": "KHKsDYROuxY",
     "topic": "Why do apples squeak when washed",
     "completed_at": 1796809500
+  },
+  {
+    "workdir": "output/1796877069",
+    "video_id": "jp9Le9WLi-o",
+    "topic": "Why do metal utensils taste metallic",
+    "completed_at": 1796877879
   }
 ]

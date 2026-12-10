@@ -3480,18 +3480,6 @@
     "published_at": 1791413984
   },
   {
-    "topic": "Why cut apples turn brown so fast",
-    "normalized": "why cut apples turn brown so fast",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1796775424,
-    "recorded_at": 1796775424,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
     "topic": "Why do apples squeak when washed",
     "normalized": "why do apples squeak when washed",
     "workflow": "publish",
@@ -3510,6 +3498,18 @@
     "status": "reserved",
     "reserved_at": 1796856206,
     "recorded_at": 1796856206,
+    "metadata": {
+      "source": "publish_topic_selector",
+      "attempt": 1
+    }
+  },
+  {
+    "topic": "Why do metal utensils taste metallic",
+    "normalized": "why do metal utensils taste metallic",
+    "workflow": "publish",
+    "status": "reserved",
+    "reserved_at": 1796877010,
+    "recorded_at": 1796877010,
     "metadata": {
       "source": "publish_topic_selector",
       "attempt": 1

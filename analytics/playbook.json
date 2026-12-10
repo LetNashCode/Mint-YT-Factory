@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T23:17:58.959721+00:00",
-  "video_count": 247,
+  "generated_at": "2026-12-10T04:44:44.255662+00:00",
+  "video_count": 248,
   "learning_sample_size": 215,
   "learning_ready": true,
   "metrics_available": true,
@@ -48,7 +48,7 @@
     "Why do apples squeak when polished",
     "belonging: Hearing the exact unique creak of the screen door at your grandparents' back porch that signals someone walking in with groceries after a long drive."
   ],
-  "used_topic_count": 247,
+  "used_topic_count": 248,
   "rules": [
     "Learn combinations, not templates; never copy winning topics literally.",
     "Only repeated creative evidence with n>=2 is considered a proven pattern.",

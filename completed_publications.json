@@ -1,11 +1,5 @@
 [
   {
-    "workdir": "output/1791187705",
-    "video_id": "X2r5y1kQdr8",
-    "topic": "Why do ceramic mugs clink",
-    "completed_at": 1791189065
-  },
-  {
     "workdir": "output/1791288856",
     "video_id": "WPNTROe0EoE",
     "topic": "Why do toothpaste tubes wrinkle",
@@ -598,5 +592,11 @@
     "video_id": "osShGBDLPkc",
     "topic": "Why measuring spoons nest so tightly together",
     "completed_at": 1796950290
+  },
+  {
+    "workdir": "output/1796971639",
+    "video_id": "FV4ex7A53ZQ",
+    "topic": "Why do sliding doors jam midway",
+    "completed_at": 1796973078
   }
 ]

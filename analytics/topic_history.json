@@ -3480,18 +3480,6 @@
     "published_at": 1791413984
   },
   {
-    "topic": "Why do rubber gloves stick inside",
-    "normalized": "why do rubber gloves stick inside",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1796907020,
-    "recorded_at": 1796907020,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
     "topic": "Why measuring spoons nest so tightly together",
     "normalized": "why measuring spoons nest so tightly together",
     "workflow": "publish",
@@ -3510,6 +3498,18 @@
     "status": "reserved",
     "reserved_at": 1796971584,
     "recorded_at": 1796971584,
+    "metadata": {
+      "source": "publish_topic_selector",
+      "attempt": 1
+    }
+  },
+  {
+    "topic": "Why do fingers wrinkle",
+    "normalized": "why do fingers wrinkle",
+    "workflow": "publish",
+    "status": "reserved",
+    "reserved_at": 1796995905,
+    "recorded_at": 1796995905,
     "metadata": {
       "source": "publish_topic_selector",
       "attempt": 1

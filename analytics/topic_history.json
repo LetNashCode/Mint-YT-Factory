@@ -3480,18 +3480,6 @@
     "published_at": 1791413984
   },
   {
-    "topic": "Why do candle wicks crackle while burning",
-    "normalized": "why do candle wicks crackle while burning",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1796856206,
-    "recorded_at": 1796856206,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
     "topic": "Why do metal utensils taste metallic",
     "normalized": "why do metal utensils taste metallic",
     "workflow": "publish",
@@ -3510,6 +3498,18 @@
     "status": "reserved",
     "reserved_at": 1796907020,
     "recorded_at": 1796907020,
+    "metadata": {
+      "source": "publish_topic_selector",
+      "attempt": 1
+    }
+  },
+  {
+    "topic": "Why measuring spoons nest so tightly together",
+    "normalized": "why measuring spoons nest so tightly together",
+    "workflow": "publish",
+    "status": "reserved",
+    "reserved_at": 1796949201,
+    "recorded_at": 1796949201,
     "metadata": {
       "source": "publish_topic_selector",
       "attempt": 1

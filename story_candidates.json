@@ -1,18 +1,5 @@
 [
   {
-    "format": "one_decision",
-    "person": "Jonas Salk",
-    "premise": "Rather than patenting the polio vaccine to secure personal fortune, a virologist chose to make it accessible to everyone.",
-    "hook": "When asked who owned the patent to his revolutionary vaccine, he replied: 'Could you patent the sun?'",
-    "key_facts": [
-      "Developed the inactivated polio vaccine using formal virus strains grown in monkey kidney cells.",
-      "Announced the successful field trial results involving 1.8 million children on April 12, 1955.",
-      "Chose not to patent the formulation, forfeiting an estimated billions in commercial royalties.",
-      "Founded the Salk Institute for Biological Studies in La Jolla, California, in 1960."
-    ],
-    "source": "gemini_original"
-  },
-  {
     "format": "impossible_odds",
     "person": "Chuck Yeager",
     "premise": "A test pilot secretly strapped into an experimental rocket plane with two broken ribs to chase the sound barrier.",
@@ -191,19 +178,6 @@
       "Kept his change of destination secret from his financial backers and crew until reaching Madeira in 1910",
       "Established his base camp at the Bay of Whales, relying on expert dog-sledding teams",
       "Reached the South Pole on December 14, 1911, five weeks ahead of Robert Falcon Scott"
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "rise_from_nothing",
-    "person": "Bessie Coleman",
-    "premise": "A Chicago manicurist denied entry to every American aviation school learns a new language to travel abroad and become a licensed pilot.",
-    "hook": "Every flight school in America barred her at the door, so she learned French at night and took a boat to Paris.",
-    "key_facts": [
-      "Worked as a manicurist in a South Side Chicago barbershop while dreaming of flying",
-      "Learned French at night school after every US aviation institution refused her admission",
-      "Earned an international pilot license from the Fédération Aéronautique Internationale in France in 1921",
-      "Became the first African American and Native American woman to hold an international pilot license"
     ],
     "source": "gemini_original"
   },

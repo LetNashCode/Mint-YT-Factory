@@ -17919,6 +17919,96 @@
       "start": 19.67,
       "reason": "The frames consist entirely of still photographs (slideshow) rather than real moving film footage, which violates the requirement for actual filmed footage.",
       "reviewed_at": 1796962987.3386128
+    },
+    "55ffa290857af4a3b6780b26": {
+      "kind": "segment_rejection",
+      "source_id": "archive:colbca-Women_s_History_Month_Spotlight_-_Bessie_Coleman",
+      "source_url": "https://archive.org/details/colbca-Women_s_History_Month_Spotlight_-_Bessie_Coleman",
+      "person": "Bessie Coleman",
+      "start": 2.59,
+      "reason": "The video consists of title cards and a static photograph displayed on an informational graphic card rather than actual filmed footage.",
+      "reviewed_at": 1797025981.5248897
+    },
+    "d19693934481ab0da0728874": {
+      "kind": "segment_rejection",
+      "source_id": "archive:cccomd-Bessie_Coleman",
+      "source_url": "https://archive.org/details/cccomd-Bessie_Coleman",
+      "person": "Bessie Coleman",
+      "start": 3.33,
+      "reason": "The segment consists of title card graphics transitioning into a montage of static photographs rather than genuine filmed moving footage.",
+      "reviewed_at": 1797026005.689186
+    },
+    "966d459dfbfbe902d673c349": {
+      "kind": "segment_rejection",
+      "source_id": "archive:cccomd-Bessie_Coleman",
+      "source_url": "https://archive.org/details/cccomd-Bessie_Coleman",
+      "person": "Bessie Coleman",
+      "start": 12.98,
+      "reason": "The candidate segment consists of a slideshow and motion graphics displaying static archival photographs rather than real filmed footage.",
+      "reviewed_at": 1797026051.710775
+    },
+    "f949599d822528eef201b7d4": {
+      "kind": "segment_rejection",
+      "source_id": "archive:desotx-The_Unsung_Bessie_Coleman_Black_History_Month",
+      "source_url": "https://archive.org/details/desotx-The_Unsung_Bessie_Coleman_Black_History_Month",
+      "person": "Bessie Coleman",
+      "start": 5.0,
+      "reason": "The candidate video consists of a slideshow of static photographs and graphic overlays rather than genuine filmed moving footage.",
+      "reviewed_at": 1797026089.4806101
+    },
+    "aed0595bedd9b031e05aba3e": {
+      "kind": "segment_rejection",
+      "source_id": "archive:desotx-The_Unsung_Bessie_Coleman_Black_History_Month",
+      "source_url": "https://archive.org/details/desotx-The_Unsung_Bessie_Coleman_Black_History_Month",
+      "person": "Bessie Coleman",
+      "start": 14.41,
+      "reason": "The segment is a motion graphics slideshow of static photographs and newspaper clippings rather than genuine archival filmed motion footage.",
+      "reviewed_at": 1797026111.5281153
+    },
+    "cbe06c6e05b97d2abb9525c6": {
+      "kind": "segment_rejection",
+      "source_id": "archive:btvin-Bessie_Coleman_An_American_Aviator",
+      "source_url": "https://archive.org/details/btvin-Bessie_Coleman_An_American_Aviator",
+      "person": "Bessie Coleman",
+      "start": 5.0,
+      "reason": "The candidate segment consists of static photographs, title cards, and blank black frames rather than actual moving footage.",
+      "reviewed_at": 1797026251.3687828
+    },
+    "da4d61dbc24198e514b277a6": {
+      "kind": "segment_rejection",
+      "source_id": "archive:btvin-Bessie_Coleman_An_American_Aviator",
+      "source_url": "https://archive.org/details/btvin-Bessie_Coleman_An_American_Aviator",
+      "person": "Bessie Coleman",
+      "start": 18.17,
+      "reason": "The segment consists of static photographs and title/quote cards rather than genuine historical motion picture footage.",
+      "reviewed_at": 1797026332.8789368
+    },
+    "f9e903835da37fa006428630": {
+      "kind": "segment_rejection",
+      "source_id": "archive:Black_History_Month_Moment_-_Jazmin_Byers_Simpson_presents_Bessie_Coleman",
+      "source_url": "https://archive.org/details/Black_History_Month_Moment_-_Jazmin_Byers_Simpson_presents_Bessie_Coleman",
+      "person": "Bessie Coleman",
+      "start": 5.0,
+      "reason": "The frames depict modern presenter Jazmin Byers-Simpson rather than archival footage or historical depictions of Bessie Coleman.",
+      "reviewed_at": 1797026378.45481
+    },
+    "bc0ce6106e91d1292e320d87": {
+      "kind": "segment_rejection",
+      "source_id": "archive:Black_History_Month_Moment_-_Jazmin_Byers_Simpson_presents_Bessie_Coleman",
+      "source_url": "https://archive.org/details/Black_History_Month_Moment_-_Jazmin_Byers_Simpson_presents_Bessie_Coleman",
+      "person": "Bessie Coleman",
+      "start": 20.49,
+      "reason": "The frames show a modern presenter speaking in a studio rather than Bessie Coleman or archival historical footage of her life.",
+      "reviewed_at": 1797026410.6092052
+    },
+    "eec3ab4f6504f1c19cf768d6": {
+      "kind": "segment_rejection",
+      "source_id": "archive:btvin-Bessie_Coleman_the_American_Aviator",
+      "source_url": "https://archive.org/details/btvin-Bessie_Coleman_the_American_Aviator",
+      "person": "Bessie Coleman",
+      "start": 42.5,
+      "reason": "The video consists of static archival photographs in a slideshow format rather than filmed motion footage, which is explicitly disqualified.",
+      "reviewed_at": 1797026456.814082
     }
   }
 }

@@ -1,20 +1,6 @@
 {
-  "status": "complete",
-  "video_id": "99no4UIcXGc",
-  "youtube_url": "https://www.youtube.com/shorts/99no4UIcXGc",
-  "platforms": {
-    "youtube": {
-      "status": "published",
-      "video_id": "99no4UIcXGc"
-    },
-    "instagram": {
-      "status": "published",
-      "media_id": "17876278365647227",
-      "container_id": "18511245124097136"
-    },
-    "facebook": {
-      "status": "published",
-      "video_id": "1182988987751801"
-    }
-  }
+  "status": "deferred",
+  "video_id": "",
+  "youtube_url": "",
+  "reason": "Gemini daily/project quota is exhausted; no final video was created or uploaded."
 }

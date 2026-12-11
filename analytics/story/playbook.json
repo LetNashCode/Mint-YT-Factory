@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T04:43:05.293561+00:00",
+  "generated_at": "2026-12-11T22:01:04.859612+00:00",
   "video_count": 53,
   "learning_sample_size": 37,
   "learning_ready": true,
@@ -17,7 +17,7 @@
   "weak_patterns": [
     {
       "pattern": "hook_type:curiosity_claim_hook + story_format:seven_scene_story + payoff_position:mid + explanation_position:mid + script_length:short + narration_pace:natural",
-      "score": 21.317,
+      "score": 21.316,
       "sample_size": 10
     }
   ],

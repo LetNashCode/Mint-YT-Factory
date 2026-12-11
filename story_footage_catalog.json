@@ -2,378 +2,6 @@
   "schema_version": 1,
   "segments": [
     {
-      "person": "Chadwick Boseman",
-      "source": {
-        "id": "archive:twitter-1299759741779030016",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/twitter-1299759741779030016/1299759741779030016.mp4",
-        "source_url": "https://archive.org/details/twitter-1299759741779030016",
-        "title": "Kamala Harris - During his commencement speech at our beloved Howard, my friend Chadwick Boseman said, \"press on with pride and press on with purpose.” In his name, let’s keep fighting.",
-        "description": "During his commencement speech at our beloved Howard, my friend Chadwick Boseman said, \"press on with pride and press on with purpose.” In his name, let’s keep fighting. https://t.co/HU8Q6yQaJ4 Source: https://twitter.com/KamalaHarris/status/1299759741779030016 Uploader: Kamala Harris ['Twitter', 'video']",
-        "creator": "Kamala Harris",
-        "license": "",
-        "subject": "['Twitter', 'video']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 503.769933,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 155.7,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The footage features Chadwick Boseman giving a speech at Howard University, matching the biographical illustration requirement with clear visibility of the subject and good quality despite minor text overlays.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "603ddad2e99e5a286718cd526e31293597e39e75e29f34fa4bc788141731d105",
-      "reviewed_at": 1793217261.1485448
-    },
-    {
-      "person": "Chadwick Boseman",
-      "source": {
-        "id": "archive:twitter-1299759741779030016",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/twitter-1299759741779030016/1299759741779030016.mp4",
-        "source_url": "https://archive.org/details/twitter-1299759741779030016",
-        "title": "Kamala Harris - During his commencement speech at our beloved Howard, my friend Chadwick Boseman said, \"press on with pride and press on with purpose.” In his name, let’s keep fighting.",
-        "description": "During his commencement speech at our beloved Howard, my friend Chadwick Boseman said, \"press on with pride and press on with purpose.” In his name, let’s keep fighting. https://t.co/HU8Q6yQaJ4 Source: https://twitter.com/KamalaHarris/status/1299759741779030016 Uploader: Kamala Harris ['Twitter', 'video']",
-        "creator": "Kamala Harris",
-        "license": "",
-        "subject": "['Twitter', 'video']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 503.769933,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 193.37,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The footage clearly features Chadwick Boseman speaking at a commencement podium, directly illustrating his life and public appearances with high visual quality.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "293283b62a494b1c3bb8845f16d3edebe235db3539ccab46bac16d2b21ba277d",
-      "reviewed_at": 1793217285.1874633
-    },
-    {
-      "person": "Chadwick Boseman",
-      "source": {
-        "id": "archive:twitter-1299759741779030016",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/twitter-1299759741779030016/1299759741779030016.mp4",
-        "source_url": "https://archive.org/details/twitter-1299759741779030016",
-        "title": "Kamala Harris - During his commencement speech at our beloved Howard, my friend Chadwick Boseman said, \"press on with pride and press on with purpose.” In his name, let’s keep fighting.",
-        "description": "During his commencement speech at our beloved Howard, my friend Chadwick Boseman said, \"press on with pride and press on with purpose.” In his name, let’s keep fighting. https://t.co/HU8Q6yQaJ4 Source: https://twitter.com/KamalaHarris/status/1299759741779030016 Uploader: Kamala Harris ['Twitter', 'video']",
-        "creator": "Kamala Harris",
-        "license": "",
-        "subject": "['Twitter', 'video']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 503.769933,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 231.05,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The sampled frames clearly feature Chadwick Boseman giving a commencement speech, perfectly matching the biographical subject and providing genuine archival video footage.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "24c4850e43768341b13df0dbec42cf3f6cbad2d9d3bb90969569daa85bc80505",
-      "reviewed_at": 1793217294.3651357
-    },
-    {
-      "person": "Chadwick Boseman",
-      "source": {
-        "id": "archive:twitter-1299759741779030016",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/twitter-1299759741779030016/1299759741779030016.mp4",
-        "source_url": "https://archive.org/details/twitter-1299759741779030016",
-        "title": "Kamala Harris - During his commencement speech at our beloved Howard, my friend Chadwick Boseman said, \"press on with pride and press on with purpose.” In his name, let’s keep fighting.",
-        "description": "During his commencement speech at our beloved Howard, my friend Chadwick Boseman said, \"press on with pride and press on with purpose.” In his name, let’s keep fighting. https://t.co/HU8Q6yQaJ4 Source: https://twitter.com/KamalaHarris/status/1299759741779030016 Uploader: Kamala Harris ['Twitter', 'video']",
-        "creator": "Kamala Harris",
-        "license": "",
-        "subject": "['Twitter', 'video']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 503.769933,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 306.4,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The video features real archival footage of Chadwick Boseman speaking, clearly identifiable throughout the frames, directly illustrating his life and public appearances.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "be517f9d2f2abba82c9f609fe258e89e4599febff901c7ee3ffd796508106f86",
-      "reviewed_at": 1793217354.36915
-    },
-    {
-      "person": "Chadwick Boseman",
-      "source": {
-        "id": "archive:twitter-1299759741779030016",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/twitter-1299759741779030016/1299759741779030016.mp4",
-        "source_url": "https://archive.org/details/twitter-1299759741779030016",
-        "title": "Kamala Harris - During his commencement speech at our beloved Howard, my friend Chadwick Boseman said, \"press on with pride and press on with purpose.” In his name, let’s keep fighting.",
-        "description": "During his commencement speech at our beloved Howard, my friend Chadwick Boseman said, \"press on with pride and press on with purpose.” In his name, let’s keep fighting. https://t.co/HU8Q6yQaJ4 Source: https://twitter.com/KamalaHarris/status/1299759741779030016 Uploader: Kamala Harris ['Twitter', 'video']",
-        "creator": "Kamala Harris",
-        "license": "",
-        "subject": "['Twitter', 'video']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 503.769933,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 344.07,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video features real archival footage of Chadwick Boseman delivering a commencement speech, making it highly relevant and usable for his biography.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "39f72800ca12d26cb2031c446303023bd76d3d1a8c857919abe6f72ecf470e36",
-      "reviewed_at": 1793217401.4096053
-    },
-    {
-      "person": "Chadwick Boseman",
-      "source": {
-        "id": "archive:twitter-1299759741779030016",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/twitter-1299759741779030016/1299759741779030016.mp4",
-        "source_url": "https://archive.org/details/twitter-1299759741779030016",
-        "title": "Kamala Harris - During his commencement speech at our beloved Howard, my friend Chadwick Boseman said, \"press on with pride and press on with purpose.” In his name, let’s keep fighting.",
-        "description": "During his commencement speech at our beloved Howard, my friend Chadwick Boseman said, \"press on with pride and press on with purpose.” In his name, let’s keep fighting. https://t.co/HU8Q6yQaJ4 Source: https://twitter.com/KamalaHarris/status/1299759741779030016 Uploader: Kamala Harris ['Twitter', 'video']",
-        "creator": "Kamala Harris",
-        "license": "",
-        "subject": "['Twitter', 'video']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 503.769933,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 381.75,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video features real archival footage of Chadwick Boseman speaking at a commencement ceremony, making it highly relevant and usable as biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "bdb1eaf6a369880101df24b91a6a1c9720d66f74b60283013ae914bcb926f19c",
-      "reviewed_at": 1793217412.2808862
-    },
-    {
-      "person": "Chadwick Boseman",
-      "source": {
-        "id": "archive:twitter-1299759741779030016",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/twitter-1299759741779030016/1299759741779030016.mp4",
-        "source_url": "https://archive.org/details/twitter-1299759741779030016",
-        "title": "Kamala Harris - During his commencement speech at our beloved Howard, my friend Chadwick Boseman said, \"press on with pride and press on with purpose.” In his name, let’s keep fighting.",
-        "description": "During his commencement speech at our beloved Howard, my friend Chadwick Boseman said, \"press on with pride and press on with purpose.” In his name, let’s keep fighting. https://t.co/HU8Q6yQaJ4 Source: https://twitter.com/KamalaHarris/status/1299759741779030016 Uploader: Kamala Harris ['Twitter', 'video']",
-        "creator": "Kamala Harris",
-        "license": "",
-        "subject": "['Twitter', 'video']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 503.769933,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 419.42,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The video segment features real archival footage of Chadwick Boseman speaking at Howard University, with him clearly identifiable in the first three sampled frames, making it directly relevant biographical illustration footage.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "f098d90bc76adebced1902a9f7d315c61f02d7df50ab1a2258a846f8def5a8de",
-      "reviewed_at": 1793217419.4752884
-    },
-    {
-      "person": "M. S. Dhoni",
-      "source": {
-        "id": "archive:Www.TamilMv.OrgM.S.Dhoni2016TamilBRRip720pX264DD5.12.5GBESub.mkv1",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/Www.TamilMv.OrgM.S.Dhoni2016TamilBRRip720pX264DD5.12.5GBESub.mkv1/www.TamilMv.Org%20-%20M.S.%20Dhoni%20%282016%29%20Tamil%20BR-Rip%20-%20720p%20-%20x264%20-%20DD5.1%20-%202.5GB%20-%20ESub.mp4",
-        "source_url": "https://archive.org/details/Www.TamilMv.OrgM.S.Dhoni2016TamilBRRip720pX264DD5.12.5GBESub.mkv1",
-        "title": "Www. Tamil Mv. Org M. S. Dhoni ( 2016) Tamil BR Rip 720p X 264 DD 5.1 2.5 GB ESub.mkv ( 1)",
-        "description": "22 22",
-        "creator": "",
-        "license": "",
-        "subject": "22",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 11080.541667,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 8517.72,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6,
-        "reason": "The segment shows real archival/filmed footage depicting M.S. Dhoni playing cricket in the first two frames, followed by narrative/contextual scenes from a biographical film, making it useful as biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "82bf4a44cc4878cf3ff6bd493d57700f56978b6afc1f5d2d9fc0ed5674c77d50",
-      "reviewed_at": 1793218202.9370072
-    },
-    {
-      "person": "M. S. Dhoni",
-      "source": {
-        "id": "archive:Www.TamilMv.OrgM.S.Dhoni2016TamilBRRip720pX264DD5.12.5GBESub.mkv1",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/Www.TamilMv.OrgM.S.Dhoni2016TamilBRRip720pX264DD5.12.5GBESub.mkv1/www.TamilMv.Org%20-%20M.S.%20Dhoni%20%282016%29%20Tamil%20BR-Rip%20-%20720p%20-%20x264%20-%20DD5.1%20-%202.5GB%20-%20ESub.mp4",
-        "source_url": "https://archive.org/details/Www.TamilMv.OrgM.S.Dhoni2016TamilBRRip720pX264DD5.12.5GBESub.mkv1",
-        "title": "Www. Tamil Mv. Org M. S. Dhoni ( 2016) Tamil BR Rip 720p X 264 DD 5.1 2.5 GB ESub.mkv ( 1)",
-        "description": "22 22",
-        "creator": "",
-        "license": "",
-        "subject": "22",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 11080.541667,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 3410.09,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6,
-        "reason": "The clip features actor Sushant Singh Rajput portraying M.S. Dhoni in a biographical film dramatization. While it is a fictionalized cinematic depiction rather than archival documentary footage, it serves as biographical illustration for the subject.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "78ef91c2d58756c4fb0acef6251f14045c2fb0bf76670400448ea9725a543567",
-      "reviewed_at": 1793218241.9576428
-    },
-    {
-      "person": "Arthur Ashe",
-      "source": {
-        "id": "archive:hctvva-Black_History_Month_promo_-_Hometown_Hero_Arthur_Ashe_Jr.",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/hctvva-Black_History_Month_promo_-_Hometown_Hero_Arthur_Ashe_Jr./Black_History_Month_promo_-_Hometown_Hero_Arthur_Ashe_Jr..mp4",
-        "source_url": "https://archive.org/details/hctvva-Black_History_Month_promo_-_Hometown_Hero_Arthur_Ashe_Jr.",
-        "title": "Black History Month promo: Hometown Hero Arthur Ashe, Jr.",
-        "description": "Arthur Ashe, Jr. made his mark as a worldwide tennis champion and advocate for education. Throughout his life, Ashe worked to eliminate racism and poverty around the world. The hometown hero died in 1993 from AIDS-related pneumonia as the result of a blood transfusion. Ashe's legacy and his ties to Central Virginia are cemented in the Henrico County public school that bears his name, Arthur Ashe, Jr. Elementary. \"Hometown Hero\" is one of a dozen stories in our #BlackHistoryMonth playlist right here on YouTube: https://bit.ly/341cUJm ['Virginia', 'Henrico', 'Henrico County VA', 'HCTV', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', '2022']",
-        "creator": "Henrico County VA",
-        "license": "",
-        "subject": "['Virginia', 'Henrico', 'Henrico County VA', 'HCTV', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', '2022']",
-        "runtime": "00:00:48",
-        "direct_subject": true,
-        "duration_hint": 48.148148,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 15.73,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The footage contains authentic archival video and photographs explicitly showing Arthur Ashe during his school visit in 1969 and receiving an honorary degree in 1976, perfectly matching the biographical context.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "68a1aaf8bc51614a1a010be4a619b337b4084f1212b2fe1e7e01f40ce72785f6",
-      "reviewed_at": 1793383770.3007286
-    },
-    {
-      "person": "Jonas Salk",
-      "source": {
-        "id": "archive:jonas-edward-salk",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/jonas-edward-salk/JONAS%20EDWARD%20SALK.mp4",
-        "source_url": "https://archive.org/details/jonas-edward-salk",
-        "title": "JONAS EDWARD SALK",
-        "description": "INVENTOR OF THE POLIO VACCINE JONAS SALK",
-        "creator": "",
-        "license": "",
-        "subject": "JONAS SALK",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 79.16,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 60.85,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 7.0,
-        "reason": "The video features archival-style dramatic reenactment/footage depicting Jonas Salk working in a laboratory and with his family, clearly identifying him. It serves as biographical illustration for a Short about his life.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "61cf5de8741a212cbf919ff318890559031e9935ea98eb5584101c5a1815145c",
-      "reviewed_at": 1793383906.3949978
-    },
-    {
-      "person": "Nawazuddin Siddiqui",
-      "source": {
-        "id": "archive:baarish-ki-jaaye-b-praak-ft-nawazuddin-siddiqui-sunanda-sharma-jaani-arvindr-khaira-dm-1",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/baarish-ki-jaaye-b-praak-ft-nawazuddin-siddiqui-sunanda-sharma-jaani-arvindr-khaira-dm-1/Baarish%20Ki%20Jaaye%20%20%20B%20Praak%20Ft%20Nawazuddin%20Siddiqui%20%26%20Sunanda%20Sharma%20%20%20Jaani%20%20%20Arvindr%20Khaira%20%20%20DM%20%281%29.ia.mp4",
-        "source_url": "https://archive.org/details/baarish-ki-jaaye-b-praak-ft-nawazuddin-siddiqui-sunanda-sharma-jaani-arvindr-khaira-dm-1",
-        "title": "Baarish Ki Jaaye B Praak Ft Nawazuddin Siddiqui & Sunanda Sharma Jaani Arvindr Khaira DM ( 1)",
-        "description": "aaaa aaaa",
-        "creator": "",
-        "license": "",
-        "subject": "aaaa",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 304.16,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 161.24,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6,
-        "reason": "The footage features actor Nawazuddin Siddiqui clearly visible in a music video performance, serving as biographical illustration of his career.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "1385400c73c4e67ee5d8ebb0aa65a39be5cfb8cca55188c38caa2402654b3df8",
-      "reviewed_at": 1793384099.6051562
-    },
-    {
       "person": "Nawazuddin Siddiqui",
       "source": {
         "id": "archive:raat-akeli-hai-the-bansal-murders-2025",
@@ -19306,6 +18934,398 @@
       },
       "review_key": "9abca30b84d95237ab38cdcfbfdae503d59a3ceb96d6ec3d9f09e50add5c4073",
       "reviewed_at": 1796937683.2453141
+    },
+    {
+      "person": "Audie Murphy",
+      "source": {
+        "id": "archive:aduie-ms-3",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/aduie-ms-3/AduieMs3.ia.mp4",
+        "source_url": "https://archive.org/details/aduie-ms-3",
+        "title": "Audie Murphy S3E40",
+        "description": "Host A.J. Benza looks at the lives of Hollywood's fallen stars. #hollywoodmysteriesandscandals",
+        "creator": "",
+        "license": "",
+        "subject": "#hollywoodmysteriesandscandals",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1284.166633,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/aduie-ms-3/AduieMs3.mp4"
+        ]
+      },
+      "start": 982.05,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 7,
+        "reason": "The segment includes genuine archival/film footage clearly featuring Audie Murphy in the opening frames, followed by historical military footage that serves as biographical illustration for his life and service.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "a00e82851d986655bc13666822c4566060a810ee7b6843305b895ce7fd4c5a58",
+      "reviewed_at": 1796962923.3535156
+    },
+    {
+      "person": "Audie Murphy",
+      "source": {
+        "id": "archive:btvin-Audie_Murphy",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/btvin-Audie_Murphy/Audie_Murphy.mp4",
+        "source_url": "https://archive.org/details/btvin-Audie_Murphy",
+        "title": "Audie Murphy",
+        "description": "This is a documentary about World War II hero Audie Murphy. ['Batecholr Middle School - Batchelor Television', 'Indiana', 'Bloomington', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Batchelor Middle School', 'Hero', 'Audie Murphy', '2022']",
+        "creator": "Bloomington",
+        "license": "",
+        "subject": "['Batecholr Middle School - Batchelor Television', 'Indiana', 'Bloomington', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Batchelor Middle School', 'Hero', 'Audie Murphy', '2022']",
+        "runtime": "00:03:25",
+        "direct_subject": true,
+        "duration_hint": 204.733333,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 107.7,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The sampled frames contain genuine historical archival footage/photographs depicting Audie Murphy with his family, serving as valid biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "a5786747f85e671d7ae2517839e36045ffd4311429b93140dfe49be4c152725d",
+      "reviewed_at": 1796962964.555001
+    },
+    {
+      "person": "Audie Murphy",
+      "source": {
+        "id": "archive:aduie-ms-3",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/aduie-ms-3/AduieMs3.ia.mp4",
+        "source_url": "https://archive.org/details/aduie-ms-3",
+        "title": "Audie Murphy S3E40",
+        "description": "Host A.J. Benza looks at the lives of Hollywood's fallen stars. #hollywoodmysteriesandscandals",
+        "creator": "",
+        "license": "",
+        "subject": "#hollywoodmysteriesandscandals",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1284.166633,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/aduie-ms-3/AduieMs3.mp4"
+        ]
+      },
+      "start": 5.0,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The segment features authentic dramatic/archival-style re-enactment footage (likely from the film 'To Hell and Back') showing Audie Murphy portrayed in combat, calling in artillery on a burning tank, which directly and accurately illustrates his legendary military service.",
+        "usage": "direct_event"
+      },
+      "review_key": "29af7c548e94336632ce8dcaaffa1f1b7bf2f418ba7ad9cbbf6143d3dab41fcc",
+      "reviewed_at": 1796962967.5746899
+    },
+    {
+      "person": "Audie Murphy",
+      "source": {
+        "id": "archive:btvin-Audie_Murphy",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/btvin-Audie_Murphy/Audie_Murphy.mp4",
+        "source_url": "https://archive.org/details/btvin-Audie_Murphy",
+        "title": "Audie Murphy",
+        "description": "This is a documentary about World War II hero Audie Murphy. ['Batecholr Middle School - Batchelor Television', 'Indiana', 'Bloomington', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Batchelor Middle School', 'Hero', 'Audie Murphy', '2022']",
+        "creator": "Bloomington",
+        "license": "",
+        "subject": "['Batecholr Middle School - Batchelor Television', 'Indiana', 'Bloomington', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Batchelor Middle School', 'Hero', 'Audie Murphy', '2022']",
+        "runtime": "00:03:25",
+        "direct_subject": true,
+        "duration_hint": 204.733333,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 5.0,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The segment features authentic archival imagery and photographs depicting Audie Murphy as well as his family background, directly supporting the biographical illustration of his early life.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "01b6823b3d594bff5637d6761de660dfc6232a3239c47ac47bab3fc040f065db",
+      "reviewed_at": 1796962972.9194448
+    },
+    {
+      "person": "Audie Murphy",
+      "source": {
+        "id": "archive:aduie-ms-3",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/aduie-ms-3/AduieMs3.ia.mp4",
+        "source_url": "https://archive.org/details/aduie-ms-3",
+        "title": "Audie Murphy S3E40",
+        "description": "Host A.J. Benza looks at the lives of Hollywood's fallen stars. #hollywoodmysteriesandscandals",
+        "creator": "",
+        "license": "",
+        "subject": "#hollywoodmysteriesandscandals",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1284.166633,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/aduie-ms-3/AduieMs3.mp4"
+        ]
+      },
+      "start": 102.71,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The segment includes archival/historical footage depicting Audie Murphy alongside commentary, serving as valid biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "e67a4a34890afabb4686dbf19db7e34bc99df3a39edcc059f825814771afe1e0",
+      "reviewed_at": 1796962977.267669
+    },
+    {
+      "person": "Audie Murphy",
+      "source": {
+        "id": "archive:btvin-Audie_Murphy",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/btvin-Audie_Murphy/Audie_Murphy.mp4",
+        "source_url": "https://archive.org/details/btvin-Audie_Murphy",
+        "title": "Audie Murphy",
+        "description": "This is a documentary about World War II hero Audie Murphy. ['Batecholr Middle School - Batchelor Television', 'Indiana', 'Bloomington', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Batchelor Middle School', 'Hero', 'Audie Murphy', '2022']",
+        "creator": "Bloomington",
+        "license": "",
+        "subject": "['Batecholr Middle School - Batchelor Television', 'Indiana', 'Bloomington', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Batchelor Middle School', 'Hero', 'Audie Murphy', '2022']",
+        "runtime": "00:03:25",
+        "direct_subject": true,
+        "duration_hint": 204.733333,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 34.34,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The segment features authentic archival and biographical footage clearly showing Audie Murphy during his youth and military service, directly supporting the biographical narration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "173afd9fae685ff8897e5bb0fbc4b091158f321861ccc4983c1cbc6719a35b29",
+      "reviewed_at": 1796962990.0154977
+    },
+    {
+      "person": "Audie Murphy",
+      "source": {
+        "id": "archive:aduie-ms-3",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/aduie-ms-3/AduieMs3.ia.mp4",
+        "source_url": "https://archive.org/details/aduie-ms-3",
+        "title": "Audie Murphy S3E40",
+        "description": "Host A.J. Benza looks at the lives of Hollywood's fallen stars. #hollywoodmysteriesandscandals",
+        "creator": "",
+        "license": "",
+        "subject": "#hollywoodmysteriesandscandals",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1284.166633,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/aduie-ms-3/AduieMs3.mp4"
+        ]
+      },
+      "start": 200.41,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 7,
+        "reason": "The segment features archival footage including Audie Murphy himself clearly visible in uniform with his medals (first frame), followed by funeral/graveside footage, and a book cover. Audie Murphy is clearly identifiable in the first frame, satisfying the identity requirement.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "99c18e59998ee66627644db11138f913eceae353eafa1a48a65989228193c536",
+      "reviewed_at": 1796962995.9887624
+    },
+    {
+      "person": "Audie Murphy",
+      "source": {
+        "id": "archive:btvin-Audie_Murphy",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/btvin-Audie_Murphy/Audie_Murphy.mp4",
+        "source_url": "https://archive.org/details/btvin-Audie_Murphy",
+        "title": "Audie Murphy",
+        "description": "This is a documentary about World War II hero Audie Murphy. ['Batecholr Middle School - Batchelor Television', 'Indiana', 'Bloomington', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Batchelor Middle School', 'Hero', 'Audie Murphy', '2022']",
+        "creator": "Bloomington",
+        "license": "",
+        "subject": "['Batecholr Middle School - Batchelor Television', 'Indiana', 'Bloomington', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Batchelor Middle School', 'Hero', 'Audie Murphy', '2022']",
+        "runtime": "00:03:25",
+        "direct_subject": true,
+        "duration_hint": 204.733333,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 49.02,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The footage clearly shows Audie Murphy in military uniform during World War II archival footage, matching the biographical subject and narration context.",
+        "usage": "direct_event"
+      },
+      "review_key": "3c80e66852449abe55f1beb4af82935fb07f04a326db398f639354f4487d9a0c",
+      "reviewed_at": 1796963000.408222
+    },
+    {
+      "person": "Babe Ruth",
+      "source": {
+        "id": "archive:cbsnews-1ef0ab6a-7a57-4b6a-97d3-408467d79b07",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/cbsnews-1ef0ab6a-7a57-4b6a-97d3-408467d79b07/1ef0ab6a-7a57-4b6a-97d3-408467d79b07.mp4",
+        "source_url": "https://archive.org/details/cbsnews-1ef0ab6a-7a57-4b6a-97d3-408467d79b07",
+        "title": "CBS News Radio flashback: Babe Ruth interviewed",
+        "description": "A 1939 interview with Babe Ruth about autographs is the subject of this CBS News Radio flashback, introduced by Major Garrett. ['CBSNews', 'video']",
+        "creator": "tubeup.py",
+        "license": "",
+        "subject": "['CBSNews', 'video']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 93.159733,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": []
+      },
+      "start": 54.47,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The video features genuine archival photographs and footage of Babe Ruth along with historical context matching the subject's biography.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "39791840467d4acb57c3586095e857db16d8d38bcf8f560c462ab8c2b3c164d9",
+      "reviewed_at": 1796963120.7911606
+    },
+    {
+      "person": "Babe Ruth",
+      "source": {
+        "id": "archive:cbsnews-1ef0ab6a-7a57-4b6a-97d3-408467d79b07",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/cbsnews-1ef0ab6a-7a57-4b6a-97d3-408467d79b07/1ef0ab6a-7a57-4b6a-97d3-408467d79b07.mp4",
+        "source_url": "https://archive.org/details/cbsnews-1ef0ab6a-7a57-4b6a-97d3-408467d79b07",
+        "title": "CBS News Radio flashback: Babe Ruth interviewed",
+        "description": "A 1939 interview with Babe Ruth about autographs is the subject of this CBS News Radio flashback, introduced by Major Garrett. ['CBSNews', 'video']",
+        "creator": "tubeup.py",
+        "license": "",
+        "subject": "['CBSNews', 'video']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 93.159733,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": []
+      },
+      "start": 64.37,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The footage features real archival moving images of Babe Ruth, making it relevant for a biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "28938f3b2fe32ef747aa055803f9a9948da89bb74b142a7a76c336f91248e08f",
+      "reviewed_at": 1796963134.8020306
+    },
+    {
+      "person": "Babe Ruth",
+      "source": {
+        "id": "archive:cbsnews-1ef0ab6a-7a57-4b6a-97d3-408467d79b07",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/cbsnews-1ef0ab6a-7a57-4b6a-97d3-408467d79b07/1ef0ab6a-7a57-4b6a-97d3-408467d79b07.mp4",
+        "source_url": "https://archive.org/details/cbsnews-1ef0ab6a-7a57-4b6a-97d3-408467d79b07",
+        "title": "CBS News Radio flashback: Babe Ruth interviewed",
+        "description": "A 1939 interview with Babe Ruth about autographs is the subject of this CBS News Radio flashback, introduced by Major Garrett. ['CBSNews', 'video']",
+        "creator": "tubeup.py",
+        "license": "",
+        "subject": "['CBSNews', 'video']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 93.159733,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": []
+      },
+      "start": 74.26,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The video segment features genuine historical archival footage of Babe Ruth in 1939, clearly showing him signing autographs and speaking during an interview segment, perfectly matching the narration and context.",
+        "usage": "direct_event"
+      },
+      "review_key": "e7b9cf53a8a8c9af6ca233739bcbc7a3885777598523935703d5bf516072b821",
+      "reviewed_at": 1796963146.8487358
+    },
+    {
+      "person": "Babe Ruth",
+      "source": {
+        "id": "archive:cbsnews-1ef0ab6a-7a57-4b6a-97d3-408467d79b07",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/cbsnews-1ef0ab6a-7a57-4b6a-97d3-408467d79b07/1ef0ab6a-7a57-4b6a-97d3-408467d79b07.mp4",
+        "source_url": "https://archive.org/details/cbsnews-1ef0ab6a-7a57-4b6a-97d3-408467d79b07",
+        "title": "CBS News Radio flashback: Babe Ruth interviewed",
+        "description": "A 1939 interview with Babe Ruth about autographs is the subject of this CBS News Radio flashback, introduced by Major Garrett. ['CBSNews', 'video']",
+        "creator": "tubeup.py",
+        "license": "",
+        "subject": "['CBSNews', 'video']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 93.159733,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": []
+      },
+      "start": 84.16,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The segment includes archival footage of Babe Ruth signing autographs in 1939, as well as a modern news anchor introducing the flashback. Babe Ruth is clearly identifiable in the initial historical footage frames, making this usable as biographical illustration despite the modern host framing.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "636de66ee89f2ae51af82467bffce78922fbd7ebb582d6c8b0f087c7e7111969",
+      "reviewed_at": 1796963159.439523
     }
   ]
 }

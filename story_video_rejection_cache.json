@@ -12695,8 +12695,8 @@
       "source_url": "https://archive.org/details/ccxnewsmn-CCX_News_Reporter_Honored_with_Wilma_Rudolph_Courage_Award",
       "person": "Wilma Rudolph",
       "start": 33.92,
-      "reason": "The footage shows Sonya Goins receiving an award named after Wilma Rudolph, but Wilma Rudolph herself is not depicted in any of the sampled frames.",
-      "reviewed_at": 1794335686.1329632
+      "reason": "The footage shows Sonya Goins receiving an award named after Wilma Rudolph, but the person depicted is Sonya Goins, not Wilma Rudolph herself. Therefore, it does not feature the subject of the biography.",
+      "reviewed_at": 1796962710.7138548
     },
     "3f5b6c4902a6f85d509ddf3e": {
       "kind": "segment_rejection",
@@ -12704,8 +12704,8 @@
       "source_url": "https://archive.org/details/ccxnewsmn-CCX_News_Reporter_Honored_with_Wilma_Rudolph_Courage_Award",
       "person": "Wilma Rudolph",
       "start": 53.2,
-      "reason": "The footage shows Sonya Goins receiving an award named after Wilma Rudolph, but Wilma Rudolph herself is not depicted in the video.",
-      "reviewed_at": 1794335694.597483
+      "reason": "The footage features Sonya Goins receiving a Wilma Rudolph Award, not Wilma Rudolph herself. Therefore, it does not contain identity or historical footage of the subject.",
+      "reviewed_at": 1796962719.0349422
     },
     "650c25ec45f18dff0fd621c8": {
       "kind": "segment_rejection",
@@ -12713,8 +12713,8 @@
       "source_url": "https://archive.org/details/ccpamd-Chautauquan_Wilma_Rudolph",
       "person": "Wilma Rudolph",
       "start": 41.48,
-      "reason": "The video features a modern dramatization/chautauqua performance portraying Wilma Rudolph by an actress, not actual archival footage of Wilma Rudolph herself.",
-      "reviewed_at": 1794335711.501364
+      "reason": "The video features a modern dramatization/chautauqua performance portraying Wilma Rudolph by actor Gwendolyn Briley-Strand, not genuine historical footage of the actual Wilma Rudolph.",
+      "reviewed_at": 1796962727.0754395
     },
     "b35c3161cca40c45447d6d49": {
       "kind": "segment_rejection",
@@ -12722,8 +12722,8 @@
       "source_url": "https://archive.org/details/ccpamd-Chautauquan_Wilma_Rudolph",
       "person": "Wilma Rudolph",
       "start": 59.71,
-      "reason": "The footage features an actress portraying Wilma Rudolph in a 2015 Chautauqua performance, not the actual historical figure Wilma Rudolph. Therefore, it is rejected as lookalike/reenactment content.",
-      "reviewed_at": 1794335724.1798863
+      "reason": "The footage features a historical reenactor/performer portraying Wilma Rudolph at a Chautauqua event, not the actual Wilma Rudolph. Therefore, it does not contain genuine identity footage of the subject.",
+      "reviewed_at": 1796962732.3829844
     },
     "e52af684169480d86c48ae57": {
       "kind": "segment_rejection",
@@ -12731,8 +12731,8 @@
       "source_url": "https://archive.org/details/wktvmi-Krashawn_Martin_reads_Wilma_Unlimited_-_How_Wilma_Rudolph_Became_the_World_s_Fastest_Woman",
       "person": "Wilma Rudolph",
       "start": 395.64,
-      "reason": "The footage shows a modern reader reading a children's book about Wilma Rudolph, not actual historical footage or a depiction of Wilma Rudolph herself.",
-      "reviewed_at": 1794335733.8278246
+      "reason": "The video shows a modern public access TV host reading a children's book about Wilma Rudolph. Wilma Rudolph is not visibly present in the footage, and modern public reading footage does not qualify as genuine historical context or direct footage of the subject.",
+      "reviewed_at": 1796962737.9495754
     },
     "0b92e107c8e79ef3cf1d0c75": {
       "kind": "segment_rejection",
@@ -12740,8 +12740,8 @@
       "source_url": "https://archive.org/details/wktvmi-Krashawn_Martin_reads_Wilma_Unlimited_-_How_Wilma_Rudolph_Became_the_World_s_Fastest_Woman",
       "person": "Wilma Rudolph",
       "start": 563.06,
-      "reason": "The footage shows someone reading a children's picture book about Wilma Rudolph rather than actual historical or archival footage of the subject herself.",
-      "reviewed_at": 1794335739.9051466
+      "reason": "The segment shows someone reading a children's book about Wilma Rudolph. It does not feature archival footage of Wilma Rudolph herself, nor does it qualify as historical context depicting the actual events.",
+      "reviewed_at": 1796962743.0833652
     },
     "82138bd9655bffb912538ebc": {
       "kind": "segment_rejection",
@@ -12750,7 +12750,7 @@
       "person": "Wilma Rudolph",
       "start": 308.52,
       "reason": "static frames/no detectable motion",
-      "reviewed_at": 1794335744.088166
+      "reviewed_at": 1796962749.8461752
     },
     "483426fa85a1034ddfec8ea2": {
       "kind": "segment_rejection",
@@ -12758,8 +12758,8 @@
       "source_url": "https://archive.org/details/hcpsfl-Storytime_Online-_When_Wilma_Rudolph_Played_Basketball",
       "person": "Wilma Rudolph",
       "start": 438.6,
-      "reason": "The video segment consists of animated children's book illustrations rather than actual filmed footage or genuine historical context. Therefore, it is not usable for a biography short.",
-      "reviewed_at": 1794335756.5397754
+      "reason": "The candidate video segment consists of illustrated children's book pages rather than actual filmed footage or historical context featuring the named subject.",
+      "reviewed_at": 1796962755.0593793
     },
     "8d82483bc8acdac9d5f88f45": {
       "kind": "segment_rejection",
@@ -12767,8 +12767,8 @@
       "source_url": "https://archive.org/details/hcpsfl-Storytime_Online-_When_Wilma_Rudolph_Played_Basketball",
       "person": "Wilma Rudolph",
       "start": 5.0,
-      "reason": "The video shows stock footage of children in a modern classroom setting and a reading of a children's book about Wilma Rudolph, but it does not feature any actual archival footage or historical representation of Wilma Rudolph herself.",
-      "reviewed_at": 1794335766.5094888
+      "reason": "The footage shows modern stock clips of children and a teacher in a classroom, used to illustrate a reading of a children's book about Wilma Rudolph. Wilma Rudolph herself is not present in the video, making it unsuitable biographical identity or direct historical context footage.",
+      "reviewed_at": 1796962760.7529066
     },
     "92717da3d8932223c7f4c78e": {
       "kind": "segment_rejection",
@@ -12776,8 +12776,8 @@
       "source_url": "https://archive.org/details/mctvafmd-Sporting_Lives_-_Wilma_Rudolph_-_A_Chautauqua_Performance",
       "person": "Wilma Rudolph",
       "start": 1241.3,
-      "reason": "The video shows a modern Chautauqua performance/impersonation (Gwendolyn Briley-Strand portraying Wilma Rudolph in 2015), not historical archival footage of Wilma Rudolph herself.",
-      "reviewed_at": 1794335778.7408051
+      "reason": "The video shows a modern Chautauqua performance impersonating Wilma Rudolph rather than archival footage of the actual athlete, but it serves as biographical illustration.",
+      "reviewed_at": 1796962766.2317495
     },
     "8855b5cb8ef58fb9fdf49497": {
       "kind": "segment_rejection",
@@ -12785,8 +12785,8 @@
       "source_url": "https://archive.org/details/mctvafmd-Sporting_Lives_-_Wilma_Rudolph_-_A_Chautauqua_Performance",
       "person": "Wilma Rudolph",
       "start": 1771.14,
-      "reason": "The video shows a modern Chautauqua performance or interview from 2015 with a performer portraying Wilma Rudolph and a host, rather than archival footage of the actual historical subject Wilma Rudolph.",
-      "reviewed_at": 1794335798.2350311
+      "reason": "The footage shows a 2015 Chautauqua performance/interview where a modern performer portrays Wilma Rudolph, not actual historical footage of Wilma Rudolph herself.",
+      "reviewed_at": 1796962771.4548213
     },
     "12c9bcdcab01e22ea3435e6f": {
       "kind": "segment_rejection",
@@ -17811,6 +17811,114 @@
       "start": 4774.93,
       "reason": "The frames show a static photograph with camera motion (pan/zoom) rather than actual moving video footage, and named subject Muhammad Ali is not clearly identifiable.",
       "reviewed_at": 1796937433.3084047
+    },
+    "d66be48187bc70c3e7a0a674": {
+      "kind": "segment_rejection",
+      "source_id": "archive:tvrec0003_202004",
+      "source_url": "https://archive.org/details/tvrec0003_202004",
+      "person": "Jesse Owens",
+      "start": 2871.34,
+      "reason": "Jesse Owens is identifiable in frames 4 and 5 appearing on What's My Line?, but he is positioned on the far left edge of the 4:3 frame and would be completely lost in a central 9:16 crop, in addition to VHS tape glitches and unrelated panelist shots in the earlier frames.",
+      "reviewed_at": 1796962618.971071
+    },
+    "c87dc5bfc5a728eb7221dbb2": {
+      "kind": "segment_rejection",
+      "source_id": "archive:tvrec0003_202004",
+      "source_url": "https://archive.org/details/tvrec0003_202004",
+      "person": "Jesse Owens",
+      "start": 3110.2,
+      "reason": "The clip features archival footage of Jesse Owens, but it contains burned-in subtitles and video editing watermarks ('Vegas'), making it unsuitable for a biographical Short.",
+      "reviewed_at": 1796962657.2101872
+    },
+    "77f2de012a21ea473edf697f": {
+      "kind": "segment_rejection",
+      "source_id": "archive:kisdtx-Audie_Murphy_Middle_School_Ft_Hood_TX",
+      "source_url": "https://archive.org/details/kisdtx-Audie_Murphy_Middle_School_Ft_Hood_TX",
+      "person": "Audie Murphy",
+      "start": 32.86,
+      "reason": "The video consists of generic stock footage with text overlays promoting Audie Murphy Middle School in Fort Hood, TX. It has no connection to Audie Murphy's actual life, military career, or biography, and features text/graphics over stock graduation footage rather than real historical archival footage of the subject.",
+      "reviewed_at": 1796962897.1823006
+    },
+    "0a71e36503f03f15d39a29a5": {
+      "kind": "segment_rejection",
+      "source_id": "archive:kisdtx-Audie_Murphy_Middle_School_Ft_Hood_TX",
+      "source_url": "https://archive.org/details/kisdtx-Audie_Murphy_Middle_School_Ft_Hood_TX",
+      "person": "Audie Murphy",
+      "start": 42.15,
+      "reason": "The footage consists of modern stock video with text overlays promoting a middle school named after Audie Murphy, rather than genuine historical footage of Audie Murphy himself.",
+      "reviewed_at": 1796962905.3785408
+    },
+    "598fd0054e03510790f5f5da": {
+      "kind": "segment_rejection",
+      "source_id": "archive:kilisdtx-Audie_Murphy_Middle_School_Ft_Hood_TX",
+      "source_url": "https://archive.org/details/kilisdtx-Audie_Murphy_Middle_School_Ft_Hood_TX",
+      "person": "Audie Murphy",
+      "start": 32.86,
+      "reason": "The video clip features generic school promotional footage and text overlays about Audie Murphy Middle School in Fort Hood, Texas, from 2018. It does not depict Audie Murphy himself, nor does it provide genuine historical context regarding his life or military career, as it is a modern promotional video for a school named after him.",
+      "reviewed_at": 1796962913.20701
+    },
+    "ba20c51fed99f0215c9b6946": {
+      "kind": "segment_rejection",
+      "source_id": "archive:kilisdtx-Audie_Murphy_Middle_School_Ft_Hood_TX",
+      "source_url": "https://archive.org/details/kilisdtx-Audie_Murphy_Middle_School_Ft_Hood_TX",
+      "person": "Audie Murphy",
+      "start": 42.15,
+      "reason": "The footage shows generic school promotional content about Audie Murphy Middle School in Fort Hood, TX, which has no direct connection to the historical biography of Audie Murphy himself.",
+      "reviewed_at": 1796962917.6671972
+    },
+    "103f481df8d59877505ac8f5": {
+      "kind": "segment_rejection",
+      "source_id": "archive:aduie-ms-3",
+      "source_url": "https://archive.org/details/aduie-ms-3",
+      "person": "Audie Murphy",
+      "start": 688.94,
+      "reason": "The segment includes archival/historical film footage from 'To Hell and Back' (1955) illustrating Audie Murphy's military service, along with documentary interviews, but the subject himself is not visibly present in the sampled frames.",
+      "reviewed_at": 1796962921.5331953
+    },
+    "8ed4d7f64e6e8d34e013050b": {
+      "kind": "segment_rejection",
+      "source_id": "archive:kilisdtx-Audie_Murphy_Middle",
+      "source_url": "https://archive.org/details/kilisdtx-Audie_Murphy_Middle",
+      "person": "Audie Murphy",
+      "start": 59.85,
+      "reason": "The footage shows a modern middle school named after Audie Murphy built long after his life, offering no direct historical context or footage of the subject.",
+      "reviewed_at": 1796962933.0902028
+    },
+    "6915fcf0e2f8f9a758b7ea81": {
+      "kind": "segment_rejection",
+      "source_id": "archive:kilisdtx-Audie_Murphy_Middle",
+      "source_url": "https://archive.org/details/kilisdtx-Audie_Murphy_Middle",
+      "person": "Audie Murphy",
+      "start": 87.27,
+      "reason": "The footage shows Audie Murphy Middle School, providing slight contextual illustration related to the subject's legacy or naming, but does not feature Audie Murphy himself.",
+      "reviewed_at": 1796962942.56359
+    },
+    "24d15ed05878c22a069ecb5f": {
+      "kind": "segment_rejection",
+      "source_id": "archive:kisdtx-Audie_Murphy_Middle",
+      "source_url": "https://archive.org/details/kisdtx-Audie_Murphy_Middle",
+      "person": "Audie Murphy",
+      "start": 59.85,
+      "reason": "The footage shows modern B-roll of Audie Murphy Middle School and a police car, which is not historical context related to Audie Murphy's actual life or military service.",
+      "reviewed_at": 1796962951.732566
+    },
+    "06c1f7a702ec08b268b75871": {
+      "kind": "segment_rejection",
+      "source_id": "archive:kisdtx-Audie_Murphy_Middle",
+      "source_url": "https://archive.org/details/kisdtx-Audie_Murphy_Middle",
+      "person": "Audie Murphy",
+      "start": 87.27,
+      "reason": "The footage shows Audie Murphy Middle School in modern times (2019), which is a contemporary educational facility named after Audie Murphy rather than historical footage illustrating his life or actual historical context from his lifetime.",
+      "reviewed_at": 1796962959.6110628
+    },
+    "2a1f0586aa1f170130aa41b8": {
+      "kind": "segment_rejection",
+      "source_id": "archive:btvin-Audie_Murphy",
+      "source_url": "https://archive.org/details/btvin-Audie_Murphy",
+      "person": "Audie Murphy",
+      "start": 19.67,
+      "reason": "The frames consist entirely of still photographs (slideshow) rather than real moving film footage, which violates the requirement for actual filmed footage.",
+      "reviewed_at": 1796962987.3386128
     }
   }
 }

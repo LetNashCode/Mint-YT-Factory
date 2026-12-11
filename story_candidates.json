@@ -1,42 +1,5 @@
 [
   {
-    "format": "impossible_odds",
-    "person": "Jim Thorpe",
-    "premise": "On the morning of his decisive Olympic track events in 1912, Thorpe discovered his shoes had been stolen, forcing him to compete in discarded footwear.",
-    "hook": "He won two Olympic gold medals wearing mismatched shoes pulled from an athletic garbage can.",
-    "key_facts": [
-      "Represented the United States at the 1912 Olympic Games in Stockholm, Sweden.",
-      "Found mismatched shoes in a trash bin after his own were stolen on the morning of competition.",
-      "Wore extra socks to fit one oversized shoe and went on to win gold in both the pentathlon and decathlon."
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "impossible_odds",
-    "person": "Sunil Gavaskar",
-    "premise": "Facing the formidable West Indies bowling attack in 1971 without modern helmets, a rookie Gavaskar played through severe tooth pain to complete an historic debut series.",
-    "hook": "A 21-year-old debutant scored 774 runs in the Caribbean while battling an infected tooth and hostile fast bowling.",
-    "key_facts": [
-      "Made his Test debut in the second Test of the 1971 West Indies tour after missing the first due to infection.",
-      "Batted without a helmet against legendary West Indian fast bowlers.",
-      "Scored 774 runs in four Tests at an average of 154.80, a world record for a debut series."
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "rise_from_nothing",
-    "person": "Wilma Rudolph",
-    "premise": "Paralyzed by polio as a young child, she discarded her leg braces to become the fastest woman on the planet.",
-    "hook": "Doctors told her mother she would never walk again, yet she outran every athlete at the 1960 Olympics.",
-    "key_facts": [
-      "Contracted infantile paralysis caused by polio at age four and wore a leg brace until age nine.",
-      "Received regular leg massage treatments from her mother and siblings to regain motor function.",
-      "Qualified for the 1956 Melbourne Olympics at age sixteen, winning a bronze medal in the 4x100m relay.",
-      "Became the first American woman to win three track-and-field gold medals at a single Olympic Games (Rome 1960)."
-    ],
-    "source": "gemini_original"
-  },
-  {
     "format": "one_decision",
     "person": "Jonas Salk",
     "premise": "Rather than patenting the polio vaccine to secure personal fortune, a virologist chose to make it accessible to everyone.",
@@ -89,19 +52,6 @@
     "source": "gemini_original"
   },
   {
-    "format": "impossible_odds",
-    "person": "Jesse Owens",
-    "premise": "Competing inside the 1936 Berlin Olympic stadium built to display state-sponsored racial supremacy, an African American track star secured four gold medals.",
-    "hook": "Under the watchful eye of a regime dedicated to proving racial superiority, one sprinter shattered Olympic records in four distinct events.",
-    "key_facts": [
-      "Overcame severe childhood poverty and chronic pneumonia as the son of an Alabama sharecropper.",
-      "Won gold in the 100m, 200m, 4x100m relay, and the long jump at the 1936 Berlin Games.",
-      "Set a world record in the long jump that stood unbroken for 25 years.",
-      "Returned to the United States to face continued racial segregation and zero official White House recognition."
-    ],
-    "source": "gemini_original"
-  },
-  {
     "format": "strange_turning_point",
     "person": "Grace Hopper",
     "premise": "When early computer programmers relied on manual binary code sheets, a Navy mathematician had the radical idea that machines could translate human words directly into code.",
@@ -128,19 +78,6 @@
     "source": "gemini_original"
   },
   {
-    "format": "impossible_odds",
-    "person": "Viswanathan Anand",
-    "premise": "Hailing from a nation without a single chess Grandmaster, a lightning-fast teenager learned tactics without computer engines to conquer the world chess throne.",
-    "hook": "In 1987, India had zero chess Grandmasters; one quiet teenager from Chennai decided to challenge Soviet dominance single-handedly.",
-    "key_facts": [
-      "Learned chess rules from his mother and developed his rapid play at the Tal Chess Club in Chennai.",
-      "Became India's first Grandmaster in 1988 after earning his final norm at age eighteen.",
-      "Broke decades of Soviet and Russian monopoly over undisputed classical chess world championships.",
-      "Won the World Chess Championship five times across multiple competitive formats."
-    ],
-    "source": "gemini_original"
-  },
-  {
     "format": "strange_turning_point",
     "person": "Homi Bhabha",
     "premise": "While on a brief home holiday from Cambridge University, the sudden outbreak of World War II trapped a brilliant theoretical physicist in India, redirecting his life's mission.",
@@ -150,6 +87,136 @@
       "Stranded in India in 1939 due to the outbreak of World War II in Europe.",
       "Accepted a newly created cosmic ray research position at the Indian Institute of Science under C.V. Raman.",
       "Founded the Tata Institute of Fundamental Research (TIFR) in 1945, laying the cornerstone of India's atomic energy program."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "impossible_odds",
+    "person": "Milkha Singh",
+    "premise": "An orphaned survivor of Partition overcomes severe trauma and initial army rejections to become independent India's premier track champion.",
+    "hook": "Before he ran for India on the world stage, he was running for his life across railway tracks.",
+    "key_facts": [
+      "Orphaned during the 1947 Partition of India and escaped to Delhi",
+      "Rejected three times by the Indian Army before enlisting in the Electrical Mechanical Engineering corps",
+      "Won gold in the 440 yards at the 1958 British Empire and Commonwealth Games",
+      "Finished fourth by 0.1 seconds in the 400m final at the 1960 Rome Olympics"
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "one_decision",
+    "person": "Satyajit Ray",
+    "premise": "A commercial graphic designer on a temporary assignment in London sees one foreign film and decides to risk everything on independent cinema.",
+    "hook": "He stepped into a London cinema as an advertising visualizer and walked out determined to make India's most celebrated film.",
+    "key_facts": [
+      "Worked as a commercial artist at the British advertising agency D.J. Keymer",
+      "Watched Vittorio De Sica's Bicycle Thieves in London in 1950",
+      "Pawned his personal life insurance policies and his wife's jewelry to finance Pather Panchali",
+      "Won the Best Human Document award at the 1956 Cannes Film Festival"
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "impossible_odds",
+    "person": "Jesse Owens",
+    "premise": "An African American sprinter defies the racial propaganda of Nazi Germany to secure four historic Olympic gold medals.",
+    "hook": "He competed in front of a hostile stadium and destroyed an entire regime's theory of supremacy in just seven days.",
+    "key_facts": [
+      "Grandson of an enslaved person and son of an Alabama sharecropper",
+      "Set three world records and tied a fourth in 45 minutes at the 1935 Big Ten meet",
+      "Won four gold medals (100m, 200m, 4x100m, and long jump) at the 1936 Berlin Olympics",
+      "Used the same pair of running spikes hand-crafted by Adolf Dassler"
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "rise_from_nothing",
+    "person": "Louis Armstrong",
+    "premise": "A delinquent child from the poorest quarter of New Orleans learns the cornet in a reformatory and revolutionizes the art of jazz.",
+    "hook": "He fired a pistol to celebrate New Year's Eve, was thrown into a reform school, and found his life's instrument.",
+    "key_facts": [
+      "Arrested on New Year's Eve in 1912 and sent to the Colored Waif's Home for Boys",
+      "Taught basic cornet techniques by bandmaster Peter Davis in the home",
+      "Developed the Hot Five and Hot Seven recordings that shifted jazz from ensemble to solo virtuosity",
+      "Recorded What a Wonderful World in 1967, becoming an international pop standard"
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "strange_turning_point",
+    "person": "Homi J. Bhabha",
+    "premise": "A brilliant theoretical physicist visits his home country on vacation, gets stranded by the outbreak of World War II, and decides to build India's scientific apparatus.",
+    "hook": "A two-month summer vacation turned into a lifetime blueprint for a nation's scientific future.",
+    "key_facts": [
+      "Conducted groundbreaking cosmic ray research alongside Niels Bohr at Cambridge",
+      "Traveled to India on holiday in 1939 and was prevented from returning to England due to World War II",
+      "Founded the Tata Institute of Fundamental Research (TIFR) in 1945",
+      "Devised India's three-stage nuclear power program focused on thorium reserves"
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "impossible_odds",
+    "person": "Vikram Sarabhai",
+    "premise": "A physicist establishes a national space program from a small fishing hamlet, operating out of a local church and transporting rocket parts on bicycles.",
+    "hook": "Before they built satellite launchers, they balanced rocket nose cones on the backs of bicycles.",
+    "key_facts": [
+      "Founded the Physical Research Laboratory (PRL) in Ahmedabad in 1947",
+      "Convinced the local bishop to release St. Mary Magdalene church in Thumba for rocket integration",
+      "Oversaw the successful launch of India's first sounding rocket, a Nike-Apache, in November 1963",
+      "Conceived the Satellite Instructional Television Experiment (SITE) to educate rural populations"
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "rise_from_nothing",
+    "person": "Dhyan Chand",
+    "premise": "A low-ranking army sepoy practices his stick work by the light of the moon and becomes field hockey's most celebrated goal-scorer.",
+    "hook": "With no artificial lights available, he waited until night duties were done to practice his control under moonlight.",
+    "key_facts": [
+      "Enlisted in the British Indian Army as a sepoy (private) at age 16",
+      "Practiced hockey exclusively at night after completing military duty, earning the moniker Chand (moon)",
+      "Captained India to gold at the 1936 Berlin Olympics, scoring 38 goals across the tournament",
+      "Scored over 400 international goals during his international playing career from 1926 to 1948"
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "one_decision",
+    "person": "Roald Amundsen",
+    "premise": "An explorer secretly reroutes his entire polar expedition to Antarctica after learning his original target has already been reached.",
+    "hook": "He set sail with his crew believing they were bound for the Arctic, until he opened the secret orders at sea.",
+    "key_facts": [
+      "Planned a North Pole voyage until Robert Peary and Frederick Cook claimed the prize in 1909",
+      "Kept his change of destination secret from his financial backers and crew until reaching Madeira in 1910",
+      "Established his base camp at the Bay of Whales, relying on expert dog-sledding teams",
+      "Reached the South Pole on December 14, 1911, five weeks ahead of Robert Falcon Scott"
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "rise_from_nothing",
+    "person": "Bessie Coleman",
+    "premise": "A Chicago manicurist denied entry to every American aviation school learns a new language to travel abroad and become a licensed pilot.",
+    "hook": "Every flight school in America barred her at the door, so she learned French at night and took a boat to Paris.",
+    "key_facts": [
+      "Worked as a manicurist in a South Side Chicago barbershop while dreaming of flying",
+      "Learned French at night school after every US aviation institution refused her admission",
+      "Earned an international pilot license from the Fédération Aéronautique Internationale in France in 1921",
+      "Became the first African American and Native American woman to hold an international pilot license"
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "strange_turning_point",
+    "person": "Alan Shepard",
+    "premise": "America's first astronaut in space loses his flight status to an inner ear condition, undergoes risky corrective surgery, and walks on the Moon a decade later.",
+    "hook": "Grounded by severe vertigo at the height of the space race, he gambled on an unproven inner-ear surgery to get his wings back.",
+    "key_facts": [
+      "Became the first American in space aboard Freedom 7 on May 5, 1961",
+      "Grounded in 1964 due to Ménière's disease, which caused dizziness and nausea",
+      "Underwent a surgical endolymphatic shunt procedure in 1969 to drain excess fluid from his ear",
+      "Restored to flight status and commanded Apollo 14 to the Moon in 1971 at age 47"
     ],
     "source": "gemini_original"
   }

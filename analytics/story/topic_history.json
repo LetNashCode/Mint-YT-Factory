@@ -788,5 +788,21 @@
     "video_id": "hvKcnGenE7w",
     "workdir": "",
     "published_at": 1796938572
+  },
+  {
+    "topic": "Babe Ruth: An unruly waterfront child placed in a Baltimore reform school learns baseball fundamentals from an imposing Catholic monk.",
+    "normalized": "babe ruth an unruly waterfront child placed in a baltimore reform school learns baseball fundamentals from an imposing catholic monk",
+    "workflow": "story",
+    "status": "published",
+    "reserved_at": 1796963092,
+    "recorded_at": 1796963092,
+    "metadata": {
+      "person": "Babe Ruth",
+      "pillar": "before_they_were_famous"
+    },
+    "title": "Babe Ruth: An unruly waterfront child placed in a Baltimore reform school learns baseball fundamentals from an imposing Catholic monk.",
+    "video_id": "99no4UIcXGc",
+    "workdir": "",
+    "published_at": 1796964181
   }
 ]

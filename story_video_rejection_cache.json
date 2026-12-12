@@ -18009,6 +18009,42 @@
       "start": 42.5,
       "reason": "The video consists of static archival photographs in a slideshow format rather than filmed motion footage, which is explicitly disqualified.",
       "reviewed_at": 1797026456.814082
+    },
+    "44ce5b62a320a13a51f9eff1": {
+      "kind": "segment_rejection",
+      "source_id": "archive:desotx-The_Unsung_Bessie_Coleman_Black_History_Month",
+      "source_url": "https://archive.org/details/desotx-The_Unsung_Bessie_Coleman_Black_History_Month",
+      "person": "Bessie Coleman",
+      "start": 23.82,
+      "reason": "The segment is a graphic slideshow/montage of static historical photographs rather than actual filmed footage.",
+      "reviewed_at": 1797048144.4421022
+    },
+    "a6f0378c687410924d360951": {
+      "kind": "segment_rejection",
+      "source_id": "archive:desotx-The_Unsung_Bessie_Coleman_Black_History_Month",
+      "source_url": "https://archive.org/details/desotx-The_Unsung_Bessie_Coleman_Black_History_Month",
+      "person": "Bessie Coleman",
+      "start": 33.23,
+      "reason": "The segment consists of an edited collage and slideshow of static photographs and text clippings rather than genuine archival motion picture footage.",
+      "reviewed_at": 1797048173.0969682
+    },
+    "0803d5179add3ee62efe91e4": {
+      "kind": "segment_rejection",
+      "source_id": "archive:btvin-Bessie_Coleman_An_American_Aviator",
+      "source_url": "https://archive.org/details/btvin-Bessie_Coleman_An_American_Aviator",
+      "person": "Bessie Coleman",
+      "start": 31.34,
+      "reason": "The candidate segment consists of static archival photographs, text title cards, and blank transition frames rather than genuine moving footage.",
+      "reviewed_at": 1797048207.9526165
+    },
+    "5a0f9ccb667047aed2efd1ed": {
+      "kind": "segment_rejection",
+      "source_id": "archive:btvin-Bessie_Coleman_An_American_Aviator",
+      "source_url": "https://archive.org/details/btvin-Bessie_Coleman_An_American_Aviator",
+      "person": "Bessie Coleman",
+      "start": 44.51,
+      "reason": "The candidate segment primarily consists of a static photograph, quotation title cards, and blank black frames rather than continuous moving archival footage.",
+      "reviewed_at": 1797048232.7400756
     }
   }
 }

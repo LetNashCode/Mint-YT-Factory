@@ -117,19 +117,6 @@
     "source": "gemini_original"
   },
   {
-    "format": "rise_from_nothing",
-    "person": "Louis Armstrong",
-    "premise": "A delinquent child from the poorest quarter of New Orleans learns the cornet in a reformatory and revolutionizes the art of jazz.",
-    "hook": "He fired a pistol to celebrate New Year's Eve, was thrown into a reform school, and found his life's instrument.",
-    "key_facts": [
-      "Arrested on New Year's Eve in 1912 and sent to the Colored Waif's Home for Boys",
-      "Taught basic cornet techniques by bandmaster Peter Davis in the home",
-      "Developed the Hot Five and Hot Seven recordings that shifted jazz from ensemble to solo virtuosity",
-      "Recorded What a Wonderful World in 1967, becoming an international pop standard"
-    ],
-    "source": "gemini_original"
-  },
-  {
     "format": "strange_turning_point",
     "person": "Homi J. Bhabha",
     "premise": "A brilliant theoretical physicist visits his home country on vacation, gets stranded by the outbreak of World War II, and decides to build India's scientific apparatus.",
@@ -152,19 +139,6 @@
       "Convinced the local bishop to release St. Mary Magdalene church in Thumba for rocket integration",
       "Oversaw the successful launch of India's first sounding rocket, a Nike-Apache, in November 1963",
       "Conceived the Satellite Instructional Television Experiment (SITE) to educate rural populations"
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "rise_from_nothing",
-    "person": "Dhyan Chand",
-    "premise": "A low-ranking army sepoy practices his stick work by the light of the moon and becomes field hockey's most celebrated goal-scorer.",
-    "hook": "With no artificial lights available, he waited until night duties were done to practice his control under moonlight.",
-    "key_facts": [
-      "Enlisted in the British Indian Army as a sepoy (private) at age 16",
-      "Practiced hockey exclusively at night after completing military duty, earning the moniker Chand (moon)",
-      "Captained India to gold at the 1936 Berlin Olympics, scoring 38 goals across the tournament",
-      "Scored over 400 international goals during his international playing career from 1926 to 1948"
     ],
     "source": "gemini_original"
   },

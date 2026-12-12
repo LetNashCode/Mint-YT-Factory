@@ -11533,8 +11533,8 @@
       "source_url": "https://archive.org/details/Opera_s_Influence_on_Louis_Armstrong",
       "person": "Louis Armstrong",
       "start": 44.01,
-      "reason": "The video features Jon Batiste and Walter Isaacson discussing music at the Aspen Ideas Festival in 2014, with no footage or mention of Louis Armstrong.",
-      "reviewed_at": 1793659892.6108935
+      "reason": "The video shows a modern panel discussion featuring musician Jon Batiste and Walter Isaacson, not Louis Armstrong nor archival historical footage depicting his life.",
+      "reviewed_at": 1797108400.3490345
     },
     "67002bc8f9baa28e42f131ac": {
       "kind": "segment_rejection",
@@ -11542,8 +11542,8 @@
       "source_url": "https://archive.org/details/Opera_s_Influence_on_Louis_Armstrong",
       "person": "Louis Armstrong",
       "start": 53.76,
-      "reason": "The video features Jon Batiste and Walter Isaacson discussing music at the Aspen Ideas Festival, which has no connection to Louis Armstrong beyond a general mention of New Orleans, and Louis Armstrong is not visible in any frame.",
-      "reviewed_at": 1793659913.9081254
+      "reason": "The footage features modern panel discussion footage of musician Jon Batiste and Walter Isaacson rather than archival footage of Louis Armstrong or historical depictions of his life.",
+      "reviewed_at": 1797108425.3259604
     },
     "8b19aafc88d58d729fc12cda": {
       "kind": "segment_rejection",
@@ -11551,8 +11551,8 @@
       "source_url": "https://archive.org/details/Jon_Batiste_explains_Louis_Armstrong",
       "person": "Louis Armstrong",
       "start": 237.76,
-      "reason": "The video shows Jon Batiste talking about Louis Armstrong in an interview/panel setting, but Louis Armstrong is not visible in any of the frames.",
-      "reviewed_at": 1793659931.840835
+      "reason": "The video features musician Jon Batiste in conversation and performing at an event, rather than showing Louis Armstrong or archival footage of his life.",
+      "reviewed_at": 1797108558.7520974
     },
     "d067c764ddaf635ebce0e0e9": {
       "kind": "segment_rejection",
@@ -11560,8 +11560,8 @@
       "source_url": "https://archive.org/details/Jon_Batiste_explains_Louis_Armstrong",
       "person": "Louis Armstrong",
       "start": 295.95,
-      "reason": "The footage features musician Jon Batiste discussing Louis Armstrong in an interview setting. While Louis Armstrong himself is not visible in the frames, the clip provides relevant commentary about Armstrong's musical legacy, making it useful as biographical illustration.",
-      "reviewed_at": 1793659945.186605
+      "reason": "The frames depict musician Jon Batiste speaking at an event rather than Louis Armstrong or archival footage from Armstrong's life.",
+      "reviewed_at": 1797108597.7141047
     },
     "4996fc97380dbbc624fd4c3b": {
       "kind": "segment_rejection",
@@ -18045,6 +18045,78 @@
       "start": 44.51,
       "reason": "The candidate segment primarily consists of a static photograph, quotation title cards, and blank black frames rather than continuous moving archival footage.",
       "reviewed_at": 1797048232.7400756
+    },
+    "fee95cb5590575a19a45cc50": {
+      "kind": "segment_rejection",
+      "source_id": "archive:desotx-The_Unsung_Bessie_Coleman_Black_History_Month",
+      "source_url": "https://archive.org/details/desotx-The_Unsung_Bessie_Coleman_Black_History_Month",
+      "person": "Bessie Coleman",
+      "start": 42.64,
+      "reason": "The segment consists of an animated photo collage and slideshow of static archival photographs rather than genuine filmed motion footage.",
+      "reviewed_at": 1797107709.6243205
+    },
+    "9e2e6a3e38d4e2e98fa35924": {
+      "kind": "segment_rejection",
+      "source_id": "archive:desotx-The_Unsung_Bessie_Coleman_Black_History_Month",
+      "source_url": "https://archive.org/details/desotx-The_Unsung_Bessie_Coleman_Black_History_Month",
+      "person": "Bessie Coleman",
+      "start": 52.05,
+      "reason": "The video consists of an animated slideshow and collage of static archival photographs rather than genuine motion picture footage.",
+      "reviewed_at": 1797107729.083183
+    },
+    "360bfe38bbaf5437a1c3c84c": {
+      "kind": "segment_rejection",
+      "source_id": "archive:btvin-Bessie_Coleman_the_American_Aviator",
+      "source_url": "https://archive.org/details/btvin-Bessie_Coleman_the_American_Aviator",
+      "person": "Bessie Coleman",
+      "start": 136.26,
+      "reason": "The segment consists of a slideshow of static historical photographs rather than genuine motion footage.",
+      "reviewed_at": 1797107745.0549827
+    },
+    "47b832a0faa0c8947a5c1949": {
+      "kind": "segment_rejection",
+      "source_id": "archive:btvin-Bessie_Coleman_the_American_Aviator",
+      "source_url": "https://archive.org/details/btvin-Bessie_Coleman_the_American_Aviator",
+      "person": "Bessie Coleman",
+      "start": 192.51,
+      "reason": "The segment transitions from generic vintage flight footage to a static archival photograph of Bessie Coleman, which is not permitted as filmed identity footage.",
+      "reviewed_at": 1797107886.9932616
+    },
+    "4d34d2362d802947f72aa354": {
+      "kind": "segment_rejection",
+      "source_id": "archive:btvin-Bessie_Coleman_An_American_Aviator",
+      "source_url": "https://archive.org/details/btvin-Bessie_Coleman_An_American_Aviator",
+      "person": "Bessie Coleman",
+      "start": 57.68,
+      "reason": "The segment is largely composed of blank black frames, a distorted quote title card, and still archival images rather than continuous usable footage, with Bessie Coleman not visible.",
+      "reviewed_at": 1797107927.844272
+    },
+    "19b4e9253af1d5d92ef38ce5": {
+      "kind": "segment_rejection",
+      "source_id": "archive:btvin-Bessie_Coleman_An_American_Aviator",
+      "source_url": "https://archive.org/details/btvin-Bessie_Coleman_An_American_Aviator",
+      "person": "Bessie Coleman",
+      "start": 70.85,
+      "reason": "The candidate segment consists of a slideshow of static photographs, text title cards, blank screens, and an illustration rather than real moving footage.",
+      "reviewed_at": 1797108023.9136987
+    },
+    "44f43066fc2083c82b2d6232": {
+      "kind": "segment_rejection",
+      "source_id": "archive:Black_History_Month_Moment_-_Jazmin_Byers_Simpson_presents_Bessie_Coleman",
+      "source_url": "https://archive.org/details/Black_History_Month_Moment_-_Jazmin_Byers_Simpson_presents_Bessie_Coleman",
+      "person": "Bessie Coleman",
+      "start": 35.98,
+      "reason": "The frames show a modern presenter speaking into a microphone rather than Bessie Coleman or archival footage depicting her life.",
+      "reviewed_at": 1797108070.3393908
+    },
+    "0e3bb224859271269c36fa4f": {
+      "kind": "segment_rejection",
+      "source_id": "archive:Black_History_Month_Moment_-_Jazmin_Byers_Simpson_presents_Bessie_Coleman",
+      "source_url": "https://archive.org/details/Black_History_Month_Moment_-_Jazmin_Byers_Simpson_presents_Bessie_Coleman",
+      "person": "Bessie Coleman",
+      "start": 51.47,
+      "reason": "The frames show a modern presenter speaking into a microphone rather than Bessie Coleman or archival historical footage illustrating her life.",
+      "reviewed_at": 1797108160.7460096
     }
   }
 }

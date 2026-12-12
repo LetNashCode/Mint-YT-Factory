@@ -3480,36 +3480,24 @@
     "published_at": 1791413984
   },
   {
-    "topic": "Why do sliding doors jam midway",
-    "normalized": "why do sliding doors jam midway",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1796971584,
-    "recorded_at": 1796971584,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
-    "topic": "Why do fingers wrinkle",
-    "normalized": "why do fingers wrinkle",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1796995905,
-    "recorded_at": 1796995905,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
     "topic": "Why do bath towels feel rough",
     "normalized": "why do bath towels feel rough",
     "workflow": "publish",
     "status": "reserved",
     "reserved_at": 1797036380,
     "recorded_at": 1797036380,
+    "metadata": {
+      "source": "publish_topic_selector",
+      "attempt": 1
+    }
+  },
+  {
+    "topic": "Why do dried pasta noodles snap",
+    "normalized": "why do dried pasta noodles snap",
+    "workflow": "publish",
+    "status": "reserved",
+    "reserved_at": 1797082495,
+    "recorded_at": 1797082495,
     "metadata": {
       "source": "publish_topic_selector",
       "attempt": 1

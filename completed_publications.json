@@ -1,11 +1,5 @@
 [
   {
-    "workdir": "output/1791296456",
-    "video_id": "Qu23gKdFln8",
-    "topic": "How do refrigerator seals stick",
-    "completed_at": 1791298247
-  },
-  {
     "workdir": "output/1791313416",
     "video_id": "SyGhcnZH-JA",
     "topic": "Why do toaster coils glow red",
@@ -598,5 +592,11 @@
     "video_id": "mmQun9Zsi6o",
     "topic": "Why do fingers wrinkle",
     "completed_at": 1796997838
+  },
+  {
+    "workdir": "output/1797036437",
+    "video_id": "goEm7q-3ak8",
+    "topic": "Why do bath towels feel rough",
+    "completed_at": 1797037961
   }
 ]

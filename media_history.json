@@ -25579,6 +25579,126 @@
       "shot": 2,
       "query": "fingers your brain upgraded hands",
       "recorded_at": 1796996194
+    },
+    {
+      "asset_key": "pexels:video:6565145",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/6565145/6565145-hd_1280_720_24fps.mp4",
+      "scene": 1,
+      "shot": 1,
+      "query": "towel shower stepping onto bathroom",
+      "recorded_at": 1797036505
+    },
+    {
+      "asset_key": "pexels:video:8956075",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/8956075/8956075-hd_1280_720_24fps.mp4",
+      "scene": 1,
+      "shot": 2,
+      "query": "towel wrap yourself feels suspiciously",
+      "recorded_at": 1797036509
+    },
+    {
+      "asset_key": "pexels:video:12805145",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/12805145/12805145-hd_1280_720_30fps.mp4",
+      "scene": 2,
+      "shot": 1,
+      "query": "towel bath towels",
+      "recorded_at": 1797036529
+    },
+    {
+      "asset_key": "pexels:video:28309301",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/28309301/12358233_1280_720_25fps.mp4",
+      "scene": 2,
+      "shot": 2,
+      "query": "towel medieval chainmail crinkled stiff",
+      "recorded_at": 1797036540
+    },
+    {
+      "asset_key": "pexels:video:29476413",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/29476413/12688521_1280_720_24fps.mp4",
+      "scene": 3,
+      "shot": 1,
+      "query": "towel crust soap powder residue",
+      "recorded_at": 1797036571
+    },
+    {
+      "asset_key": "pexels:video:11423716",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/11423716/11423716-hd_1280_720_30fps.mp4",
+      "scene": 3,
+      "shot": 2,
+      "query": "towel water minerals mineral crust",
+      "recorded_at": 1797036583
+    },
+    {
+      "asset_key": "pexels:video:30104883",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/30104883/12911845_1280_720_30fps.mp4",
+      "scene": 4,
+      "shot": 1,
+      "query": "towel fibers",
+      "recorded_at": 1797036600
+    },
+    {
+      "asset_key": "pexels:video:8955804",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/8955804/8955804-hd_1280_720_24fps.mp4",
+      "scene": 4,
+      "shot": 2,
+      "query": "towel bath towels",
+      "recorded_at": 1797036637
+    },
+    {
+      "asset_key": "pexels:video:8756947",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/8756947/8756947-hd_1366_720_25fps.mp4",
+      "scene": 5,
+      "shot": 1,
+      "query": "towel blamed your washing machine",
+      "recorded_at": 1797036647
+    },
+    {
+      "asset_key": "pexels:video:5116401",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/5116401/5116401-hd_1280_720_25fps.mp4",
+      "scene": 5,
+      "shot": 2,
+      "query": "towel favorite linens worn",
+      "recorded_at": 1797036662
+    },
+    {
+      "asset_key": "pexels:video:8955807",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/8955807/8955807-hd_1280_720_24fps.mp4",
+      "scene": 6,
+      "shot": 1,
+      "query": "towel reality your towels aren",
+      "recorded_at": 1797036664
+    },
+    {
+      "asset_key": "pexels:video:3875586",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/3875586/3875586-hd_1280_720_25fps.mp4",
+      "scene": 6,
+      "shot": 2,
+      "query": "towel armor clean macro view",
+      "recorded_at": 1797036677
     }
   ]
 }

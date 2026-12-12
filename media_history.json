@@ -25789,6 +25789,86 @@
       "shot": 2,
       "query": "dried pasta noodles noodle simply sabotages itself",
       "recorded_at": 1797083727
+    },
+    {
+      "asset_key": "pixabay:video:158384",
+      "provider": "Pixabay",
+      "type": "video",
+      "source_url": "https://cdn.pixabay.com/video/2023/04/11/158384-816637349_medium.mp4",
+      "scene": 1,
+      "shot": 2,
+      "query": "blue jeans fade develop aggressive white stripes",
+      "recorded_at": 1797117720
+    },
+    {
+      "asset_key": "pixabay:video:8437",
+      "provider": "Pixabay",
+      "type": "video",
+      "source_url": "https://cdn.pixabay.com/video/2017/03/19/8437-209165711_medium.mp4",
+      "scene": 2,
+      "shot": 1,
+      "query": "blue jeans fade because apparently your legs",
+      "recorded_at": 1797117723
+    },
+    {
+      "asset_key": "pixabay:video:153976",
+      "provider": "Pixabay",
+      "type": "video",
+      "source_url": "https://cdn.pixabay.com/video/2023/03/09/153976-817104245_medium.mp4",
+      "scene": 3,
+      "shot": 2,
+      "query": "blue jeans fade indigo clings outer layer",
+      "recorded_at": 1797117736
+    },
+    {
+      "asset_key": "pixabay:video:359535",
+      "provider": "Pixabay",
+      "type": "video",
+      "source_url": "https://cdn.pixabay.com/video/2026/06/20/359535_medium.mp4",
+      "scene": 4,
+      "shot": 1,
+      "query": "blue jeans fade core stays stubbornly white",
+      "recorded_at": 1797117739
+    },
+    {
+      "asset_key": "pexels:video:3094382",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/3094382/3094382-hd_1280_720_50fps.mp4",
+      "scene": 4,
+      "shot": 2,
+      "query": "blue jeans fade friction scrapes away microscopic",
+      "recorded_at": 1797117743
+    },
+    {
+      "asset_key": "pixabay:video:8451",
+      "provider": "Pixabay",
+      "type": "video",
+      "source_url": "https://cdn.pixabay.com/video/2017/03/20/8451-209292190_medium.mp4",
+      "scene": 5,
+      "shot": 1,
+      "query": "blue jeans fade you not fading color",
+      "recorded_at": 1797117747
+    },
+    {
+      "asset_key": "pixabay:video:304019",
+      "provider": "Pixabay",
+      "type": "video",
+      "source_url": "https://cdn.pixabay.com/video/2025/09/14/304019_medium.mp4",
+      "scene": 5,
+      "shot": 2,
+      "query": "blue jeans fade you literally sanding surface",
+      "recorded_at": 1797117750
+    },
+    {
+      "asset_key": "pixabay:video:39863",
+      "provider": "Pixabay",
+      "type": "video",
+      "source_url": "https://cdn.pixabay.com/video/2020/05/23/39863-425400884_medium.mp4",
+      "scene": 6,
+      "shot": 1,
+      "query": "blue jeans fade your exact",
+      "recorded_at": 1797117753
     }
   ]
 }

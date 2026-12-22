@@ -49,7 +49,7 @@ jobs:
       - name: Compile Publish Shorts script generator
         run: python -m py_compile generate_script/entertainment.py
       - name: Test Publish Shorts Gemini retry and model rotation
-        run: pytest -q tests/test_publish_gemini_retries.py tests/test_entertainment_qwen_fallback.py
+        run: pytest -q tests/test_publish_gemini_retries.py tests/test_entertainment_qwen_fallback.py tests/test_publish_torch_runtime.py
 
   publish:
     if: github.event_name != 'push'
@@ -111,6 +111,9 @@ jobs:
           print("Python environment OK")
           print("Stock Gemini model routing:", stock_search.GEMINI_MODEL)
           print("Publish script model chain:", " -> ".join(MODEL_CHAIN))
+          assert callable(getattr(torch.jit, "script", None)), "Incompatible PyTorch runtime: torch.jit.script is missing"
+          assert "+cpu" in torch.__version__, f"Publish runner must use pinned CPU PyTorch, got {torch.__version__}"
+          print("Torch JIT runtime: OK")
           print("Torch:", torch.__version__)
           print("CUDA available:", torch.cuda.is_available())
           print("Tesseract:", pytesseract.get_tesseract_version())

@@ -39,19 +39,6 @@
     "source": "gemini_original"
   },
   {
-    "format": "strange_turning_point",
-    "person": "Grace Hopper",
-    "premise": "When early computer programmers relied on manual binary code sheets, a Navy mathematician had the radical idea that machines could translate human words directly into code.",
-    "hook": "Her fellow scientists warned her that computers were designed solely for arithmetic, not language, until she proved them wrong by inventing the first compiler.",
-    "key_facts": [
-      "Joined the US Naval Reserve during World War II and was assigned to the Harvard Mark I computing team.",
-      "Developed the A-0 System in 1952, recognized as the earliest practical computer compiler.",
-      "Pioneered the design principles that led directly to COBOL, one of the first high-level programming languages.",
-      "Retired from the US Navy at age 79 as a rear admiral."
-    ],
-    "source": "gemini_original"
-  },
-  {
     "format": "one_decision",
     "person": "Billie Jean King",
     "premise": "Faced with stark prize-money disparities between male and female tennis players, a world-ranked champion accepted a televised winner-take-all challenge match.",
@@ -61,32 +48,6 @@
       "Accepted a challenge match against 55-year-old former Wimbledon champion Bobby Riggs in 1973.",
       "Defeated Riggs in straight sets (6-4, 6-3, 6-3) in front of an estimated 90 million television viewers worldwide.",
       "Helped establish the Women's Tennis Association (WTA) and secure equal prize money at the US Open in 1973."
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "strange_turning_point",
-    "person": "Homi Bhabha",
-    "premise": "While on a brief home holiday from Cambridge University, the sudden outbreak of World War II trapped a brilliant theoretical physicist in India, redirecting his life's mission.",
-    "hook": "A brief family visit in 1939 was meant to last only a few weeks, until World War II sealed international borders and forced him to build Indian nuclear science from scratch.",
-    "key_facts": [
-      "Conducted groundbreaking cosmic ray research alongside Paul Dirac and Niels Bohr at Cambridge University.",
-      "Stranded in India in 1939 due to the outbreak of World War II in Europe.",
-      "Accepted a newly created cosmic ray research position at the Indian Institute of Science under C.V. Raman.",
-      "Founded the Tata Institute of Fundamental Research (TIFR) in 1945, laying the cornerstone of India's atomic energy program."
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "impossible_odds",
-    "person": "Milkha Singh",
-    "premise": "An orphaned survivor of Partition overcomes severe trauma and initial army rejections to become independent India's premier track champion.",
-    "hook": "Before he ran for India on the world stage, he was running for his life across railway tracks.",
-    "key_facts": [
-      "Orphaned during the 1947 Partition of India and escaped to Delhi",
-      "Rejected three times by the Indian Army before enlisting in the Electrical Mechanical Engineering corps",
-      "Won gold in the 440 yards at the 1958 British Empire and Commonwealth Games",
-      "Finished fourth by 0.1 seconds in the 400m final at the 1960 Rome Olympics"
     ],
     "source": "gemini_original"
   },
@@ -117,32 +78,6 @@
     "source": "gemini_original"
   },
   {
-    "format": "strange_turning_point",
-    "person": "Homi J. Bhabha",
-    "premise": "A brilliant theoretical physicist visits his home country on vacation, gets stranded by the outbreak of World War II, and decides to build India's scientific apparatus.",
-    "hook": "A two-month summer vacation turned into a lifetime blueprint for a nation's scientific future.",
-    "key_facts": [
-      "Conducted groundbreaking cosmic ray research alongside Niels Bohr at Cambridge",
-      "Traveled to India on holiday in 1939 and was prevented from returning to England due to World War II",
-      "Founded the Tata Institute of Fundamental Research (TIFR) in 1945",
-      "Devised India's three-stage nuclear power program focused on thorium reserves"
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "impossible_odds",
-    "person": "Vikram Sarabhai",
-    "premise": "A physicist establishes a national space program from a small fishing hamlet, operating out of a local church and transporting rocket parts on bicycles.",
-    "hook": "Before they built satellite launchers, they balanced rocket nose cones on the backs of bicycles.",
-    "key_facts": [
-      "Founded the Physical Research Laboratory (PRL) in Ahmedabad in 1947",
-      "Convinced the local bishop to release St. Mary Magdalene church in Thumba for rocket integration",
-      "Oversaw the successful launch of India's first sounding rocket, a Nike-Apache, in November 1963",
-      "Conceived the Satellite Instructional Television Experiment (SITE) to educate rural populations"
-    ],
-    "source": "gemini_original"
-  },
-  {
     "format": "one_decision",
     "person": "Roald Amundsen",
     "premise": "An explorer secretly reroutes his entire polar expedition to Antarctica after learning his original target has already been reached.",
@@ -152,19 +87,6 @@
       "Kept his change of destination secret from his financial backers and crew until reaching Madeira in 1910",
       "Established his base camp at the Bay of Whales, relying on expert dog-sledding teams",
       "Reached the South Pole on December 14, 1911, five weeks ahead of Robert Falcon Scott"
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "strange_turning_point",
-    "person": "Alan Shepard",
-    "premise": "America's first astronaut in space loses his flight status to an inner ear condition, undergoes risky corrective surgery, and walks on the Moon a decade later.",
-    "hook": "Grounded by severe vertigo at the height of the space race, he gambled on an unproven inner-ear surgery to get his wings back.",
-    "key_facts": [
-      "Became the first American in space aboard Freedom 7 on May 5, 1961",
-      "Grounded in 1964 due to Ménière's disease, which caused dizziness and nausea",
-      "Underwent a surgical endolymphatic shunt procedure in 1969 to drain excess fluid from his ear",
-      "Restored to flight status and commanded Apollo 14 to the Moon in 1971 at age 47"
     ],
     "source": "gemini_original"
   }

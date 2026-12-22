@@ -10192,8 +10192,8 @@
       "source_url": "https://archive.org/details/Mayor_Michael_S._Yenni_welcomes_WWII_veterans_at_the_Louis_Armstrong_International_Airport",
       "person": "Louis Armstrong",
       "start": 31.95,
-      "reason": "The footage shows modern video of a political event at the Louis Armstrong International Airport in 2015, not Louis Armstrong himself, making it irrelevant for a biography about him.",
-      "reviewed_at": 1793217694.8904026
+      "reason": "The video segment shows footage from a modern government access TV broadcast at the Louis Armstrong International Airport welcoming WWII veterans, featuring Mayor Michael S. Yenni. Louis Armstrong (who died in 1971) is not present or depicted in any way, making this footage completely irrelevant to a biography of Louis Armstrong.",
+      "reviewed_at": 1797970819.4688041
     },
     "a98c8775744b9d55cd6c8d77": {
       "kind": "segment_rejection",
@@ -10201,8 +10201,8 @@
       "source_url": "https://archive.org/details/Mayor_Michael_S._Yenni_welcomes_WWII_veterans_at_the_Louis_Armstrong_International_Airport",
       "person": "Louis Armstrong",
       "start": 45.42,
-      "reason": "The footage shows Mayor Michael S. Yenni speaking at the Louis Armstrong International Airport, not Louis Armstrong himself. Louis Armstrong is not visible in any of the sampled frames.",
-      "reviewed_at": 1793217715.613701
+      "reason": "The video features Mayor Michael S. Yenni speaking at the Louis Armstrong International Airport, but Louis Armstrong himself is not visible (having passed away decades before this event). The footage only relates to Armstrong by name/airport branding, not as biographical footage of the subject.",
+      "reviewed_at": 1797970826.70521
     },
     "5e602ddcedd7c6d1cec221ad": {
       "kind": "segment_rejection",
@@ -10390,8 +10390,8 @@
       "source_url": "https://archive.org/details/Louis_Armstrong_International_Airport_Expansion_Announcement",
       "person": "Louis Armstrong",
       "start": 275.42,
-      "reason": "The video shows a press conference announcing the expansion of the Louis Armstrong International Airport. While the airport is named after Louis Armstrong, the footage only depicts modern public officials speaking and does not feature Louis Armstrong himself, nor any biographical footage of his life.",
-      "reviewed_at": 1793383217.0485573
+      "reason": "The video shows a 2013 press conference regarding the Louis Armstrong International Airport expansion, but Louis Armstrong is not visible in any frame as he passed away in 1971. The clip only shares a name connection and lacks historical or biographical relevance to Louis Armstrong himself.",
+      "reviewed_at": 1797970797.0041792
     },
     "91922960ba132fc3ad9f94c9": {
       "kind": "segment_rejection",
@@ -10399,8 +10399,8 @@
       "source_url": "https://archive.org/details/Louis_Armstrong_International_Airport_Expansion_Announcement",
       "person": "Louis Armstrong",
       "start": 410.62,
-      "reason": "The footage shows a press conference about the Louis Armstrong International Airport expansion, but Louis Armstrong (who died in 1971) is not visible in any frame. The connection is merely through the airport's namesake, which does not constitute valid biographical illustration or direct historical context depicting his life.",
-      "reviewed_at": 1793383224.03873
+      "reason": "The video shows a 2013 press conference regarding the Louis Armstrong International Airport expansion, but Louis Armstrong (who died in 1971) is not visible in the footage. Therefore, it lacks personal identity and historical context directly depicting his life.",
+      "reviewed_at": 1797970807.9318147
     },
     "ac7c3084e55dca695fccb538": {
       "kind": "segment_rejection",
@@ -12902,8 +12902,8 @@
       "source_url": "https://archive.org/details/aetvva-The_Grace_Hopper_Center_Ribbon-Cutting_Ceremony-Q0_u2Bx6Jbc",
       "person": "Grace Hopper",
       "start": 2792.61,
-      "reason": "The video shows a modern ribbon-cutting ceremony for 'Arlington Public Schools' in 2026, featuring an unidentified woman speaking at a podium. This is not Grace Hopper (who passed away in 1992), and the footage is chronologically and factually unrelated to Grace Hopper's life.",
-      "reviewed_at": 1794437889.7974427
+      "reason": "The video shows a modern ribbon-cutting ceremony for an Arlington Public Schools facility (The Grace Hopper Center) taking place in recent years. This is a contemporary event occurring long after Grace Hopper's death in 1992, and the speaker shown is not Grace Hopper (who passed away decades prior and would be over 100 years old). Therefore, this is not archival footage of Grace Hopper herself.",
+      "reviewed_at": 1797971265.5244431
     },
     "eb129c3d22da1de787071891": {
       "kind": "segment_rejection",
@@ -12911,8 +12911,8 @@
       "source_url": "https://archive.org/details/aetvva-The_Grace_Hopper_Center_Ribbon-Cutting_Ceremony-Q0_u2Bx6Jbc",
       "person": "Grace Hopper",
       "start": 3987.3,
-      "reason": "The footage shows an unrelated modern ribbon-cutting ceremony for Arlington Public Schools, which has no connection to Grace Hopper's life.",
-      "reviewed_at": 1794437895.547658
+      "reason": "The video shows a modern ribbon-cutting ceremony for an Arlington Public Schools facility, which has no connection to Grace Hopper.",
+      "reviewed_at": 1797971279.5020728
     },
     "eebf1c3c2547e4d6b5411488": {
       "kind": "segment_rejection",
@@ -12920,8 +12920,8 @@
       "source_url": "https://archive.org/details/aetvva-Welcome_to_the_Grace_Hopper_Center_Teaser-yqoOpsODO4E",
       "person": "Grace Hopper",
       "start": 23.95,
-      "reason": "The video segment shows modern school footage and students discussing Arlington Public Schools programs (mentioning John Mercer Langston), completely unrelated to Grace Hopper.",
-      "reviewed_at": 1794437901.7088482
+      "reason": "The video segment is about a school board program feature involving contemporary students and facilities, and does not contain any footage of Grace Hopper.",
+      "reviewed_at": 1797971295.3286734
     },
     "ef1f7e0783c93dfba3d4378a": {
       "kind": "segment_rejection",
@@ -12929,8 +12929,8 @@
       "source_url": "https://archive.org/details/aetvva-Welcome_to_the_Grace_Hopper_Center_Teaser-yqoOpsODO4E",
       "person": "Grace Hopper",
       "start": 34.16,
-      "reason": "The video segment consists of modern school promotional content, channel branding, and subscribe title cards with no connection to Grace Hopper or historical context.",
-      "reviewed_at": 1794437908.0387466
+      "reason": "The video segment contains modern promotional school board teaser footage featuring unidentified students and channel graphics, with no appearance of Grace Hopper or relevant historical context.",
+      "reviewed_at": 1797971310.4939308
     },
     "85dc24d9aa07a06496a6fa8a": {
       "kind": "segment_rejection",
@@ -12938,8 +12938,8 @@
       "source_url": "https://archive.org/details/aetvva-Apply_to_the_Grace_Hopper_Center_2026-27",
       "person": "Grace Hopper",
       "start": 128.62,
-      "reason": "The video footage shows modern students and teachers in a classroom setting (Grace Hopper Center promotional material), not Grace Hopper herself, and has no concrete historical connection to her life or work.",
-      "reviewed_at": 1794437921.4071002
+      "reason": "The video footage shows modern students and teachers in a classroom setting, which has no direct historical or biographical connection to Grace Hopper beyond a modern school center named after her.",
+      "reviewed_at": 1797971319.8341622
     },
     "7cbc7b3ad283e1e7877926dc": {
       "kind": "segment_rejection",
@@ -12947,8 +12947,8 @@
       "source_url": "https://archive.org/details/aetvva-Apply_to_the_Grace_Hopper_Center_2026-27",
       "person": "Grace Hopper",
       "start": 181.6,
-      "reason": "The video footage shows modern high school students and equipment handling in a school setting, with no connection to Grace Hopper.",
-      "reviewed_at": 1794437927.066513
+      "reason": "The video footage shows modern high school students and equipment handling in a school setting, which has no connection to Grace Hopper's life or history.",
+      "reviewed_at": 1797971328.9943058
     },
     "cc257d8958654d3b58c115c1": {
       "kind": "segment_rejection",
@@ -12956,8 +12956,8 @@
       "source_url": "https://archive.org/details/aetvva-Welcome_to_the_Grace_Hopper_Center-ueqEssOZC2Y",
       "person": "Grace Hopper",
       "start": 167.06,
-      "reason": "The footage shows modern high school students and a contemporary school hallway at the Grace Hopper Center, with no connection to historical footage or biography of Grace Hopper herself.",
-      "reviewed_at": 1794437932.9197233
+      "reason": "The video features modern students and a high school center named 'Grace Hopper Center', but Grace Hopper herself is not visible in any frame. The footage is modern B-roll/interviews and does not depict Grace Hopper or her historical context.",
+      "reviewed_at": 1797971336.2843325
     },
     "16156957f827f09f16c30646": {
       "kind": "segment_rejection",
@@ -12965,8 +12965,8 @@
       "source_url": "https://archive.org/details/aetvva-Welcome_to_the_Grace_Hopper_Center-ueqEssOZC2Y",
       "person": "Grace Hopper",
       "start": 236.52,
-      "reason": "The video segment features modern local school officials and community members in Arlington Public Schools, completely unrelated to Grace Hopper.",
-      "reviewed_at": 1794437940.015645
+      "reason": "The footage shows modern educational events and local school officials in Arlington (such as Jeffrey Chambers and Jennifer Burgin), completely unrelated to Grace Hopper.",
+      "reviewed_at": 1797971345.647412
     },
     "1891cd32174c964dafb8aa5b": {
       "kind": "segment_rejection",
@@ -12974,8 +12974,8 @@
       "source_url": "https://archive.org/details/mhatca-Grace_Hopper_Computer_Pioneer",
       "person": "Grace Hopper",
       "start": 1747.43,
-      "reason": "The segment shows a contemporary lecturer discussing Grace Hopper, with archival footage inset in the corner illustrating early computing systems. Grace Hopper herself is not clearly visible in the footage, making it useful as biographical illustration/context rather than direct identity footage.",
-      "reviewed_at": 1794437981.0955513
+      "reason": "The video shows a modern public access lecture about Grace Hopper with archival inset footage, but Grace Hopper herself is not visibly identifiable in any of the sampled frames. It functions as biographical illustration rather than direct identity or direct event footage.",
+      "reviewed_at": 1797971373.2787073
     },
     "c41015e61f5f9d2f2d15aa4f": {
       "kind": "segment_rejection",
@@ -12983,8 +12983,8 @@
       "source_url": "https://archive.org/details/btvin-Unsung_Hero_Grace_Hopper",
       "person": "Grace Hopper",
       "start": 5.0,
-      "reason": "The sampled frames contain animated illustration and generic archival baby footage that cannot be verified as Grace Hopper, failing the requirements for genuine identity or concrete historical context.",
-      "reviewed_at": 1794438013.9927516
+      "reason": "The frames contain generated illustrations and generic stock footage of a newborn baby rather than actual historical or archival footage of Grace Hopper.",
+      "reviewed_at": 1797971395.189372
     },
     "81b05e539c41e8868c0c8532": {
       "kind": "segment_rejection",
@@ -13010,8 +13010,8 @@
       "source_url": "https://archive.org/details/btvin-Unsung_Hero_Grace_Hopper",
       "person": "Grace Hopper",
       "start": 47.15,
-      "reason": "The sampled frames depict a historic building and a portrait of a male historical figure, but the named subject Grace Hopper is not visible in any of the frames.",
-      "reviewed_at": 1794438049.3185236
+      "reason": "The sampled frames depict an old building exterior and static photographs of someone who is not Grace Hopper (resembling Norbert Wiener or another historical figure), making it unusable and irrelevant for biographical illustration of Grace Hopper.",
+      "reviewed_at": 1797971401.1451006
     },
     "4b3b0051ef1cb45ab7a7d043": {
       "kind": "segment_rejection",
@@ -18117,6 +18117,195 @@
       "start": 51.47,
       "reason": "The frames show a modern presenter speaking into a microphone rather than Bessie Coleman or archival historical footage illustrating her life.",
       "reviewed_at": 1797108160.7460096
+    },
+    "da5a8c7e71a337bffb5a8142": {
+      "kind": "segment_rejection",
+      "source_id": "archive:Jon_Batiste_explains_Louis_Armstrong",
+      "source_url": "https://archive.org/details/Jon_Batiste_explains_Louis_Armstrong",
+      "person": "Louis Armstrong",
+      "start": 528.71,
+      "reason": "The video shows Jon Batiste playing a melodica at the Aspen Ideas Festival in 2014. Louis Armstrong is not visible, and the footage has no direct or historical connection to Louis Armstrong's life.",
+      "reviewed_at": 1797970777.4939065
+    },
+    "af441733a102e7d47d91cd55": {
+      "kind": "segment_rejection",
+      "source_id": "archive:Jon_Batiste_explains_Louis_Armstrong",
+      "source_url": "https://archive.org/details/Jon_Batiste_explains_Louis_Armstrong",
+      "person": "Louis Armstrong",
+      "start": 645.09,
+      "reason": "The video segment shows Jon Batiste and Walter Isaacson discussing music at the Aspen Ideas Festival, but Louis Armstrong is not visible in any of the sampled frames nor is there any archival footage of him.",
+      "reviewed_at": 1797970784.2923837
+    },
+    "5dd8eebc0af88cee827f5a7b": {
+      "kind": "segment_rejection",
+      "source_id": "archive:dli.MoI.films.007991",
+      "source_url": "https://archive.org/details/dli.MoI.films.007991",
+      "person": "Vikram Sarabhai",
+      "start": 1565.27,
+      "reason": "The footage shows cultural/artistic archival context (dance and musicians) relevant to Vikram Sarabhai's biographical background and cultural patronage, but the subject himself is not visible in any frame.",
+      "reviewed_at": 1797970985.37754
+    },
+    "aff6e5cf2ebb5a59e5207a20": {
+      "kind": "segment_rejection",
+      "source_id": "archive:dli.MoI.films.007991",
+      "source_url": "https://archive.org/details/dli.MoI.films.007991",
+      "person": "Vikram Sarabhai",
+      "start": 1760.3,
+      "reason": "The frames show archival educational footage illustrating science and learning, but Dr. Vikram Sarabhai is not visible in any of the sampled frames. It serves as biographical illustration of the scientific and educational context associated with his life's work.",
+      "reviewed_at": 1797970993.3612356
+    },
+    "85601e6ba733e0646cd9dcdc": {
+      "kind": "segment_rejection",
+      "source_id": "commons:83398160",
+      "source_url": "https://commons.wikimedia.org/wiki/File:En.Wikipedia-VideoWiki-Vikram_Sarabhai.webm",
+      "person": "Vikram Sarabhai",
+      "start": 115.32,
+      "reason": "The sampled frames consist entirely of static historical photographs (a satellite and a photo of Vikram Sarabhai signing a document) rather than moving film footage, making the video a slideshow.",
+      "reviewed_at": 1797971005.84936
+    },
+    "558b5b8ae352bfa3b04ec8a9": {
+      "kind": "segment_rejection",
+      "source_id": "commons:83398160",
+      "source_url": "https://commons.wikimedia.org/wiki/File:En.Wikipedia-VideoWiki-Vikram_Sarabhai.webm",
+      "person": "Vikram Sarabhai",
+      "start": 129.11,
+      "reason": "The video segment contains unrelated archival footage including a conference scene and modern city/building shots that have no clear or defensible connection to Vikram Sarabhai's life.",
+      "reviewed_at": 1797971020.8359494
+    },
+    "9797752b28f39025524dd8ac": {
+      "kind": "segment_rejection",
+      "source_id": "commons:125993153",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Integrated_Main_Parachute_Airdrop_Test.webm",
+      "person": "Vikram Sarabhai",
+      "start": 68.56,
+      "reason": "The footage shows parachute tests conducted by the Vikram Sarabhai Space Centre in November 2022, which is long after Vikram Sarabhai's death in 1971. It does not depict Vikram Sarabhai or provide meaningful historical context about his life.",
+      "reviewed_at": 1797971034.9896424
+    },
+    "53433ffb918e1465edebd456": {
+      "kind": "segment_rejection",
+      "source_id": "commons:125993153",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Integrated_Main_Parachute_Airdrop_Test.webm",
+      "person": "Vikram Sarabhai",
+      "start": 89.74,
+      "reason": "The video shows a parachute airdrop test conducted in 2022 by the Vikram Sarabhai Space Centre, which was established long after Vikram Sarabhai's death in 1971. Therefore, it lacks a concrete and defensible historical connection to his life.",
+      "reviewed_at": 1797971055.7973664
+    },
+    "7a5417b5fa51bbbc0a2882f8": {
+      "kind": "segment_rejection",
+      "source_id": "archive:mhatca-Grace_Hopper_Computer_Pioneer",
+      "source_url": "https://archive.org/details/mhatca-Grace_Hopper_Computer_Pioneer",
+      "person": "Grace Hopper",
+      "start": 2494.19,
+      "reason": "The footage features a contemporary speaker giving a lecture with a small picture-in-picture historical photo inset containing Grace Hopper. This is a modern lecture recording rather than usable archival footage or direct identity footage of the subject.",
+      "reviewed_at": 1797971365.320446
+    },
+    "36aa3f01402d3bb377049d6c": {
+      "kind": "segment_rejection",
+      "source_id": "archive:aapb-cpb-aacip-15-sq8qb9vd2h",
+      "source_url": "https://archive.org/details/aapb-cpb-aacip-15-sq8qb9vd2h",
+      "person": "Homi Bhabha",
+      "start": 860.46,
+      "reason": "static frames/no detectable motion",
+      "reviewed_at": 1797971507.936011
+    },
+    "c1d56dc650c96bf1bbcd267c": {
+      "kind": "segment_rejection",
+      "source_id": "archive:aapb-cpb-aacip-15-sq8qb9vd2h",
+      "source_url": "https://archive.org/details/aapb-cpb-aacip-15-sq8qb9vd2h",
+      "person": "Homi Bhabha",
+      "start": 1227.08,
+      "reason": "The video features Abdus Salam being interviewed, but Homi Bhabha is neither visible nor is this footage of him; the segment only mentions Bhabha in passing during the interview narration.",
+      "reviewed_at": 1797971520.2306764
+    },
+    "8c7c1fcfcdbe2cd2f481de6e": {
+      "kind": "segment_rejection",
+      "source_id": "archive:aapb-cpb-aacip-15-sq8qb9vd2h",
+      "source_url": "https://archive.org/details/aapb-cpb-aacip-15-sq8qb9vd2h",
+      "person": "Homi Bhabha",
+      "start": 5.0,
+      "reason": "The footage features Abdus Salam being interviewed about Pakistan's Atomic Energy Commission and mentioning Homi Bhabha, but Homi Bhabha himself is not visible in any of the sampled frames.",
+      "reviewed_at": 1797971524.788036
+    },
+    "c6639d8a07e604e501fd1460": {
+      "kind": "segment_rejection",
+      "source_id": "archive:aapb-cpb-aacip-15-3b5w669619",
+      "source_url": "https://archive.org/details/aapb-cpb-aacip-15-3b5w669619",
+      "person": "Homi Bhabha",
+      "start": 1475.28,
+      "reason": "The person featured in the footage is Homi Sethna, not Homi Bhabha (the subject of the biography). Therefore, the footage does not depict the correct subject.",
+      "reviewed_at": 1797971562.5043035
+    },
+    "e521ed1760c126e2fc61a987": {
+      "kind": "segment_rejection",
+      "source_id": "archive:aapb-cpb-aacip-15-3b5w669619",
+      "source_url": "https://archive.org/details/aapb-cpb-aacip-15-3b5w669619",
+      "person": "Homi Bhabha",
+      "start": 2105.39,
+      "reason": "The video features an interview with Homi Sethna, not Homi Bhabha (the named subject of the biography). Therefore, the footage does not show the correct person.",
+      "reviewed_at": 1797971579.281511
+    },
+    "4e979a9283ca8201ef2c856a": {
+      "kind": "segment_rejection",
+      "source_id": "archive:dli.MoI.films.004295",
+      "source_url": "https://archive.org/details/dli.MoI.films.004295",
+      "person": "Homi Bhabha",
+      "start": 5.0,
+      "reason": "The sampled frames show abstract lens flare and a close-up of a torso, with no clear depiction of Homi Bhabha or concrete historical context related to his work as a nuclear scientist.",
+      "reviewed_at": 1797971589.685089
+    },
+    "76e2793c9b8d0f71f8b01774": {
+      "kind": "segment_rejection",
+      "source_id": "archive:dli.MoI.films.004295",
+      "source_url": "https://archive.org/details/dli.MoI.films.004295",
+      "person": "Homi Bhabha",
+      "start": 101.97,
+      "reason": "The footage shows archival documentary material about Homi Bhabha, including speakers and historical landmarks, but the subject Homi Bhabha is not visibly identifiable in the sampled frames. Therefore, it serves as biographical illustration.",
+      "reviewed_at": 1797971603.6865294
+    },
+    "5b7de42e1305c8cebc267dc2": {
+      "kind": "segment_rejection",
+      "source_id": "commons:83032173",
+      "source_url": "https://commons.wikimedia.org/wiki/File:En.Wikipedia-VideoWiki-Homi_J._Bhabha.webm",
+      "person": "Homi J. Bhabha",
+      "start": 163.53,
+      "reason": "The provided video segment consists entirely of a static photograph of Homi J. Bhabha, which violates the requirement for moving filmed footage and constitutes an unacceptable slideshow/static image.",
+      "reviewed_at": 1797971623.4329822
+    },
+    "9584d0f14bae12ce83b8cc22": {
+      "kind": "segment_rejection",
+      "source_id": "archive:cocnh-Celebrating_Alan_Shepard_First_in_Space_60th_Anniversary",
+      "source_url": "https://archive.org/details/cocnh-Celebrating_Alan_Shepard_First_in_Space_60th_Anniversary",
+      "person": "Alan Shepard",
+      "start": 5.0,
+      "reason": "The segment primarily consists of a title card with a small photo of Alan Shepard and talking head footage of an interview speaker who is not Alan Shepard, making it unsuitable for a biography short.",
+      "reviewed_at": 1797971774.0868819
+    },
+    "0b26c6a14cc7b16bcdcd2bce": {
+      "kind": "segment_rejection",
+      "source_id": "archive:cocnh-Celebrating_Alan_Shepard_First_in_Space_60th_Anniversary",
+      "source_url": "https://archive.org/details/cocnh-Celebrating_Alan_Shepard_First_in_Space_60th_Anniversary",
+      "person": "Alan Shepard",
+      "start": 24.82,
+      "reason": "The video shows exterior footage of the McAuliffe-Shepard Discovery Center and an interview with a museum representative or expert discussing Alan Shepard, but Alan Shepard himself is not visible in the footage. It provides useful contextual illustration for a biography segment about the center named after him.",
+      "reviewed_at": 1797971779.8522875
+    },
+    "09730829e1e43070eedac995": {
+      "kind": "segment_rejection",
+      "source_id": "archive:50444aTheRaceToSpace",
+      "source_url": "https://archive.org/details/50444aTheRaceToSpace",
+      "person": "Alan Shepard",
+      "start": 179.47,
+      "reason": "The footage shows archival material from the early space program involving Project Mercury (specifically chimpanzee preparation), which provides general historical context for Alan Shepard's career as an astronaut, but Alan Shepard himself is not visible in the frames.",
+      "reviewed_at": 1797971793.540424
+    },
+    "bcced2c8e3b9a5f86cebef3f": {
+      "kind": "segment_rejection",
+      "source_id": "archive:50444aTheRaceToSpace",
+      "source_url": "https://archive.org/details/50444aTheRaceToSpace",
+      "person": "Alan Shepard",
+      "start": 266.7,
+      "reason": "The footage shows archival black-and-white moving film of a Mercury capsule in flight, which relates to the space program context of Alan Shepard's career, though Alan Shepard himself is not visible.",
+      "reviewed_at": 1797971820.0438097
     }
   }
 }

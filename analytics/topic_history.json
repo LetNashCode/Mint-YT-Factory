@@ -3480,36 +3480,12 @@
     "published_at": 1791413984
   },
   {
-    "topic": "Why do bath towels feel rough",
-    "normalized": "why do bath towels feel rough",
+    "topic": "Why do glass marbles roll",
+    "normalized": "why do glass marbles roll",
     "workflow": "publish",
     "status": "reserved",
-    "reserved_at": 1797036380,
-    "recorded_at": 1797036380,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
-    "topic": "Why do dried pasta noodles snap",
-    "normalized": "why do dried pasta noodles snap",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1797082495,
-    "recorded_at": 1797082495,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
-    "topic": "Why do blue jeans fade unevenly",
-    "normalized": "why do blue jeans fade unevenly",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1797117612,
-    "recorded_at": 1797117612,
+    "reserved_at": 1797970492,
+    "recorded_at": 1797970492,
     "metadata": {
       "source": "publish_topic_selector",
       "attempt": 1

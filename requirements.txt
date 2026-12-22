@@ -15,16 +15,18 @@ google-auth>=2.29.0
 google-auth-oauthlib>=1.2.0
 google-api-python-client>=2.130.0
 
-# Local keyless TTS — Kokoro-82M primary; Edge remains fallback.
-kokoro>=0.9.4
-# Keep spaCy aligned with the Kokoro/Misaki English tokenizer model in GitHub Actions.
+# Kokoro/Misaki currently requires a stable Torch JIT API. Keep the CPU wheels
+# pinned together; an unconstrained torch>=2.2 allowed incompatible releases.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.5.1+cpu
+torchvision==0.20.1+cpu
+
+kokoro==0.9.4
 spacy==3.8.0
 soundfile>=0.12.1
 edge-tts>=7.0.0
 
 openai-whisper>=20250625
-torch>=2.2.0
-torchvision>=0.17.0
 
 ffmpeg-python>=0.2.0
 

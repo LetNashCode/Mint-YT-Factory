@@ -267,15 +267,6 @@ jobs:
             if [ -n "$found" ]; then break; fi
           done <<< "$run_rows"
           if [ -n "$found" ]; then echo "♻️ Resume mode is ready."; else echo "ℹ️ No resumable recent failed Publish Shorts artifact found. A fresh video will be generated."; fi
-      - name: Write YouTube client credentials
-        shell: bash
-        env:
-          YOUTUBE_CLIENT_SECRET_JSON: ${{ secrets.YOUTUBE_CLIENT_SECRET_JSON }}
-        run: |
-          set -euo pipefail
-          test -n "$YOUTUBE_CLIENT_SECRET_JSON"
-          printf '%s' "$YOUTUBE_CLIENT_SECRET_JSON" > client_secret.json
-          test -s client_secret.json
       - name: YouTube OAuth preflight
         shell: bash
         env:
@@ -309,6 +300,34 @@ jobs:
           date
           python --version
           python -u production_entry_runner.py
+      - name: Summarize publication status
+        if: always()
+        continue-on-error: true
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          states = sorted(Path("output").glob("*/publish_state.json"), key=lambda p: p.stat().st_mtime, reverse=True)
+          lines = ["### Publish Shorts publication status"]
+          if states:
+              try:
+                  state = json.loads(states[0].read_text(encoding="utf-8"))
+              except (OSError, ValueError):
+                  state = {}
+              for name in ("youtube", "instagram", "facebook"):
+                  platform = state.get(name) or {}
+                  lines.append(f"- {name.title()}: {platform.get('status') or 'unknown'}")
+              lines.append(f"- Topic committed: {state.get('topic_committed', 'unknown')}")
+              if state.get("video_id"):
+                  lines.append(f"- YouTube video ID: {state['video_id']}")
+          else:
+              lines.append("- No publication state was saved; the run stopped before publication.")
+          summary = "\\n".join(lines) + "\\n"
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as handle:
+              handle.write(summary)
+          print(summary)
+          PY
       - name: Enforce final portrait video
         shell: bash
         run: |

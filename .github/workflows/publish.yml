@@ -60,8 +60,13 @@ jobs:
         with:
           path: ~/.cache/huggingface
           key: kokoro-82m-v1
-      - name: Install Kokoro system runtime
-        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends espeak-ng
+      - name: Install Publish system runtime
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ffmpeg imagemagick tesseract-ocr espeak-ng
+          test -x "$IMAGEMAGICK_BINARY"
       - name: Install Publish production dependencies
         shell: bash
         run: |

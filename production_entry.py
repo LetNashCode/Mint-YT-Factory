@@ -762,11 +762,12 @@ def _patch_publish_resume(main):
                     if _is_tombstoned(workdir, state):
                         print(f"⏭️ Completed publication tombstone ignored: {workdir}")
                         continue
-                    if _state_is_complete(state):
+                    status = str(state.get("status") or "").lower()
+                    topic_commit_pending = status == "uploaded" and state.get("topic_committed") is False
+                    if _state_is_complete(state) and not topic_commit_pending:
                         print(f"⏭️ Completed publication artifact ignored: {workdir}")
                         continue
-                    status = str(state.get("status") or "").lower()
-                    if status not in {"ready_for_upload", "partial", "uploading"}:
+                    if status not in {"ready_for_upload", "partial", "uploading"} and not topic_commit_pending:
                         continue
                     script = json.loads(script_path.read_text(encoding="utf-8"))
                     return workdir, video, script, state

@@ -6,6 +6,8 @@ on:
     paths:
       - ".github/workflows/publish.yml"
       - "requirements.txt"
+      - "setup.py"
+      - "sitecustomize.py"
       - "tts.py"
       - "generate_script/entertainment.py"
       - "tests/test_publish_gemini_retries.py"
@@ -47,6 +49,15 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - name: Cache Kokoro model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: kokoro-82m-v1
+      - name: Install Kokoro system runtime
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends espeak-ng
       - name: Install Publish production dependencies
         shell: bash
         run: |
@@ -58,6 +69,14 @@ jobs:
         run: python -m py_compile generate_script/entertainment.py
       - name: Test Publish Shorts Gemini retry and model rotation
         run: pytest -q tests/test_publish_gemini_retries.py tests/test_entertainment_qwen_fallback.py tests/test_publish_torch_runtime.py
+      - name: Smoke test Kokoro model startup
+        run: |
+          python - <<'PY'
+          from kokoro import KPipeline
+          pipeline = KPipeline(lang_code="a")
+          assert pipeline is not None
+          print("Kokoro model startup OK")
+          PY
 
   publish:
     if: github.event_name != 'push'

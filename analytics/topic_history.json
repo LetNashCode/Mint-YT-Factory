@@ -3502,5 +3502,17 @@
       "source": "publish_topic_selector",
       "attempt": 1
     }
+  },
+  {
+    "topic": "Why do leather shoes squeak loudly",
+    "normalized": "why do leather shoes squeak loudly",
+    "workflow": "publish",
+    "status": "reserved",
+    "reserved_at": 1798029052,
+    "recorded_at": 1798029052,
+    "metadata": {
+      "source": "publish_topic_selector",
+      "attempt": 1
+    }
   }
 ]

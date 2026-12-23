@@ -25869,6 +25869,66 @@
       "shot": 1,
       "query": "blue jeans fade your exact",
       "recorded_at": 1797117753
+    },
+    {
+      "asset_key": "pexels:video:40305013",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/40305013/17217511_1280_720_60fps.mp4",
+      "scene": 1,
+      "shot": 1,
+      "query": "leather shoes squeak nothing ruins dramatic entrance",
+      "recorded_at": 1798029436
+    },
+    {
+      "asset_key": "pixabay:video:3816",
+      "provider": "Pixabay",
+      "type": "video",
+      "source_url": "https://cdn.pixabay.com/video/2016/07/15/3816-175213480_medium.mp4",
+      "scene": 2,
+      "shot": 1,
+      "query": "leather shoes squeak you paid two hundred",
+      "recorded_at": 1798029448
+    },
+    {
+      "asset_key": "pexels:video:29570832",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/29570832/12728675_1280_720_30fps.mp4",
+      "scene": 4,
+      "shot": 1,
+      "query": "leather shoes squeak trapped moisture meets tight",
+      "recorded_at": 1798029475
+    },
+    {
+      "asset_key": "pexels:video:29570836",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/29570836/12728661_1280_720_30fps.mp4",
+      "scene": 4,
+      "shot": 2,
+      "query": "leather shoes squeak tiny air pockets miniature",
+      "recorded_at": 1798029479
+    },
+    {
+      "asset_key": "pexels:video:7299498",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/7299498/7299498-hd_1280_720_30fps.mp4",
+      "scene": 5,
+      "shot": 2,
+      "query": "leather shoes squeak pores pore texture",
+      "recorded_at": 1798029501
+    },
+    {
+      "asset_key": "pexels:video:9512571",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/9512571/9512571-hd_1280_720_24fps.mp4",
+      "scene": 6,
+      "shot": 2,
+      "query": "leather shoes squeak alive pair boots",
+      "recorded_at": 1798029532
     }
   ]
 }

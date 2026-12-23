@@ -323,7 +323,7 @@ jobs:
                   lines.append(f"- YouTube video ID: {state['video_id']}")
           else:
               lines.append("- No publication state was saved; the run stopped before publication.")
-          summary = "\\n".join(lines) + "\\n"
+          summary = chr(10).join(lines) + chr(10)
           with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as handle:
               handle.write(summary)
           print(summary)

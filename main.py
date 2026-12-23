@@ -271,6 +271,7 @@ def _publish_rendered_short(script, topic, next_topic, workdir, final_video, con
         "video_id": youtube_video_id,
         "uploaded": True,
         "status": "partial",
+        "topic_committed": False,
         "topic": topic,
         "title": title,
         "performance_metadata": performance_metadata,
@@ -308,6 +309,11 @@ def _publish_rendered_short(script, topic, next_topic, workdir, final_video, con
         raise RuntimeError(
             "Upload succeeded but current topic could not be committed."
         )
+
+    # Publication is complete only after the continuation and current topic
+    # have both been saved. A failed write remains resumable from the artifact.
+    publish_state["topic_committed"] = True
+    save_json(publish_state, publish_state_path)
 
     try:
         record_topic(
@@ -357,7 +363,8 @@ def run(dry_run=False):
             youtube = state.get("youtube") or {}
             youtube_id = str(youtube.get("video_id") or state.get("video_id") or "").strip()
             youtube_published = str(youtube.get("status") or "").lower() == "published" and bool(youtube_id)
-            if status not in {"ready_for_upload", "partial", "uploading"}:
+            topic_commit_pending = status == "uploaded" and state.get("topic_committed") is False
+            if status not in {"ready_for_upload", "partial", "uploading"} and not topic_commit_pending:
                 raise RuntimeError(f"Pending Publish Short has unsupported state: {status!r}")
             if youtube_id and not youtube_published:
                 raise RuntimeError("Pending Publish Short has an ambiguous YouTube ID; manual reconciliation is required.")
@@ -365,9 +372,8 @@ def run(dry_run=False):
                 raise RuntimeError("Pending Publish Short upload status is ambiguous; manual reconciliation is required.")
             if not config.get("upload", {}).get("auto_upload", False):
                 raise RuntimeError("Pending Publish Short cannot resume while auto upload is disabled.")
-            script, locked_next = lock_next_topic(script, topic, locked_topic=next_topic)
-            if _normalise_topic_text(locked_next) != _normalise_topic_text(next_topic):
-                raise RuntimeError("Pending Publish Short successor changed during resume.")
+            if not validate_topic_for_pipeline(next_topic, used=[topic], check_duplicate=False):
+                raise RuntimeError("Pending Publish Short has an invalid locked successor.")
             print(f"♻️ Resuming saved Publish Short: {workdir} | YouTube: {youtube_id or 'pending'}")
             validate_final_video(str(final_video))
             _publish_rendered_short(script, topic, next_topic, str(workdir), str(final_video), config)

@@ -18369,6 +18369,42 @@
       "start": 183.41,
       "reason": "The footage shows an unidentified speaker/interviewee discussing Alan Shepard, not Alan Shepard himself. Therefore, the subject is not visible and the video segment is not usable as identity footage or direct historical context for the subject.",
       "reviewed_at": 1798027798.9330552
+    },
+    "afb3ba67becf674ebd32431c": {
+      "kind": "segment_rejection",
+      "source_id": "archive:50444aTheRaceToSpace",
+      "source_url": "https://archive.org/details/50444aTheRaceToSpace",
+      "person": "Alan Shepard",
+      "start": 1051.81,
+      "reason": "The footage shows archival naval operations and spacecraft retrieval related to the Mercury program, serving as biographical illustration for Alan Shepard's career, although Shepard himself is not clearly visible in the sampled frames.",
+      "reviewed_at": 1798048336.4610083
+    },
+    "447a46024bebaeb54c6adc74": {
+      "kind": "segment_rejection",
+      "source_id": "archive:50444aTheRaceToSpace",
+      "source_url": "https://archive.org/details/50444aTheRaceToSpace",
+      "person": "Alan Shepard",
+      "start": 1139.04,
+      "reason": "The video segment consists entirely of title cards ('THE END') and stock footage supplier licensing credits with heavy watermarks, lacking any actual historical footage or depiction of Alan Shepard.",
+      "reviewed_at": 1798048346.4168198
+    },
+    "298109f4f8f0858328651339": {
+      "kind": "segment_rejection",
+      "source_id": "archive:cocnh-Celebrating_Alan_Shepard_First_in_Space_60th_Anniversary",
+      "source_url": "https://archive.org/details/cocnh-Celebrating_Alan_Shepard_First_in_Space_60th_Anniversary",
+      "person": "Alan Shepard",
+      "start": 223.06,
+      "reason": "The video segment shows a webcam recording of a speaker followed by website screenshots of the McAuliffe-Shepard Discovery Center. Alan Shepard is not visible in the footage, and the web page displays are static screenshots rather than usable historical footage.",
+      "reviewed_at": 1798048364.5266013
+    },
+    "28dc256b5593e32e145c9099": {
+      "kind": "segment_rejection",
+      "source_id": "archive:cocnh-Celebrating_Alan_Shepard_First_in_Space_60th_Anniversary",
+      "source_url": "https://archive.org/details/cocnh-Celebrating_Alan_Shepard_First_in_Space_60th_Anniversary",
+      "person": "Alan Shepard",
+      "start": 242.88,
+      "reason": "The video segment shows an unidentified modern speaker discussing Alan Shepard, not Alan Shepard himself or historical footage of his life and missions.",
+      "reviewed_at": 1798048375.107766
     }
   }
 }

@@ -494,5 +494,13 @@
     "title": "Before the Fame: Babe Ruth",
     "video_id": "99no4UIcXGc",
     "workdir": "output/interactive/1796963302"
+  },
+  {
+    "topic": "Alan Shepard: America's first astronaut in space loses his flight status to an inner ear condition, undergoes risky corrective surgery, and walks on the Moon a decade later.",
+    "pillar": "strange_turning_point",
+    "person": "Alan Shepard",
+    "title": "The Moment Everything Changed: Alan Shepard",
+    "video_id": "MoucsueY3TU",
+    "workdir": "output/interactive/1798048522"
   }
 ]

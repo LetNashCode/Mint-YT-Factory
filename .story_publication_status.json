@@ -1,7 +1,20 @@
 {
-  "status": "pending",
-  "video_id": "",
-  "youtube_url": "",
-  "reason": "",
-  "updated_at": 1798027506
+  "status": "complete",
+  "video_id": "MoucsueY3TU",
+  "youtube_url": "https://www.youtube.com/shorts/MoucsueY3TU",
+  "platforms": {
+    "youtube": {
+      "status": "published",
+      "video_id": "MoucsueY3TU"
+    },
+    "instagram": {
+      "status": "published",
+      "media_id": "18012892532785609",
+      "container_id": "18514225909097136"
+    },
+    "facebook": {
+      "status": "published",
+      "video_id": "1174036198754986"
+    }
+  }
 }

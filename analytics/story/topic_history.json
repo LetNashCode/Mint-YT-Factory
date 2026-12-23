@@ -809,13 +809,16 @@
     "topic": "Alan Shepard: America's first astronaut in space loses his flight status to an inner ear condition, undergoes risky corrective surgery, and walks on the Moon a decade later.",
     "normalized": "alan shepard america s first astronaut in space loses his flight status to an inner ear condition undergoes risky corrective surgery and walks on the moon a decade later",
     "workflow": "story",
-    "status": "reserved",
+    "status": "published",
     "reserved_at": 1797971747,
     "recorded_at": 1797971747,
     "metadata": {
       "person": "Alan Shepard",
-      "pillar": "strange_turning_point",
-      "source": "story_topic_selection"
-    }
+      "pillar": "strange_turning_point"
+    },
+    "title": "Alan Shepard: America's first astronaut in space loses his flight status to an inner ear condition, undergoes risky corrective surgery, and walks on the Moon a decade later.",
+    "video_id": "MoucsueY3TU",
+    "workdir": "",
+    "published_at": 1798049070
   }
 ]

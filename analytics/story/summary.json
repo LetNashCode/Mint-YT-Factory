@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-23T12:20:20.224243+00:00",
-  "refresh_attempted_at": "2026-12-23T12:20:20.224243+00:00",
+  "generated_at": "2026-12-23T18:04:32.574040+00:00",
+  "refresh_attempted_at": "2026-12-23T18:04:32.574040+00:00",
   "refresh_status": "success",
-  "video_count": 53,
+  "video_count": 54,
   "optimization_ready": true,
   "live_metrics_ready": true,
   "advanced_metrics_videos": 53,
   "reason": "",
   "totals": {
-    "views": 17256,
+    "views": 17257,
     "likes": 390,
     "comments": 11
   },
   "averages": {
-    "views": 325.58,
-    "likes": 7.36,
-    "comments": 0.21,
-    "average_view_percentage": 66.18,
-    "subscribers_gained": 0.42,
+    "views": 319.57,
+    "likes": 7.22,
+    "comments": 0.2,
+    "average_view_percentage": 64.95,
+    "subscribers_gained": 0.41,
     "shares": 0.04
   },
   "top_videos": [
@@ -1287,7 +1287,7 @@
       "video_height": null,
       "resolution": "",
       "creative_strategy": "",
-      "views": 69,
+      "views": 70,
       "views_after_24h": 68,
       "views_after_7d": 68,
       "likes": 1,
@@ -1297,7 +1297,7 @@
       "average_view_percentage": 46.5,
       "subscribers_gained": 0,
       "subscribers_lost": 0,
-      "engagement_rate": 1.4493
+      "engagement_rate": 1.4286
     },
     {
       "topic": "Kalpana Chawla: Breaking through deep-seated regional expectations in small-town India to become the first Indian-born woman to fly in space.",
@@ -1768,7 +1768,7 @@
     "target_average_view_percentage": 70.0,
     "metric": "average_view_percentage",
     "eligible_video_count": 53,
-    "immature_or_missing_metric_count": 0,
+    "immature_or_missing_metric_count": 1,
     "videos_meeting_target_count": 11,
     "target_hit_rate_percentage": 20.75,
     "average_view_percentage": 66.18,
@@ -1781,7 +1781,7 @@
         "average_view_percentage": 21.11,
         "average_view_duration": 9.0,
         "views": 27,
-        "age_hours": 1265.1,
+        "age_hours": 1270.8,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1793,7 +1793,7 @@
         "average_view_percentage": 26.56,
         "average_view_duration": 10.0,
         "views": 16,
-        "age_hours": 1360.5,
+        "age_hours": 1366.2,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1805,7 +1805,7 @@
         "average_view_percentage": 28.13,
         "average_view_duration": 12.0,
         "views": 194,
-        "age_hours": 1693.1,
+        "age_hours": 1698.9,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1817,7 +1817,7 @@
         "average_view_percentage": 33.66,
         "average_view_duration": 15.0,
         "views": 25,
-        "age_hours": 1382.9,
+        "age_hours": 1388.6,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1829,7 +1829,7 @@
         "average_view_percentage": 35.87,
         "average_view_duration": 13.0,
         "views": 107,
-        "age_hours": 1481.2,
+        "age_hours": 1486.9,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1841,7 +1841,7 @@
         "average_view_percentage": 37.76,
         "average_view_duration": 16.0,
         "views": 14,
-        "age_hours": 2436.8,
+        "age_hours": 2442.5,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1853,7 +1853,7 @@
         "average_view_percentage": 37.94,
         "average_view_duration": 17.0,
         "views": 53,
-        "age_hours": 597.7,
+        "age_hours": 603.5,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1865,7 +1865,7 @@
         "average_view_percentage": 38.03,
         "average_view_duration": 15.0,
         "views": 376,
-        "age_hours": 2461.9,
+        "age_hours": 2467.6,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1877,7 +1877,7 @@
         "average_view_percentage": 38.94,
         "average_view_duration": 17.0,
         "views": 118,
-        "age_hours": 1578.8,
+        "age_hours": 1584.5,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1889,7 +1889,7 @@
         "average_view_percentage": 40.42,
         "average_view_duration": 13.0,
         "views": 297,
-        "age_hours": 1552.3,
+        "age_hours": 1558.0,
         "target_met": false,
         "status": "needs_improvement"
       }
@@ -1903,7 +1903,7 @@
         "average_view_percentage": 597.81,
         "average_view_duration": 221.0,
         "views": 109,
-        "age_hours": 1289.8,
+        "age_hours": 1295.6,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1915,7 +1915,7 @@
         "average_view_percentage": 218.63,
         "average_view_duration": 98.0,
         "views": 154,
-        "age_hours": 574.0,
+        "age_hours": 579.8,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1927,7 +1927,7 @@
         "average_view_percentage": 118.77,
         "average_view_duration": 49.0,
         "views": 78,
-        "age_hours": 1675.9,
+        "age_hours": 1681.6,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1939,7 +1939,7 @@
         "average_view_percentage": 87.98,
         "average_view_duration": 32.0,
         "views": 41,
-        "age_hours": 1384.1,
+        "age_hours": 1389.8,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1951,7 +1951,7 @@
         "average_view_percentage": 86.37,
         "average_view_duration": 38.0,
         "views": 1043,
-        "age_hours": 1747.1,
+        "age_hours": 1752.8,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1963,7 +1963,7 @@
         "average_view_percentage": 82.7,
         "average_view_duration": 37.0,
         "views": 1103,
-        "age_hours": 302.8,
+        "age_hours": 308.5,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1975,7 +1975,7 @@
         "average_view_percentage": 81.18,
         "average_view_duration": 30.0,
         "views": 13,
-        "age_hours": 1363.2,
+        "age_hours": 1368.9,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1987,7 +1987,7 @@
         "average_view_percentage": 79.11,
         "average_view_duration": 33.0,
         "views": 1429,
-        "age_hours": 931.1,
+        "age_hours": 936.8,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1999,7 +1999,7 @@
         "average_view_percentage": 76.78,
         "average_view_duration": 33.0,
         "views": 9,
-        "age_hours": 644.7,
+        "age_hours": 650.4,
         "target_met": true,
         "status": "goal_met"
       },
@@ -2011,7 +2011,7 @@
         "average_view_percentage": 71.81,
         "average_view_duration": 32.0,
         "views": 35,
-        "age_hours": 1777.7,
+        "age_hours": 1783.5,
         "target_met": true,
         "status": "goal_met"
       }

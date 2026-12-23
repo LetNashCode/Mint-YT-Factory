@@ -18306,6 +18306,69 @@
       "start": 266.7,
       "reason": "The footage shows archival black-and-white moving film of a Mercury capsule in flight, which relates to the space program context of Alan Shepard's career, though Alan Shepard himself is not visible.",
       "reviewed_at": 1797971820.0438097
+    },
+    "beef8df0e73c050b067e4a37": {
+      "kind": "segment_rejection",
+      "source_id": "archive:50444aTheRaceToSpace",
+      "source_url": "https://archive.org/details/50444aTheRaceToSpace",
+      "person": "Alan Shepard",
+      "start": 353.94,
+      "reason": "The footage shows archival black-and-white documentary material depicting Ham the chimpanzee after his Mercury flight, which is related context to early human spaceflight and Project Mercury. Alan Shepard is not visible in the segment, making it biographical illustration rather than direct event footage of the subject.",
+      "reviewed_at": 1798027700.4820707
+    },
+    "04fc666e5f73dc9201ff2a72": {
+      "kind": "segment_rejection",
+      "source_id": "archive:50444aTheRaceToSpace",
+      "source_url": "https://archive.org/details/50444aTheRaceToSpace",
+      "person": "Alan Shepard",
+      "start": 528.4,
+      "reason": "The footage shows archival black-and-white training or preparation scenes related to Project Mercury space missions, but Alan Shepard's face is not clearly identifiable in the frames, making it usable as historical context (biographical_illustration) rather than direct identity footage.",
+      "reviewed_at": 1798027723.7975564
+    },
+    "a4d57573e251a9bafa0ad7eb": {
+      "kind": "segment_rejection",
+      "source_id": "archive:cocnh-Celebrating_Alan_Shepard_First_in_Space_60th_Anniversary",
+      "source_url": "https://archive.org/details/cocnh-Celebrating_Alan_Shepard_First_in_Space_60th_Anniversary",
+      "person": "Alan Shepard",
+      "start": 104.12,
+      "reason": "The frames consist of static photographs spliced together with a dissolve transition, rather than genuine moving archival footage.",
+      "reviewed_at": 1798027750.7755516
+    },
+    "a77d44bf33bc785e3432e2aa": {
+      "kind": "segment_rejection",
+      "source_id": "archive:50444aTheRaceToSpace",
+      "source_url": "https://archive.org/details/50444aTheRaceToSpace",
+      "person": "Alan Shepard",
+      "start": 877.34,
+      "reason": "The footage shows archival black-and-white moving images of a rocket launch relevant to early space exploration and the Mercury program associated with Alan Shepard, serving as high-quality biographical illustration context.",
+      "reviewed_at": 1798027774.5210938
+    },
+    "ad86f8dc8ed6fb7097fa51b1": {
+      "kind": "segment_rejection",
+      "source_id": "archive:50444aTheRaceToSpace",
+      "source_url": "https://archive.org/details/50444aTheRaceToSpace",
+      "person": "Alan Shepard",
+      "start": 964.57,
+      "reason": "The footage shows archival space animation/graphics related to Earth and orbital flight, which serves as biographical illustration for Alan Shepard's career, although Alan Shepard himself is not visible.",
+      "reviewed_at": 1798027783.9550893
+    },
+    "b19db64ce0f850cc8b94bbff": {
+      "kind": "segment_rejection",
+      "source_id": "archive:cocnh-Celebrating_Alan_Shepard_First_in_Space_60th_Anniversary",
+      "source_url": "https://archive.org/details/cocnh-Celebrating_Alan_Shepard_First_in_Space_60th_Anniversary",
+      "person": "Alan Shepard",
+      "start": 163.59,
+      "reason": "The frames show exterior and interior views of the McAuliffe-Shepard Discovery Center in modern times with COVID-19 signage, which has no direct biographical relevance to Alan Shepard's life or historical achievements.",
+      "reviewed_at": 1798027789.791291
+    },
+    "f1cb02008992f545872ce2ed": {
+      "kind": "segment_rejection",
+      "source_id": "archive:cocnh-Celebrating_Alan_Shepard_First_in_Space_60th_Anniversary",
+      "source_url": "https://archive.org/details/cocnh-Celebrating_Alan_Shepard_First_in_Space_60th_Anniversary",
+      "person": "Alan Shepard",
+      "start": 183.41,
+      "reason": "The footage shows an unidentified speaker/interviewee discussing Alan Shepard, not Alan Shepard himself. Therefore, the subject is not visible and the video segment is not usable as identity footage or direct historical context for the subject.",
+      "reviewed_at": 1798027798.9330552
     }
   }
 }

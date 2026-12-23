@@ -2,223 +2,6 @@
   "schema_version": 1,
   "segments": [
     {
-      "person": "Nawazuddin Siddiqui",
-      "source": {
-        "id": "archive:baarish-ki-jaaye-b-praak-ft-nawazuddin-siddiqui-sunanda-sharma-jaani-arvindr-khaira-dm-1",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/baarish-ki-jaaye-b-praak-ft-nawazuddin-siddiqui-sunanda-sharma-jaani-arvindr-khaira-dm-1/Baarish%20Ki%20Jaaye%20%20%20B%20Praak%20Ft%20Nawazuddin%20Siddiqui%20%26%20Sunanda%20Sharma%20%20%20Jaani%20%20%20Arvindr%20Khaira%20%20%20DM%20%281%29.ia.mp4",
-        "source_url": "https://archive.org/details/baarish-ki-jaaye-b-praak-ft-nawazuddin-siddiqui-sunanda-sharma-jaani-arvindr-khaira-dm-1",
-        "title": "Baarish Ki Jaaye B Praak Ft Nawazuddin Siddiqui & Sunanda Sharma Jaani Arvindr Khaira DM ( 1)",
-        "description": "aaaa aaaa",
-        "creator": "",
-        "license": "",
-        "subject": "aaaa",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 304.16,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 49.64,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8.0,
-        "reason": "The sampled frames feature Nawazuddin Siddiqui clearly in frames 1 and 3 from the music video 'Baarish Ki Jaaye', making it usable as biographical illustration footage.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "88f46918e7ddb70887b2da3d5e8f9a1947bfdf79a1e12f4ec7177474c3ce1f93",
-      "reviewed_at": 1793384164.781784
-    },
-    {
-      "person": "Nawazuddin Siddiqui",
-      "source": {
-        "id": "archive:baarish-ki-jaaye-b-praak-ft-nawazuddin-siddiqui-sunanda-sharma-jaani-arvindr-khaira-dm-1",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/baarish-ki-jaaye-b-praak-ft-nawazuddin-siddiqui-sunanda-sharma-jaani-arvindr-khaira-dm-1/Baarish%20Ki%20Jaaye%20%20%20B%20Praak%20Ft%20Nawazuddin%20Siddiqui%20%26%20Sunanda%20Sharma%20%20%20Jaani%20%20%20Arvindr%20Khaira%20%20%20DM%20%281%29.ia.mp4",
-        "source_url": "https://archive.org/details/baarish-ki-jaaye-b-praak-ft-nawazuddin-siddiqui-sunanda-sharma-jaani-arvindr-khaira-dm-1",
-        "title": "Baarish Ki Jaaye B Praak Ft Nawazuddin Siddiqui & Sunanda Sharma Jaani Arvindr Khaira DM ( 1)",
-        "description": "aaaa aaaa",
-        "creator": "",
-        "license": "",
-        "subject": "aaaa",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 304.16,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 94.28,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6.0,
-        "reason": "The segment features real filmed footage of Nawazuddin Siddiqui clearly visible in multiple sampled frames (such as frames 1 and 4), serving as biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "f3df4784e6d5f61aef439b3770ea8c5164f84f5727249efc8d0c5aba82576dbd",
-      "reviewed_at": 1793384207.3999603
-    },
-    {
-      "person": "Nawazuddin Siddiqui",
-      "source": {
-        "id": "archive:baarish-ki-jaaye-b-praak-ft-nawazuddin-siddiqui-sunanda-sharma-jaani-arvindr-khaira-dm-1",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/baarish-ki-jaaye-b-praak-ft-nawazuddin-siddiqui-sunanda-sharma-jaani-arvindr-khaira-dm-1/Baarish%20Ki%20Jaaye%20%20%20B%20Praak%20Ft%20Nawazuddin%20Siddiqui%20%26%20Sunanda%20Sharma%20%20%20Jaani%20%20%20Arvindr%20Khaira%20%20%20DM%20%281%29.ia.mp4",
-        "source_url": "https://archive.org/details/baarish-ki-jaaye-b-praak-ft-nawazuddin-siddiqui-sunanda-sharma-jaani-arvindr-khaira-dm-1",
-        "title": "Baarish Ki Jaaye B Praak Ft Nawazuddin Siddiqui & Sunanda Sharma Jaani Arvindr Khaira DM ( 1)",
-        "description": "aaaa aaaa",
-        "creator": "",
-        "license": "",
-        "subject": "aaaa",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 304.16,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 116.6,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6,
-        "reason": "The segment features actor Nawazuddin Siddiqui clearly visible in the music video footage (Frame 2), serving as biographical illustration for his career.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "7926acce1cae3356ea0123ca05c29f95d22ba118d04e94bc9d88c79da1027661",
-      "reviewed_at": 1793384217.5349233
-    },
-    {
-      "person": "Nawazuddin Siddiqui",
-      "source": {
-        "id": "archive:baarish-ki-jaaye-b-praak-ft-nawazuddin-siddiqui-sunanda-sharma-jaani-arvindr-khaira-dm-1",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/baarish-ki-jaaye-b-praak-ft-nawazuddin-siddiqui-sunanda-sharma-jaani-arvindr-khaira-dm-1/Baarish%20Ki%20Jaaye%20%20%20B%20Praak%20Ft%20Nawazuddin%20Siddiqui%20%26%20Sunanda%20Sharma%20%20%20Jaani%20%20%20Arvindr%20Khaira%20%20%20DM%20%281%29.ia.mp4",
-        "source_url": "https://archive.org/details/baarish-ki-jaaye-b-praak-ft-nawazuddin-siddiqui-sunanda-sharma-jaani-arvindr-khaira-dm-1",
-        "title": "Baarish Ki Jaaye B Praak Ft Nawazuddin Siddiqui & Sunanda Sharma Jaani Arvindr Khaira DM ( 1)",
-        "description": "aaaa aaaa",
-        "creator": "",
-        "license": "",
-        "subject": "aaaa",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 304.16,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 138.92,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6,
-        "reason": "The video features actor Nawazuddin Siddiqui visible in the first frame, and the remaining frames show music video footage from 'Baarish Ki Jaaye', serving as valid biographical illustration of his work.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "c1ea423c0d403ecf8ff2a808c4e79bf07813384140a8a60a7dd9c084d98a1816",
-      "reviewed_at": 1793384224.8480034
-    },
-    {
-      "person": "APJ Abdul Kalam",
-      "source": {
-        "id": "archive:APJAbdulKalamInteractsWithChildrenAsianetNewsEdufestPart3",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/APJAbdulKalamInteractsWithChildrenAsianetNewsEdufestPart3/%22APJ_Abdul_Kalam_interacts_with_Children%22-Asianet_News_Edufest%3A_Part_3.mp4",
-        "source_url": "https://archive.org/details/APJAbdulKalamInteractsWithChildrenAsianetNewsEdufestPart3",
-        "title": "\" APJ Abdul Kalam Interacts With Children\" Asianet News Edufest: Part 3",
-        "description": "Motivation speech Love",
-        "creator": "Durai",
-        "license": "",
-        "subject": "Love",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 927.92,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 918.92,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video shows APJ Abdul Kalam speaking at an event interacting with children and audiences, featuring genuine archival footage clearly identifying the subject.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "b48024527b7164092c6f38b1b2873e1e997355f16e5dd804d3ac2e8d57b69f34",
-      "reviewed_at": 1793384466.8164387
-    },
-    {
-      "person": "M. S. Dhoni",
-      "source": {
-        "id": "archive:m.-s..-dhoni.-the.-untold.-story.-2016.1080p.-blu-ray.x-264-yts.-ag",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/m.-s..-dhoni.-the.-untold.-story.-2016.1080p.-blu-ray.x-264-yts.-ag/M.S..Dhoni.The.Untold.Story.2016.1080p.BluRay.x264-%5BYTS.AG%5D.mp4",
-        "source_url": "https://archive.org/details/m.-s..-dhoni.-the.-untold.-story.-2016.1080p.-blu-ray.x-264-yts.-ag",
-        "title": "M. S.. Dhoni. The. Untold. Story. 2016.1080p. Blu Ray.x 264 [ YTS. AG]",
-        "description": "The untold story of Mahendra Singh Dhoni's journey from ticket collector to trophy collector - the world-cup-winning captain of the Indian Cricket Team. #SushantSinghRajput #KiaraAdvani #Anupam Kher",
-        "creator": "Mathur Goswami And Neeraj Pandey",
-        "license": "",
-        "subject": "#SushantSinghRajput #KiaraAdvani #Anupam Kher",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 11080.541667,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 2558.82,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The segment features biographical film footage depicting M. S. Dhoni's early life, schooling, and train travel, illustrating his life story effectively.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "343c921dc17f630913b834e08daf8ee89eeececc9d54c85482ce060fe80052a9",
-      "reviewed_at": 1793387520.8609388
-    },
-    {
-      "person": "M. S. Dhoni",
-      "source": {
-        "id": "archive:www.-5-movie-rulz.online-m.-s-dhoni-the-untold-story-2016-1080p-telugu-hq-blu-ra",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/www.-5-movie-rulz.online-m.-s-dhoni-the-untold-story-2016-1080p-telugu-hq-blu-ra/www.5MovieRulz.online%20-%20M.S%20Dhoni%20The%20Untold%20Story%20%282016%29%201080p%20Telugu%20HQ%20BluRay%20-%20HEVC%20-%20x265%20-%20%28DD%2B5.1%20-%20224Kbps%20%26%20AAC%29%20-%201.8GB%20-%20ESub.mp4",
-        "source_url": "https://archive.org/details/www.-5-movie-rulz.online-m.-s-dhoni-the-untold-story-2016-1080p-telugu-hq-blu-ra",
-        "title": "Www. 5 Movie Rulz.online M. S Dhoni The Untold Story ( 2016) 1080p Telugu HQ Blu Ray HEVC X 265 ( DD+ 5.1 224 Kbps & AAC) 1.8 GB ESub",
-        "description": "Ms dhoni movie Telugu movies",
-        "creator": "",
-        "license": "",
-        "subject": "Telugu movies",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 11080.541667,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 2558.82,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6,
-        "reason": "The segment depicts biographical dramatization footage (from the biographical film M.S. Dhoni: The Untold Story) illustrating scenes from his early life and school days, featuring an actor portraying Dhoni. While not authentic documentary footage of the real person, it functions as biographical illustration representing his youth.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "f2d07e9f21dadad38bc209eb2cf01e013c248a0365906e09f9a0956125786b64",
-      "reviewed_at": 1793387613.0474434
-    },
-    {
       "person": "M. S. Dhoni",
       "source": {
         "id": "archive:m.-s..-dhoni.-the.-untold.-story.-2016.1080p.-blu-ray.x-264-yts.-ag",
@@ -19333,6 +19116,236 @@
       },
       "review_key": "7271e5c8ddfb5e7abff92c0de386857370a3b131f33c6bed3e847e173f28070c",
       "reviewed_at": 1797971906.1250558
+    },
+    {
+      "person": "Alan Shepard",
+      "source": {
+        "id": "archive:cocnh-Celebrating_Alan_Shepard_First_in_Space_60th_Anniversary",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/cocnh-Celebrating_Alan_Shepard_First_in_Space_60th_Anniversary/Celebrating_Alan_Shepard_First_in_Space_60th_Anniversary.mp4",
+        "source_url": "https://archive.org/details/cocnh-Celebrating_Alan_Shepard_First_in_Space_60th_Anniversary",
+        "title": "Celebrating Alan Shepard \"First in Space\" 60th Anniversary",
+        "description": "Wednesday, May 5th is the 60th anniversary of Alan Shepard being the first US astronaut in space. Thank you to the McAuliffe-Shepard Discovery Center for telling us more about the historical significance, and to NASA for providing images for this video. -------------- ['New Hampshire', 'Concord', 'ConcordTV', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'ConcordNH', '2021']",
+        "creator": "ConcordTV",
+        "license": "",
+        "subject": "['New Hampshire', 'Concord', 'ConcordTV', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'ConcordNH', '2021']",
+        "runtime": "00:04:32",
+        "direct_subject": true,
+        "duration_hint": 271.705038,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 44.65,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The frames feature genuine archival footage and portraits of Alan Shepard clearly visible and identifiable, suitable for biographical illustration of his life and space career.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "4831284af1dc79971f89bfd848efd763932dc3eb09931be8e8dca14da760fed0",
+      "reviewed_at": 1798027635.210377
+    },
+    {
+      "person": "Alan Shepard",
+      "source": {
+        "id": "archive:50444aTheRaceToSpace",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/50444aTheRaceToSpace/50444a%20The%20Race%20To%20Space.mp4",
+        "source_url": "https://archive.org/details/50444aTheRaceToSpace",
+        "title": "THE RACE TO SPACE 1960s DOCUMENTARY ALAN SHEPARD JOHN GLENN 50444a",
+        "description": "The circa 1962 black-and-white film “The Race to Space” recounts exploration of the world and beyond, opening with a reference to the space race between the United States and the Soviet Union and the Tiros-1 satellite (the first successful low-Earth orbital weather satellite). The film quickly moves on to the exploration of the Marianas Trench in January 1960 (mark 00:50 ) with Don Walsh and Jacques Piccard on board the United States Navy-owned bathyscaphe Trieste reached, as well as US naval superiority with the launch of the USS George Washington (SSBN-598) was the world's first operational ballistic missile submarine (mark 01:01 ). Yet the main focus of the film proves to be space, as we meet the chimpanzees NASA would use (in 1963) to test a manned capsule as part of Project Mercury. Following scenes of a chimp’s medical example, one is shown at mark 01:56 testing controls on the ground. At mark 02:57 we see a Redstone rocket on a launch pad at Cape Canaveral as Ham the chimpanzee is prepared for launch as part of Project Mercury in January 1961. During the 16-minute flight, Ham's lever-pushing performance in space was only a fraction of a second slower than on Earth, demonstrating that tasks could be performed in space, and when Ham’s capsule is opened at mark 05:55 he shows no ill effects of the journey. As the film continues, an Atlas rocket is shown on its launch pad at mark 06:32 during a test to carry an unmanned Mercury capsule into space before being retrieved from the ocean, adding proof that the spacecraft — and the Mercury astronauts — could survive plummetin ['Stock Footage', 'High Definition']",
+        "creator": "",
+        "license": "",
+        "subject": "['Stock Footage', 'High Definition']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1148.040033,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/50444aTheRaceToSpace/50444a%20The%20Race%20To%20Space.ogv"
+        ]
+      },
+      "start": 441.17,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The footage includes archival shots of naval activity followed by NASA press conference footage featuring the Mercury astronauts, where Alan Shepard is clearly identifiable.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "1afcdd6a37c08abe93e737655b78974d7caec6147c707091efc5327c61706fca",
+      "reviewed_at": 1798027704.1582901
+    },
+    {
+      "person": "Alan Shepard",
+      "source": {
+        "id": "archive:cocnh-Celebrating_Alan_Shepard_First_in_Space_60th_Anniversary",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/cocnh-Celebrating_Alan_Shepard_First_in_Space_60th_Anniversary/Celebrating_Alan_Shepard_First_in_Space_60th_Anniversary.mp4",
+        "source_url": "https://archive.org/details/cocnh-Celebrating_Alan_Shepard_First_in_Space_60th_Anniversary",
+        "title": "Celebrating Alan Shepard \"First in Space\" 60th Anniversary",
+        "description": "Wednesday, May 5th is the 60th anniversary of Alan Shepard being the first US astronaut in space. Thank you to the McAuliffe-Shepard Discovery Center for telling us more about the historical significance, and to NASA for providing images for this video. -------------- ['New Hampshire', 'Concord', 'ConcordTV', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'ConcordNH', '2021']",
+        "creator": "ConcordTV",
+        "license": "",
+        "subject": "['New Hampshire', 'Concord', 'ConcordTV', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'ConcordNH', '2021']",
+        "runtime": "00:04:32",
+        "direct_subject": true,
+        "duration_hint": 271.705038,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 64.47,
+      "length": 8.0,
+      "verification": {
+        "person_visible": false,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 7,
+        "reason": "The footage shows archival rocket launch footage and an interview speaker discussing Alan Shepard's historic flight, providing useful historical context and biographical illustration, although Alan Shepard is not visibly present in the sampled frames.",
+        "usage": "direct_event"
+      },
+      "review_key": "eb8cac711bcb9bc071fd82940e8c908548a9c9c5837962028f5bd45e673c963a",
+      "reviewed_at": 1798027710.4942722
+    },
+    {
+      "person": "Alan Shepard",
+      "source": {
+        "id": "archive:50444aTheRaceToSpace",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/50444aTheRaceToSpace/50444a%20The%20Race%20To%20Space.mp4",
+        "source_url": "https://archive.org/details/50444aTheRaceToSpace",
+        "title": "THE RACE TO SPACE 1960s DOCUMENTARY ALAN SHEPARD JOHN GLENN 50444a",
+        "description": "The circa 1962 black-and-white film “The Race to Space” recounts exploration of the world and beyond, opening with a reference to the space race between the United States and the Soviet Union and the Tiros-1 satellite (the first successful low-Earth orbital weather satellite). The film quickly moves on to the exploration of the Marianas Trench in January 1960 (mark 00:50 ) with Don Walsh and Jacques Piccard on board the United States Navy-owned bathyscaphe Trieste reached, as well as US naval superiority with the launch of the USS George Washington (SSBN-598) was the world's first operational ballistic missile submarine (mark 01:01 ). Yet the main focus of the film proves to be space, as we meet the chimpanzees NASA would use (in 1963) to test a manned capsule as part of Project Mercury. Following scenes of a chimp’s medical example, one is shown at mark 01:56 testing controls on the ground. At mark 02:57 we see a Redstone rocket on a launch pad at Cape Canaveral as Ham the chimpanzee is prepared for launch as part of Project Mercury in January 1961. During the 16-minute flight, Ham's lever-pushing performance in space was only a fraction of a second slower than on Earth, demonstrating that tasks could be performed in space, and when Ham’s capsule is opened at mark 05:55 he shows no ill effects of the journey. As the film continues, an Atlas rocket is shown on its launch pad at mark 06:32 during a test to carry an unmanned Mercury capsule into space before being retrieved from the ocean, adding proof that the spacecraft — and the Mercury astronauts — could survive plummetin ['Stock Footage', 'High Definition']",
+        "creator": "",
+        "license": "",
+        "subject": "['Stock Footage', 'High Definition']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1148.040033,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/50444aTheRaceToSpace/50444a%20The%20Race%20To%20Space.ogv"
+        ]
+      },
+      "start": 702.87,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The footage clearly shows Alan Shepard in a flight helmet during his historic Mercury spaceflight mission, making it genuine, direct event footage.",
+        "usage": "direct_event"
+      },
+      "review_key": "0f3f33c0b5da2084695cea0e7a9a3161334f44ddb3edffeb49a1f43356c48731",
+      "reviewed_at": 1798027727.375937
+    },
+    {
+      "person": "Alan Shepard",
+      "source": {
+        "id": "archive:cocnh-Celebrating_Alan_Shepard_First_in_Space_60th_Anniversary",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/cocnh-Celebrating_Alan_Shepard_First_in_Space_60th_Anniversary/Celebrating_Alan_Shepard_First_in_Space_60th_Anniversary.mp4",
+        "source_url": "https://archive.org/details/cocnh-Celebrating_Alan_Shepard_First_in_Space_60th_Anniversary",
+        "title": "Celebrating Alan Shepard \"First in Space\" 60th Anniversary",
+        "description": "Wednesday, May 5th is the 60th anniversary of Alan Shepard being the first US astronaut in space. Thank you to the McAuliffe-Shepard Discovery Center for telling us more about the historical significance, and to NASA for providing images for this video. -------------- ['New Hampshire', 'Concord', 'ConcordTV', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'ConcordNH', '2021']",
+        "creator": "ConcordTV",
+        "license": "",
+        "subject": "['New Hampshire', 'Concord', 'ConcordTV', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'ConcordNH', '2021']",
+        "runtime": "00:04:32",
+        "direct_subject": true,
+        "duration_hint": 271.705038,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 84.29,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The video features archival footage showing astronaut Alan Shepard smiling in his flight suit, interspersed with an interview about his historical significance, making it highly usable and relevant biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "8c32e80ef6d5b8cefedc556a694fc0e8c29fddba8b4f252249fc456ee159a307",
+      "reviewed_at": 1798027732.5932477
+    },
+    {
+      "person": "Alan Shepard",
+      "source": {
+        "id": "archive:50444aTheRaceToSpace",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/50444aTheRaceToSpace/50444a%20The%20Race%20To%20Space.mp4",
+        "source_url": "https://archive.org/details/50444aTheRaceToSpace",
+        "title": "THE RACE TO SPACE 1960s DOCUMENTARY ALAN SHEPARD JOHN GLENN 50444a",
+        "description": "The circa 1962 black-and-white film “The Race to Space” recounts exploration of the world and beyond, opening with a reference to the space race between the United States and the Soviet Union and the Tiros-1 satellite (the first successful low-Earth orbital weather satellite). The film quickly moves on to the exploration of the Marianas Trench in January 1960 (mark 00:50 ) with Don Walsh and Jacques Piccard on board the United States Navy-owned bathyscaphe Trieste reached, as well as US naval superiority with the launch of the USS George Washington (SSBN-598) was the world's first operational ballistic missile submarine (mark 01:01 ). Yet the main focus of the film proves to be space, as we meet the chimpanzees NASA would use (in 1963) to test a manned capsule as part of Project Mercury. Following scenes of a chimp’s medical example, one is shown at mark 01:56 testing controls on the ground. At mark 02:57 we see a Redstone rocket on a launch pad at Cape Canaveral as Ham the chimpanzee is prepared for launch as part of Project Mercury in January 1961. During the 16-minute flight, Ham's lever-pushing performance in space was only a fraction of a second slower than on Earth, demonstrating that tasks could be performed in space, and when Ham’s capsule is opened at mark 05:55 he shows no ill effects of the journey. As the film continues, an Atlas rocket is shown on its launch pad at mark 06:32 during a test to carry an unmanned Mercury capsule into space before being retrieved from the ocean, adding proof that the spacecraft — and the Mercury astronauts — could survive plummetin ['Stock Footage', 'High Definition']",
+        "creator": "",
+        "license": "",
+        "subject": "['Stock Footage', 'High Definition']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1148.040033,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/50444aTheRaceToSpace/50444a%20The%20Race%20To%20Space.ogv"
+        ]
+      },
+      "start": 790.1,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9.0,
+        "reason": "The video segment is archival footage showing an astronaut in a spacesuit walking out (Alan Shepard during Project Mercury preparations), providing direct historical footage illustrating his life and career.",
+        "usage": "direct_event"
+      },
+      "review_key": "b0b94e131964398adb793e70bf453752271bf3b10c1617f5967282fdc25290bb",
+      "reviewed_at": 1798027738.0851912
+    },
+    {
+      "person": "Alan Shepard",
+      "source": {
+        "id": "archive:cocnh-Celebrating_Alan_Shepard_First_in_Space_60th_Anniversary",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/cocnh-Celebrating_Alan_Shepard_First_in_Space_60th_Anniversary/Celebrating_Alan_Shepard_First_in_Space_60th_Anniversary.mp4",
+        "source_url": "https://archive.org/details/cocnh-Celebrating_Alan_Shepard_First_in_Space_60th_Anniversary",
+        "title": "Celebrating Alan Shepard \"First in Space\" 60th Anniversary",
+        "description": "Wednesday, May 5th is the 60th anniversary of Alan Shepard being the first US astronaut in space. Thank you to the McAuliffe-Shepard Discovery Center for telling us more about the historical significance, and to NASA for providing images for this video. -------------- ['New Hampshire', 'Concord', 'ConcordTV', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'ConcordNH', '2021']",
+        "creator": "ConcordTV",
+        "license": "",
+        "subject": "['New Hampshire', 'Concord', 'ConcordTV', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'ConcordNH', '2021']",
+        "runtime": "00:04:32",
+        "direct_subject": true,
+        "duration_hint": 271.705038,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 123.94,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The video features archival footage of Alan Shepard receiving an award from President John F. Kennedy, directly depicting his life and historical significance, followed by an interview segment about him.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "d5036a2cc08d7fdfc12fbc64dbb887b2f9334355aec240d61bd66b8521d6b5ba",
+      "reviewed_at": 1798027756.3962064
     }
   ]
 }

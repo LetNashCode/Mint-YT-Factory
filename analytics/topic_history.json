@@ -3520,8 +3520,8 @@
     "normalized": "why do goosebumps appear",
     "workflow": "publish",
     "status": "reserved",
-    "reserved_at": 1798038426,
-    "recorded_at": 1798038426,
+    "reserved_at": 1798040559,
+    "recorded_at": 1798040559,
     "metadata": {
       "source": "publish_topic_selector",
       "attempt": 1

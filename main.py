@@ -312,6 +312,13 @@ def _publish_rendered_short(script, topic, next_topic, workdir, final_video, con
 
     # Publication is complete only after the continuation and current topic
     # have both been saved. A failed write remains resumable from the artifact.
+    try:
+        with open(publish_state_path, "r", encoding="utf-8") as handle:
+            publish_state = json.load(handle)
+        if not isinstance(publish_state, dict):
+            raise ValueError("Invalid publication state")
+    except (OSError, ValueError) as error:
+        raise RuntimeError("Could not reload publication state after social uploads.") from error
     publish_state["topic_committed"] = True
     save_json(publish_state, publish_state_path)
 

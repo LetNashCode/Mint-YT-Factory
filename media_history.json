@@ -25929,6 +25929,116 @@
       "shot": 2,
       "query": "leather shoes squeak alive pair boots",
       "recorded_at": 1798029532
+    },
+    {
+      "asset_key": "pexels:video:6568128",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/6568128/6568128-hd_1366_720_25fps.mp4",
+      "scene": 1,
+      "shot": 1,
+      "query": "goosebumps appear your bare skin suddenly",
+      "recorded_at": 1798038844
+    },
+    {
+      "asset_key": "pexels:video:6568123",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/6568123/6568123-hd_1366_720_25fps.mp4",
+      "scene": 1,
+      "shot": 2,
+      "query": "goosebumps appear cold bumpy plucked chicken",
+      "recorded_at": 1798038854
+    },
+    {
+      "asset_key": "pexels:video:7298045",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/7298045/7298045-hd_1280_720_30fps.mp4",
+      "scene": 2,
+      "shot": 1,
+      "query": "goosebumps appear instantaneous completely involuntary bare",
+      "recorded_at": 1798038857
+    },
+    {
+      "asset_key": "pexels:video:29131103",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/29131103/12584460_720_1280_30fps.mp4",
+      "scene": 2,
+      "shot": 2,
+      "query": "goosebumps appear frankly dramatic overreaction stepping",
+      "recorded_at": 1798038866
+    },
+    {
+      "asset_key": "pexels:video:7298014",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/7298014/7298014-hd_1280_720_30fps.mp4",
+      "scene": 3,
+      "shot": 2,
+      "query": "goosebumps appear yank every hair upright",
+      "recorded_at": 1798038878
+    },
+    {
+      "asset_key": "pexels:video:40395902",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/40395902/17258775_1280_720_60fps.mp4",
+      "scene": 4,
+      "shot": 1,
+      "query": "goosebumps appear fluffy chimpanzee puffed-up fur",
+      "recorded_at": 1798038883
+    },
+    {
+      "asset_key": "pexels:video:10387906",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/10387906/10387906-hd_1366_720_25fps.mp4",
+      "scene": 4,
+      "shot": 2,
+      "query": "goosebumps appear insulating air blanket intimidates",
+      "recorded_at": 1798038886
+    },
+    {
+      "asset_key": "pexels:video:7297913",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/7297913/7297913-hd_1280_720_30fps.mp4",
+      "scene": 5,
+      "shot": 1,
+      "query": "goosebumps appear unfortunately humans ditched their",
+      "recorded_at": 1798038896
+    },
+    {
+      "asset_key": "pexels:video:4706988",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/4706988/4706988-hd_1280_720_24fps.mp4",
+      "scene": 5,
+      "shot": 2,
+      "query": "goosebumps appear but nobody bothered cancel",
+      "recorded_at": 1798038899
+    },
+    {
+      "asset_key": "pexels:video:8425949",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/8425949/8425949-hd_720_1280_25fps.mp4",
+      "scene": 6,
+      "shot": 1,
+      "query": "goosebumps appear whenever you get chill",
+      "recorded_at": 1798038903
+    },
+    {
+      "asset_key": "pexels:video:38615135",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/38615135/16400413_720_1280_30fps.mp4",
+      "scene": 6,
+      "shot": 2,
+      "query": "goosebumps appear pretending you still terrifying",
+      "recorded_at": 1798038907
     }
   ]
 }

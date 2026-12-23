@@ -1,11 +1,5 @@
 [
   {
-    "workdir": "output/1791321481",
-    "video_id": "hnDZZKeEhs8",
-    "topic": "Why do window blinds tilt crooked",
-    "completed_at": 1791322403
-  },
-  {
     "workdir": "output/1791327993",
     "video_id": "QEWhMq73B2I",
     "topic": "Why do corks pop out",
@@ -598,5 +592,11 @@
     "video_id": "OQE6B_o3tvo",
     "topic": "Why do leather shoes squeak loudly",
     "completed_at": 1798030548
+  },
+  {
+    "workdir": "output/1798038767",
+    "video_id": "S2c-w4carE4",
+    "topic": "Why do goosebumps appear",
+    "completed_at": 1798040322
   }
 ]

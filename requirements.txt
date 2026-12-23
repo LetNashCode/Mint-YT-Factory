@@ -15,11 +15,12 @@ google-auth>=2.29.0
 google-auth-oauthlib>=1.2.0
 google-api-python-client>=2.130.0
 
-# Kokoro/Misaki currently requires a stable Torch JIT API. Keep the CPU wheels
-# pinned together; an unconstrained torch>=2.2 allowed incompatible releases.
+# Kokoro/Misaki requires a stable Torch JIT API. Keep the CPU wheels pinned
+# and prevent Transformers 5.x model backends from requiring Torch >= 2.6.
 --extra-index-url https://download.pytorch.org/whl/cpu
 torch==2.5.1+cpu
 torchvision==0.20.1+cpu
+transformers==4.57.6
 
 kokoro==0.9.4
 spacy==3.8.0
@@ -35,6 +36,5 @@ ffmpeg-python>=0.2.0
 -e .
 
 # Free local script-generation fallback for Gemini quota/API failures.
-transformers>=4.45.0
 accelerate>=1.0.0
 sentencepiece>=0.2.0

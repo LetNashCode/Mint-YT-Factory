@@ -29,7 +29,7 @@ permissions:
 
 concurrency:
   # Keep code-only regression checks independent of long production runs.
-  group: mint-publish-short-${{ github.event_name == 'push' && !contains(github.event.head_commit.message, '[publish-verify]') && 'ci' || 'production' }}
+  group: mint-publish-short-${{ github.event_name == 'push' && 'ci' || 'production' }}
   cancel-in-progress: false
 
 env:
@@ -88,7 +88,7 @@ jobs:
           PY
 
   publish:
-    if: github.event_name != 'push' || contains(github.event.head_commit.message, '[publish-verify]')
+    if: github.event_name != 'push'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:

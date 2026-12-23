@@ -9,6 +9,10 @@ on:
       - "setup.py"
       - "sitecustomize.py"
       - "tts.py"
+      - "main.py"
+      - "production_entry.py"
+      - "social_publish.py"
+      - "tests/test_publish_resume.py"
       - "generate_script/entertainment.py"
       - "tests/test_publish_gemini_retries.py"
       - "tests/test_entertainment_qwen_fallback.py"
@@ -68,7 +72,7 @@ jobs:
       - name: Compile Publish Shorts script generator
         run: python -m py_compile generate_script/entertainment.py
       - name: Test Publish Shorts Gemini retry and model rotation
-        run: pytest -q tests/test_publish_gemini_retries.py tests/test_entertainment_qwen_fallback.py tests/test_publish_torch_runtime.py
+        run: pytest -q tests/test_publish_gemini_retries.py tests/test_entertainment_qwen_fallback.py tests/test_publish_torch_runtime.py tests/test_publish_resume.py
       - name: Smoke test Kokoro model startup
         run: |
           python - <<'PY'
@@ -183,18 +187,16 @@ jobs:
         run: |
           set -euo pipefail
           echo "=========================================="
-          echo "♻️ CHECKING FOR THE MOST RECENT FAILED PUBLISH RUN"
+          echo "♻️ CHECKING RECENT FAILED PUBLISH RUNS FOR RESUMABLE VIDEO"
           echo "=========================================="
           rm -rf /tmp/mint-resume
           mkdir -p /tmp/mint-resume
           found=""
-          latest_row="$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/publish.yml/runs?branch=main&per_page=20" --jq '.workflow_runs[] | select(.id != ('"$GITHUB_RUN_ID"')) | select(.conclusion != null) | select(.conclusion != "success") | [.id,.conclusion,.created_at] | @tsv' | head -n 1 || true)"
-          if [ -n "$latest_row" ]; then
-            run_id="${latest_row%%$'\t'*}"
-            rest="${latest_row#*$'\t'}"
-            conclusion="${rest%%$'\t'*}"
-            echo "🔎 Checking ONLY latest previous failed run $run_id ($conclusion)"
-            artifact_name="$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${run_id}/artifacts?per_page=100" --jq '.artifacts[] | select(.expired == false) | select(.name | startswith("publish-resume-")) | .name' | head -n 1 || true)"
+          run_rows="$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/publish.yml/runs?branch=main&per_page=100" --jq '.workflow_runs[] | select(.event != "push" and .conclusion != null and .conclusion != "success") | [.id,.conclusion,.created_at] | @tsv')"
+          while IFS=$'\t' read -r run_id conclusion created_at; do
+            [ -n "$run_id" ] || continue
+            echo "🔎 Checking failed Publish run $run_id ($conclusion)"
+            artifact_name="$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${run_id}/artifacts?per_page=100" --jq '[.artifacts[] | select(.expired == false) | select(.name | startswith("publish-resume-")) | .name][0] // ""')"
             if [ -n "$artifact_name" ]; then
               rm -rf /tmp/mint-resume/*
               gh run download "$run_id" -n "$artifact_name" -D /tmp/mint-resume
@@ -247,14 +249,15 @@ jobs:
           PY
                     then
                       workdir_name="$(basename "$final_dir")"; rm -rf "output/$workdir_name"; mkdir -p output; cp -a "$final_dir" "output/"
-                      if [ -f "output/$workdir_name/final.mp4" ] && [ -f "output/$workdir_name/script.json" ] && [ -f "output/$workdir_name/publish_state.json" ]; then echo "✅ Restored Publish Shorts workdir from latest failed run $run_id"; found="$run_id"; else rm -rf "output/$workdir_name"; fi
+                      if [ -f "output/$workdir_name/final.mp4" ] && [ -f "output/$workdir_name/script.json" ] && [ -f "output/$workdir_name/publish_state.json" ]; then echo "✅ Restored Publish Shorts workdir from failed run $run_id"; found="$run_id"; else rm -rf "output/$workdir_name"; fi
                     fi
                   fi
                 fi
               fi
             fi
-          fi
-          if [ -n "$found" ]; then echo "♻️ Resume mode is ready."; else echo "ℹ️ No resumable latest failed Publish Shorts artifact found. A fresh video will be generated."; fi
+            if [ -n "$found" ]; then break; fi
+          done <<< "$run_rows"
+          if [ -n "$found" ]; then echo "♻️ Resume mode is ready."; else echo "ℹ️ No resumable recent failed Publish Shorts artifact found. A fresh video will be generated."; fi
       - name: Write YouTube client credentials
         shell: bash
         env:

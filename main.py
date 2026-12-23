@@ -210,125 +210,8 @@ def refresh_learning_before_generation():
         print(f"⚠️ Learning refresh unavailable: {type(error).__name__}: {error}")
 
 
-def run(dry_run=False):
-    """Authoritative Publish Shorts production entry point.
-
-    production_entry.py installs the quality, topic, media, TTS, resume and
-    publication guards around this function before invoking it.
-    """
-    config = load_config()
-
-    print("=" * 80)
-    print("🚀 MINT-YT-FACTORY — PUBLISH SHORTS")
-    print("=" * 80)
-
-    refresh_learning_before_generation()
-
-    topic = get_next_topic()
-    if not topic:
-        raise RuntimeError("No topic available.")
-
-    print(f"🎯 CURRENT TOPIC: {topic}")
-
-    learning_context = ""
-    try:
-        learning_context = load_learning_context()
-        if learning_context:
-            print("🧠 Channel learning context loaded.")
-    except Exception as error:
-        print(f"⚠️ Learning context unavailable: {type(error).__name__}: {error}")
-    try:
-        from retention_learning import build_retention_guidance
-        retention_context = build_retention_guidance("publish")
-        learning_context = (learning_context + "\n\n" if learning_context else "") + retention_context
-        print("🧠 Retention evidence attached to Publish Shorts prompt.")
-    except Exception as error:
-        print(f"⚠️ Retention guidance unavailable: {type(error).__name__}: {error}")
-
-    print("=" * 80)
-    print("✍️ GENERATING PUBLISH SHORT SCRIPT")
-    print("=" * 80)
-
-    script = generate_script(
-        topic,
-        config,
-        None,
-        extra_feedback=learning_context,
-    )
-
-    script, next_topic = lock_next_topic(script, topic)
-
-    script["topic"] = topic
-
-    workdir = os.path.join("output", str(int(time.time())))
-    os.makedirs(workdir, exist_ok=True)
-    save_json(script, os.path.join(workdir, "script.json"))
-
-    print(f"💾 Script saved: {workdir}/script.json")
-    print(f"🔒 Next topic locked as metadata: {next_topic}")
-
-    if dry_run:
-        print("✅ DRY RUN COMPLETE")
-        return
-
-    print("=" * 80)
-    print("🎙️ GENERATING NARRATION")
-    print("=" * 80)
-    audio = synthesize_script(
-        script,
-        config,
-        os.path.join(workdir, "audio"),
-    )
-
-    print("=" * 80)
-    print("🎬 GENERATING STOCK MEDIA")
-    print("=" * 80)
-    media = generate_media(
-        script,
-        os.path.join(workdir, "media"),
-        config,
-    )
-
-    print("=" * 80)
-    print("🎵 SELECTING MUSIC")
-    print("=" * 80)
-    music = download_music(script, workdir)
-
-    print("=" * 80)
-    print("💥 GENERATING SFX")
-    print("=" * 80)
-    sfx = generate_sfx(
-        script,
-        os.path.join(workdir, "sfx"),
-    )
-
-    save_json(script, os.path.join(workdir, "script.json"))
-
-    final_video = os.path.join(workdir, "final.mp4")
-
-    print("=" * 80)
-    print("🎬 ASSEMBLING SHORT")
-    print("=" * 80)
-    assemble_video(
-        script,
-        audio,
-        media,
-        music,
-        sfx,
-        config,
-        final_video,
-    )
-
-    if not os.path.exists(final_video):
-        raise RuntimeError("Final video was not created.")
-
-    print(f"✅ Video created: {final_video}")
-
-    print("=" * 80)
-    print("🔍 VALIDATING FINAL VIDEO")
-    print("=" * 80)
-    validate_final_video(final_video)
-
+def _publish_rendered_short(script, topic, next_topic, workdir, final_video, config):
+    """Publish a validated render and commit its topic after all destinations finish."""
     if not config.get("upload", {}).get("auto_upload", False):
         print("⚠️ AUTO UPLOAD DISABLED — topic remains uncommitted.")
         return
@@ -440,6 +323,164 @@ def run(dry_run=False):
     print("=" * 80)
     print(f"Published: {topic}")
     print(f"Next run: {next_topic}")
+
+
+def run(dry_run=False):
+    """Authoritative Publish Shorts production entry point.
+
+    production_entry.py installs the quality, topic, media, TTS, resume and
+    publication guards around this function before invoking it.
+    """
+    config = load_config()
+
+    print("=" * 80)
+    print("🚀 MINT-YT-FACTORY — PUBLISH SHORTS")
+    print("=" * 80)
+
+    if not dry_run:
+        pending = _find_pending_resume()
+        if pending is not None:
+            workdir, final_video, script, state = pending
+            if not isinstance(script, dict) or not isinstance(state, dict):
+                raise RuntimeError("Pending Publish Short has invalid script or state.")
+            workdir, final_video = Path(workdir), Path(final_video)
+            if final_video.name != "final.mp4" or final_video.parent.resolve() != workdir.resolve() or not final_video.is_file():
+                raise RuntimeError("Pending Publish Short has no valid final.mp4 in its workdir.")
+            topic = str(script.get("topic") or "").strip()
+            next_topic = str((script.get("next_short") or {}).get("topic") or "").strip()
+            if not topic or not next_topic:
+                raise RuntimeError("Pending Publish Short is missing its topic or locked successor.")
+            state_topic = str(state.get("topic") or "").strip()
+            if state_topic and _normalise_topic_text(state_topic) != _normalise_topic_text(topic):
+                raise RuntimeError("Pending Publish Short topic disagrees with its publication state.")
+            status = str(state.get("status") or "").lower()
+            youtube = state.get("youtube") or {}
+            youtube_id = str(youtube.get("video_id") or state.get("video_id") or "").strip()
+            youtube_published = str(youtube.get("status") or "").lower() == "published" and bool(youtube_id)
+            if status not in {"ready_for_upload", "partial", "uploading"}:
+                raise RuntimeError(f"Pending Publish Short has unsupported state: {status!r}")
+            if youtube_id and not youtube_published:
+                raise RuntimeError("Pending Publish Short has an ambiguous YouTube ID; manual reconciliation is required.")
+            if status != "ready_for_upload" and not youtube_published:
+                raise RuntimeError("Pending Publish Short upload status is ambiguous; manual reconciliation is required.")
+            if not config.get("upload", {}).get("auto_upload", False):
+                raise RuntimeError("Pending Publish Short cannot resume while auto upload is disabled.")
+            script, locked_next = lock_next_topic(script, topic, locked_topic=next_topic)
+            if _normalise_topic_text(locked_next) != _normalise_topic_text(next_topic):
+                raise RuntimeError("Pending Publish Short successor changed during resume.")
+            print(f"♻️ Resuming saved Publish Short: {workdir} | YouTube: {youtube_id or 'pending'}")
+            validate_final_video(str(final_video))
+            _publish_rendered_short(script, topic, next_topic, str(workdir), str(final_video), config)
+            return
+
+    refresh_learning_before_generation()
+
+    topic = get_next_topic()
+    if not topic:
+        raise RuntimeError("No topic available.")
+
+    print(f"🎯 CURRENT TOPIC: {topic}")
+
+    learning_context = ""
+    try:
+        learning_context = load_learning_context()
+        if learning_context:
+            print("🧠 Channel learning context loaded.")
+    except Exception as error:
+        print(f"⚠️ Learning context unavailable: {type(error).__name__}: {error}")
+    try:
+        from retention_learning import build_retention_guidance
+        retention_context = build_retention_guidance("publish")
+        learning_context = (learning_context + "\n\n" if learning_context else "") + retention_context
+        print("🧠 Retention evidence attached to Publish Shorts prompt.")
+    except Exception as error:
+        print(f"⚠️ Retention guidance unavailable: {type(error).__name__}: {error}")
+
+    print("=" * 80)
+    print("✍️ GENERATING PUBLISH SHORT SCRIPT")
+    print("=" * 80)
+
+    script = generate_script(
+        topic,
+        config,
+        None,
+        extra_feedback=learning_context,
+    )
+
+    script, next_topic = lock_next_topic(script, topic)
+
+    script["topic"] = topic
+
+    workdir = os.path.join("output", str(int(time.time())))
+    os.makedirs(workdir, exist_ok=True)
+    save_json(script, os.path.join(workdir, "script.json"))
+
+    print(f"💾 Script saved: {workdir}/script.json")
+    print(f"🔒 Next topic locked as metadata: {next_topic}")
+
+    if dry_run:
+        print("✅ DRY RUN COMPLETE")
+        return
+
+    print("=" * 80)
+    print("🎙️ GENERATING NARRATION")
+    print("=" * 80)
+    audio = synthesize_script(
+        script,
+        config,
+        os.path.join(workdir, "audio"),
+    )
+
+    print("=" * 80)
+    print("🎬 GENERATING STOCK MEDIA")
+    print("=" * 80)
+    media = generate_media(
+        script,
+        os.path.join(workdir, "media"),
+        config,
+    )
+
+    print("=" * 80)
+    print("🎵 SELECTING MUSIC")
+    print("=" * 80)
+    music = download_music(script, workdir)
+
+    print("=" * 80)
+    print("💥 GENERATING SFX")
+    print("=" * 80)
+    sfx = generate_sfx(
+        script,
+        os.path.join(workdir, "sfx"),
+    )
+
+    save_json(script, os.path.join(workdir, "script.json"))
+
+    final_video = os.path.join(workdir, "final.mp4")
+
+    print("=" * 80)
+    print("🎬 ASSEMBLING SHORT")
+    print("=" * 80)
+    assemble_video(
+        script,
+        audio,
+        media,
+        music,
+        sfx,
+        config,
+        final_video,
+    )
+
+    if not os.path.exists(final_video):
+        raise RuntimeError("Final video was not created.")
+
+    print(f"✅ Video created: {final_video}")
+
+    print("=" * 80)
+    print("🔍 VALIDATING FINAL VIDEO")
+    print("=" * 80)
+    validate_final_video(final_video)
+
+    _publish_rendered_short(script, topic, next_topic, workdir, final_video, config)
 
 
 if __name__ == "__main__":

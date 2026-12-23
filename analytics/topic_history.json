@@ -3526,5 +3526,17 @@
       "source": "publish_topic_selector",
       "attempt": 1
     }
+  },
+  {
+    "topic": "Why do brown bananas smell sweet",
+    "normalized": "why do brown bananas smell sweet",
+    "workflow": "publish",
+    "status": "reserved",
+    "reserved_at": 1798054963,
+    "recorded_at": 1798054963,
+    "metadata": {
+      "source": "publish_topic_selector",
+      "attempt": 1
+    }
   }
 ]

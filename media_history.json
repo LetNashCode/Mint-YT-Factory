@@ -26049,6 +26049,106 @@
       "shot": 2,
       "query": "goosebumps appear now your bare skin",
       "recorded_at": 1798040813
+    },
+    {
+      "asset_key": "pexels:video:13761237",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/13761237/13761237-hd_720_1280_60fps.mp4",
+      "scene": 1,
+      "shot": 1,
+      "query": "brown bananas heavily spotted banana like",
+      "recorded_at": 1798055433
+    },
+    {
+      "asset_key": "pexels:video:34774905",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/34774905/14742622_720_1280_24fps.mp4",
+      "scene": 1,
+      "shot": 2,
+      "query": "brown bananas yet smells like artisanal",
+      "recorded_at": 1798055440
+    },
+    {
+      "asset_key": "pexels:video:13603927",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/13603927/13603927-hd_1280_720_25fps.mp4",
+      "scene": 2,
+      "shot": 2,
+      "query": "brown bananas basically edible cardboard knife",
+      "recorded_at": 1798055448
+    },
+    {
+      "asset_key": "pixabay:video:1019",
+      "provider": "Pixabay",
+      "type": "video",
+      "source_url": "https://cdn.pixabay.com/video/2015/10/16/1019-142621240_medium.mp4",
+      "scene": 3,
+      "shot": 1,
+      "query": "brown bananas banana matures natural enzymes",
+      "recorded_at": 1798055451
+    },
+    {
+      "asset_key": "pexels:video:9787543",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/9787543/9787543-hd_720_1280_25fps.mp4",
+      "scene": 3,
+      "shot": 2,
+      "query": "brown bananas aggressively chopping gigantic odorless",
+      "recorded_at": 1798055456
+    },
+    {
+      "asset_key": "pexels:video:40951868",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/40951868/17513416_1280_720_60fps.mp4",
+      "scene": 4,
+      "shot": 1,
+      "query": "brown bananas sugar factory triggers aromatic",
+      "recorded_at": 1798055460
+    },
+    {
+      "asset_key": "pixabay:video:87069",
+      "provider": "Pixabay",
+      "type": "video",
+      "source_url": "https://cdn.pixabay.com/video/2021/08/31/87069-601076528_medium.mp4",
+      "scene": 4,
+      "shot": 2,
+      "query": "brown bananas specifically volatile compound fake",
+      "recorded_at": 1798055464
+    },
+    {
+      "asset_key": "pexels:video:2235947",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/2235947/2235947-hd_1280_720_24fps.mp4",
+      "scene": 5,
+      "shot": 1,
+      "query": "brown bananas skin thins softens limp",
+      "recorded_at": 1798055468
+    },
+    {
+      "asset_key": "pixabay:video:178049",
+      "provider": "Pixabay",
+      "type": "video",
+      "source_url": "https://cdn.pixabay.com/video/2023/08/28/178049-858827907_medium.mp4",
+      "scene": 5,
+      "shot": 2,
+      "query": "brown bananas tiny fragrant molecules easily",
+      "recorded_at": 1798055472
+    },
+    {
+      "asset_key": "pixabay:video:136466",
+      "provider": "Pixabay",
+      "type": "video",
+      "source_url": "https://cdn.pixabay.com/video/2022/10/25/136466-764399895_medium.mp4",
+      "scene": 6,
+      "shot": 2,
+      "query": "brown bananas right before collapsing into",
+      "recorded_at": 1798055477
     }
   ]
 }

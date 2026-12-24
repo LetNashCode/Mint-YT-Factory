@@ -18779,6 +18779,96 @@
       "start": 960.21,
       "reason": "The video features Billie Jean King participating in a TED talk conversation, making her clearly visible in the initial frames, though the latter frames transition to a TED title card.",
       "reviewed_at": 1798116772.4076757
+    },
+    "508b4d16d82282d738887d2e": {
+      "kind": "segment_rejection",
+      "source_id": "archive:kilisdtx-Audie_Murphy_Middle_School_Ft_Hood_TX",
+      "source_url": "https://archive.org/details/kilisdtx-Audie_Murphy_Middle_School_Ft_Hood_TX",
+      "person": "Audie Murphy",
+      "start": 5.0,
+      "reason": "The frames consist of promotional slides and text cards for a middle school named after Audie Murphy, featuring no footage of the subject or relevant historical context.",
+      "reviewed_at": 1798133921.3887472
+    },
+    "cd4c1de0eae0bcf2a77c94a6": {
+      "kind": "segment_rejection",
+      "source_id": "archive:kilisdtx-Audie_Murphy_Middle_School_Ft_Hood_TX",
+      "source_url": "https://archive.org/details/kilisdtx-Audie_Murphy_Middle_School_Ft_Hood_TX",
+      "person": "Audie Murphy",
+      "start": 14.29,
+      "reason": "The clip consists entirely of text overlays and a school promotional slideshow about Audie Murphy Middle School, which has no direct connection to the historical life or events of Audie Murphy himself. It is unusable for a biography Short.",
+      "reviewed_at": 1798134074.6273272
+    },
+    "63b7d4960e658a7c1e6087b7": {
+      "kind": "segment_rejection",
+      "source_id": "archive:kisdtx-Audie_Murphy_Middle_School_Ft_Hood_TX",
+      "source_url": "https://archive.org/details/kisdtx-Audie_Murphy_Middle_School_Ft_Hood_TX",
+      "person": "Audie Murphy",
+      "start": 5.0,
+      "reason": "The footage shows a modern promotional video for Audie Murphy Middle School in Fort Hood, TX (built long after Audie Murphy's life), featuring text overlays and stock graduation footage. It has no historical relevance to Audie Murphy's biography.",
+      "reviewed_at": 1798134080.7497997
+    },
+    "71ecd129116f80cc84cb59a1": {
+      "kind": "segment_rejection",
+      "source_id": "archive:kisdtx-Audie_Murphy_Middle_School_Ft_Hood_TX",
+      "source_url": "https://archive.org/details/kisdtx-Audie_Murphy_Middle_School_Ft_Hood_TX",
+      "person": "Audie Murphy",
+      "start": 14.29,
+      "reason": "The clip consists entirely of static background graphics with text overlays promoting a modern middle school named after Audie Murphy, rather than historical or biographical footage of Audie Murphy himself.",
+      "reviewed_at": 1798134085.0638616
+    },
+    "67d2adaf636ae390ef46cfe1": {
+      "kind": "segment_rejection",
+      "source_id": "archive:kisdtx-Audie_Murphy_Middle",
+      "source_url": "https://archive.org/details/kisdtx-Audie_Murphy_Middle",
+      "person": "Audie Murphy",
+      "start": 5.0,
+      "reason": "The footage shows Audie Murphy Middle School in Killeen, Texas, which is named after the subject as part of his legacy, but it does not depict Audie Murphy himself or historical events from his life.",
+      "reviewed_at": 1798134097.6324475
+    },
+    "921e1af934c342e011afe3e9": {
+      "kind": "segment_rejection",
+      "source_id": "archive:kisdtx-Audie_Murphy_Middle",
+      "source_url": "https://archive.org/details/kisdtx-Audie_Murphy_Middle",
+      "person": "Audie Murphy",
+      "start": 14.14,
+      "reason": "The footage shows a modern middle school named after Audie Murphy decades after his lifetime, serving only as a namesake tribute rather than historical context depicting his life or events.",
+      "reviewed_at": 1798134103.7417095
+    },
+    "6db74fdd14537765e0e01946": {
+      "kind": "segment_rejection",
+      "source_id": "archive:kilisdtx-Audie_Murphy_Middle",
+      "source_url": "https://archive.org/details/kilisdtx-Audie_Murphy_Middle",
+      "person": "Audie Murphy",
+      "start": 5.0,
+      "reason": "The footage shows Audie Murphy Middle School in Killeen, Texas, providing biographical context regarding places named after the subject, but it does not depict Audie Murphy himself.",
+      "reviewed_at": 1798134110.9015431
+    },
+    "c396c758ac8c8a17a497f9f0": {
+      "kind": "segment_rejection",
+      "source_id": "archive:kilisdtx-Audie_Murphy_Middle",
+      "source_url": "https://archive.org/details/kilisdtx-Audie_Murphy_Middle",
+      "person": "Audie Murphy",
+      "start": 14.14,
+      "reason": "The footage shows a modern middle school named after Audie Murphy, built decades after his life, and does not provide historical context or depict his life directly.",
+      "reviewed_at": 1798134119.5020099
+    },
+    "44a7a871349f1662b5f957b7": {
+      "kind": "segment_rejection",
+      "source_id": "archive:aduie-ms-3",
+      "source_url": "https://archive.org/details/aduie-ms-3",
+      "person": "Audie Murphy",
+      "start": 493.53,
+      "reason": "The sampled segment features an interview subject/speaker discussing Audie Murphy, but the subject Audie Murphy himself is not visibly present in any of the frames.",
+      "reviewed_at": 1798134187.9987278
+    },
+    "9fde5a41d86ace595e3287a1": {
+      "kind": "segment_rejection",
+      "source_id": "archive:aduie-ms-3",
+      "source_url": "https://archive.org/details/aduie-ms-3",
+      "person": "Audie Murphy",
+      "start": 591.23,
+      "reason": "The frames show a static photograph of a Life magazine cover featuring Audie Murphy, which violates the rule against using static photographs.",
+      "reviewed_at": 1798134194.480323
     }
   }
 }

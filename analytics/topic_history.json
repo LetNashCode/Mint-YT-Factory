@@ -3480,18 +3480,6 @@
     "published_at": 1791413984
   },
   {
-    "topic": "Why do goosebumps appear",
-    "normalized": "why do goosebumps appear",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1798040559,
-    "recorded_at": 1798040559,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
     "topic": "Why do brown bananas smell sweet",
     "normalized": "why do brown bananas smell sweet",
     "workflow": "publish",
@@ -3522,6 +3510,18 @@
     "status": "reserved",
     "reserved_at": 1798124535,
     "recorded_at": 1798124535,
+    "metadata": {
+      "source": "publish_topic_selector",
+      "attempt": 1
+    }
+  },
+  {
+    "topic": "Why does hot food smell stronger",
+    "normalized": "why does hot food smell stronger",
+    "workflow": "publish",
+    "status": "reserved",
+    "reserved_at": 1798141209,
+    "recorded_at": 1798141209,
     "metadata": {
       "source": "publish_topic_selector",
       "attempt": 1

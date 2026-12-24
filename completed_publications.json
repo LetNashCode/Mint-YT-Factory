@@ -1,11 +1,5 @@
 [
   {
-    "workdir": "output/1791412216",
-    "video_id": "aVYR8KiviAk",
-    "topic": "Why do rubber boots squeak on tile",
-    "completed_at": 1791414146
-  },
-  {
     "workdir": "output/1792519747",
     "video_id": "0S3ojWFDiME",
     "topic": "Why do paper napkins tear",
@@ -598,5 +592,11 @@
     "video_id": "pu3oR0fFqgw",
     "topic": "Why do house keys feel cold",
     "completed_at": 1798126729
+  },
+  {
+    "workdir": "output/1798141263",
+    "video_id": "Wb7mqEu_Pfo",
+    "topic": "Why does hot food smell stronger",
+    "completed_at": 1798142874
   }
 ]

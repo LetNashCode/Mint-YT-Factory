@@ -3480,30 +3480,6 @@
     "published_at": 1791413984
   },
   {
-    "topic": "Why do glass marbles roll",
-    "normalized": "why do glass marbles roll",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1797970492,
-    "recorded_at": 1797970492,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
-    "topic": "How do cardboard boxes smell dusty",
-    "normalized": "how do cardboard boxes smell dusty",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1798000936,
-    "recorded_at": 1798000936,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
     "topic": "Why do leather shoes squeak loudly",
     "normalized": "why do leather shoes squeak loudly",
     "workflow": "publish",
@@ -3534,6 +3510,18 @@
     "status": "reserved",
     "reserved_at": 1798054963,
     "recorded_at": 1798054963,
+    "metadata": {
+      "source": "publish_topic_selector",
+      "attempt": 1
+    }
+  },
+  {
+    "topic": "Why does cold air hurt",
+    "normalized": "why does cold air hurt",
+    "workflow": "publish",
+    "status": "reserved",
+    "reserved_at": 1798087623,
+    "recorded_at": 1798087623,
     "metadata": {
       "source": "publish_topic_selector",
       "attempt": 1

@@ -26149,6 +26149,116 @@
       "shot": 2,
       "query": "brown bananas right before collapsing into",
       "recorded_at": 1798055477
+    },
+    {
+      "asset_key": "pexels:video:6174924",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/6174924/6174924-hd_1366_720_25fps.mp4",
+      "scene": 1,
+      "shot": 2,
+      "query": "cold air hurt instantly inhale feels like",
+      "recorded_at": 1798087748
+    },
+    {
+      "asset_key": "pexels:video:41780025",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/41780025/17903935_1280_720_30fps.mp4",
+      "scene": 2,
+      "shot": 1,
+      "query": "cold air hurt nature wonderful way pulling",
+      "recorded_at": 1798087753
+    },
+    {
+      "asset_key": "pexels:video:3831766",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/3831766/3831766-hd_720_1366_50fps.mp4",
+      "scene": 2,
+      "shot": 2,
+      "query": "cold air hurt reminding you oxygen comes",
+      "recorded_at": 1798087759
+    },
+    {
+      "asset_key": "pexels:video:7297852",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/7297852/7297852-hd_1280_720_30fps.mp4",
+      "scene": 3,
+      "shot": 1,
+      "query": "cold air hurt sudden ache isn your",
+      "recorded_at": 1798087762
+    },
+    {
+      "asset_key": "pexels:video:5700819",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/5700819/5700819-hd_1280_720_25fps.mp4",
+      "scene": 3,
+      "shot": 2,
+      "query": "cold air hurt dry freezing rapidly",
+      "recorded_at": 1798087769
+    },
+    {
+      "asset_key": "pexels:video:26865668",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/26865668/12023975_720_1280_30fps.mp4",
+      "scene": 4,
+      "shot": 1,
+      "query": "cold air hurt think wet laundry hung",
+      "recorded_at": 1798087773
+    },
+    {
+      "asset_key": "pexels:video:7122684",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/7122684/7122684-hd_1280_720_24fps.mp4",
+      "scene": 4,
+      "shot": 2,
+      "query": "cold air hurt freezes stiff because moisture",
+      "recorded_at": 1798087777
+    },
+    {
+      "asset_key": "pexels:video:5798413",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/5798413/5798413-hd_1280_720_25fps.mp4",
+      "scene": 5,
+      "shot": 1,
+      "query": "cold air hurt your respiratory lining isn",
+      "recorded_at": 1798087784
+    },
+    {
+      "asset_key": "pexels:video:7297851",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/7297851/7297851-hd_1280_720_30fps.mp4",
+      "scene": 5,
+      "shot": 2,
+      "query": "cold air hurt practically screaming specialized pain",
+      "recorded_at": 1798087787
+    },
+    {
+      "asset_key": "pexels:video:7698690",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/7698690/7698690-hd_1366_720_25fps.mp4",
+      "scene": 6,
+      "shot": 1,
+      "query": "cold air hurt hurts because",
+      "recorded_at": 1798087791
+    },
+    {
+      "asset_key": "pexels:video:30886198",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/30886198/13206466_1280_720_30fps.mp4",
+      "scene": 6,
+      "shot": 2,
+      "query": "cold air hurt over losing all its",
+      "recorded_at": 1798087795
     }
   ]
 }

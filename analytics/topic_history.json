@@ -3480,18 +3480,6 @@
     "published_at": 1791413984
   },
   {
-    "topic": "Why do leather shoes squeak loudly",
-    "normalized": "why do leather shoes squeak loudly",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1798029052,
-    "recorded_at": 1798029052,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
     "topic": "Why do goosebumps appear",
     "normalized": "why do goosebumps appear",
     "workflow": "publish",
@@ -3522,6 +3510,18 @@
     "status": "reserved",
     "reserved_at": 1798087623,
     "recorded_at": 1798087623,
+    "metadata": {
+      "source": "publish_topic_selector",
+      "attempt": 1
+    }
+  },
+  {
+    "topic": "Why do house keys feel cold",
+    "normalized": "why do house keys feel cold",
+    "workflow": "publish",
+    "status": "reserved",
+    "reserved_at": 1798124535,
+    "recorded_at": 1798124535,
     "metadata": {
       "source": "publish_topic_selector",
       "attempt": 1

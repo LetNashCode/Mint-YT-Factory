@@ -1,11 +1,5 @@
 [
   {
-    "workdir": "output/1791366264",
-    "video_id": "LZ2x3s1dnJ8",
-    "topic": "Why do candle flames flicker",
-    "completed_at": 1791367601
-  },
-  {
     "workdir": "output/1791412216",
     "video_id": "aVYR8KiviAk",
     "topic": "Why do rubber boots squeak on tile",
@@ -598,5 +592,11 @@
     "video_id": "ogTfE9I3OPg",
     "topic": "Why does cold air hurt",
     "completed_at": 1798088840
+  },
+  {
+    "workdir": "output/1798124592",
+    "video_id": "pu3oR0fFqgw",
+    "topic": "Why do house keys feel cold",
+    "completed_at": 1798126729
   }
 ]

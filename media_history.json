@@ -26259,6 +26259,116 @@
       "shot": 2,
       "query": "cold air hurt over losing all its",
       "recorded_at": 1798087795
+    },
+    {
+      "asset_key": "pexels:video:7578842",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/7578842/7578842-hd_1280_720_30fps.mp4",
+      "scene": 1,
+      "shot": 1,
+      "query": "house keys your aren",
+      "recorded_at": 1798125003
+    },
+    {
+      "asset_key": "pexels:video:31400388",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/31400388/13397556_1280_720_25fps.mp4",
+      "scene": 1,
+      "shot": 2,
+      "query": "house keys they opportunistic heat thieves",
+      "recorded_at": 1798125010
+    },
+    {
+      "asset_key": "pexels:video:7766931",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/7766931/7766931-hd_1280_720_24fps.mp4",
+      "scene": 2,
+      "shot": 2,
+      "query": "house keys yet key feels freezing",
+      "recorded_at": 1798125018
+    },
+    {
+      "asset_key": "pexels:video:8293504",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/8293504/8293504-hd_1280_720_30fps.mp4",
+      "scene": 3,
+      "shot": 1,
+      "query": "house keys your skin terrible thermometer",
+      "recorded_at": 1798125019
+    },
+    {
+      "asset_key": "pexels:video:8482325",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/8482325/8482325-hd_1280_720_25fps.mp4",
+      "scene": 3,
+      "shot": 2,
+      "query": "house keys doesn read actual temperature",
+      "recorded_at": 1798125019
+    },
+    {
+      "asset_key": "pexels:video:31679132",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/31679132/13496607_720_1280_25fps.mp4",
+      "scene": 4,
+      "shot": 1,
+      "query": "house keys wood holds heat tightly",
+      "recorded_at": 1798125021
+    },
+    {
+      "asset_key": "pexels:video:14327464",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/14327464/14327464-hd_1280_720_30fps.mp4",
+      "scene": 4,
+      "shot": 2,
+      "query": "house keys but brass express highway",
+      "recorded_at": 1798125021
+    },
+    {
+      "asset_key": "pixabay:video:192357",
+      "provider": "Pixabay",
+      "type": "video",
+      "source_url": "https://cdn.pixabay.com/video/2023/12/07/192357-892475199_medium.mp4",
+      "scene": 5,
+      "shot": 1,
+      "query": "house keys feel cold morning",
+      "recorded_at": 1798125022
+    },
+    {
+      "asset_key": "pexels:video:31481664",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/31481664/13422740_1280_720_25fps.mp4",
+      "scene": 5,
+      "shot": 2,
+      "query": "house keys you feeling your own",
+      "recorded_at": 1798125024
+    },
+    {
+      "asset_key": "pexels:video:8320980",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/8320980/8320980-hd_1280_720_24fps.mp4",
+      "scene": 6,
+      "shot": 1,
+      "query": "house keys key was room temperature",
+      "recorded_at": 1798125025
+    },
+    {
+      "asset_key": "pexels:video:7986196",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/7986196/7986196-hd_1280_720_50fps.mp4",
+      "scene": 6,
+      "shot": 2,
+      "query": "house keys robbed your fingers warmth",
+      "recorded_at": 1798125026
     }
   ]
 }

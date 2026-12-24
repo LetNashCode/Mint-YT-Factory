@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-23T18:04:32.574040+00:00",
-  "refresh_attempted_at": "2026-12-23T18:04:32.574040+00:00",
+  "generated_at": "2026-12-24T13:02:08.500225+00:00",
+  "refresh_attempted_at": "2026-12-24T13:02:08.500225+00:00",
   "refresh_status": "success",
-  "video_count": 54,
+  "video_count": 55,
   "optimization_ready": true,
   "live_metrics_ready": true,
   "advanced_metrics_videos": 53,
   "reason": "",
   "totals": {
-    "views": 17257,
-    "likes": 390,
+    "views": 17733,
+    "likes": 399,
     "comments": 11
   },
   "averages": {
-    "views": 319.57,
-    "likes": 7.22,
+    "views": 322.42,
+    "likes": 7.25,
     "comments": 0.2,
-    "average_view_percentage": 64.95,
-    "subscribers_gained": 0.41,
+    "average_view_percentage": 63.77,
+    "subscribers_gained": 0.38,
     "shares": 0.04
   },
   "top_videos": [
@@ -299,7 +299,7 @@
       "video_height": null,
       "resolution": "",
       "creative_strategy": "",
-      "views": 726,
+      "views": 727,
       "views_after_24h": 633,
       "views_after_7d": 726,
       "likes": 23,
@@ -309,7 +309,7 @@
       "average_view_percentage": 58.01,
       "subscribers_gained": 0,
       "subscribers_lost": 0,
-      "engagement_rate": 3.4435
+      "engagement_rate": 3.4388
     }
   ],
   "topic_performance": [
@@ -591,7 +591,7 @@
       "video_height": null,
       "resolution": "",
       "creative_strategy": "",
-      "views": 726,
+      "views": 727,
       "views_after_24h": 633,
       "views_after_7d": 726,
       "likes": 23,
@@ -601,7 +601,7 @@
       "average_view_percentage": 58.01,
       "subscribers_gained": 0,
       "subscribers_lost": 0,
-      "engagement_rate": 3.4435
+      "engagement_rate": 3.4388
     },
     {
       "topic": "Tom Hanks: Risking typecasting in light comedies by aggressively pursuing dramatic roles, starting with 'Philadelphia'.",
@@ -631,6 +631,35 @@
       "subscribers_gained": 0,
       "subscribers_lost": 0,
       "engagement_rate": 1.25
+    },
+    {
+      "topic": "Alan Shepard: America's first astronaut in space loses his flight status to an inner ear condition, undergoes risky corrective surgery, and walks on the Moon a decade later.",
+      "video_id": "MoucsueY3TU",
+      "title": "The Untold Turning Point in Alan Shepard's Story",
+      "workflow": "story",
+      "published_at": "2026-12-23T18:04:12Z",
+      "hook_text": "",
+      "hook_type": "",
+      "hook_score": null,
+      "hook_score_components": {},
+      "script_word_count": null,
+      "planned_duration_seconds": null,
+      "actual_duration_seconds": null,
+      "video_width": null,
+      "video_height": null,
+      "resolution": "",
+      "creative_strategy": "",
+      "views": 470,
+      "views_after_24h": null,
+      "views_after_7d": null,
+      "likes": 9,
+      "comments": 0,
+      "shares": 0,
+      "average_view_duration": 0.0,
+      "average_view_percentage": 0.0,
+      "subscribers_gained": 0,
+      "subscribers_lost": 0,
+      "engagement_rate": 1.9149
     },
     {
       "topic": "Audrey Hepburn: Walking away from a lucrative Hollywood contract to dedicate the rest of her life to UNICEF field work.",
@@ -678,7 +707,7 @@
       "video_height": null,
       "resolution": "",
       "creative_strategy": "",
-      "views": 420,
+      "views": 421,
       "views_after_24h": 372,
       "views_after_7d": 420,
       "likes": 8,
@@ -686,9 +715,9 @@
       "shares": 0,
       "average_view_duration": 22.0,
       "average_view_percentage": 52.98,
-      "subscribers_gained": 2,
+      "subscribers_gained": 1,
       "subscribers_lost": 0,
-      "engagement_rate": 1.9048
+      "engagement_rate": 1.9002
     },
     {
       "topic": "Charlie Chaplin: Surviving extreme Victorian London poverty in workhouses to become cinema's first global icon.",
@@ -823,7 +852,7 @@
       "video_height": null,
       "resolution": "",
       "creative_strategy": "",
-      "views": 297,
+      "views": 299,
       "views_after_24h": 296,
       "views_after_7d": 296,
       "likes": 3,
@@ -833,7 +862,7 @@
       "average_view_percentage": 40.42,
       "subscribers_gained": 0,
       "subscribers_lost": 0,
-      "engagement_rate": 1.0101
+      "engagement_rate": 1.0033
     },
     {
       "topic": "Luciano Pavarotti: Overcoming a severe pulmonary illness and years of rejection before becoming the world's most famous tenor.",
@@ -1300,6 +1329,35 @@
       "engagement_rate": 1.4286
     },
     {
+      "topic": "Sylvester Stallone: Writing the script for Rocky while living in extreme poverty and refusing to sell it unless he played the lead role.",
+      "video_id": "oiqGFKDULVE",
+      "title": "Before the Fame: Sylvester Stallone's Untold Struggle",
+      "workflow": "story",
+      "published_at": "2026-10-18T10:33:51Z",
+      "hook_text": "",
+      "hook_type": "",
+      "hook_score": null,
+      "hook_score_components": {},
+      "script_word_count": null,
+      "planned_duration_seconds": null,
+      "actual_duration_seconds": null,
+      "video_width": null,
+      "video_height": null,
+      "resolution": "",
+      "creative_strategy": "",
+      "views": 69,
+      "views_after_24h": 66,
+      "views_after_7d": 66,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "average_view_duration": 26.0,
+      "average_view_percentage": 70.54,
+      "subscribers_gained": 1,
+      "subscribers_lost": 0,
+      "engagement_rate": 2.8986
+    },
+    {
       "topic": "Kalpana Chawla: Breaking through deep-seated regional expectations in small-town India to become the first Indian-born woman to fly in space.",
       "video_id": "YmHJJN108rk",
       "title": "The Untold Turning Point in Kalpana Chawla's Story",
@@ -1327,35 +1385,6 @@
       "subscribers_gained": 0,
       "subscribers_lost": 0,
       "engagement_rate": 1.4493
-    },
-    {
-      "topic": "Sylvester Stallone: Writing the script for Rocky while living in extreme poverty and refusing to sell it unless he played the lead role.",
-      "video_id": "oiqGFKDULVE",
-      "title": "Before the Fame: Sylvester Stallone's Untold Struggle",
-      "workflow": "story",
-      "published_at": "2026-10-18T10:33:51Z",
-      "hook_text": "",
-      "hook_type": "",
-      "hook_score": null,
-      "hook_score_components": {},
-      "script_word_count": null,
-      "planned_duration_seconds": null,
-      "actual_duration_seconds": null,
-      "video_width": null,
-      "video_height": null,
-      "resolution": "",
-      "creative_strategy": "",
-      "views": 68,
-      "views_after_24h": 66,
-      "views_after_7d": 66,
-      "likes": 2,
-      "comments": 0,
-      "shares": 0,
-      "average_view_duration": 26.0,
-      "average_view_percentage": 70.54,
-      "subscribers_gained": 1,
-      "subscribers_lost": 0,
-      "engagement_rate": 2.9412
     },
     {
       "topic": "Desmond Doss: Serving as a combat medic in World War II while refusing to touch a weapon due to religious convictions.",
@@ -1461,7 +1490,7 @@
       "video_height": null,
       "resolution": "",
       "creative_strategy": "",
-      "views": 41,
+      "views": 42,
       "views_after_24h": 28,
       "views_after_7d": 28,
       "likes": 0,
@@ -1733,42 +1762,13 @@
       "subscribers_gained": 0,
       "subscribers_lost": 0,
       "engagement_rate": 0.0
-    },
-    {
-      "topic": "Sylvia Earle: How the pioneering oceanographer logged thousands of hours underwater despite facing systemic exclusion in early marine research.",
-      "video_id": "jFZr6neYq-w",
-      "title": "The Untold Turning Point in Sylvia Earle's Story",
-      "workflow": "story",
-      "published_at": "2026-10-27T19:52:44Z",
-      "hook_text": "",
-      "hook_type": "",
-      "hook_score": null,
-      "hook_score_components": {},
-      "script_word_count": null,
-      "planned_duration_seconds": null,
-      "actual_duration_seconds": null,
-      "video_width": null,
-      "video_height": null,
-      "resolution": "",
-      "creative_strategy": "",
-      "views": 16,
-      "views_after_24h": 16,
-      "views_after_7d": 16,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "average_view_duration": 10.0,
-      "average_view_percentage": 26.56,
-      "subscribers_gained": 0,
-      "subscribers_lost": 0,
-      "engagement_rate": 0.0
     }
   ],
   "retention_objective": {
     "target_average_view_percentage": 70.0,
     "metric": "average_view_percentage",
     "eligible_video_count": 53,
-    "immature_or_missing_metric_count": 1,
+    "immature_or_missing_metric_count": 2,
     "videos_meeting_target_count": 11,
     "target_hit_rate_percentage": 20.75,
     "average_view_percentage": 66.18,
@@ -1781,7 +1781,7 @@
         "average_view_percentage": 21.11,
         "average_view_duration": 9.0,
         "views": 27,
-        "age_hours": 1270.8,
+        "age_hours": 1289.8,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1793,7 +1793,7 @@
         "average_view_percentage": 26.56,
         "average_view_duration": 10.0,
         "views": 16,
-        "age_hours": 1366.2,
+        "age_hours": 1385.2,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1805,7 +1805,7 @@
         "average_view_percentage": 28.13,
         "average_view_duration": 12.0,
         "views": 194,
-        "age_hours": 1698.9,
+        "age_hours": 1717.8,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1817,7 +1817,7 @@
         "average_view_percentage": 33.66,
         "average_view_duration": 15.0,
         "views": 25,
-        "age_hours": 1388.6,
+        "age_hours": 1407.6,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1829,7 +1829,7 @@
         "average_view_percentage": 35.87,
         "average_view_duration": 13.0,
         "views": 107,
-        "age_hours": 1486.9,
+        "age_hours": 1505.9,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1841,7 +1841,7 @@
         "average_view_percentage": 37.76,
         "average_view_duration": 16.0,
         "views": 14,
-        "age_hours": 2442.5,
+        "age_hours": 2461.5,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1853,7 +1853,7 @@
         "average_view_percentage": 37.94,
         "average_view_duration": 17.0,
         "views": 53,
-        "age_hours": 603.5,
+        "age_hours": 622.4,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1865,7 +1865,7 @@
         "average_view_percentage": 38.03,
         "average_view_duration": 15.0,
         "views": 376,
-        "age_hours": 2467.6,
+        "age_hours": 2486.6,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1877,7 +1877,7 @@
         "average_view_percentage": 38.94,
         "average_view_duration": 17.0,
         "views": 118,
-        "age_hours": 1584.5,
+        "age_hours": 1603.5,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1888,8 +1888,8 @@
         "workflow": "story",
         "average_view_percentage": 40.42,
         "average_view_duration": 13.0,
-        "views": 297,
-        "age_hours": 1558.0,
+        "views": 299,
+        "age_hours": 1577.0,
         "target_met": false,
         "status": "needs_improvement"
       }
@@ -1903,7 +1903,7 @@
         "average_view_percentage": 597.81,
         "average_view_duration": 221.0,
         "views": 109,
-        "age_hours": 1295.6,
+        "age_hours": 1314.5,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1915,7 +1915,7 @@
         "average_view_percentage": 218.63,
         "average_view_duration": 98.0,
         "views": 154,
-        "age_hours": 579.8,
+        "age_hours": 598.7,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1927,7 +1927,7 @@
         "average_view_percentage": 118.77,
         "average_view_duration": 49.0,
         "views": 78,
-        "age_hours": 1681.6,
+        "age_hours": 1700.6,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1938,8 +1938,8 @@
         "workflow": "story",
         "average_view_percentage": 87.98,
         "average_view_duration": 32.0,
-        "views": 41,
-        "age_hours": 1389.8,
+        "views": 42,
+        "age_hours": 1408.8,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1951,7 +1951,7 @@
         "average_view_percentage": 86.37,
         "average_view_duration": 38.0,
         "views": 1043,
-        "age_hours": 1752.8,
+        "age_hours": 1771.8,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1963,7 +1963,7 @@
         "average_view_percentage": 82.7,
         "average_view_duration": 37.0,
         "views": 1103,
-        "age_hours": 308.5,
+        "age_hours": 327.5,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1975,7 +1975,7 @@
         "average_view_percentage": 81.18,
         "average_view_duration": 30.0,
         "views": 13,
-        "age_hours": 1368.9,
+        "age_hours": 1387.9,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1987,7 +1987,7 @@
         "average_view_percentage": 79.11,
         "average_view_duration": 33.0,
         "views": 1429,
-        "age_hours": 936.8,
+        "age_hours": 955.8,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1999,7 +1999,7 @@
         "average_view_percentage": 76.78,
         "average_view_duration": 33.0,
         "views": 9,
-        "age_hours": 650.4,
+        "age_hours": 669.4,
         "target_met": true,
         "status": "goal_met"
       },
@@ -2011,7 +2011,7 @@
         "average_view_percentage": 71.81,
         "average_view_duration": 32.0,
         "views": 35,
-        "age_hours": 1783.5,
+        "age_hours": 1802.4,
         "target_met": true,
         "status": "goal_met"
       }

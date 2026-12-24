@@ -820,5 +820,21 @@
     "video_id": "MoucsueY3TU",
     "workdir": "",
     "published_at": 1798049070
+  },
+  {
+    "topic": "Billie Jean King: Faced with stark prize-money disparities between male and female tennis players, a world-ranked champion accepted a televised winner-take-all challenge match.",
+    "normalized": "billie jean king faced with stark prize money disparities between male and female tennis players a world ranked champion accepted a televised winner take all challenge match",
+    "workflow": "story",
+    "status": "published",
+    "reserved_at": 1798116528,
+    "recorded_at": 1798116528,
+    "metadata": {
+      "person": "Billie Jean King",
+      "pillar": "one_decision"
+    },
+    "title": "Billie Jean King: Faced with stark prize-money disparities between male and female tennis players, a world-ranked champion accepted a televised winner-take-all challenge match.",
+    "video_id": "M3FXrR0JwVM",
+    "workdir": "",
+    "published_at": 1798117326
   }
 ]

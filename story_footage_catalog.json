@@ -2,738 +2,6 @@
   "schema_version": 1,
   "segments": [
     {
-      "person": "M. S. Dhoni",
-      "source": {
-        "id": "archive:m.-s..-dhoni.-the.-untold.-story.-2016.1080p.-blu-ray.x-264-yts.-ag",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/m.-s..-dhoni.-the.-untold.-story.-2016.1080p.-blu-ray.x-264-yts.-ag/M.S..Dhoni.The.Untold.Story.2016.1080p.BluRay.x264-%5BYTS.AG%5D.mp4",
-        "source_url": "https://archive.org/details/m.-s..-dhoni.-the.-untold.-story.-2016.1080p.-blu-ray.x-264-yts.-ag",
-        "title": "M. S.. Dhoni. The. Untold. Story. 2016.1080p. Blu Ray.x 264 [ YTS. AG]",
-        "description": "The untold story of Mahendra Singh Dhoni's journey from ticket collector to trophy collector - the world-cup-winning captain of the Indian Cricket Team. #SushantSinghRajput #KiaraAdvani #Anupam Kher",
-        "creator": "Mathur Goswami And Neeraj Pandey",
-        "license": "",
-        "subject": "#SushantSinghRajput #KiaraAdvani #Anupam Kher",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 11080.541667,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 4261.36,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6,
-        "reason": "The segment features dramatized biographical footage from the film 'M.S. Dhoni: The Untold Story', clearly depicting actor Sushant Singh Rajput portraying M.S. Dhoni. However, since it is a biographical film and not actual archival footage of the real person, it serves as biographical illustration rather than direct historical documentation.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "fcd8c1b02196bee9247392e3454d4ed98bf2abaa2a3e3f2440d920bff47246e7",
-      "reviewed_at": 1793387653.245653
-    },
-    {
-      "person": "M. S. Dhoni",
-      "source": {
-        "id": "archive:www.-5-movie-rulz.online-m.-s-dhoni-the-untold-story-2016-1080p-telugu-hq-blu-ra",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/www.-5-movie-rulz.online-m.-s-dhoni-the-untold-story-2016-1080p-telugu-hq-blu-ra/www.5MovieRulz.online%20-%20M.S%20Dhoni%20The%20Untold%20Story%20%282016%29%201080p%20Telugu%20HQ%20BluRay%20-%20HEVC%20-%20x265%20-%20%28DD%2B5.1%20-%20224Kbps%20%26%20AAC%29%20-%201.8GB%20-%20ESub.mp4",
-        "source_url": "https://archive.org/details/www.-5-movie-rulz.online-m.-s-dhoni-the-untold-story-2016-1080p-telugu-hq-blu-ra",
-        "title": "Www. 5 Movie Rulz.online M. S Dhoni The Untold Story ( 2016) 1080p Telugu HQ Blu Ray HEVC X 265 ( DD+ 5.1 224 Kbps & AAC) 1.8 GB ESub",
-        "description": "Ms dhoni movie Telugu movies",
-        "creator": "",
-        "license": "",
-        "subject": "Telugu movies",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 11080.541667,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 3410.09,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The sampled frames clearly depict actor Sushant Singh Rajput portraying M.S. Dhoni in biographical film footage matching the narration, making it suitable for biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "5dea1020d3de3d5637d1edb95839b6e5ea1729bf26a152f43a82b07a2aea7f8b",
-      "reviewed_at": 1793387660.7327032
-    },
-    {
-      "person": "M. S. Dhoni",
-      "source": {
-        "id": "archive:m.-s..-dhoni.-the.-untold.-story.-2016.1080p.-blu-ray.x-264-yts.-ag",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/m.-s..-dhoni.-the.-untold.-story.-2016.1080p.-blu-ray.x-264-yts.-ag/M.S..Dhoni.The.Untold.Story.2016.1080p.BluRay.x264-%5BYTS.AG%5D.mp4",
-        "source_url": "https://archive.org/details/m.-s..-dhoni.-the.-untold.-story.-2016.1080p.-blu-ray.x-264-yts.-ag",
-        "title": "M. S.. Dhoni. The. Untold. Story. 2016.1080p. Blu Ray.x 264 [ YTS. AG]",
-        "description": "The untold story of Mahendra Singh Dhoni's journey from ticket collector to trophy collector - the world-cup-winning captain of the Indian Cricket Team. #SushantSinghRajput #KiaraAdvani #Anupam Kher",
-        "creator": "Mathur Goswami And Neeraj Pandey",
-        "license": "",
-        "subject": "#SushantSinghRajput #KiaraAdvani #Anupam Kher",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 11080.541667,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 7666.45,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6,
-        "reason": "The clip features biographical dramatic footage from the film 'M. S. Dhoni: The Untold Story', portraying M. S. Dhoni (played by Sushant Singh Rajput) interacting in a shop. It is useful as biographical illustration for a Dhoni short, though it is a dramatization rather than actual documentary footage.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "e0168b17359aeda15b28f3b8eead712d56627f46be5b35a38a48dcc1cd16f30f",
-      "reviewed_at": 1793387675.5200696
-    },
-    {
-      "person": "M. S. Dhoni",
-      "source": {
-        "id": "archive:m.-s..-dhoni.-the.-untold.-story.-2016.1080p.-blu-ray.x-264-yts.-ag",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/m.-s..-dhoni.-the.-untold.-story.-2016.1080p.-blu-ray.x-264-yts.-ag/M.S..Dhoni.The.Untold.Story.2016.1080p.BluRay.x264-%5BYTS.AG%5D.mp4",
-        "source_url": "https://archive.org/details/m.-s..-dhoni.-the.-untold.-story.-2016.1080p.-blu-ray.x-264-yts.-ag",
-        "title": "M. S.. Dhoni. The. Untold. Story. 2016.1080p. Blu Ray.x 264 [ YTS. AG]",
-        "description": "The untold story of Mahendra Singh Dhoni's journey from ticket collector to trophy collector - the world-cup-winning captain of the Indian Cricket Team. #SushantSinghRajput #KiaraAdvani #Anupam Kher",
-        "creator": "Mathur Goswami And Neeraj Pandey",
-        "license": "",
-        "subject": "#SushantSinghRajput #KiaraAdvani #Anupam Kher",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 11080.541667,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 9369.0,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6,
-        "reason": "The frames show actor Sushant Singh Rajput portraying M.S. Dhoni in a biographical film dramatization (visiting a monument), which serves as biographical illustration for a Dhoni bio short.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "f2e088f976bf71d40d6bf25d766317bc0b9ccc10b35592fb4ae15d699322d436",
-      "reviewed_at": 1793387707.052527
-    },
-    {
-      "person": "M. S. Dhoni",
-      "source": {
-        "id": "archive:m.-s..-dhoni.-the.-untold.-story.-2016.1080p.-blu-ray.x-264-yts.-ag",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/m.-s..-dhoni.-the.-untold.-story.-2016.1080p.-blu-ray.x-264-yts.-ag/M.S..Dhoni.The.Untold.Story.2016.1080p.BluRay.x264-%5BYTS.AG%5D.mp4",
-        "source_url": "https://archive.org/details/m.-s..-dhoni.-the.-untold.-story.-2016.1080p.-blu-ray.x-264-yts.-ag",
-        "title": "M. S.. Dhoni. The. Untold. Story. 2016.1080p. Blu Ray.x 264 [ YTS. AG]",
-        "description": "The untold story of Mahendra Singh Dhoni's journey from ticket collector to trophy collector - the world-cup-winning captain of the Indian Cricket Team. #SushantSinghRajput #KiaraAdvani #Anupam Kher",
-        "creator": "Mathur Goswami And Neeraj Pandey",
-        "license": "",
-        "subject": "#SushantSinghRajput #KiaraAdvani #Anupam Kher",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 11080.541667,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 10220.27,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The sampled frames depict scenes from the biographical film about M. S. Dhoni, with the subject clearly visible and identifiable in the cricket stadium footage, making it suitable as biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "f4f753c151bc282e60b88884ff7e63d54df94c0c44c0e10be1d3e5985ecf1caf",
-      "reviewed_at": 1793387723.8681552
-    },
-    {
-      "person": "M. S. Dhoni",
-      "source": {
-        "id": "archive:www.-8-movie-rulz.sx-m.-s.-dhoni-the-untold-story-2016-br-rip-org-auds-telugu-ta",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/www.-8-movie-rulz.sx-m.-s.-dhoni-the-untold-story-2016-br-rip-org-auds-telugu-ta/www.8MovieRulz.sx%20-%20M.S.%20Dhoni%20The%20Untold%20Story%20%282016%29%20BR-Rip%20Org%20Auds%20%5BTelugu%20%2B%20Tamil%20%2B%20Hindi%5D%20750MB%20ESub.mp4",
-        "source_url": "https://archive.org/details/www.-8-movie-rulz.sx-m.-s.-dhoni-the-untold-story-2016-br-rip-org-auds-telugu-ta",
-        "title": "Www. 8 Movie Rulz.sx M. S. Dhoni The Untold Story ( 2016) BR Rip Org Auds [ Telugu + Tamil + Hindi] 750 MB ESub",
-        "description": "gguy ygugyu",
-        "creator": "",
-        "license": "",
-        "subject": "ygugyu",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 11080.625,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 7666.51,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 7.0,
-        "reason": "The video segment shows M. S. Dhoni (depicted by actor Sushant Singh Rajput in the biographical film 'M. S. Dhoni: The Untold Story') interacting in a shop setting, which serves as valid biographical illustration for his life story.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "4163c79ab34c28bef509582f39c4b7445fa680b7144bd0a85de2ec0d607f68fe",
-      "reviewed_at": 1793387755.6415985
-    },
-    {
-      "person": "Bismillah Khan",
-      "source": {
-        "id": "archive:dli.MoI.films.009027",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/dli.MoI.films.009027/Ustad%20Bismillah%20Khan.ia.mp4",
-        "source_url": "https://archive.org/details/dli.MoI.films.009027",
-        "title": "Ustad Bismillah Khan",
-        "description": "['Films Division Number 009027', 'Synopsis: The film deals with the contirubution of Shehnai Maestro Ustad Bismillah Khan to the music world.', 'Director: D. K. Prabhakar', 'From the Government of India, Ministry of Information, Films Division'] GoI Films",
-        "creator": "Ministry of Information, Films Division",
-        "license": "",
-        "subject": "GoI Films",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 1098.531,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 588.98,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The segment features authentic archival footage of the shehnai maestro Bismillah Khan performing music alongside other musicians, matching the biographical subject and context.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "35612fc8879f2d534e56213f8899c6fb04d2c0e501201f01ee33de7f4f116a5e",
-      "reviewed_at": 1793388120.2524598
-    },
-    {
-      "person": "Bismillah Khan",
-      "source": {
-        "id": "archive:dni.ncaa.ICCR-2730-VHS",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/dni.ncaa.ICCR-2730-VHS/ICCR-2730-VHS.mp4",
-        "source_url": "https://archive.org/details/dni.ncaa.ICCR-2730-VHS",
-        "title": "Jugalbandi Performance by Ustad Bismillah Khan, Smt. Girija Devi and Pandit Krishan Maharaj",
-        "description": "Administrative Source Indian Council for Cultural Relations, Delhi ( ICCR ) Identifier 2730 Title Jugalbandi Performance by Ustad Bismillah Khan, Smt. Girija Devi & Pandit Krishan Maharaj Alternative ICCR-2730-VHS Medium Video Home System ExtentOriginal 02:09:01 Temporal Cultural Programme Rights Indian Council for Cultural Relations Descriptive Subject Hindustani Music Keywords Hindustani Music , Vocal, Shehnai, Violin Description The video is a Jugalbandi performance by Ustad Bismillah Khan, Smt. Girija Devi & Pandit Krishan Maharaj. Artist Shehnai: Ustad Bismillah Khan, Vocal: Smt. Girija Devi & Violin: Pandit Krishan Maharaj Type Video Home System ( VHS ) Technical Codec Name H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10 Data Rate 643.012000 Kbit/s Frame Rate 25.0 Sampling 4:2:0 Aspect Ratio 4:3 Duration 2:09:01.845333 Dimension 640*480 Hindustani Music",
-        "creator": "",
-        "license": "",
-        "subject": "Hindustani Music",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 7741.84,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 4166.14,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video features archival footage of Ustad Bismillah Khan performing live on stage, playing the shehnai as described in the metadata. The subject is clearly identifiable and the footage is authentic and directly relevant to his biographical narrative.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "09e05f50de21fcb93e3ce6a95913e7ca8831d3f0f919615d5e40808c50dc2581",
-      "reviewed_at": 1793388202.3531206
-    },
-    {
-      "person": "Bismillah Khan",
-      "source": {
-        "id": "archive:dli.MoI.films.009027",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/dli.MoI.films.009027/Ustad%20Bismillah%20Khan.ia.mp4",
-        "source_url": "https://archive.org/details/dli.MoI.films.009027",
-        "title": "Ustad Bismillah Khan",
-        "description": "['Films Division Number 009027', 'Synopsis: The film deals with the contirubution of Shehnai Maestro Ustad Bismillah Khan to the music world.', 'Director: D. K. Prabhakar', 'From the Government of India, Ministry of Information, Films Division'] GoI Films",
-        "creator": "Ministry of Information, Films Division",
-        "license": "",
-        "subject": "GoI Films",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 1098.531,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 88.43,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The footage shows archival concert performance featuring Bismillah Khan playing the shehnai with his ensemble, directly illustrating his musical life.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "d84371c5df51298017717b1b21cc24c23cdf7002b466a4b2a20cc5c8ac64bf4d",
-      "reviewed_at": 1793388263.8855426
-    },
-    {
-      "person": "Bismillah Khan",
-      "source": {
-        "id": "archive:UstadBismillahKhanVGJogRagaJaijaiwantiTeenTaal",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/UstadBismillahKhanVGJogRagaJaijaiwantiTeenTaal/Ustad%20Bismillah%20Khan%20%20%20V%20G%20Jog%20-%20Raga%20Jaijaiwanti%20-%20Teen%20Taal.mp4",
-        "source_url": "https://archive.org/details/UstadBismillahKhanVGJogRagaJaijaiwantiTeenTaal",
-        "title": "Ustad Bismillah Khan V G Jog Raga Jaijaiwanti Teen Taal",
-        "description": "Ustad Bismillah Khan V G Jog - Raga Jaijaiwanti - Teen Taal Ustad Bismillah Khan V G Jog - Raga Jaijaiwanti - Teen Taal",
-        "creator": "",
-        "license": "",
-        "subject": "Ustad Bismillah Khan V G Jog - Raga Jaijaiwanti - Teen Taal",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 1366.365,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 317.08,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video features archival footage clearly showing Bismillah Khan performing music on the shehnai, directly illustrating his life and career as a musician.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "410f5046d7328e4a8df84a7247cfa4f8c94d45dd97e3f37a1f4f8b4fab37d3d4",
-      "reviewed_at": 1793388486.6834543
-    },
-    {
-      "person": "Bismillah Khan",
-      "source": {
-        "id": "archive:UstadBismillahKhanVGJogRagaJaijaiwantiTeenTaal",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/UstadBismillahKhanVGJogRagaJaijaiwantiTeenTaal/Ustad%20Bismillah%20Khan%20%20%20V%20G%20Jog%20-%20Raga%20Jaijaiwanti%20-%20Teen%20Taal.mp4",
-        "source_url": "https://archive.org/details/UstadBismillahKhanVGJogRagaJaijaiwantiTeenTaal",
-        "title": "Ustad Bismillah Khan V G Jog Raga Jaijaiwanti Teen Taal",
-        "description": "Ustad Bismillah Khan V G Jog - Raga Jaijaiwanti - Teen Taal Ustad Bismillah Khan V G Jog - Raga Jaijaiwanti - Teen Taal",
-        "creator": "",
-        "license": "",
-        "subject": "Ustad Bismillah Khan V G Jog - Raga Jaijaiwanti - Teen Taal",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 1366.365,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 629.17,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The sampled archival video frames clearly show Bismillah Khan performing music on the shehnai with accompanying musicians, making it direct, usable historical footage.",
-        "usage": "direct_event"
-      },
-      "review_key": "5ff192b66b425b40c04c97d6b42ea481b1daf80d0ee0d5e37b86ab7a50bab770",
-      "reviewed_at": 1793388573.9662132
-    },
-    {
-      "person": "Bismillah Khan",
-      "source": {
-        "id": "commons:77376019",
-        "provider": "Wikimedia Commons",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Bismillah_and_Benaras.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Bismillah_and_Benaras.webm",
-        "title": "File:Bismillah and Benaras.webm",
-        "description": "The holy city of Benaras, situated on the banks of the river Ganges has been responsible for shaping the nature of art and inspiring artists for generations. 'Bismillah and Banaras' traces the symbiotic relationship between the Shehnai maestro Bismillah Khan and the city of Benaras. As a young boy, Bismillah would play the Shehnai everyday at the Kashi Vishwanath temple - a tradition that he continued over the years. In his travels across the world, Bismillah remarks that his eyes are capable of seeing and imagining only Benaras. Bismillah Khan was awarded the Bharat Ratna award for his contribution to the world of Indian classical music and for raising the status of the Shehnai to the level of a concert instrument. This film is a tribute to the sheer genius of a musician and also his love for the city of Benaras.",
-        "creator": "Indian Diplomacy",
-        "license": "CC BY 3.0",
-        "direct_subject": false,
-        "identity_score": 7.0,
-        "duration_hint": 153.501
-      },
-      "start": 112.31,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The footage clearly shows Bismillah Khan speaking in an interview setting, matching the biographical narration and providing direct visual context of the subject.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "fcd7c0f8fed32b3e876534db9226a24315ec43a4206e6ea4b949ddaf41b11096",
-      "reviewed_at": 1793388731.5701654
-    },
-    {
-      "person": "Bismillah Khan",
-      "source": {
-        "id": "commons:77376019",
-        "provider": "Wikimedia Commons",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Bismillah_and_Benaras.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Bismillah_and_Benaras.webm",
-        "title": "File:Bismillah and Benaras.webm",
-        "description": "The holy city of Benaras, situated on the banks of the river Ganges has been responsible for shaping the nature of art and inspiring artists for generations. 'Bismillah and Banaras' traces the symbiotic relationship between the Shehnai maestro Bismillah Khan and the city of Benaras. As a young boy, Bismillah would play the Shehnai everyday at the Kashi Vishwanath temple - a tradition that he continued over the years. In his travels across the world, Bismillah remarks that his eyes are capable of seeing and imagining only Benaras. Bismillah Khan was awarded the Bharat Ratna award for his contribution to the world of Indian classical music and for raising the status of the Shehnai to the level of a concert instrument. This film is a tribute to the sheer genius of a musician and also his love for the city of Benaras.",
-        "creator": "Indian Diplomacy",
-        "license": "CC BY 3.0",
-        "direct_subject": false,
-        "identity_score": 7.0,
-        "duration_hint": 153.501
-      },
-      "start": 5.0,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The video segment contains archival footage of Bismillah Khan (visible in the final frame) along with contextual footage of Benaras, providing valid biographical illustration for a Short about him.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "c80e44f1dbbf2ec57d8becaef8eb43e049306288aab87bef427e45da07711742",
-      "reviewed_at": 1793388768.099381
-    },
-    {
-      "person": "Bismillah Khan",
-      "source": {
-        "id": "commons:77376019",
-        "provider": "Wikimedia Commons",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Bismillah_and_Benaras.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Bismillah_and_Benaras.webm",
-        "title": "File:Bismillah and Benaras.webm",
-        "description": "The holy city of Benaras, situated on the banks of the river Ganges has been responsible for shaping the nature of art and inspiring artists for generations. 'Bismillah and Banaras' traces the symbiotic relationship between the Shehnai maestro Bismillah Khan and the city of Benaras. As a young boy, Bismillah would play the Shehnai everyday at the Kashi Vishwanath temple - a tradition that he continued over the years. In his travels across the world, Bismillah remarks that his eyes are capable of seeing and imagining only Benaras. Bismillah Khan was awarded the Bharat Ratna award for his contribution to the world of Indian classical music and for raising the status of the Shehnai to the level of a concert instrument. This film is a tribute to the sheer genius of a musician and also his love for the city of Benaras.",
-        "creator": "Indian Diplomacy",
-        "license": "CC BY 3.0",
-        "direct_subject": false,
-        "identity_score": 7.0,
-        "duration_hint": 153.501
-      },
-      "start": 15.73,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The segment features genuine archival footage of the named subject, Bismillah Khan, playing the shehnai, providing direct visual illustration of his life and musicianship.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "a5e243042f11c7242f8db44947bf330a0e567905232fbead46be35af68a9b880",
-      "reviewed_at": 1793388851.0434256
-    },
-    {
-      "person": "Bismillah Khan",
-      "source": {
-        "id": "commons:77376019",
-        "provider": "Wikimedia Commons",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Bismillah_and_Benaras.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Bismillah_and_Benaras.webm",
-        "title": "File:Bismillah and Benaras.webm",
-        "description": "The holy city of Benaras, situated on the banks of the river Ganges has been responsible for shaping the nature of art and inspiring artists for generations. 'Bismillah and Banaras' traces the symbiotic relationship between the Shehnai maestro Bismillah Khan and the city of Benaras. As a young boy, Bismillah would play the Shehnai everyday at the Kashi Vishwanath temple - a tradition that he continued over the years. In his travels across the world, Bismillah remarks that his eyes are capable of seeing and imagining only Benaras. Bismillah Khan was awarded the Bharat Ratna award for his contribution to the world of Indian classical music and for raising the status of the Shehnai to the level of a concert instrument. This film is a tribute to the sheer genius of a musician and also his love for the city of Benaras.",
-        "creator": "Indian Diplomacy",
-        "license": "CC BY 3.0",
-        "direct_subject": false,
-        "identity_score": 7.0,
-        "duration_hint": 153.501
-      },
-      "start": 26.46,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The frames clearly show the subject Bismillah Khan speaking in archival documentary footage, directly illustrating his life and personality.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "04395a1ef0d7d931d14398b36f70d5bbe941bbb0d519481b908b5823d805feeb",
-      "reviewed_at": 1793388915.4643407
-    },
-    {
-      "person": "Rajnikanth",
-      "source": {
-        "id": "archive:andhaa-kaanoon-1983-1080p-untouche-d-web-dl-avc-aac-dusic-tv",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/andhaa-kaanoon-1983-1080p-untouche-d-web-dl-avc-aac-dusic-tv/Andhaa%20Kaanoon%20%281983%29%201080p%20UntoucheD%20WEB%20DL%20AVC%20AAC%20DUSIcTv.ia.mp4",
-        "source_url": "https://archive.org/details/andhaa-kaanoon-1983-1080p-untouche-d-web-dl-avc-aac-dusic-tv",
-        "title": "Andhaa Kaanoon (1983) 1080p Untouched WEB DL AVC AAC DUSIcTv",
-        "description": "1080p Untouched WEB DL AVC AAC DUSIcTv ['RAJNIKANTH', 'AMITABH BACHCHAN', 'PRAN', 'HEMA MALINI', 'REENA ROY', 'AMRISH PURI', 'PREM CHOPRA', 'MADAN PURI', 'OM SHIVPURI', 'SATYEN KAPPU']",
-        "creator": "BOLLYWEB",
-        "license": "",
-        "subject": "['RAJNIKANTH', 'AMITABH BACHCHAN', 'PRAN', 'HEMA MALINI', 'REENA ROY', 'AMRISH PURI', 'PREM CHOPRA', 'MADAN PURI', 'OM SHIVPURI', 'SATYEN KAPPU']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 9665.88,
-        "identity_score": 10.0,
-        "archival_signal": 0
-      },
-      "start": 5202.17,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6,
-        "reason": "The clip features real archival film footage from the movie 'Andhaa Kaanoon' (1983) showing actor Rajnikanth clearly visible alongside Amitabh Bachchan, serving as biographical illustration for a Short about Rajnikanth.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "ff05cc422c8dfe1ad3cadc116febd73787d1cf57d0878edd4fb502607fa6a93f",
-      "reviewed_at": 1793389591.7429428
-    },
-    {
-      "person": "Katherine Johnson",
-      "source": {
-        "id": "archive:nasa_tv-NASA_Honors_Space_Mathematician_Katherine_Johnson_on_her_101st_Birthday",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/nasa_tv-NASA_Honors_Space_Mathematician_Katherine_Johnson_on_her_101st_Birthday/NASA_Honors_Space_Mathematician_Katherine_Johnson_on_her_101st_Birthday.mp4",
-        "source_url": "https://archive.org/details/nasa_tv-NASA_Honors_Space_Mathematician_Katherine_Johnson_on_her_101st_Birthday",
-        "title": "NASA Honors Space Mathematician Katherine Johnson on her 101st Birthday",
-        "description": "Aug. 26, 2019 marks the 101st birthday of no longer hidden figure Katherine Johnson. With slide rules and pencils, Katherine, a legendary NASA mathematician – and the other human computers who worked at the agency – helped our nation’s space program get off the ground, but it was their confidence, bravery and commitment to excellence that broke down racial and social barriers that continue to inspire to this day. To learn more about Katherine and other trailblazing ‘human computers,’ visit: https://www.nasa.gov/modernfigures Video Producer: Sonnet Apple Music: Universal Production Music ['NASA TV', 'Youtube', 'Katherine Johnson', 'NASA', 'human computer', 'Hidden Figures', 'STEM', 'women', 'equality', '2019']",
-        "creator": "NASA TV",
-        "license": "",
-        "subject": "['NASA TV', 'Youtube', 'Katherine Johnson', 'NASA', 'human computer', 'Hidden Figures', 'STEM', 'women', 'equality', '2019']",
-        "runtime": "00:01:29",
-        "direct_subject": true,
-        "duration_hint": 89.322656,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 61.49,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The footage genuinely and clearly shows Katherine Johnson receiving the Presidential Medal of Freedom from President Barack Obama, directly depicting the historic event described in the narration.",
-        "usage": "direct_event"
-      },
-      "review_key": "528dce7b34a65f8e3dd089ea7bfec2e0fbb14732c4c2520271d7c4157e73d1ed",
-      "reviewed_at": 1793473040.6206074
-    },
-    {
-      "person": "Katherine Johnson",
-      "source": {
-        "id": "archive:dctvdc-Katherine_Johnson",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/dctvdc-Katherine_Johnson/Katherine_Johnson.mp4",
-        "source_url": "https://archive.org/details/dctvdc-Katherine_Johnson",
-        "title": "Katherine Johnson",
-        "description": "Learn more about the incredible Katherine Johnson, a brilliant African American NASA Mathematician who was extremely instrumental in sending astronauts to the moon. ['DC', 'Washington', 'DCTV', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2022']",
-        "creator": "DCTV",
-        "license": "",
-        "subject": "['DC', 'Washington', 'DCTV', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2022']",
-        "runtime": "00:00:41",
-        "direct_subject": true,
-        "duration_hint": 40.540541,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 22.11,
-      "length": 8.0,
-      "verification": {
-        "person_visible": false,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 7.0,
-        "reason": "The footage shows real archival scenes related to Katherine Johnson's legacy, including the dedication of the NASA facility in her honor and the SS Katherine Johnson spacecraft. The subject herself is not visible in the sampled frames, but the footage serves as valid direct historical context matching the narration.",
-        "usage": "direct_event"
-      },
-      "review_key": "aee9474c722c39be85c966c25079aaa7efbde66a66907dfe27906ffb78443005",
-      "reviewed_at": 1793473110.8339052
-    },
-    {
-      "person": "Katherine Johnson",
-      "source": {
-        "id": "archive:nasa_tv-NASA_Honors_Space_Mathematician_Katherine_Johnson_on_her_101st_Birthday",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/nasa_tv-NASA_Honors_Space_Mathematician_Katherine_Johnson_on_her_101st_Birthday/NASA_Honors_Space_Mathematician_Katherine_Johnson_on_her_101st_Birthday.mp4",
-        "source_url": "https://archive.org/details/nasa_tv-NASA_Honors_Space_Mathematician_Katherine_Johnson_on_her_101st_Birthday",
-        "title": "NASA Honors Space Mathematician Katherine Johnson on her 101st Birthday",
-        "description": "Aug. 26, 2019 marks the 101st birthday of no longer hidden figure Katherine Johnson. With slide rules and pencils, Katherine, a legendary NASA mathematician – and the other human computers who worked at the agency – helped our nation’s space program get off the ground, but it was their confidence, bravery and commitment to excellence that broke down racial and social barriers that continue to inspire to this day. To learn more about Katherine and other trailblazing ‘human computers,’ visit: https://www.nasa.gov/modernfigures Video Producer: Sonnet Apple Music: Universal Production Music ['NASA TV', 'Youtube', 'Katherine Johnson', 'NASA', 'human computer', 'Hidden Figures', 'STEM', 'women', 'equality', '2019']",
-        "creator": "NASA TV",
-        "license": "",
-        "subject": "['NASA TV', 'Youtube', 'Katherine Johnson', 'NASA', 'human computer', 'Hidden Figures', 'STEM', 'women', 'equality', '2019']",
-        "runtime": "00:01:29",
-        "direct_subject": true,
-        "duration_hint": 89.322656,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 5.0,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The sampled frames clearly feature archival photographs and footage of Katherine Johnson working at NASA/NACA, directly illustrating her biography and career as a mathematician.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "0d8c5cdc93174fb83b90a617a60de546bd4c8c5f7980cfad76cc05fe05c3361c",
-      "reviewed_at": 1793473118.2938206
-    },
-    {
-      "person": "Katherine Johnson",
-      "source": {
-        "id": "archive:nasa_tv-NASA_Honors_Space_Mathematician_Katherine_Johnson_on_her_101st_Birthday",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/nasa_tv-NASA_Honors_Space_Mathematician_Katherine_Johnson_on_her_101st_Birthday/NASA_Honors_Space_Mathematician_Katherine_Johnson_on_her_101st_Birthday.mp4",
-        "source_url": "https://archive.org/details/nasa_tv-NASA_Honors_Space_Mathematician_Katherine_Johnson_on_her_101st_Birthday",
-        "title": "NASA Honors Space Mathematician Katherine Johnson on her 101st Birthday",
-        "description": "Aug. 26, 2019 marks the 101st birthday of no longer hidden figure Katherine Johnson. With slide rules and pencils, Katherine, a legendary NASA mathematician – and the other human computers who worked at the agency – helped our nation’s space program get off the ground, but it was their confidence, bravery and commitment to excellence that broke down racial and social barriers that continue to inspire to this day. To learn more about Katherine and other trailblazing ‘human computers,’ visit: https://www.nasa.gov/modernfigures Video Producer: Sonnet Apple Music: Universal Production Music ['NASA TV', 'Youtube', 'Katherine Johnson', 'NASA', 'human computer', 'Hidden Figures', 'STEM', 'women', 'equality', '2019']",
-        "creator": "NASA TV",
-        "license": "",
-        "subject": "['NASA TV', 'Youtube', 'Katherine Johnson', 'NASA', 'human computer', 'Hidden Figures', 'STEM', 'women', 'equality', '2019']",
-        "runtime": "00:01:29",
-        "direct_subject": true,
-        "duration_hint": 89.322656,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 14.42,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The segment features real archival footage of Katherine Johnson working at NASA and historical rocket launch footage, directly illustrating her biographical narrative and contributions.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "45a6ed401bbb0398006e97ff012bded3a16c3f9cfcf5c1ad68b88a36c0c8c855",
-      "reviewed_at": 1793473154.699083
-    },
-    {
-      "person": "M. S. Dhoni",
-      "source": {
-        "id": "archive:kaun-tujhe-full-video-m.-s.-dhoni-the-untold-story-amaal-mallik-palak-sushant-si",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/kaun-tujhe-full-video-m.-s.-dhoni-the-untold-story-amaal-mallik-palak-sushant-si/KAUN%20TUJHE%20Full%20%20Video%20_%20M.S.%20DHONI%20-THE%20UNTOLD%20STORY%20_Amaal%20Mallik%20Palak_Sushant%20Singh%20Disha%20Patani%28720P_HD%29.ia.mp4",
-        "source_url": "https://archive.org/details/kaun-tujhe-full-video-m.-s.-dhoni-the-untold-story-amaal-mallik-palak-sushant-si",
-        "title": "KAUN TUJHE Full Video M. S. DHONI THE UNTOLD STORY Amaal Mallik Palak Sushant Singh Disha Patani( 720 P HD)",
-        "description": "Hhvhh Vbbjh",
-        "creator": "",
-        "license": "",
-        "subject": "Vbbjh",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 215.5,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 129.0,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6,
-        "reason": "The video segment contains dramatized biographical footage from a film about M. S. Dhoni, clearly showing the actor portraying him alongside other characters in the narrative context.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "0d8d2d2844f9694077e9ec47c993249e44e0432aa24f49f9ebb3a8e9ce8e11f4",
-      "reviewed_at": 1793473216.2571309
-    },
-    {
-      "person": "M. S. Dhoni",
-      "source": {
-        "id": "archive:kaun-tujhe-full-video-m.-s.-dhoni-the-untold-story-amaal-mallik-palak-sushant-si",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/kaun-tujhe-full-video-m.-s.-dhoni-the-untold-story-amaal-mallik-palak-sushant-si/KAUN%20TUJHE%20Full%20%20Video%20_%20M.S.%20DHONI%20-THE%20UNTOLD%20STORY%20_Amaal%20Mallik%20Palak_Sushant%20Singh%20Disha%20Patani%28720P_HD%29.ia.mp4",
-        "source_url": "https://archive.org/details/kaun-tujhe-full-video-m.-s.-dhoni-the-untold-story-amaal-mallik-palak-sushant-si",
-        "title": "KAUN TUJHE Full Video M. S. DHONI THE UNTOLD STORY Amaal Mallik Palak Sushant Singh Disha Patani( 720 P HD)",
-        "description": "Hhvhh Vbbjh",
-        "creator": "",
-        "license": "",
-        "subject": "Vbbjh",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 215.5,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 144.5,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The segment features real footage of M. S. Dhoni playing cricket and celebrating on the field, fitting the biographical context well despite some unrelated movie cutaways.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "c52b410e5e48954aa4b388175beef54527e4cd6daccbebc1355e2b86db7308bc",
-      "reviewed_at": 1793473250.5325384
-    },
-    {
-      "person": "M. S. Dhoni",
-      "source": {
-        "id": "archive:www.-5-movie-rulz.online-m.-s-dhoni-the-untold-story-2016-1080p-telugu-hq-blu-ra",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/www.-5-movie-rulz.online-m.-s-dhoni-the-untold-story-2016-1080p-telugu-hq-blu-ra/www.5MovieRulz.online%20-%20M.S%20Dhoni%20The%20Untold%20Story%20%282016%29%201080p%20Telugu%20HQ%20BluRay%20-%20HEVC%20-%20x265%20-%20%28DD%2B5.1%20-%20224Kbps%20%26%20AAC%29%20-%201.8GB%20-%20ESub.mp4",
-        "source_url": "https://archive.org/details/www.-5-movie-rulz.online-m.-s-dhoni-the-untold-story-2016-1080p-telugu-hq-blu-ra",
-        "title": "Www. 5 Movie Rulz.online M. S Dhoni The Untold Story ( 2016) 1080p Telugu HQ Blu Ray HEVC X 265 ( DD+ 5.1 224 Kbps & AAC) 1.8 GB ESub",
-        "description": "Ms dhoni movie Telugu movies",
-        "creator": "",
-        "license": "",
-        "subject": "Telugu movies",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 11080.541667,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 6815.18,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6,
-        "reason": "The footage shows scenes from the biographical feature film 'MS Dhoni: The Untold Story', featuring an actor portraying Dhoni. While it is dramatized film footage rather than archival documentary footage of the real person, it is usable as biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "d9f858479d4d0dabbcc6bec45f6da0ea0141035b9d7853e1efda2eb4a93dfb6f",
-      "reviewed_at": 1793473332.4964318
-    },
-    {
-      "person": "M. S. Dhoni",
-      "source": {
-        "id": "archive:www.-5-movie-rulz.online-m.-s-dhoni-the-untold-story-2016-1080p-telugu-hq-blu-ra",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/www.-5-movie-rulz.online-m.-s-dhoni-the-untold-story-2016-1080p-telugu-hq-blu-ra/www.5MovieRulz.online%20-%20M.S%20Dhoni%20The%20Untold%20Story%20%282016%29%201080p%20Telugu%20HQ%20BluRay%20-%20HEVC%20-%20x265%20-%20%28DD%2B5.1%20-%20224Kbps%20%26%20AAC%29%20-%201.8GB%20-%20ESub.mp4",
-        "source_url": "https://archive.org/details/www.-5-movie-rulz.online-m.-s-dhoni-the-untold-story-2016-1080p-telugu-hq-blu-ra",
-        "title": "Www. 5 Movie Rulz.online M. S Dhoni The Untold Story ( 2016) 1080p Telugu HQ Blu Ray HEVC X 265 ( DD+ 5.1 224 Kbps & AAC) 1.8 GB ESub",
-        "description": "Ms dhoni movie Telugu movies",
-        "creator": "",
-        "license": "",
-        "subject": "Telugu movies",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 11080.541667,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 7666.45,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6,
-        "reason": "The sampled frames show a dramatization scene from a biopic film ('M. S. Dhoni: The Untold Story') depicting M. S. Dhoni. While it is fictionalized/re-enacted movie footage rather than actual documentary/archival footage of the real person, it clearly features an actor portraying Dhoni, making it usable as biographical illustration for a Short.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "e281828ec6a7b89ca8766a697d0030491c9505ab51833230c0c25c798f68f432",
-      "reviewed_at": 1793473362.6098676
-    },
-    {
       "person": "Bob Ross",
       "source": {
         "id": "archive:bob-ross-ad-straight-talk-wireless-mtv-and-mountain-dew",
@@ -12991,412 +12259,6 @@
       "reviewed_at": 1795891851.323124
     },
     {
-      "person": "Louis Armstrong",
-      "source": {
-        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
-        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
-        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "creator": "",
-        "license": "",
-        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 373.833333,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 171.08,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The footage clearly shows Louis Armstrong performing on the trumpet with his band in a historical 1961 film appearance, making it highly relevant and usable archival footage for his biography.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "9d17157b89a1172a1aec99d2b0e30485cf1c86b664589fdac2c096533d3fd0d8",
-      "reviewed_at": 1795892019.1981254
-    },
-    {
-      "person": "Louis Armstrong",
-      "source": {
-        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
-        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
-        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "creator": "",
-        "license": "",
-        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 373.833333,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 226.44,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The segment features authentic archival footage of Louis Armstrong playing the trumpet in the 1961 film Paris Blues, clearly visible in multiple frames.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "99ae7266d2ad3b12197821362490d32fbe29251ebfc0815eb7a80e043c311b04",
-      "reviewed_at": 1795892061.919005
-    },
-    {
-      "person": "Louis Armstrong",
-      "source": {
-        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
-        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
-        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "creator": "",
-        "license": "",
-        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 373.833333,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 254.12,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video clip features genuine archival footage of Louis Armstrong performing in the 1961 film Paris Blues, directly supporting the narration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "ab1b87c72f0f3370bebbacee3e0aa9d8410734e38ae7abf36c396244e5cd13f5",
-      "reviewed_at": 1795892071.6008267
-    },
-    {
-      "person": "Louis Armstrong",
-      "source": {
-        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
-        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
-        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "creator": "",
-        "license": "",
-        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 373.833333,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 281.79,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The sampled frames clearly feature genuine archival film footage of Louis Armstrong playing the trumpet in Paris Blues (1961), directly illustrating his life and musical career.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "4b2b3c6900697ee616f2ddac33371cfb21919175050b5ee15cf17717a0d4ba30",
-      "reviewed_at": 1795892080.9310853
-    },
-    {
-      "person": "Louis Armstrong",
-      "source": {
-        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
-        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
-        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "creator": "",
-        "license": "",
-        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 373.833333,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 309.47,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "Louis Armstrong is clearly visible playing the trumpet in the first frame, while the subsequent frames show Paul Newman in the same scene from the 1961 film Paris Blues, making it valid biographical illustration footage.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "fec817734cbbb26c70758a3ff0c1253e8c3a17addbe0774a6d119cddcf7f3971",
-      "reviewed_at": 1795892090.4885626
-    },
-    {
-      "person": "Louis Armstrong",
-      "source": {
-        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
-        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
-        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "creator": "",
-        "license": "",
-        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 373.833333,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 337.15,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The segment features genuine archival film footage of Louis Armstrong performing with his trumpet (clearly visible in frames 1, 3, 4, and 5) during his cameo appearance in the 1961 film Paris Blues, making it a strong biographical illustration of his life and career.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "26abe425ebb05fed7733f67732e795ea95a7f88abfbe3458de9caa5d7b9fda96",
-      "reviewed_at": 1795892100.251904
-    },
-    {
-      "person": "Louis Armstrong",
-      "source": {
-        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
-        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
-        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "creator": "",
-        "license": "",
-        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 373.833333,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 198.76,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The sampled frames clearly feature archival footage of Louis Armstrong performing in the 1961 film Paris Blues, making it authentic and highly relevant biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "0aa6f307dde4d45ad7a5877e41e1d704bde63a959caedf6a4b2e6e4bbf6dd8b1",
-      "reviewed_at": 1795892109.9867928
-    },
-    {
-      "person": "Louis Armstrong",
-      "source": {
-        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
-        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
-        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "creator": "",
-        "license": "",
-        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 373.833333,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 32.68,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The footage features authentic archival film from Paris Blues (1961) clearly showing Louis Armstrong playing the trumpet, making it directly relevant and usable for a biography about him.",
-        "usage": "direct_event"
-      },
-      "review_key": "51049899a3afe27f7e2e7cd69b49633c3d7cfc88b6a4ab9ab0e9ed9aa9a42633",
-      "reviewed_at": 1795892119.8362145
-    },
-    {
-      "person": "Louis Armstrong",
-      "source": {
-        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
-        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
-        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "creator": "",
-        "license": "",
-        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 373.833333,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 60.36,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The footage clearly shows Louis Armstrong performing on the trumpet in a vintage archival film clip (Paris Blues, 1961), directly illustrating his musical career and life as requested.",
-        "usage": "direct_event"
-      },
-      "review_key": "4227cc5252a6042dafcd56195516783e35562de71ff3696fe6359a34410ef7b0",
-      "reviewed_at": 1795892133.1765845
-    },
-    {
-      "person": "Louis Armstrong",
-      "source": {
-        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
-        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
-        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "creator": "",
-        "license": "",
-        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 373.833333,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 88.04,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video segment features genuine historical archival footage of Louis Armstrong performing with a band in the 1961 film Paris Blues. Louis Armstrong is clearly visible and identifiable playing the trumpet in the frames, perfectly matching the biographical narration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "44c41b3e5af9a44f0b6a2c02e07ff9504415f8963ff07ec1e7ddafbb93df237a",
-      "reviewed_at": 1795892142.0468745
-    },
-    {
-      "person": "Louis Armstrong",
-      "source": {
-        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
-        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
-        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "creator": "",
-        "license": "",
-        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 373.833333,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 143.4,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The sampled frames clearly feature Louis Armstrong performing in archival footage from Paris Blues (1961), perfectly matching the biography topic.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "943252cece50a1e9cbc147ff03850fb5ba25cc0eb42d3ea11076f570cd517a6b",
-      "reviewed_at": 1795892151.724825
-    },
-    {
-      "person": "Louis Armstrong",
-      "source": {
-        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
-        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
-        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "creator": "",
-        "license": "",
-        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 373.833333,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 115.72,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The sampled frames clearly feature genuine archival footage of Louis Armstrong playing the trumpet in Paris Blues (1961), perfectly matching the biographical context.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "754d84536b729d4e83eb606443d2af462ae60ef4c2a3d10cd3aadc48733a708c",
-      "reviewed_at": 1795892161.113433
-    },
-    {
-      "person": "Milkha Singh",
-      "source": {
-        "id": "archive:dli.MoI.films.136",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/dli.MoI.films.136/Flying%20Sikh.ia.mp4",
-        "source_url": "https://archive.org/details/dli.MoI.films.136",
-        "title": "Flying Sikh (Milkha Singh)",
-        "description": "['The film depicts life and activities of Milkha Singh, his Childhood, his exciting career as an athletic and as the Deputy Director of Sports, Govt. of Punjab. Directed by Shankar Gangooli / S. P. Gangooli.', 'From the Government of India, Ministry of Information, Films Division'] GoI Films",
-        "creator": "Ministry of Information, Films Division",
-        "license": "",
-        "subject": "GoI Films",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 840.08,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": [
-          "https://archive.org/download/dli.MoI.films.136/Flying%20Sikh.mp4"
-        ]
-      },
-      "start": 386.27,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video features archival footage of Milkha Singh speaking in the first four frames, and crowd/contextual sports footage in the final frame, fitting the biographical context of the 'Flying Sikh'.",
-        "usage": "direct_event"
-      },
-      "review_key": "ac1f8ca947d201a9bf10bdea824008214c106c3ba307a35907608525267d07c7",
-      "reviewed_at": 1795892258.4925747
-    },
-    {
       "person": "Orson Welles",
       "source": {
         "id": "archive:orson-welles-documentary",
@@ -15515,38 +14377,6 @@
       "reviewed_at": 1796567968.1254673
     },
     {
-      "person": "Chuck Yeager",
-      "source": {
-        "id": "archive:2359779-chuck-yeager-eerste-mens-door-de-geluidsbarriere",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/2359779-chuck-yeager-eerste-mens-door-de-geluidsbarriere/2359779-chuck-yeager-eerste-mens-door-de-geluidsbarriere.mp4",
-        "source_url": "https://archive.org/details/2359779-chuck-yeager-eerste-mens-door-de-geluidsbarriere",
-        "title": "Chuck Yeager: eerste mens door de geluidsbarrière",
-        "description": "Description (Dutch): Bekijk hier beelden van vluchten die Yeager maakte met de X1 in 1947 en 1948. De missies waren strikt geheim. De beelden kwamen pas later vrij. Description (English): View images of flights Yeager made with the X1 in 1947 and 1948. The missions were strictly secret. The images were released later. ['NOS', 'News']",
-        "creator": "NOS",
-        "license": "",
-        "subject": "['NOS', 'News']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 22.32,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": []
-      },
-      "start": 1.43,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video segment shows authentic historical archival footage of Chuck Yeager entering and operating the Bell X-1 cockpit and flying the aircraft during his record missions, aligning directly with the biographical narration.",
-        "usage": "direct_event"
-      },
-      "review_key": "09efdbf6f96f4aa9bc364c64af8ebf54ba04678133f18db9f1ebebcf8c8eb3b3",
-      "reviewed_at": 1796568076.9025419
-    },
-    {
       "person": "Orson Welles",
       "source": {
         "id": "archive:bbc-co-uk-p00p8d76",
@@ -16499,72 +15329,6 @@
     {
       "person": "Jesse Owens",
       "source": {
-        "id": "archive:jesseowensadolfhitler",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/jesseowensadolfhitler/American%20National%20Socialism%20-%20Jesse%20Owens.ia.mp4",
-        "source_url": "https://archive.org/details/jesseowensadolfhitler",
-        "title": "Jesse Owens & Adolf Hitler (The True Story - History Documentary)",
-        "description": "Created by https://www.bitchute.com/channel/adolfhitlerthegreateststoryevertold/ ['tgsnt', 'the greatest story never told', 'adolf hitler', 'hitler', 'jesse owens', 'movies', 'the movie', 'documentary', 'nazis', 'nazi germany', 'conspiracy', 'story', 'narrative', 'news', 'holohoax', 'national socialism', 'national socialist', 'nationalism', 'third reich', 'olympics', 'olympic history', 'awards', 'freedom fighters']",
-        "creator": "",
-        "license": "",
-        "subject": "['tgsnt', 'the greatest story never told', 'adolf hitler', 'hitler', 'jesse owens', 'movies', 'the movie', 'documentary', 'nazis', 'nazi germany', 'conspiracy', 'story', 'narrative', 'news', 'holohoax', 'national socialism', 'national socialist', 'nationalism', 'third reich', 'olympics', 'olympic history', 'awards', 'freedom fighters']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 542.866667,
-        "identity_score": 13.0,
-        "archival_signal": 2,
-        "alternate_urls": [
-          "https://archive.org/download/jesseowensadolfhitler/American%20National%20Socialism%20-%20Jesse%20Owens.mp4"
-        ]
-      },
-      "start": 45.68,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The segment features authentic archival moving footage of Jesse Owens on the podium at the 1936 Berlin Olympics, perfectly matching the narration.",
-        "usage": "direct_event"
-      },
-      "review_key": "cd782fc2a9c21313527e3bd59e1f32cd986987de9a98cb1d7f38f5a1e50e58fb",
-      "reviewed_at": 1796747382.6029022
-    },
-    {
-      "person": "Jesse Owens",
-      "source": {
-        "id": "archive:tvrec0003_202004",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/tvrec0003_202004/TVREC0003.mp4",
-        "source_url": "https://archive.org/details/tvrec0003_202004",
-        "title": "Jesse Owens - American Experience (VHS Recording)",
-        "description": "Taken from a VHS Recording (Small glitch at 11:53) Documentary",
-        "creator": "",
-        "license": "",
-        "subject": "Documentary",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 3119.2,
-        "identity_score": 13.0,
-        "archival_signal": 1,
-        "alternate_urls": []
-      },
-      "start": 2393.62,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The segment includes genuine archival footage showing Jesse Owens clearly in the first frame, followed by documentary interview commentary discussing him.",
-        "usage": "direct_event"
-      },
-      "review_key": "efe01da4f280b99c75a236ddcaf8f5df89600f1740c4204f90eb466affd61c57",
-      "reviewed_at": 1796747551.5439487
-    },
-    {
-      "person": "Jesse Owens",
-      "source": {
         "id": "archive:tvrec0003_202004",
         "provider": "Internet Archive",
         "url": "https://archive.org/download/tvrec0003_202004/TVREC0003.mp4",
@@ -16593,198 +15357,6 @@
       },
       "review_key": "b4c7c2b334309f59c9923c5cdce42554ea89825e3e0316b875e6aa87e30f477c",
       "reviewed_at": 1796747568.2834973
-    },
-    {
-      "person": "Jesse Owens",
-      "source": {
-        "id": "archive:wptvca-Black_History_Month_-_Jesse_Owens",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/wptvca-Black_History_Month_-_Jesse_Owens/Black_History_Month_-_Jesse_Owens.mp4",
-        "source_url": "https://archive.org/details/wptvca-Black_History_Month_-_Jesse_Owens",
-        "title": "Black History Month - Jesse Owens",
-        "description": "As part of Black History Month, the COHS Black Student Union honor Jesse Ownes. ------------------------------------------------------------------------------------------------------------ § 107 . Limitations on exclusive rights: Fair use The fair use of a copyrighted work, for purposes such as criticism, comment, news reporting, teaching, scholarship, or research, is not an infringement of copyright. (http://www.copyright.gov/title17/92chap1.html#107) ['California', 'Elk Grove', 'Wolfpack TV', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Cohs', 'wptv', 'Wolfpacktv', 'cosumnes oaks high school', 'egusd', 'elk grove unified school district', '2026']",
-        "creator": "Wolfpack TV",
-        "license": "",
-        "subject": "['California', 'Elk Grove', 'Wolfpack TV', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Cohs', 'wptv', 'Wolfpacktv', 'cosumnes oaks high school', 'egusd', 'elk grove unified school district', '2026']",
-        "runtime": "00:00:38",
-        "direct_subject": true,
-        "duration_hint": 38.073394,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": []
-      },
-      "start": 16.04,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video segment clearly shows archival footage and photographs of Jesse Owens participating in track and field events and at the 1936 Olympics, directly supporting the biographical narration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "b262fbc36dae3490c5e973698739911a4d00333883c441d2610d4310e358eda2",
-      "reviewed_at": 1796747667.5701547
-    },
-    {
-      "person": "Jesse Owens",
-      "source": {
-        "id": "archive:wptvca-Black_History_Month_-_Jesse_Owens",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/wptvca-Black_History_Month_-_Jesse_Owens/Black_History_Month_-_Jesse_Owens.mp4",
-        "source_url": "https://archive.org/details/wptvca-Black_History_Month_-_Jesse_Owens",
-        "title": "Black History Month - Jesse Owens",
-        "description": "As part of Black History Month, the COHS Black Student Union honor Jesse Ownes. ------------------------------------------------------------------------------------------------------------ § 107 . Limitations on exclusive rights: Fair use The fair use of a copyrighted work, for purposes such as criticism, comment, news reporting, teaching, scholarship, or research, is not an infringement of copyright. (http://www.copyright.gov/title17/92chap1.html#107) ['California', 'Elk Grove', 'Wolfpack TV', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Cohs', 'wptv', 'Wolfpacktv', 'cosumnes oaks high school', 'egusd', 'elk grove unified school district', '2026']",
-        "creator": "Wolfpack TV",
-        "license": "",
-        "subject": "['California', 'Elk Grove', 'Wolfpack TV', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Cohs', 'wptv', 'Wolfpacktv', 'cosumnes oaks high school', 'egusd', 'elk grove unified school district', '2026']",
-        "runtime": "00:00:38",
-        "direct_subject": true,
-        "duration_hint": 38.073394,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": []
-      },
-      "start": 29.07,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The first frame clearly shows archival footage of Jesse Owens in his track uniform, directly relevant to the narration and subject, while subsequent frames show student presentation elements.",
-        "usage": "direct_event"
-      },
-      "review_key": "914f4134a2e968beab969ca4fb31103abc76cc6c83734aea96c6700ae564f0e6",
-      "reviewed_at": 1796747690.0383768
-    },
-    {
-      "person": "Jesse Owens",
-      "source": {
-        "id": "archive:hctv23va-HCTV_Celebrates_Black_History_Month_-_Jesse_Owens",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/hctv23va-HCTV_Celebrates_Black_History_Month_-_Jesse_Owens/HCTV_Celebrates_Black_History_Month_-_Jesse_Owens.mp4",
-        "source_url": "https://archive.org/details/hctv23va-HCTV_Celebrates_Black_History_Month_-_Jesse_Owens",
-        "title": "HCTV Celebrates Black History Month: Jesse Owens",
-        "description": "With Gigi Smith & Casey Molina Produced by Herndon Community Television www.hctv.org HCTV: Fairfax County Cox Channel 23 Fairfax County Verizon Channel 28 Worldwide at http://hctv.org/livestream © HCTV 2014 Funding provided by a grant from the Town of Herndon ['Virginia', 'Herndon', 'Herndon Community TV', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'hctv', 'herndon community television', 'Jesse Owens (Olympic Athlete)', 'Gigi Smith', 'Casey Molina', 'Herndon Live', 'Black History Month (Quotation Subject)', '2015']",
-        "creator": "Herndon Community TV",
-        "license": "",
-        "subject": "['Virginia', 'Herndon', 'Herndon Community TV', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'hctv', 'herndon community television', 'Jesse Owens (Olympic Athlete)', 'Gigi Smith', 'Casey Molina', 'Herndon Live', 'Black History Month (Quotation Subject)', '2015']",
-        "runtime": "00:00:57",
-        "direct_subject": true,
-        "duration_hint": 57.290624,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": []
-      },
-      "start": 4.93,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The segment includes archival footage of Jesse Owens running on a track, alongside interview hosts discussing him. Jesse Owens is clearly identifiable in the historical footage shown in frames 1 through 3.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "7164cc1b44fd97592281d3ccba78e42606223805fc9dfc70e4a63f3a8f786fc1",
-      "reviewed_at": 1796747696.9818637
-    },
-    {
-      "person": "Jesse Owens",
-      "source": {
-        "id": "archive:cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix/Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix.mp4",
-        "source_url": "https://archive.org/details/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
-        "title": "Black History Month - Jesse Owens and His Lasting Impact on Phoenix",
-        "description": "#JesseOwens was a legendary track and field athlete and #humanitarian. He moved to #Phoenix in 1972 and left a lasting impact. Jesse's four olympic gold medals are often showcased at local track meets to inspire student athletes. Please Subscribe to this YouTube Channel! Stay connected with us: Latest News: http://www.phoenix.gov/newsroom Web: Phoenix.gov Social: @CityofPhoenixAZ on Facebook, Twitter and Instagram 24/7 Live and on-demand programming: https://www.Phoenix.gov/PHXTV *Please note: The city does not have control over the ads that are played on this platform by YouTube. *Please be aware of our terms of use before commenting: Phoenix.gov/Social/Terms ['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
-        "creator": "City of Phoenix",
-        "license": "",
-        "subject": "['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
-        "runtime": "00:01:17",
-        "direct_subject": true,
-        "duration_hint": 76.476476,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": []
-      },
-      "start": 36.24,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10.0,
-        "reason": "The footage features genuine historical archival moving images of Jesse Owens competing in track and field events (specifically the 1936 Olympics), clearly showing him running and visible across multiple sampled frames. It directly depicts the historical events relevant to his athletic career and biography.",
-        "usage": "direct_event"
-      },
-      "review_key": "0e7d42eda0cb791aad97d69a57ac339cc99418eeafcc786396a0c22327a1ed43",
-      "reviewed_at": 1796747721.9623206
-    },
-    {
-      "person": "Jesse Owens",
-      "source": {
-        "id": "archive:cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix/Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix.mp4",
-        "source_url": "https://archive.org/details/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
-        "title": "Black History Month - Jesse Owens and His Lasting Impact on Phoenix",
-        "description": "#JesseOwens was a legendary track and field athlete and #humanitarian. He moved to #Phoenix in 1972 and left a lasting impact. Jesse's four olympic gold medals are often showcased at local track meets to inspire student athletes. Please Subscribe to this YouTube Channel! Stay connected with us: Latest News: http://www.phoenix.gov/newsroom Web: Phoenix.gov Social: @CityofPhoenixAZ on Facebook, Twitter and Instagram 24/7 Live and on-demand programming: https://www.Phoenix.gov/PHXTV *Please note: The city does not have control over the ads that are played on this platform by YouTube. *Please be aware of our terms of use before commenting: Phoenix.gov/Social/Terms ['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
-        "creator": "City of Phoenix",
-        "license": "",
-        "subject": "['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
-        "runtime": "00:01:17",
-        "direct_subject": true,
-        "duration_hint": 76.476476,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": []
-      },
-      "start": 15.41,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The video features authentic archival footage of Jesse Owens competing in track and field events, clearly showing him running and jumping, which perfectly matches the biographical narration.",
-        "usage": "direct_event"
-      },
-      "review_key": "bfc96723c40dda47f9bef9ef8f6badd7b5f692224ef12e2bb3d96f3caeed768b",
-      "reviewed_at": 1796747760.88149
-    },
-    {
-      "person": "Jesse Owens",
-      "source": {
-        "id": "archive:cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix/Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix.mp4",
-        "source_url": "https://archive.org/details/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
-        "title": "Black History Month - Jesse Owens and His Lasting Impact on Phoenix",
-        "description": "#JesseOwens was a legendary track and field athlete and #humanitarian. He moved to #Phoenix in 1972 and left a lasting impact. Jesse's four olympic gold medals are often showcased at local track meets to inspire student athletes. Please Subscribe to this YouTube Channel! Stay connected with us: Latest News: http://www.phoenix.gov/newsroom Web: Phoenix.gov Social: @CityofPhoenixAZ on Facebook, Twitter and Instagram 24/7 Live and on-demand programming: https://www.Phoenix.gov/PHXTV *Please note: The city does not have control over the ads that are played on this platform by YouTube. *Please be aware of our terms of use before commenting: Phoenix.gov/Social/Terms ['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
-        "creator": "City of Phoenix",
-        "license": "",
-        "subject": "['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
-        "runtime": "00:01:17",
-        "direct_subject": true,
-        "duration_hint": 76.476476,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": []
-      },
-      "start": 25.83,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The segment features genuine archival footage of Jesse Owens participating in track and field events (such as long jump and running), directly illustrating his athletic career as described in the narration.",
-        "usage": "direct_event"
-      },
-      "review_key": "1588f21d85a0f0c6b0c70f5d5e2d6d570cf2199c590e7f1ad980b88f4f08e6c6",
-      "reviewed_at": 1796747787.9215016
     },
     {
       "person": "Muhammad Ali",
@@ -19346,6 +17918,1506 @@
       },
       "review_key": "d5036a2cc08d7fdfc12fbc64dbb887b2f9334355aec240d61bd66b8521d6b5ba",
       "reviewed_at": 1798027756.3962064
+    },
+    {
+      "person": "Salim Ali",
+      "source": {
+        "id": "archive:dli.MoI.films.004468",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/dli.MoI.films.004468/In%20Company%20Of%20Birds%20%28%20Salim%20Ali%29.ia.mp4",
+        "source_url": "https://archive.org/details/dli.MoI.films.004468",
+        "title": "In Company of Birds ( Salim Ali )",
+        "description": "['Films Division Number 004468', 'Synopsis: A biographical film on the world renowned ornithologist Dr. Salim Moizuddin Abdul Ali(Dr. Salim Ali). Born in Bombay on 12th November, 1896, Salim’ interest in birds began when at the age of ten he had shot a sparrow with his air gun. Later he was introduced to the Bombay Natural History Society by his uncle. Salim Ali spent his lifetime in company of birds. To his credit are many original contributions to the study of bird life in India. The great ornithologist and environmentalist, Salim Ali has also penned many erudite and informative articles on the subject. The film shows Salim Ali, in the autumn of his life, in great company of birds.', 'Director: K. Premsinh Varma', 'From the Government of India, Ministry of Information, Films Division'] GoI Films",
+        "creator": "Ministry of Information, Films Division",
+        "license": "",
+        "subject": "GoI Films",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1258.48,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/dli.MoI.films.004468/In%20Company%20Of%20Birds%20%28%20Salim%20Ali%29.mp4"
+        ]
+      },
+      "start": 675.1,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The segment features genuine archival footage of the renowned ornithologist Salim Ali actively observing birds through binoculars, perfectly matching the biographical subject and narration.",
+        "usage": "direct_event"
+      },
+      "review_key": "bdcf8775a6fb5e564529eede805a0b6ead4a4b1aef7b756f1b5b812d25ed1ace",
+      "reviewed_at": 1798114820.5367563
+    },
+    {
+      "person": "Salim Ali",
+      "source": {
+        "id": "archive:dli.MoI.films.004468",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/dli.MoI.films.004468/In%20Company%20Of%20Birds%20%28%20Salim%20Ali%29.ia.mp4",
+        "source_url": "https://archive.org/details/dli.MoI.films.004468",
+        "title": "In Company of Birds ( Salim Ali )",
+        "description": "['Films Division Number 004468', 'Synopsis: A biographical film on the world renowned ornithologist Dr. Salim Moizuddin Abdul Ali(Dr. Salim Ali). Born in Bombay on 12th November, 1896, Salim’ interest in birds began when at the age of ten he had shot a sparrow with his air gun. Later he was introduced to the Bombay Natural History Society by his uncle. Salim Ali spent his lifetime in company of birds. To his credit are many original contributions to the study of bird life in India. The great ornithologist and environmentalist, Salim Ali has also penned many erudite and informative articles on the subject. The film shows Salim Ali, in the autumn of his life, in great company of birds.', 'Director: K. Premsinh Varma', 'From the Government of India, Ministry of Information, Films Division'] GoI Films",
+        "creator": "Ministry of Information, Films Division",
+        "license": "",
+        "subject": "GoI Films",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1258.48,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/dli.MoI.films.004468/In%20Company%20Of%20Birds%20%28%20Salim%20Ali%29.mp4"
+        ]
+      },
+      "start": 100.73,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9.0,
+        "reason": "The sampled frames show archival footage of the ornithologist Salim Ali in the field (holding a notebook and using binoculars), directly illustrating his life and work.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "af7158adedf47bcfe6ab955f1ec63ce222f99f096a163285583eac5bdbb3f24e",
+      "reviewed_at": 1798114998.2566388
+    },
+    {
+      "person": "Louis Armstrong",
+      "source": {
+        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
+        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
+        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "creator": "",
+        "license": "",
+        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 373.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 171.08,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The video features genuine archival footage of Louis Armstrong performing with his trumpet in Paris Blues (1961), clearly showing him in multiple frames.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "f8415fc15757364ffdca1d8dd4848cb1d118edbe7d45be2de5c6a448ba537bf3",
+      "reviewed_at": 1798115304.304222
+    },
+    {
+      "person": "Louis Armstrong",
+      "source": {
+        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
+        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
+        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "creator": "",
+        "license": "",
+        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 373.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 226.44,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The footage clearly shows Louis Armstrong playing the trumpet in archival film footage from Paris Blues (1961), perfectly illustrating his musical career.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "5d6f3cf1bafed06c5de425571a54916e0b3c08de86ef9f57d6bdf74949e74e7c",
+      "reviewed_at": 1798115364.85814
+    },
+    {
+      "person": "Louis Armstrong",
+      "source": {
+        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
+        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
+        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "creator": "",
+        "license": "",
+        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 373.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 254.12,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The video segment features archival footage of Louis Armstrong performing in the 1961 film Paris Blues, making him clearly visible and directly relevant to his biographical narrative.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "61b4ddad6c8165e74fcaf3b38a53650b0970e94b619fc47c23b75ba9ea9f38ed",
+      "reviewed_at": 1798115377.854593
+    },
+    {
+      "person": "Louis Armstrong",
+      "source": {
+        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
+        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
+        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "creator": "",
+        "license": "",
+        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 373.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 281.79,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The footage clearly shows Louis Armstrong playing the trumpet alongside Paul Newman in a scene from the 1961 film Paris Blues, perfectly illustrating his career and musical performances.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "a8b06ce3cbbed4af233a77410bf86ecce014514bfd4130a5bf43448696e53809",
+      "reviewed_at": 1798115392.6646798
+    },
+    {
+      "person": "Louis Armstrong",
+      "source": {
+        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
+        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
+        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "creator": "",
+        "license": "",
+        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 373.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 309.47,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "Louis Armstrong is clearly visible playing the trumpet in the first frame, while subsequent frames show Paul Newman in the same jazz film context (Paris Blues 1961), providing valid biographical illustration of Armstrong's career and musical appearances.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "b4a9fa129c4aa511f852112e71648af1064a799f65b2cd186721d0006d2ad339",
+      "reviewed_at": 1798115408.2332456
+    },
+    {
+      "person": "Louis Armstrong",
+      "source": {
+        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
+        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
+        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "creator": "",
+        "license": "",
+        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 373.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 337.15,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "Louis Armstrong is clearly visible performing in archival footage from the 1961 film Paris Blues, making this direct and authentic footage of the subject.",
+        "usage": "direct_event"
+      },
+      "review_key": "34dd0795d01a4abd6cd50c0724dd1c0091c26f158d2c98ec77c056d40a6e38a2",
+      "reviewed_at": 1798115422.3932912
+    },
+    {
+      "person": "Louis Armstrong",
+      "source": {
+        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
+        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
+        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "creator": "",
+        "license": "",
+        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 373.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 198.76,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The sampled frames clearly show genuine archival footage of Louis Armstrong performing and making a cameo appearance in Paris Blues (1961), perfectly illustrating his musical career for a biography short.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "fce3689ed00f0df8ae61924c46ac724132683510ed41e7964f405f86c3e03434",
+      "reviewed_at": 1798115435.3586195
+    },
+    {
+      "person": "Louis Armstrong",
+      "source": {
+        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
+        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
+        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "creator": "",
+        "license": "",
+        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 373.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 32.68,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "Louis Armstrong is clearly visible performing his trumpet cameo in the 1961 film Paris Blues, accompanied by other actors like Sidney Poitier and Paul Newman in subsequent scenes. This is authentic historical film footage suitable for a biography short.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "fef1c1054b2f21a3b45af3309dffbe0f5978c5c94012c6499e6e9ebfe12494b5",
+      "reviewed_at": 1798115449.686783
+    },
+    {
+      "person": "Louis Armstrong",
+      "source": {
+        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
+        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
+        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "creator": "",
+        "license": "",
+        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 373.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 60.36,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The footage clearly and prominently features Louis Armstrong performing on the trumpet in a scene from Paris Blues (1961), providing direct and authentic biographical illustration of his musical career.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "0db6e113c8e625ce42b576044158fae5af33a8aea598274c82975fd1182787c0",
+      "reviewed_at": 1798115467.7768753
+    },
+    {
+      "person": "Louis Armstrong",
+      "source": {
+        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
+        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
+        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "creator": "",
+        "license": "",
+        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 373.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 88.04,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The sampled frames clearly feature Louis Armstrong playing his trumpet in archival film footage from Paris Blues (1961), directly illustrating his career and musical performances.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "17e1131503f3191dbc72b0b03fe9bcc8374fad30d774b7214b79dd209adb372f",
+      "reviewed_at": 1798115480.5464425
+    },
+    {
+      "person": "Louis Armstrong",
+      "source": {
+        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
+        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
+        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "creator": "",
+        "license": "",
+        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 373.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 143.4,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The footage features archival film of Louis Armstrong performing (clearly visible in frames 3 and 4), perfectly matching the biography topic.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "70fe7940063036260e4f68549fa188118aa870f670bbbcf6f0c6e12da1018a50",
+      "reviewed_at": 1798115493.4129982
+    },
+    {
+      "person": "Louis Armstrong",
+      "source": {
+        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
+        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
+        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "creator": "",
+        "license": "",
+        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 373.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 115.72,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The footage clearly shows Louis Armstrong performing on the trumpet in authentic archival film content, directly supporting a biographical short about his life and career.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "af73845e88a5cc7ae3f3b714becf85e74e9ffffc9c50a833c51fbc22a93e87f2",
+      "reviewed_at": 1798115508.721904
+    },
+    {
+      "person": "Milkha Singh",
+      "source": {
+        "id": "archive:dli.MoI.films.136",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/dli.MoI.films.136/Flying%20Sikh.ia.mp4",
+        "source_url": "https://archive.org/details/dli.MoI.films.136",
+        "title": "Flying Sikh (Milkha Singh)",
+        "description": "['The film depicts life and activities of Milkha Singh, his Childhood, his exciting career as an athletic and as the Deputy Director of Sports, Govt. of Punjab. Directed by Shankar Gangooli / S. P. Gangooli.', 'From the Government of India, Ministry of Information, Films Division'] GoI Films",
+        "creator": "Ministry of Information, Films Division",
+        "license": "",
+        "subject": "GoI Films",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 840.08,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/dli.MoI.films.136/Flying%20Sikh.mp4"
+        ]
+      },
+      "start": 386.27,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The footage features archival shots of Milkha Singh speaking in early frames, followed by historical crowd footage, serving as biographical illustration of his life and career.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "568b3fbfd489b85a096a9fb90328a38042bb1c7806812a776c128002ea7b1ffe",
+      "reviewed_at": 1798115645.0856595
+    },
+    {
+      "person": "Chuck Yeager",
+      "source": {
+        "id": "archive:2359779-chuck-yeager-eerste-mens-door-de-geluidsbarriere",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/2359779-chuck-yeager-eerste-mens-door-de-geluidsbarriere/2359779-chuck-yeager-eerste-mens-door-de-geluidsbarriere.mp4",
+        "source_url": "https://archive.org/details/2359779-chuck-yeager-eerste-mens-door-de-geluidsbarriere",
+        "title": "Chuck Yeager: eerste mens door de geluidsbarrière",
+        "description": "Description (Dutch): Bekijk hier beelden van vluchten die Yeager maakte met de X1 in 1947 en 1948. De missies waren strikt geheim. De beelden kwamen pas later vrij. Description (English): View images of flights Yeager made with the X1 in 1947 and 1948. The missions were strictly secret. The images were released later. ['NOS', 'News']",
+        "creator": "NOS",
+        "license": "",
+        "subject": "['NOS', 'News']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 22.32,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 1.43,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The footage shows authentic archival recordings of Chuck Yeager entering the Bell X-1 cockpit and subsequent flight operations, directly illustrating his historic record flights.",
+        "usage": "direct_event"
+      },
+      "review_key": "e8f058db8bb3e875cbca5ea93cb2ee79cf3e310638ffb167210f06a06dd9ad79",
+      "reviewed_at": 1798115724.4020154
+    },
+    {
+      "person": "Jesse Owens",
+      "source": {
+        "id": "archive:jesseowensadolfhitler",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/jesseowensadolfhitler/American%20National%20Socialism%20-%20Jesse%20Owens.ia.mp4",
+        "source_url": "https://archive.org/details/jesseowensadolfhitler",
+        "title": "Jesse Owens & Adolf Hitler (The True Story - History Documentary)",
+        "description": "Created by https://www.bitchute.com/channel/adolfhitlerthegreateststoryevertold/ ['tgsnt', 'the greatest story never told', 'adolf hitler', 'hitler', 'jesse owens', 'movies', 'the movie', 'documentary', 'nazis', 'nazi germany', 'conspiracy', 'story', 'narrative', 'news', 'holohoax', 'national socialism', 'national socialist', 'nationalism', 'third reich', 'olympics', 'olympic history', 'awards', 'freedom fighters']",
+        "creator": "",
+        "license": "",
+        "subject": "['tgsnt', 'the greatest story never told', 'adolf hitler', 'hitler', 'jesse owens', 'movies', 'the movie', 'documentary', 'nazis', 'nazi germany', 'conspiracy', 'story', 'narrative', 'news', 'holohoax', 'national socialism', 'national socialist', 'nationalism', 'third reich', 'olympics', 'olympic history', 'awards', 'freedom fighters']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 542.866667,
+        "identity_score": 13.0,
+        "archival_signal": 2,
+        "alternate_urls": [
+          "https://archive.org/download/jesseowensadolfhitler/American%20National%20Socialism%20-%20Jesse%20Owens.mp4"
+        ]
+      },
+      "start": 45.68,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The sampled frames clearly show archival footage of Jesse Owens on the podium at the 1936 Berlin Olympics, directly illustrating his life and historical achievements.",
+        "usage": "direct_event"
+      },
+      "review_key": "c904395d0b9c844046daaa8f01e79237180e68dc7c6c71fa811e96190ee83369",
+      "reviewed_at": 1798116020.793399
+    },
+    {
+      "person": "Jesse Owens",
+      "source": {
+        "id": "archive:tvrec0003_202004",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/tvrec0003_202004/TVREC0003.mp4",
+        "source_url": "https://archive.org/details/tvrec0003_202004",
+        "title": "Jesse Owens - American Experience (VHS Recording)",
+        "description": "Taken from a VHS Recording (Small glitch at 11:53) Documentary",
+        "creator": "",
+        "license": "",
+        "subject": "Documentary",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 3119.2,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": []
+      },
+      "start": 2393.62,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 7.0,
+        "reason": "The first frame clearly depicts Jesse Owens (along with another athlete in USA uniform), making him visibly present in the sampled sequence, followed by documentary interview footage.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "fae00d64c3eb91f6b98dd2be93274e6aaef2833cf70527040de7bedeea6c1921",
+      "reviewed_at": 1798116029.120468
+    },
+    {
+      "person": "Jesse Owens",
+      "source": {
+        "id": "archive:wptvca-Black_History_Month_-_Jesse_Owens",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/wptvca-Black_History_Month_-_Jesse_Owens/Black_History_Month_-_Jesse_Owens.mp4",
+        "source_url": "https://archive.org/details/wptvca-Black_History_Month_-_Jesse_Owens",
+        "title": "Black History Month - Jesse Owens",
+        "description": "As part of Black History Month, the COHS Black Student Union honor Jesse Ownes. ------------------------------------------------------------------------------------------------------------ § 107 . Limitations on exclusive rights: Fair use The fair use of a copyrighted work, for purposes such as criticism, comment, news reporting, teaching, scholarship, or research, is not an infringement of copyright. (http://www.copyright.gov/title17/92chap1.html#107) ['California', 'Elk Grove', 'Wolfpack TV', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Cohs', 'wptv', 'Wolfpacktv', 'cosumnes oaks high school', 'egusd', 'elk grove unified school district', '2026']",
+        "creator": "Wolfpack TV",
+        "license": "",
+        "subject": "['California', 'Elk Grove', 'Wolfpack TV', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Cohs', 'wptv', 'Wolfpacktv', 'cosumnes oaks high school', 'egusd', 'elk grove unified school district', '2026']",
+        "runtime": "00:00:38",
+        "direct_subject": true,
+        "duration_hint": 38.073394,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 16.04,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9.5,
+        "reason": "The video features archival footage and photographs of Jesse Owens competing and at the 1936 Olympics, directly illustrating his athletic career and the narrated history.",
+        "usage": "direct_event"
+      },
+      "review_key": "19ecd9ebee1fd75c08644ee8009cb01be89284672d08eb3c0f779f41c844c7c3",
+      "reviewed_at": 1798116042.538576
+    },
+    {
+      "person": "Jesse Owens",
+      "source": {
+        "id": "archive:wptvca-Black_History_Month_-_Jesse_Owens",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/wptvca-Black_History_Month_-_Jesse_Owens/Black_History_Month_-_Jesse_Owens.mp4",
+        "source_url": "https://archive.org/details/wptvca-Black_History_Month_-_Jesse_Owens",
+        "title": "Black History Month - Jesse Owens",
+        "description": "As part of Black History Month, the COHS Black Student Union honor Jesse Ownes. ------------------------------------------------------------------------------------------------------------ § 107 . Limitations on exclusive rights: Fair use The fair use of a copyrighted work, for purposes such as criticism, comment, news reporting, teaching, scholarship, or research, is not an infringement of copyright. (http://www.copyright.gov/title17/92chap1.html#107) ['California', 'Elk Grove', 'Wolfpack TV', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Cohs', 'wptv', 'Wolfpacktv', 'cosumnes oaks high school', 'egusd', 'elk grove unified school district', '2026']",
+        "creator": "Wolfpack TV",
+        "license": "",
+        "subject": "['California', 'Elk Grove', 'Wolfpack TV', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Cohs', 'wptv', 'Wolfpacktv', 'cosumnes oaks high school', 'egusd', 'elk grove unified school district', '2026']",
+        "runtime": "00:00:38",
+        "direct_subject": true,
+        "duration_hint": 38.073394,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 29.07,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The segment includes archival moving footage of Jesse Owens starting a race, directly illustrating his athletic career and historical significance.",
+        "usage": "direct_event"
+      },
+      "review_key": "47641a470c6f99541a94a341a387122c0fc6202ab6e2869e747d14411f4a7063",
+      "reviewed_at": 1798116047.4993412
+    },
+    {
+      "person": "Jesse Owens",
+      "source": {
+        "id": "archive:hctv23va-HCTV_Celebrates_Black_History_Month_-_Jesse_Owens",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/hctv23va-HCTV_Celebrates_Black_History_Month_-_Jesse_Owens/HCTV_Celebrates_Black_History_Month_-_Jesse_Owens.mp4",
+        "source_url": "https://archive.org/details/hctv23va-HCTV_Celebrates_Black_History_Month_-_Jesse_Owens",
+        "title": "HCTV Celebrates Black History Month: Jesse Owens",
+        "description": "With Gigi Smith & Casey Molina Produced by Herndon Community Television www.hctv.org HCTV: Fairfax County Cox Channel 23 Fairfax County Verizon Channel 28 Worldwide at http://hctv.org/livestream © HCTV 2014 Funding provided by a grant from the Town of Herndon ['Virginia', 'Herndon', 'Herndon Community TV', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'hctv', 'herndon community television', 'Jesse Owens (Olympic Athlete)', 'Gigi Smith', 'Casey Molina', 'Herndon Live', 'Black History Month (Quotation Subject)', '2015']",
+        "creator": "Herndon Community TV",
+        "license": "",
+        "subject": "['Virginia', 'Herndon', 'Herndon Community TV', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'hctv', 'herndon community television', 'Jesse Owens (Olympic Athlete)', 'Gigi Smith', 'Casey Molina', 'Herndon Live', 'Black History Month (Quotation Subject)', '2015']",
+        "runtime": "00:00:57",
+        "direct_subject": true,
+        "duration_hint": 57.290624,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 4.93,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The footage includes archival moving images of Jesse Owens running, alongside commentary from hosts discussing his life, making it suitable as biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "9672d0e8dff47dfab35fd92250c321f14c17d2138694bce7e6bcf62264d1bc5b",
+      "reviewed_at": 1798116055.4334154
+    },
+    {
+      "person": "Jesse Owens",
+      "source": {
+        "id": "archive:cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix/Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix.mp4",
+        "source_url": "https://archive.org/details/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
+        "title": "Black History Month - Jesse Owens and His Lasting Impact on Phoenix",
+        "description": "#JesseOwens was a legendary track and field athlete and #humanitarian. He moved to #Phoenix in 1972 and left a lasting impact. Jesse's four olympic gold medals are often showcased at local track meets to inspire student athletes. Please Subscribe to this YouTube Channel! Stay connected with us: Latest News: http://www.phoenix.gov/newsroom Web: Phoenix.gov Social: @CityofPhoenixAZ on Facebook, Twitter and Instagram 24/7 Live and on-demand programming: https://www.Phoenix.gov/PHXTV *Please note: The city does not have control over the ads that are played on this platform by YouTube. *Please be aware of our terms of use before commenting: Phoenix.gov/Social/Terms ['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
+        "creator": "City of Phoenix",
+        "license": "",
+        "subject": "['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
+        "runtime": "00:01:17",
+        "direct_subject": true,
+        "duration_hint": 76.476476,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 36.24,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The segment features authentic archival footage of Jesse Owens running in track events, clearly showing him competing and visible in multiple sampled frames, matching the biographical narration.",
+        "usage": "direct_event"
+      },
+      "review_key": "07b0aa0f06769de665a9871a60ef644e6a5637ac0da14de3a7d9f1d0b35326a4",
+      "reviewed_at": 1798116065.156336
+    },
+    {
+      "person": "Jesse Owens",
+      "source": {
+        "id": "archive:cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix/Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix.mp4",
+        "source_url": "https://archive.org/details/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
+        "title": "Black History Month - Jesse Owens and His Lasting Impact on Phoenix",
+        "description": "#JesseOwens was a legendary track and field athlete and #humanitarian. He moved to #Phoenix in 1972 and left a lasting impact. Jesse's four olympic gold medals are often showcased at local track meets to inspire student athletes. Please Subscribe to this YouTube Channel! Stay connected with us: Latest News: http://www.phoenix.gov/newsroom Web: Phoenix.gov Social: @CityofPhoenixAZ on Facebook, Twitter and Instagram 24/7 Live and on-demand programming: https://www.Phoenix.gov/PHXTV *Please note: The city does not have control over the ads that are played on this platform by YouTube. *Please be aware of our terms of use before commenting: Phoenix.gov/Social/Terms ['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
+        "creator": "City of Phoenix",
+        "license": "",
+        "subject": "['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
+        "runtime": "00:01:17",
+        "direct_subject": true,
+        "duration_hint": 76.476476,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 15.41,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The footage features authentic historical archival video of Jesse Owens running and competing in track and field events, directly matching the biography and narration.",
+        "usage": "direct_event"
+      },
+      "review_key": "07c669ecde8199109b023d3a6fba07aa814a16bdd92f2d371172367147c681be",
+      "reviewed_at": 1798116074.063923
+    },
+    {
+      "person": "Jesse Owens",
+      "source": {
+        "id": "archive:cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix/Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix.mp4",
+        "source_url": "https://archive.org/details/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
+        "title": "Black History Month - Jesse Owens and His Lasting Impact on Phoenix",
+        "description": "#JesseOwens was a legendary track and field athlete and #humanitarian. He moved to #Phoenix in 1972 and left a lasting impact. Jesse's four olympic gold medals are often showcased at local track meets to inspire student athletes. Please Subscribe to this YouTube Channel! Stay connected with us: Latest News: http://www.phoenix.gov/newsroom Web: Phoenix.gov Social: @CityofPhoenixAZ on Facebook, Twitter and Instagram 24/7 Live and on-demand programming: https://www.Phoenix.gov/PHXTV *Please note: The city does not have control over the ads that are played on this platform by YouTube. *Please be aware of our terms of use before commenting: Phoenix.gov/Social/Terms ['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
+        "creator": "City of Phoenix",
+        "license": "",
+        "subject": "['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
+        "runtime": "00:01:17",
+        "direct_subject": true,
+        "duration_hint": 76.476476,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 25.83,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The sampled frames clearly feature archival moving footage of the legendary track and athlete Jesse Owens competing in his athletic events, directly illustrating his life and achievements.",
+        "usage": "direct_event"
+      },
+      "review_key": "01d20735f9296ab977a25d812534b842aaf4fba95329617c35364db563d62e4d",
+      "reviewed_at": 1798116080.3573258
+    },
+    {
+      "person": "C.V. Raman",
+      "source": {
+        "id": "commons:82908552",
+        "provider": "Wikimedia Commons",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/En.Video-C._V._Raman.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "source_url": "https://commons.wikimedia.org/wiki/File:En.Video-C._V._Raman.webm",
+        "title": "File:En.Video-C. V. Raman.webm",
+        "description": "Sir Chandrashekhara Venkata Raman was an Indian physicist born in the former Madras Province in India, who carried out ground-breaking work in the field of light scattering, which earned him the 1930 Nobel Prize for Physics.",
+        "creator": "KCVelaga (VideoWiki)",
+        "license": "CC BY-SA 4.0",
+        "direct_subject": false,
+        "identity_score": 10.0,
+        "duration_hint": 186.335
+      },
+      "start": 97.8,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 7,
+        "reason": "The video segment contains archival photographic footage showing C.V. Raman (clearly identifiable in the first three frames) alongside other historical figures, followed by a building establishing shot, providing valid biographical illustration for his life and achievements.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "176fd123c77e478c6fb54e14fd49adcf6ee212dd6b08a3eb4e1720e5e45c187e",
+      "reviewed_at": 1798116171.8007622
+    },
+    {
+      "person": "Harry Houdini",
+      "source": {
+        "id": "archive:TheManFromBeyondHarryHoudini",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/TheManFromBeyondHarryHoudini/ManBeyound.mp4",
+        "source_url": "https://archive.org/details/TheManFromBeyondHarryHoudini",
+        "title": "The Man From Beyond, Harry Houdini",
+        "description": "Houdini made several films; here he stars as a man frozen in ice for 100 years who must readjust to loving the niece of his lost fiancee. Music composed and copyrighted by Edward Rolf Boensnes. silent",
+        "creator": "Edward Boensnes",
+        "license": "",
+        "subject": "silent",
+        "runtime": "1:15:35",
+        "direct_subject": true,
+        "duration_hint": 4535.201869,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/TheManFromBeyondHarryHoudini/ManBeyound.ogv"
+        ]
+      },
+      "start": 3482.85,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The clip features actual archival footage from Harry Houdini's silent film 'The Man From Beyond', where Houdini is clearly identifiable on screen in frames 2, 3, and 4.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "de7cbff1fa31a7fe5f0ca9a5e77a8196732e847b1f0baacce002e0c06c733a68",
+      "reviewed_at": 1798116322.9058096
+    },
+    {
+      "person": "Harry Houdini",
+      "source": {
+        "id": "archive:cig_0430-Salt_Lake_City_History_Minute_-_Harry_Houdini",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/cig_0430-Salt_Lake_City_History_Minute_-_Harry_Houdini/Salt_Lake_City_History_Minute_-_Harry_Houdini.mp4",
+        "source_url": "https://archive.org/details/cig_0430-Salt_Lake_City_History_Minute_-_Harry_Houdini",
+        "title": "Salt Lake City History Minute - Harry Houdini",
+        "description": "Harry Houdini made one of his most impressive and infamous escapes right here in Salt Lake City... Produced by SLCtv. ['Utah', 'Salt Lake', 'Salt Lake City Television', 'SLCTV', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'history', 'houdini', 'salt lake city', '2020', 'Salt Lake City History']",
+        "creator": "SLCTV",
+        "license": "",
+        "subject": "['Utah', 'Salt Lake', 'Salt Lake City Television', 'SLCTV', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'history', 'houdini', 'salt lake city', '2020', 'Salt Lake City History']",
+        "runtime": "00:01:20",
+        "direct_subject": true,
+        "duration_hint": 79.633333,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 61.26,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The footage shows authentic historical archival video of Harry Houdini performing a suspension escape, clearly depicting the subject and the actual event described in the narration.",
+        "usage": "direct_event"
+      },
+      "review_key": "e6cee239ca74ff3718c916f173a2c6902f7d3d662d94335933319415aaa5a165",
+      "reviewed_at": 1798116339.9551876
+    },
+    {
+      "person": "Harry Houdini",
+      "source": {
+        "id": "archive:TheManFromBeyondHarryHoudini",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/TheManFromBeyondHarryHoudini/ManBeyound.mp4",
+        "source_url": "https://archive.org/details/TheManFromBeyondHarryHoudini",
+        "title": "The Man From Beyond, Harry Houdini",
+        "description": "Houdini made several films; here he stars as a man frozen in ice for 100 years who must readjust to loving the niece of his lost fiancee. Music composed and copyrighted by Edward Rolf Boensnes. silent",
+        "creator": "Edward Boensnes",
+        "license": "",
+        "subject": "silent",
+        "runtime": "1:15:35",
+        "direct_subject": true,
+        "duration_hint": 4535.201869,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/TheManFromBeyondHarryHoudini/ManBeyound.ogv"
+        ]
+      },
+      "start": 352.78,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The footage features Harry Houdini starring in his silent film 'The Man From Beyond', which is authentic historical footage depicting his acting career.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "db8e313204f85add5fe82343893832c990608c6be7fb55263e4781bac4d82df9",
+      "reviewed_at": 1798116355.4091926
+    },
+    {
+      "person": "Harry Houdini",
+      "source": {
+        "id": "archive:cig_0430-Salt_Lake_City_History_Minute_-_Harry_Houdini",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/cig_0430-Salt_Lake_City_History_Minute_-_Harry_Houdini/Salt_Lake_City_History_Minute_-_Harry_Houdini.mp4",
+        "source_url": "https://archive.org/details/cig_0430-Salt_Lake_City_History_Minute_-_Harry_Houdini",
+        "title": "Salt Lake City History Minute - Harry Houdini",
+        "description": "Harry Houdini made one of his most impressive and infamous escapes right here in Salt Lake City... Produced by SLCtv. ['Utah', 'Salt Lake', 'Salt Lake City Television', 'SLCTV', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'history', 'houdini', 'salt lake city', '2020', 'Salt Lake City History']",
+        "creator": "SLCTV",
+        "license": "",
+        "subject": "['Utah', 'Salt Lake', 'Salt Lake City Television', 'SLCTV', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'history', 'houdini', 'salt lake city', '2020', 'Salt Lake City History']",
+        "runtime": "00:01:20",
+        "direct_subject": true,
+        "duration_hint": 79.633333,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 14.38,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The segment includes genuine historical archival footage and promotional posters clearly depicting Harry Houdini performing escapes, perfectly matching the narration and context.",
+        "usage": "direct_event"
+      },
+      "review_key": "2c0cf36d7a1433c665784a377e681fb659b3d28dc80c29eb91cbe14d00e6f5e1",
+      "reviewed_at": 1798116370.188139
+    },
+    {
+      "person": "Harry Houdini",
+      "source": {
+        "id": "archive:TheManFromBeyondHarryHoudini",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/TheManFromBeyondHarryHoudini/ManBeyound.mp4",
+        "source_url": "https://archive.org/details/TheManFromBeyondHarryHoudini",
+        "title": "The Man From Beyond, Harry Houdini",
+        "description": "Houdini made several films; here he stars as a man frozen in ice for 100 years who must readjust to loving the niece of his lost fiancee. Music composed and copyrighted by Edward Rolf Boensnes. silent",
+        "creator": "Edward Boensnes",
+        "license": "",
+        "subject": "silent",
+        "runtime": "1:15:35",
+        "direct_subject": true,
+        "duration_hint": 4535.201869,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/TheManFromBeyondHarryHoudini/ManBeyound.ogv"
+        ]
+      },
+      "start": 1048.35,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 7,
+        "reason": "The clip features archival footage from Harry Houdini's silent film 'The Man From Beyond', where Houdini himself is visibly identifiable in the frames (such as frame 5), serving as valid biographical illustration of his film career.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "f7319a55d85900a0d60657ca7f55668db7bcc7b1c3a07a4f8c984a2f63dda72c",
+      "reviewed_at": 1798116382.5083313
+    },
+    {
+      "person": "Harry Houdini",
+      "source": {
+        "id": "archive:cig_0430-Salt_Lake_City_History_Minute_-_Harry_Houdini",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/cig_0430-Salt_Lake_City_History_Minute_-_Harry_Houdini/Salt_Lake_City_History_Minute_-_Harry_Houdini.mp4",
+        "source_url": "https://archive.org/details/cig_0430-Salt_Lake_City_History_Minute_-_Harry_Houdini",
+        "title": "Salt Lake City History Minute - Harry Houdini",
+        "description": "Harry Houdini made one of his most impressive and infamous escapes right here in Salt Lake City... Produced by SLCtv. ['Utah', 'Salt Lake', 'Salt Lake City Television', 'SLCTV', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'history', 'houdini', 'salt lake city', '2020', 'Salt Lake City History']",
+        "creator": "SLCTV",
+        "license": "",
+        "subject": "['Utah', 'Salt Lake', 'Salt Lake City Television', 'SLCTV', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'history', 'houdini', 'salt lake city', '2020', 'Salt Lake City History']",
+        "runtime": "00:01:20",
+        "direct_subject": true,
+        "duration_hint": 79.633333,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 23.75,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9.0,
+        "reason": "The segment features genuine archival film footage showing Harry Houdini performing his famous upside-down straitjacket escape stunt, directly illustrating his life and career as narrated.",
+        "usage": "direct_event"
+      },
+      "review_key": "1b2e8d98bc75af51b30deff083ddcb94e066e628e7957a28f260bce66686c2f9",
+      "reviewed_at": 1798116393.2608268
+    },
+    {
+      "person": "Harry Houdini",
+      "source": {
+        "id": "archive:TheManFromBeyondHarryHoudini",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/TheManFromBeyondHarryHoudini/ManBeyound.mp4",
+        "source_url": "https://archive.org/details/TheManFromBeyondHarryHoudini",
+        "title": "The Man From Beyond, Harry Houdini",
+        "description": "Houdini made several films; here he stars as a man frozen in ice for 100 years who must readjust to loving the niece of his lost fiancee. Music composed and copyrighted by Edward Rolf Boensnes. silent",
+        "creator": "Edward Boensnes",
+        "license": "",
+        "subject": "silent",
+        "runtime": "1:15:35",
+        "direct_subject": true,
+        "duration_hint": 4535.201869,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/TheManFromBeyondHarryHoudini/ManBeyound.ogv"
+        ]
+      },
+      "start": 1396.14,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The clip features actual archival film footage of Harry Houdini starring in his silent film 'The Man From Beyond', making it valid biographical illustration showing the subject.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "e429817e6648819a556f13e5f593e67024a083a95335820fc5df10d7dfa70c98",
+      "reviewed_at": 1798116402.3939464
+    },
+    {
+      "person": "Billie Jean King",
+      "source": {
+        "id": "archive:BillieJeanKing_2015W",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/BillieJeanKing_2015W/BillieJeanKing_2015W.mp4",
+        "source_url": "https://archive.org/details/BillieJeanKing_2015W",
+        "title": "Billie Jean King: This tennis icon paved the way for women in sports",
+        "description": "Tennis legend Billie Jean King isn't just a pioneer of women's tennis — she's a pioneer for women getting paid. In this freewheeling conversation, she talks about identity, the role of sports in social justice, and the famous Battle of the Sexes match against Bobby Riggs. ['Tedtalks', 'TED', 'Talks', 'LGBT', 'feminism', 'inequality', 'interview', 'leadership', 'social change', 'sports', 'women', 'TEDWomen 2015', '2015']",
+        "creator": "TED.com",
+        "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+        "subject": "['Tedtalks', 'TED', 'Talks', 'LGBT', 'feminism', 'inequality', 'interview', 'leadership', 'social change', 'sports', 'women', 'TEDWomen 2015', '2015']",
+        "runtime": "00:16:10",
+        "direct_subject": true,
+        "duration_hint": 969.208333,
+        "identity_score": 13.0,
+        "archival_signal": 2,
+        "alternate_urls": [
+          "https://archive.org/download/BillieJeanKing_2015W/BillieJeanKing_2015W.ogv"
+        ]
+      },
+      "start": 519.34,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The sampled frames clearly feature Billie Jean King speaking in an archival TED talk context, making it suitable biographical illustration footage.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "897a6278b9d0c5730bfc8ad291cd424fefebf501940510ccb87d88f1ff4b166f",
+      "reviewed_at": 1798116540.861122
+    },
+    {
+      "person": "Billie Jean King",
+      "source": {
+        "id": "archive:Billie_Jean_King_on_Building_a_Social_Movement_for_Access_to_Sport_at_the_2016_Project_Play_Summit",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/Billie_Jean_King_on_Building_a_Social_Movement_for_Access_to_Sport_at_the_2016_Project_Play_Summit/Billie_Jean_King_on_Building_a_Social_Movement_for_Access_to_Sport_at_the_2016_Project_Play_Summit.mp4",
+        "source_url": "https://archive.org/details/Billie_Jean_King_on_Building_a_Social_Movement_for_Access_to_Sport_at_the_2016_Project_Play_Summit",
+        "title": "Billie Jean King on Building a Social Movement for Access to Sport, at the 2016 Project Play Summit",
+        "description": "Former World No. 1 tennis player Billie Jean King won 39 Grand Slams, including 20 Wimbledon titles, but it’s what she’s done off the court as a civil rights pioneer for which she wants to be remembered. At the 2016 Project Play Summit, she talks about the importance of affordable sports programming, accessible play spaces, and the role of coaches and positive peer examples in helping to get every kid active and healthy through sport. Moderating the interview was Risa Isard, program associate for the Aspen Institute Sports & Society Program. ['Colorado', 'Aspen', 'The Aspen Instititue', 'Youtube', '2016']",
+        "creator": "The Aspen Institute",
+        "license": "",
+        "subject": "['Colorado', 'Aspen', 'The Aspen Instititue', 'Youtube', '2016']",
+        "runtime": "00:18:28",
+        "direct_subject": true,
+        "duration_hint": 1108.308308,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/Billie_Jean_King_on_Building_a_Social_Movement_for_Access_to_Sport_at_the_2016_Project_Play_Summit/Billie_Jean_King_on_Building_a_Social_Movement_for_Access_to_Sport_at_the_2016_Project_Play_Summit.ogv"
+        ]
+      },
+      "start": 594.24,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The footage shows Billie Jean King participating in an interview at the 2016 Project Play Summit discussing sports access, providing valid biographical illustration of her later advocacy work.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "758cbd800daab01c23e1f7a5a19bbc2ecb08080a14ddbec0846dda3ca51ae232",
+      "reviewed_at": 1798116549.5754716
+    },
+    {
+      "person": "Billie Jean King",
+      "source": {
+        "id": "archive:BillieJeanKing_2015W",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/BillieJeanKing_2015W/BillieJeanKing_2015W.mp4",
+        "source_url": "https://archive.org/details/BillieJeanKing_2015W",
+        "title": "Billie Jean King: This tennis icon paved the way for women in sports",
+        "description": "Tennis legend Billie Jean King isn't just a pioneer of women's tennis — she's a pioneer for women getting paid. In this freewheeling conversation, she talks about identity, the role of sports in social justice, and the famous Battle of the Sexes match against Bobby Riggs. ['Tedtalks', 'TED', 'Talks', 'LGBT', 'feminism', 'inequality', 'interview', 'leadership', 'social change', 'sports', 'women', 'TEDWomen 2015', '2015']",
+        "creator": "TED.com",
+        "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+        "subject": "['Tedtalks', 'TED', 'Talks', 'LGBT', 'feminism', 'inequality', 'interview', 'leadership', 'social change', 'sports', 'women', 'TEDWomen 2015', '2015']",
+        "runtime": "00:16:10",
+        "direct_subject": true,
+        "duration_hint": 969.208333,
+        "identity_score": 13.0,
+        "archival_signal": 2,
+        "alternate_urls": [
+          "https://archive.org/download/BillieJeanKing_2015W/BillieJeanKing_2015W.ogv"
+        ]
+      },
+      "start": 78.48,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The video segment clearly shows Billie Jean King participating in an interview at TEDWomen, making it valid biographical illustration footage.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "d327e129c8258e347ec14a3a528b5030c9542b295fe3611095a09aefe3aa9f50",
+      "reviewed_at": 1798116574.5022173
+    },
+    {
+      "person": "Billie Jean King",
+      "source": {
+        "id": "archive:BillieJeanKing_2015W",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/BillieJeanKing_2015W/BillieJeanKing_2015W.mp4",
+        "source_url": "https://archive.org/details/BillieJeanKing_2015W",
+        "title": "Billie Jean King: This tennis icon paved the way for women in sports",
+        "description": "Tennis legend Billie Jean King isn't just a pioneer of women's tennis — she's a pioneer for women getting paid. In this freewheeling conversation, she talks about identity, the role of sports in social justice, and the famous Battle of the Sexes match against Bobby Riggs. ['Tedtalks', 'TED', 'Talks', 'LGBT', 'feminism', 'inequality', 'interview', 'leadership', 'social change', 'sports', 'women', 'TEDWomen 2015', '2015']",
+        "creator": "TED.com",
+        "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+        "subject": "['Tedtalks', 'TED', 'Talks', 'LGBT', 'feminism', 'inequality', 'interview', 'leadership', 'social change', 'sports', 'women', 'TEDWomen 2015', '2015']",
+        "runtime": "00:16:10",
+        "direct_subject": true,
+        "duration_hint": 969.208333,
+        "identity_score": 13.0,
+        "archival_signal": 2,
+        "alternate_urls": [
+          "https://archive.org/download/BillieJeanKing_2015W/BillieJeanKing_2015W.ogv"
+        ]
+      },
+      "start": 151.96,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The video segment features genuine interview/talk footage of Billie Jean King clearly visible and speaking during a TED conversation, perfectly serving as biographical illustration material.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "1b8f428c6e99ed2ad0d009f36b137f52d5eb77e9e329e0b571b9b45da066da33",
+      "reviewed_at": 1798116599.1807895
+    },
+    {
+      "person": "Billie Jean King",
+      "source": {
+        "id": "archive:BillieJeanKing_2015W",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/BillieJeanKing_2015W/BillieJeanKing_2015W.mp4",
+        "source_url": "https://archive.org/details/BillieJeanKing_2015W",
+        "title": "Billie Jean King: This tennis icon paved the way for women in sports",
+        "description": "Tennis legend Billie Jean King isn't just a pioneer of women's tennis — she's a pioneer for women getting paid. In this freewheeling conversation, she talks about identity, the role of sports in social justice, and the famous Battle of the Sexes match against Bobby Riggs. ['Tedtalks', 'TED', 'Talks', 'LGBT', 'feminism', 'inequality', 'interview', 'leadership', 'social change', 'sports', 'women', 'TEDWomen 2015', '2015']",
+        "creator": "TED.com",
+        "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+        "subject": "['Tedtalks', 'TED', 'Talks', 'LGBT', 'feminism', 'inequality', 'interview', 'leadership', 'social change', 'sports', 'women', 'TEDWomen 2015', '2015']",
+        "runtime": "00:16:10",
+        "direct_subject": true,
+        "duration_hint": 969.208333,
+        "identity_score": 13.0,
+        "archival_signal": 2,
+        "alternate_urls": [
+          "https://archive.org/download/BillieJeanKing_2015W/BillieJeanKing_2015W.ogv"
+        ]
+      },
+      "start": 225.43,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The video features real archival footage of Billie Jean King participating in an interview/talk (specifically at TEDWomen 2015), where she is clearly visible and identifiable throughout the sampled frames. It provides biographical illustration for a short about her life and career.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "5bb93c295d85d0ed66bc630aa896b1649afabb12ef9131c3ffcd8ade43fb607b",
+      "reviewed_at": 1798116610.3692842
+    },
+    {
+      "person": "Billie Jean King",
+      "source": {
+        "id": "archive:BillieJeanKing_2015W",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/BillieJeanKing_2015W/BillieJeanKing_2015W.mp4",
+        "source_url": "https://archive.org/details/BillieJeanKing_2015W",
+        "title": "Billie Jean King: This tennis icon paved the way for women in sports",
+        "description": "Tennis legend Billie Jean King isn't just a pioneer of women's tennis — she's a pioneer for women getting paid. In this freewheeling conversation, she talks about identity, the role of sports in social justice, and the famous Battle of the Sexes match against Bobby Riggs. ['Tedtalks', 'TED', 'Talks', 'LGBT', 'feminism', 'inequality', 'interview', 'leadership', 'social change', 'sports', 'women', 'TEDWomen 2015', '2015']",
+        "creator": "TED.com",
+        "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+        "subject": "['Tedtalks', 'TED', 'Talks', 'LGBT', 'feminism', 'inequality', 'interview', 'leadership', 'social change', 'sports', 'women', 'TEDWomen 2015', '2015']",
+        "runtime": "00:16:10",
+        "direct_subject": true,
+        "duration_hint": 969.208333,
+        "identity_score": 13.0,
+        "archival_signal": 2,
+        "alternate_urls": [
+          "https://archive.org/download/BillieJeanKing_2015W/BillieJeanKing_2015W.ogv"
+        ]
+      },
+      "start": 298.91,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The video features actual footage of tennis legend Billie Jean King participating in an interview/conversation on stage, making it suitable biographical illustration material.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "b390e39d34db34d609ceb4aa3f9198cea5d5f0c75a34d2311e5f7878beb26cda",
+      "reviewed_at": 1798116623.6432092
+    },
+    {
+      "person": "Billie Jean King",
+      "source": {
+        "id": "archive:BillieJeanKing_2015W",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/BillieJeanKing_2015W/BillieJeanKing_2015W.mp4",
+        "source_url": "https://archive.org/details/BillieJeanKing_2015W",
+        "title": "Billie Jean King: This tennis icon paved the way for women in sports",
+        "description": "Tennis legend Billie Jean King isn't just a pioneer of women's tennis — she's a pioneer for women getting paid. In this freewheeling conversation, she talks about identity, the role of sports in social justice, and the famous Battle of the Sexes match against Bobby Riggs. ['Tedtalks', 'TED', 'Talks', 'LGBT', 'feminism', 'inequality', 'interview', 'leadership', 'social change', 'sports', 'women', 'TEDWomen 2015', '2015']",
+        "creator": "TED.com",
+        "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+        "subject": "['Tedtalks', 'TED', 'Talks', 'LGBT', 'feminism', 'inequality', 'interview', 'leadership', 'social change', 'sports', 'women', 'TEDWomen 2015', '2015']",
+        "runtime": "00:16:10",
+        "direct_subject": true,
+        "duration_hint": 969.208333,
+        "identity_score": 13.0,
+        "archival_signal": 2,
+        "alternate_urls": [
+          "https://archive.org/download/BillieJeanKing_2015W/BillieJeanKing_2015W.ogv"
+        ]
+      },
+      "start": 372.39,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The video segment features tennis icon Billie Jean King participating in an interview at a live event, making her clearly visible and suitable for biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "a4dc08ff0207469c4ff36aa10bafce5be94c93d5d6fb7aad18303361416b413d",
+      "reviewed_at": 1798116637.0920668
+    },
+    {
+      "person": "Billie Jean King",
+      "source": {
+        "id": "archive:BillieJeanKing_2015W",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/BillieJeanKing_2015W/BillieJeanKing_2015W.mp4",
+        "source_url": "https://archive.org/details/BillieJeanKing_2015W",
+        "title": "Billie Jean King: This tennis icon paved the way for women in sports",
+        "description": "Tennis legend Billie Jean King isn't just a pioneer of women's tennis — she's a pioneer for women getting paid. In this freewheeling conversation, she talks about identity, the role of sports in social justice, and the famous Battle of the Sexes match against Bobby Riggs. ['Tedtalks', 'TED', 'Talks', 'LGBT', 'feminism', 'inequality', 'interview', 'leadership', 'social change', 'sports', 'women', 'TEDWomen 2015', '2015']",
+        "creator": "TED.com",
+        "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+        "subject": "['Tedtalks', 'TED', 'Talks', 'LGBT', 'feminism', 'inequality', 'interview', 'leadership', 'social change', 'sports', 'women', 'TEDWomen 2015', '2015']",
+        "runtime": "00:16:10",
+        "direct_subject": true,
+        "duration_hint": 969.208333,
+        "identity_score": 13.0,
+        "archival_signal": 2,
+        "alternate_urls": [
+          "https://archive.org/download/BillieJeanKing_2015W/BillieJeanKing_2015W.ogv"
+        ]
+      },
+      "start": 445.87,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 6,
+        "reason": "The video shows Billie Jean King participating in an interview/conversation (TEDWomen 2015), which provides biographical illustration of her discussing her life and career. She is clearly visible and identifiable throughout the frames.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "41e76c8165411c5690bcc67ef3a6fe925570b6de07c96c84e62afb7f0a42a0c3",
+      "reviewed_at": 1798116648.7436934
+    },
+    {
+      "person": "Billie Jean King",
+      "source": {
+        "id": "archive:BillieJeanKing_2015W",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/BillieJeanKing_2015W/BillieJeanKing_2015W.mp4",
+        "source_url": "https://archive.org/details/BillieJeanKing_2015W",
+        "title": "Billie Jean King: This tennis icon paved the way for women in sports",
+        "description": "Tennis legend Billie Jean King isn't just a pioneer of women's tennis — she's a pioneer for women getting paid. In this freewheeling conversation, she talks about identity, the role of sports in social justice, and the famous Battle of the Sexes match against Bobby Riggs. ['Tedtalks', 'TED', 'Talks', 'LGBT', 'feminism', 'inequality', 'interview', 'leadership', 'social change', 'sports', 'women', 'TEDWomen 2015', '2015']",
+        "creator": "TED.com",
+        "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+        "subject": "['Tedtalks', 'TED', 'Talks', 'LGBT', 'feminism', 'inequality', 'interview', 'leadership', 'social change', 'sports', 'women', 'TEDWomen 2015', '2015']",
+        "runtime": "00:16:10",
+        "direct_subject": true,
+        "duration_hint": 969.208333,
+        "identity_score": 13.0,
+        "archival_signal": 2,
+        "alternate_urls": [
+          "https://archive.org/download/BillieJeanKing_2015W/BillieJeanKing_2015W.ogv"
+        ]
+      },
+      "start": 592.82,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The clip features tennis icon Billie Jean King participating in an interview/conversation on stage, clearly visible and discussing her life and career, making it suitable biographical illustration footage.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "fb5c54a098b323509a42b40fb116dbad31f5b8c9c9139c4f3fc0f74b22fabf16",
+      "reviewed_at": 1798116662.3276637
+    },
+    {
+      "person": "Billie Jean King",
+      "source": {
+        "id": "archive:BillieJeanKing_2015W",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/BillieJeanKing_2015W/BillieJeanKing_2015W.mp4",
+        "source_url": "https://archive.org/details/BillieJeanKing_2015W",
+        "title": "Billie Jean King: This tennis icon paved the way for women in sports",
+        "description": "Tennis legend Billie Jean King isn't just a pioneer of women's tennis — she's a pioneer for women getting paid. In this freewheeling conversation, she talks about identity, the role of sports in social justice, and the famous Battle of the Sexes match against Bobby Riggs. ['Tedtalks', 'TED', 'Talks', 'LGBT', 'feminism', 'inequality', 'interview', 'leadership', 'social change', 'sports', 'women', 'TEDWomen 2015', '2015']",
+        "creator": "TED.com",
+        "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+        "subject": "['Tedtalks', 'TED', 'Talks', 'LGBT', 'feminism', 'inequality', 'interview', 'leadership', 'social change', 'sports', 'women', 'TEDWomen 2015', '2015']",
+        "runtime": "00:16:10",
+        "direct_subject": true,
+        "duration_hint": 969.208333,
+        "identity_score": 13.0,
+        "archival_signal": 2,
+        "alternate_urls": [
+          "https://archive.org/download/BillieJeanKing_2015W/BillieJeanKing_2015W.ogv"
+        ]
+      },
+      "start": 666.3,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 7,
+        "reason": "The video features Billie Jean King clearly visible in an interview setting (TEDTalk), discussing her life and achievements, making it usable as biographical illustration footage.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "ea3a668a93ca912164433fe5f7995df34a84cb22b1a7d76df00b507149415416",
+      "reviewed_at": 1798116707.2739978
+    },
+    {
+      "person": "Billie Jean King",
+      "source": {
+        "id": "archive:BillieJeanKing_2015W",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/BillieJeanKing_2015W/BillieJeanKing_2015W.mp4",
+        "source_url": "https://archive.org/details/BillieJeanKing_2015W",
+        "title": "Billie Jean King: This tennis icon paved the way for women in sports",
+        "description": "Tennis legend Billie Jean King isn't just a pioneer of women's tennis — she's a pioneer for women getting paid. In this freewheeling conversation, she talks about identity, the role of sports in social justice, and the famous Battle of the Sexes match against Bobby Riggs. ['Tedtalks', 'TED', 'Talks', 'LGBT', 'feminism', 'inequality', 'interview', 'leadership', 'social change', 'sports', 'women', 'TEDWomen 2015', '2015']",
+        "creator": "TED.com",
+        "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+        "subject": "['Tedtalks', 'TED', 'Talks', 'LGBT', 'feminism', 'inequality', 'interview', 'leadership', 'social change', 'sports', 'women', 'TEDWomen 2015', '2015']",
+        "runtime": "00:16:10",
+        "direct_subject": true,
+        "duration_hint": 969.208333,
+        "identity_score": 13.0,
+        "archival_signal": 2,
+        "alternate_urls": [
+          "https://archive.org/download/BillieJeanKing_2015W/BillieJeanKing_2015W.ogv"
+        ]
+      },
+      "start": 739.78,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The video features real interview footage of tennis legend Billie Jean King speaking on stage, making it relevant biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "d3deda1f194d1096a62bcba7a04ece16307e1cb10c12eb5d9f493b16ac6343b5",
+      "reviewed_at": 1798116741.7976487
+    },
+    {
+      "person": "Billie Jean King",
+      "source": {
+        "id": "archive:BillieJeanKing_2015W",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/BillieJeanKing_2015W/BillieJeanKing_2015W.mp4",
+        "source_url": "https://archive.org/details/BillieJeanKing_2015W",
+        "title": "Billie Jean King: This tennis icon paved the way for women in sports",
+        "description": "Tennis legend Billie Jean King isn't just a pioneer of women's tennis — she's a pioneer for women getting paid. In this freewheeling conversation, she talks about identity, the role of sports in social justice, and the famous Battle of the Sexes match against Bobby Riggs. ['Tedtalks', 'TED', 'Talks', 'LGBT', 'feminism', 'inequality', 'interview', 'leadership', 'social change', 'sports', 'women', 'TEDWomen 2015', '2015']",
+        "creator": "TED.com",
+        "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+        "subject": "['Tedtalks', 'TED', 'Talks', 'LGBT', 'feminism', 'inequality', 'interview', 'leadership', 'social change', 'sports', 'women', 'TEDWomen 2015', '2015']",
+        "runtime": "00:16:10",
+        "direct_subject": true,
+        "duration_hint": 969.208333,
+        "identity_score": 13.0,
+        "archival_signal": 2,
+        "alternate_urls": [
+          "https://archive.org/download/BillieJeanKing_2015W/BillieJeanKing_2015W.ogv"
+        ]
+      },
+      "start": 813.25,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The video segment clearly shows Billie Jean King speaking on stage in a TED talk format, providing authentic biographical footage suitable for illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "1fc0561f4df3e77f284fe21bb9ff58960eb3c101c4be556f3588e3903d6abfdb",
+      "reviewed_at": 1798116751.0660193
+    },
+    {
+      "person": "Billie Jean King",
+      "source": {
+        "id": "archive:BillieJeanKing_2015W",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/BillieJeanKing_2015W/BillieJeanKing_2015W.mp4",
+        "source_url": "https://archive.org/details/BillieJeanKing_2015W",
+        "title": "Billie Jean King: This tennis icon paved the way for women in sports",
+        "description": "Tennis legend Billie Jean King isn't just a pioneer of women's tennis — she's a pioneer for women getting paid. In this freewheeling conversation, she talks about identity, the role of sports in social justice, and the famous Battle of the Sexes match against Bobby Riggs. ['Tedtalks', 'TED', 'Talks', 'LGBT', 'feminism', 'inequality', 'interview', 'leadership', 'social change', 'sports', 'women', 'TEDWomen 2015', '2015']",
+        "creator": "TED.com",
+        "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+        "subject": "['Tedtalks', 'TED', 'Talks', 'LGBT', 'feminism', 'inequality', 'interview', 'leadership', 'social change', 'sports', 'women', 'TEDWomen 2015', '2015']",
+        "runtime": "00:16:10",
+        "direct_subject": true,
+        "duration_hint": 969.208333,
+        "identity_score": 13.0,
+        "archival_signal": 2,
+        "alternate_urls": [
+          "https://archive.org/download/BillieJeanKing_2015W/BillieJeanKing_2015W.ogv"
+        ]
+      },
+      "start": 886.73,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The video features real archival interview footage of tennis icon Billie Jean King speaking on stage at a TED event, making it suitable biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "e1f454425c9b003eb5990d21e944b18046de0ee55ba0e86bed3042118321bae6",
+      "reviewed_at": 1798116760.3971312
+    },
+    {
+      "person": "Billie Jean King",
+      "source": {
+        "id": "archive:mltvpav-Philadelphia_Freedoms_interview_with_Legendary_Billie_Jean_King",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/mltvpav-Philadelphia_Freedoms_interview_with_Legendary_Billie_Jean_King/Philadelphia_Freedoms_interview_with_Legendary_Billie_Jean_King.HD.mp4",
+        "source_url": "https://archive.org/details/mltvpav-Philadelphia_Freedoms_interview_with_Legendary_Billie_Jean_King",
+        "title": "Philadelphia Freedoms interview with Legendary Billie Jean King",
+        "description": "Philadelphia Freedoms interview with Legendary Billie Jean King ['Lower Merion', 'Pennsylvania', 'Main Line Television', 'Public Access TV', 'Community Media', 'PEG', 'Vimeo', '2018']",
+        "creator": "Main Line Television",
+        "license": "",
+        "subject": "['Lower Merion', 'Pennsylvania', 'Main Line Television', 'Public Access TV', 'Community Media', 'PEG', 'Vimeo', '2018']",
+        "runtime": "00:05:44",
+        "direct_subject": true,
+        "duration_hint": 343.943944,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/mltvpav-Philadelphia_Freedoms_interview_with_Legendary_Billie_Jean_King/Philadelphia_Freedoms_interview_with_Legendary_Billie_Jean_King.HD.ogv"
+        ]
+      },
+      "start": 182.66,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 6,
+        "reason": "The clip features genuine interview footage of Billie Jean King discussing the Philadelphia Freedoms, providing usable biographical context, although the visual layout is split-screen with tennis match footage.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "06a0e5be413a8dadadf8c65871d874c3b7dc834d7c48654b4ffd71fcdd932616",
+      "reviewed_at": 1798116782.843178
     }
   ]
 }

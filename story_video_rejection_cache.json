@@ -10408,8 +10408,8 @@
       "source_url": "https://archive.org/details/Mayor_Michael_S._Yenni_welcomes_WWII_veterans_at_the_Louis_Armstrong_International_Airport",
       "person": "Louis Armstrong",
       "start": 58.89,
-      "reason": "The video shows a modern local politician (Mayor Michael S. Yenni) speaking at the Louis Armstrong International Airport in 2015, not archival footage of Louis Armstrong himself. Louis Armstrong is not visible in the footage.",
-      "reviewed_at": 1793383229.7430449
+      "reason": "The footage shows contemporary politicians and events at the Louis Armstrong International Airport in 2015. Louis Armstrong passed away in 1971 and is not present in the video, making this unsuitable as historical or biographical footage of the subject.",
+      "reviewed_at": 1798115345.1494122
     },
     "37f00f71fbb1bacfd5c57446": {
       "kind": "segment_rejection",
@@ -10417,8 +10417,8 @@
       "source_url": "https://archive.org/details/Mayor_Michael_S._Yenni_welcomes_WWII_veterans_at_the_Louis_Armstrong_International_Airport",
       "person": "Louis Armstrong",
       "start": 72.37,
-      "reason": "The video shows modern political figures and officials at the Louis Armstrong International Airport, but Louis Armstrong himself is deceased and not visible in the footage. Therefore, it cannot be used as identity footage for Louis Armstrong.",
-      "reviewed_at": 1793383235.5941687
+      "reason": "The video shows modern archival footage of a press conference at the Louis Armstrong International Airport featuring Mayor Michael S. Yenni and WWII veterans. Louis Armstrong, who died in 1971, is not present in the footage.",
+      "reviewed_at": 1798115353.1057775
     },
     "7ba79d3faa26ab1a1c3b3981": {
       "kind": "segment_rejection",
@@ -12415,8 +12415,8 @@
       "source_url": "https://archive.org/details/Opera_s_Influence_on_Louis_Armstrong",
       "person": "Louis Armstrong",
       "start": 63.51,
-      "reason": "The video features Jon Batiste and Walter Isaacson at the Aspen Ideas Festival, not Louis Armstrong.",
-      "reviewed_at": 1793798523.0140698
+      "reason": "The video features Jon Batiste and Walter Isaacson at the Aspen Ideas Festival discussing music, which has no visual or biographical connection to Louis Armstrong.",
+      "reviewed_at": 1798115314.181493
     },
     "93b4d33b759058a1f9d68e7f": {
       "kind": "segment_rejection",
@@ -12424,8 +12424,8 @@
       "source_url": "https://archive.org/details/Opera_s_Influence_on_Louis_Armstrong",
       "person": "Louis Armstrong",
       "start": 83.01,
-      "reason": "The footage features Jon Batiste performing, but the subject of the biography is Louis Armstrong. Therefore, the person visible is incorrect and irrelevant to Louis Armstrong's life story.",
-      "reviewed_at": 1793798530.36613
+      "reason": "The video shows Jon Batiste performing at the Aspen Ideas Festival, which has no connection to Louis Armstrong, making it completely irrelevant to the subject.",
+      "reviewed_at": 1798115320.0832736
     },
     "99e9adedd0bc8f5fc96ca69b": {
       "kind": "segment_rejection",
@@ -18405,6 +18405,380 @@
       "start": 242.88,
       "reason": "The video segment shows an unidentified modern speaker discussing Alan Shepard, not Alan Shepard himself or historical footage of his life and missions.",
       "reviewed_at": 1798048375.107766
+    },
+    "91ed5de3615065b9cf1a0672": {
+      "kind": "segment_rejection",
+      "source_id": "archive:dli.MoI.films.004468",
+      "source_url": "https://archive.org/details/dli.MoI.films.004468",
+      "person": "Salim Ali",
+      "start": 5.0,
+      "reason": "The frames show introductory title cards ('Films Division Presents', 'FILMMINAAR'S') over scenery, featuring no actual footage or presence of Salim Ali.",
+      "reviewed_at": 1798114990.748311
+    },
+    "b9cf7088432c3ef9e2e0de99": {
+      "kind": "segment_rejection",
+      "source_id": "archive:dli.MoI.films.004468",
+      "source_url": "https://archive.org/details/dli.MoI.films.004468",
+      "person": "Salim Ali",
+      "start": 196.46,
+      "reason": "The segment consists entirely of static photographs and panning shots of an interior room (likely a museum or archive), with no clearly identifiable moving footage of Salim Ali himself.",
+      "reviewed_at": 1798115014.2734585
+    },
+    "aa0fa836580ac392accf3462": {
+      "kind": "segment_rejection",
+      "source_id": "archive:dli.MoI.films.004468",
+      "source_url": "https://archive.org/details/dli.MoI.films.004468",
+      "person": "Salim Ali",
+      "start": 292.19,
+      "reason": "The footage shows archival nature/bird footage matching the biographical subject Salim Ali's work as an ornithologist, but the subject himself is not visible in these frames, making it usable as biographical illustration rather than direct event footage.",
+      "reviewed_at": 1798115029.0594647
+    },
+    "13c150e3525ba9f9ecd3aeac": {
+      "source_id": "commons:36823927",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Adventure_of_the_Hasty_Elopement_1914_Octavius_Amateur_Detective_Thomas_Edison.webm",
+      "reason": "strong metadata exclusion: episode"
+    },
+    "ff346c5c4b1c15c2311f6c79": {
+      "kind": "segment_rejection",
+      "source_id": "archive:tbcama-Thomas_Edison_Academy_Graduation_Ceremony_7-11-24",
+      "source_url": "https://archive.org/details/tbcama-Thomas_Edison_Academy_Graduation_Ceremony_7-11-24",
+      "person": "Thomas Edison",
+      "start": 1489.31,
+      "reason": "The video shows modern footage from a 2024 graduation ceremony at Thomas Edison Academy, but Thomas Edison (who died in 1931) is obviously not present in the footage. Therefore, it does not depict the historical subject or relevant historical context.",
+      "reviewed_at": 1798115131.0754268
+    },
+    "a48d06c038fbc1c2f157dcb5": {
+      "kind": "segment_rejection",
+      "source_id": "archive:tbcama-Thomas_Edison_Academy_Graduation_Ceremony_7-11-24",
+      "source_url": "https://archive.org/details/tbcama-Thomas_Edison_Academy_Graduation_Ceremony_7-11-24",
+      "person": "Thomas Edison",
+      "start": 2125.44,
+      "reason": "The footage shows a modern high school graduation ceremony from 2024 at Thomas Edison Academy, not historical footage or depictions of Thomas Edison himself.",
+      "reviewed_at": 1798115137.6869357
+    },
+    "40aba3c2cf378d0e9ec60a2d": {
+      "kind": "segment_rejection",
+      "source_id": "archive:tbcama-Thomas_Edison_Academy_Graduation_Ceremony_7-13-23",
+      "source_url": "https://archive.org/details/tbcama-Thomas_Edison_Academy_Graduation_Ceremony_7-13-23",
+      "person": "Thomas Edison",
+      "start": 1984.42,
+      "reason": "The video footage shows a modern graduation ceremony at the Thomas Edison Academy in 2023, featuring a student named Ivonna Miranda. Thomas Edison is not present, and the footage has no historical connection to the subject's life.",
+      "reviewed_at": 1798115145.514751
+    },
+    "e9eda85fed1ed211eb839cb9": {
+      "kind": "segment_rejection",
+      "source_id": "archive:tbcama-Thomas_Edison_Academy_Graduation_Ceremony_7-13-23",
+      "source_url": "https://archive.org/details/tbcama-Thomas_Edison_Academy_Graduation_Ceremony_7-13-23",
+      "person": "Thomas Edison",
+      "start": 2832.74,
+      "reason": "The footage shows a modern high school graduation ceremony from 2023, which has no connection to Thomas Edison (who died in 1931), despite the school being named after him.",
+      "reviewed_at": 1798115154.7669072
+    },
+    "680f0a2d814e74fa3f1159e6": {
+      "kind": "segment_rejection",
+      "source_id": "archive:tbcama-Thomas_Edison_Evening_Academy_Graduation_Ceremony_7-10-25",
+      "source_url": "https://archive.org/details/tbcama-Thomas_Edison_Evening_Academy_Graduation_Ceremony_7-10-25",
+      "person": "Thomas Edison",
+      "start": 2683.56,
+      "reason": "The footage shows a modern graduation ceremony from 2025 at Thomas Edison Academy, which has no connection to the historical figure Thomas Edison (1847-1931). The subject is not depicted.",
+      "reviewed_at": 1798115165.443405
+    },
+    "7049d2948cb50f80c9dc2e4e": {
+      "kind": "segment_rejection",
+      "source_id": "archive:tbcama-Thomas_Edison_Evening_Academy_Graduation_Ceremony_7-10-25",
+      "source_url": "https://archive.org/details/tbcama-Thomas_Edison_Evening_Academy_Graduation_Ceremony_7-10-25",
+      "person": "Thomas Edison",
+      "start": 3831.51,
+      "reason": "The footage shows modern graduation ceremonies from Thomas Edison Academy in 2025, completely unrelated to historical footage of Thomas Edison himself.",
+      "reviewed_at": 1798115172.2100408
+    },
+    "4c6d9448bff28b7733facf1f": {
+      "kind": "segment_rejection",
+      "source_id": "archive:mcpsmd-Skills_USA_Regional_Competition_at_Thomas_Edison_High_School_of_Technolo-h14TpciVQkI",
+      "source_url": "https://archive.org/details/mcpsmd-Skills_USA_Regional_Competition_at_Thomas_Edison_High_School_of_Technolo-h14TpciVQkI",
+      "person": "Thomas Edison",
+      "start": 41.84,
+      "reason": "The video features modern students being interviewed at Thomas Edison High School of Technology, but Thomas Edison himself is not visible or depicted. The footage only shares a name association with a modern school and does not provide historical context about the inventor.",
+      "reviewed_at": 1798115179.9778786
+    },
+    "f0116df817f9890e574f1c8c": {
+      "kind": "segment_rejection",
+      "source_id": "archive:mcpsmd-Skills_USA_Regional_Competition_at_Thomas_Edison_High_School_of_Technolo-h14TpciVQkI",
+      "source_url": "https://archive.org/details/mcpsmd-Skills_USA_Regional_Competition_at_Thomas_Edison_High_School_of_Technolo-h14TpciVQkI",
+      "person": "Thomas Edison",
+      "start": 60.27,
+      "reason": "The video footage shows modern high school students participating in a regional skills competition at Thomas Edison High School of Technology, which has no connection to historical biographical footage of Thomas Edison.",
+      "reviewed_at": 1798115186.4522119
+    },
+    "29fce9dbd5da284248fae73f": {
+      "kind": "segment_rejection",
+      "source_id": "archive:mcpsmd-Learn_About_Cybersecurity_at_Thomas_Edison_High_School_of_Technology-1PgvSQWMd4E",
+      "source_url": "https://archive.org/details/mcpsmd-Learn_About_Cybersecurity_at_Thomas_Edison_High_School_of_Technology-1PgvSQWMd4E",
+      "person": "Thomas Edison",
+      "start": 63.41,
+      "reason": "The video footage shows modern high school students being interviewed at Thomas Edison High School of Technology, but Thomas Edison himself is not visible. The footage is unrelated to the historical biography of Thomas Edison.",
+      "reviewed_at": 1798115194.5969665
+    },
+    "6317fb159c6c0e8756576c23": {
+      "kind": "segment_rejection",
+      "source_id": "archive:mcpsmd-Learn_About_Cybersecurity_at_Thomas_Edison_High_School_of_Technology-1PgvSQWMd4E",
+      "source_url": "https://archive.org/details/mcpsmd-Learn_About_Cybersecurity_at_Thomas_Edison_High_School_of_Technology-1PgvSQWMd4E",
+      "person": "Thomas Edison",
+      "start": 92.62,
+      "reason": "The footage shows modern high school students and teachers in a cybersecurity classroom at Thomas Edison High School of Technology, which shares a name with Thomas Edison but has no connection to the historical inventor's life or biography.",
+      "reviewed_at": 1798115200.4759486
+    },
+    "3100b774cdaeaf3369487fd7": {
+      "kind": "segment_rejection",
+      "source_id": "archive:Jon_Batiste_explains_Louis_Armstrong",
+      "source_url": "https://archive.org/details/Jon_Batiste_explains_Louis_Armstrong",
+      "person": "Louis Armstrong",
+      "start": 703.28,
+      "reason": "The video shows Jon Batiste performing music, but the subject of the biography is Louis Armstrong. Therefore, Louis Armstrong is not visible, making this footage unusable for direct depiction.",
+      "reviewed_at": 1798115330.5737293
+    },
+    "5e8bc5fae63e09d5543cc480": {
+      "kind": "segment_rejection",
+      "source_id": "archive:Jon_Batiste_explains_Louis_Armstrong",
+      "source_url": "https://archive.org/details/Jon_Batiste_explains_Louis_Armstrong",
+      "person": "Louis Armstrong",
+      "start": 761.47,
+      "reason": "The video features Jon Batiste discussing music at the Aspen Ideas Festival, but the narration asks for archival footage illustrating the life of Louis Armstrong. The person visible (Jon Batiste) is not the named subject (Louis Armstrong), making this segment unsuitable for a biography of Louis Armstrong.",
+      "reviewed_at": 1798115337.2013025
+    },
+    "051f32c5a64438fd948ecae1": {
+      "kind": "segment_rejection",
+      "source_id": "archive:the-right-stuff-credents-justitiam-amv",
+      "source_url": "https://archive.org/details/the-right-stuff-credents-justitiam-amv",
+      "person": "Chuck Yeager",
+      "start": 37.0,
+      "reason": "The footage consists of scenes from a fictional biographical film (The Right Stuff) featuring an actor portraying Chuck Yeager, not real archival footage of the actual person.",
+      "reviewed_at": 1798115812.720336
+    },
+    "cbb857c2427e529bac60a3ab": {
+      "kind": "segment_rejection",
+      "source_id": "archive:the-right-stuff-credents-justitiam-amv",
+      "source_url": "https://archive.org/details/the-right-stuff-credents-justitiam-amv",
+      "person": "Chuck Yeager",
+      "start": 53.0,
+      "reason": "The footage consists of fictional dramatized clips and low-quality AMV footage from a movie ('The Right Stuff'), not actual archival footage or direct historical documentation of Chuck Yeager, and Chuck Yeager himself is not clearly visible in the sampled frames.",
+      "reviewed_at": 1798115825.208501
+    },
+    "83b3660139940d81c0fb8276": {
+      "kind": "segment_rejection",
+      "source_id": "archive:tvrec0003_202004",
+      "source_url": "https://archive.org/details/tvrec0003_202004",
+      "person": "Jesse Owens",
+      "start": 1915.89,
+      "reason": "The segment consists entirely of static photographs and close-ups of historical newspaper clippings, which does not constitute moving archival footage.",
+      "reviewed_at": 1798116037.9120507
+    },
+    "f3e1c95102e4f24cba27d7b6": {
+      "kind": "segment_rejection",
+      "source_id": "archive:IgorSikorskyAndTheHelicopter",
+      "source_url": "https://archive.org/details/IgorSikorskyAndTheHelicopter",
+      "person": "Igor Sikorsky",
+      "start": 471.09,
+      "reason": "The footage shows modern helicopters in flight and animated cutaways illustrating helicopter mechanics, which serves as relevant biographical illustration for Igor Sikorsky's work as a helicopter pioneer. Igor Sikorsky himself is not visible, but the footage provides valid historical and technical context.",
+      "reviewed_at": 1798116124.816165
+    },
+    "88e9418f211835c9d5aaf713": {
+      "kind": "segment_rejection",
+      "source_id": "archive:IgorSikorskyAndTheHelicopter",
+      "source_url": "https://archive.org/details/IgorSikorskyAndTheHelicopter",
+      "person": "Igor Sikorsky",
+      "start": 670.85,
+      "reason": "The footage shows a modern helicopter flying over snowy mountain peaks, illustrating the capabilities of helicopters (the invention pioneered by Igor Sikorsky). Igor Sikorsky himself is not visible in the frames, making this biographical illustration rather than direct event footage, but it is clear, real archival footage relevant to his legacy.",
+      "reviewed_at": 1798116134.2081861
+    },
+    "46fe400e7bbd4aebc01bffcd": {
+      "kind": "segment_rejection",
+      "source_id": "archive:whctvct-Journeys_with_Jeff_-_Igor_Sikorsky_Jr.",
+      "source_url": "https://archive.org/details/whctvct-Journeys_with_Jeff_-_Igor_Sikorsky_Jr.",
+      "person": "Igor Sikorsky",
+      "start": 980.08,
+      "reason": "The video features an interview with Igor Sikorsky Jr. discussing his father, Igor Sikorsky. While Igor Sikorsky Jr. is clearly visible, the biographical subject (Igor Sikorsky Sr.) is not present in the footage, making this biographical illustration rather than direct event footage.",
+      "reviewed_at": 1798116141.9049544
+    },
+    "906e8a5604375f6ca46befa2": {
+      "kind": "segment_rejection",
+      "source_id": "archive:whctvct-Journeys_with_Jeff_-_Igor_Sikorsky_Jr.",
+      "source_url": "https://archive.org/details/whctvct-Journeys_with_Jeff_-_Igor_Sikorsky_Jr.",
+      "person": "Igor Sikorsky",
+      "start": 1397.97,
+      "reason": "The video features an interview related to Igor Sikorsky, but the person speaking and appearing in the frames is Igor Sikorsky Jr., not the historical subject Igor Sikorsky himself. It serves as biographical illustration with a notable relation.",
+      "reviewed_at": 1798116150.6699543
+    },
+    "8eeda8021b86a2402e4d9a37": {
+      "kind": "segment_rejection",
+      "source_id": "commons:82908552",
+      "source_url": "https://commons.wikimedia.org/wiki/File:En.Video-C._V._Raman.webm",
+      "person": "C.V. Raman",
+      "start": 5.0,
+      "reason": "static frames/no detectable motion",
+      "reviewed_at": 1798116178.7117457
+    },
+    "2f6c5b6727819ed903a10981": {
+      "kind": "segment_rejection",
+      "source_id": "commons:82908552",
+      "source_url": "https://commons.wikimedia.org/wiki/File:En.Video-C._V._Raman.webm",
+      "person": "C.V. Raman",
+      "start": 18.26,
+      "reason": "static frames/no detectable motion",
+      "reviewed_at": 1798116181.2768633
+    },
+    "25871db8aa24bb08efbb08c8": {
+      "kind": "segment_rejection",
+      "source_id": "commons:82908552",
+      "source_url": "https://commons.wikimedia.org/wiki/File:En.Video-C._V._Raman.webm",
+      "person": "C.V. Raman",
+      "start": 31.51,
+      "reason": "static frames/no detectable motion",
+      "reviewed_at": 1798116184.53468
+    },
+    "dc6213760e779d60d669ab31": {
+      "kind": "segment_rejection",
+      "source_id": "archive:dhh-interview",
+      "source_url": "https://archive.org/details/dhh-interview",
+      "person": "Harry Houdini",
+      "start": 232.39,
+      "reason": "The footage shows a theatrical performance of Harry Houdini's water torture escape played by Dennis Watkins, rather than archival footage of Houdini himself. While it is real filmed performance footage illustrating his famous illusion, the subject is not visibly present, making it useful as biographical illustration with moderate relevance.",
+      "reviewed_at": 1798116262.6484048
+    },
+    "85c70d968e3cf6eb9756c6ba": {
+      "kind": "segment_rejection",
+      "source_id": "archive:dhh-interview",
+      "source_url": "https://archive.org/details/dhh-interview",
+      "person": "Harry Houdini",
+      "start": 329.85,
+      "reason": "The footage shows a modern theatrical performance (Dennis Watkins portraying Harry Houdini in 'Death and Harry Houdini'), not actual historical footage of Harry Houdini himself. As a modern theatrical reenactment and interview clip, it is unsuitable as biographical illustration or direct historical event footage for Houdini.",
+      "reviewed_at": 1798116270.4540026
+    },
+    "26aed1fde4f6c83583025aa0": {
+      "kind": "segment_rejection",
+      "source_id": "archive:mr.-big-video-interview-addicted-to-that-rush-kon-kan-harry-houdini-sweet-sensation-hooked-on-you",
+      "source_url": "https://archive.org/details/mr.-big-video-interview-addicted-to-that-rush-kon-kan-harry-houdini-sweet-sensation-hooked-on-you",
+      "person": "Harry Houdini",
+      "start": 834.6,
+      "reason": "The footage shows 1980s rock musicians performing on stage (members of Mr. Big / Kon Kan), which has no historical or biographical connection to Harry Houdini. It is entirely unrelated content.",
+      "reviewed_at": 1798116283.1159544
+    },
+    "8ac6a67baed31a9fb609f144": {
+      "kind": "segment_rejection",
+      "source_id": "archive:mr.-big-video-interview-addicted-to-that-rush-kon-kan-harry-houdini-sweet-sensation-hooked-on-you",
+      "source_url": "https://archive.org/details/mr.-big-video-interview-addicted-to-that-rush-kon-kan-harry-houdini-sweet-sensation-hooked-on-you",
+      "person": "Harry Houdini",
+      "start": 1190.14,
+      "reason": "The footage is from a 1980s or 1990s music video featuring lookalikes/actors portraying Harry Houdini and a contemporary singer, not actual archival footage of Harry Houdini. Therefore, it is rejected as a lookalike/music video reenactment.",
+      "reviewed_at": 1798116298.855853
+    },
+    "0b99ec85e2db357ef301e87b": {
+      "kind": "segment_rejection",
+      "source_id": "archive:dhh-teaser",
+      "source_url": "https://archive.org/details/dhh-teaser",
+      "person": "Harry Houdini",
+      "start": 35.14,
+      "reason": "The clip consists of dark, uninformative theatrical teaser footage featuring title cards and abstract visuals with no identifiable historical footage or visible subject, making it unusable for a biography short.",
+      "reviewed_at": 1798116304.8307998
+    },
+    "e375900eff2c93e05ac835e9": {
+      "kind": "segment_rejection",
+      "source_id": "archive:dhh-teaser",
+      "source_url": "https://archive.org/details/dhh-teaser",
+      "person": "Harry Houdini",
+      "start": 45.18,
+      "reason": "The sampled frames consist entirely of a theatrical title card (\"Death & Harry Houdini\" by The House Theatre of Chicago) and abstract particle/water animations with no actual filmed archival footage or depiction of Harry Houdini.",
+      "reviewed_at": 1798116309.4143448
+    },
+    "e36e2d44b1fbacb8d6bd897f": {
+      "kind": "segment_rejection",
+      "source_id": "archive:TheManFromBeyondHarryHoudini",
+      "source_url": "https://archive.org/details/TheManFromBeyondHarryHoudini",
+      "person": "Harry Houdini",
+      "start": 2439.49,
+      "reason": "The clip consists of silent film title cards and narrative scenes featuring other actors (such as Jane Connelly) rather than Harry Houdini himself, making it unsuitable for direct identity or biographical illustration.",
+      "reviewed_at": 1798116317.7686126
+    },
+    "5b497de5f428a3a1b5520601": {
+      "kind": "segment_rejection",
+      "source_id": "archive:cig_0430-Salt_Lake_City_History_Minute_-_Harry_Houdini",
+      "source_url": "https://archive.org/details/cig_0430-Salt_Lake_City_History_Minute_-_Harry_Houdini",
+      "person": "Harry Houdini",
+      "start": 42.5,
+      "reason": "The footage shows historical exterior shots of a building (the Walker Center) and crowds in Salt Lake City corresponding to the narrated event, but Harry Houdini himself is not visible in the frames.",
+      "reviewed_at": 1798116335.38845
+    },
+    "294c4c3a5e4c7b74e92e9244": {
+      "kind": "segment_rejection",
+      "source_id": "archive:TheManFromBeyondHarryHoudini",
+      "source_url": "https://archive.org/details/TheManFromBeyondHarryHoudini",
+      "person": "Harry Houdini",
+      "start": 5.0,
+      "reason": "The sampled frames consist entirely of a static title card (\"The Man From Beyond\"), which does not feature Harry Houdini visibly or provide usable moving footage or historical context.",
+      "reviewed_at": 1798116351.130041
+    },
+    "d0140a5ba82b006ebb011661": {
+      "kind": "segment_rejection",
+      "source_id": "archive:cig_0430-Salt_Lake_City_History_Minute_-_Harry_Houdini",
+      "source_url": "https://archive.org/details/cig_0430-Salt_Lake_City_History_Minute_-_Harry_Houdini",
+      "person": "Harry Houdini",
+      "start": 5.0,
+      "reason": "The sampled frames show static photographs/portraits of Harry Houdini with a superimposed title graphic, making it a slideshow/photograph rather than genuine moving historical footage.",
+      "reviewed_at": 1798116365.5553691
+    },
+    "80c3e5cd1ea62813629b61ea": {
+      "kind": "segment_rejection",
+      "source_id": "archive:TheManFromBeyondHarryHoudini",
+      "source_url": "https://archive.org/details/TheManFromBeyondHarryHoudini",
+      "person": "Harry Houdini",
+      "start": 700.57,
+      "reason": "static frames/no detectable motion",
+      "reviewed_at": 1798116375.946087
+    },
+    "36197a9c4dbb75f7f401abb2": {
+      "kind": "segment_rejection",
+      "source_id": "archive:cig_0430-Salt_Lake_City_History_Minute_-_Harry_Houdini",
+      "source_url": "https://archive.org/details/cig_0430-Salt_Lake_City_History_Minute_-_Harry_Houdini",
+      "person": "Harry Houdini",
+      "start": 33.13,
+      "reason": "The clip shows historical crowds and static newspaper clippings about Harry Houdini, but does not contain moving archival footage of Houdini himself or directly actionable historical context.",
+      "reviewed_at": 1798116410.6831706
+    },
+    "59aee24a7d6c027fc7de55ca": {
+      "kind": "segment_rejection",
+      "source_id": "archive:BillieJeanKing_2015W",
+      "source_url": "https://archive.org/details/BillieJeanKing_2015W",
+      "person": "Billie Jean King",
+      "start": 5.0,
+      "reason": "The sampled frames consist entirely of TED intro graphics and title cards rather than usable biographical footage of Billie Jean King.",
+      "reviewed_at": 1798116566.0773635
+    },
+    "13f69cb847e7edb837261f4c": {
+      "kind": "segment_rejection",
+      "source_id": "archive:Billie_Jean_King_on_Building_a_Social_Movement_for_Access_to_Sport_at_the_2016_Project_Play_Summit",
+      "source_url": "https://archive.org/details/Billie_Jean_King_on_Building_a_Social_Movement_for_Access_to_Sport_at_the_2016_Project_Play_Summit",
+      "person": "Billie Jean King",
+      "start": 5.0,
+      "reason": "The sampled frames show a stage and presenter at the Project Play Summit, but the named subject (Billie Jean King) is not visible in any of the frames.",
+      "reviewed_at": 1798116581.1573415
+    },
+    "b1f8dfcf685f568fc98267db": {
+      "kind": "segment_rejection",
+      "source_id": "archive:Billie_Jean_King_on_Building_a_Social_Movement_for_Access_to_Sport_at_the_2016_Project_Play_Summit",
+      "source_url": "https://archive.org/details/Billie_Jean_King_on_Building_a_Social_Movement_for_Access_to_Sport_at_the_2016_Project_Play_Summit",
+      "person": "Billie Jean King",
+      "start": 89.18,
+      "reason": "The sampled frames feature a speaker identified as Lt. Gen. (Ret.) Mark Hertling, not the subject Billie Jean King. Therefore, the footage is not usable for a biography about Billie Jean King.",
+      "reviewed_at": 1798116589.9851878
+    },
+    "90c80676671356256c47778f": {
+      "kind": "segment_rejection",
+      "source_id": "archive:BillieJeanKing_2015W",
+      "source_url": "https://archive.org/details/BillieJeanKing_2015W",
+      "person": "Billie Jean King",
+      "start": 960.21,
+      "reason": "The video features Billie Jean King participating in a TED talk conversation, making her clearly visible in the initial frames, though the latter frames transition to a TED title card.",
+      "reviewed_at": 1798116772.4076757
     }
   }
 }

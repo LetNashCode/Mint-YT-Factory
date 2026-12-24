@@ -1,18 +1,5 @@
 [
   {
-    "format": "impossible_odds",
-    "person": "Chuck Yeager",
-    "premise": "A test pilot secretly strapped into an experimental rocket plane with two broken ribs to chase the sound barrier.",
-    "hook": "He fell off a horse two nights before the flight, broke two ribs, and used a broom handle to lock his cockpit door shut.",
-    "key_facts": [
-      "Broke two ribs during a horseback ride two nights before his supersonic flight on October 14, 1947.",
-      "Had flight engineer Jack Ridley fashion a severed broomstick handle so Yeager could reach and latch the Bell X-1's cabin hatch.",
-      "Piloted the Bell X-1, named 'Glamorous Glennis', after being air-dropped from a B-29 bomber over Muroc Dry Lake.",
-      "Reached Mach 1.06 at 43,000 feet, becoming the first pilot confirmed to exceed the speed of sound in level flight."
-    ],
-    "source": "gemini_original"
-  },
-  {
     "format": "strange_turning_point",
     "person": "Jacques Cousteau",
     "premise": "A devastating sports-car crash ended a young naval officer's aviation dreams and steered him into the deep sea.",
@@ -22,32 +9,6 @@
       "Suffered broken ribs and multiple arm fractures in a severe car accident on a mountain road in 1936.",
       "Began daily ocean swimming in the Mediterranean at Toulon to rehabilitate his paralyzed arm muscles.",
       "Co-invented the open-circuit underwater breathing apparatus (the Aqua-Lung) with Émile Gagnan in 1943."
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "strange_turning_point",
-    "person": "Harry Houdini",
-    "premise": "A struggling vaudeville card trickster abandoned conventional sleight of hand to specialize entirely in escaping handcuffs.",
-    "hook": "Ten years of failing as a stage magician vanished the day an agent told him to throw away his card decks and lock himself in chains.",
-    "key_facts": [
-      "Toured small dime museums and carnival sideshows for a decade performing traditional card tricks as 'The King of Cards.'",
-      "Met vaudeville impresario Martin Beck in 1899, who advised him to drop card magic and focus exclusively on escapes.",
-      "Issued open challenges to police forces across Europe to restrain him using local regulation handcuffs.",
-      "Achieved international fame through publicized jailbreaks and outdoor suspended straitjacket escapes recorded on newsreels."
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "one_decision",
-    "person": "Billie Jean King",
-    "premise": "Faced with stark prize-money disparities between male and female tennis players, a world-ranked champion accepted a televised winner-take-all challenge match.",
-    "hook": "She knew that losing to an outspoken former men's champion on live national television could set back women's professional sports by decades.",
-    "key_facts": [
-      "Led the 'Original 9' women players in 1970 to break away and form an independent professional tour.",
-      "Accepted a challenge match against 55-year-old former Wimbledon champion Bobby Riggs in 1973.",
-      "Defeated Riggs in straight sets (6-4, 6-3, 6-3) in front of an estimated 90 million television viewers worldwide.",
-      "Helped establish the Women's Tennis Association (WTA) and secure equal prize money at the US Open in 1973."
     ],
     "source": "gemini_original"
   },
@@ -65,19 +26,6 @@
     "source": "gemini_original"
   },
   {
-    "format": "impossible_odds",
-    "person": "Jesse Owens",
-    "premise": "An African American sprinter defies the racial propaganda of Nazi Germany to secure four historic Olympic gold medals.",
-    "hook": "He competed in front of a hostile stadium and destroyed an entire regime's theory of supremacy in just seven days.",
-    "key_facts": [
-      "Grandson of an enslaved person and son of an Alabama sharecropper",
-      "Set three world records and tied a fourth in 45 minutes at the 1935 Big Ten meet",
-      "Won four gold medals (100m, 200m, 4x100m, and long jump) at the 1936 Berlin Olympics",
-      "Used the same pair of running spikes hand-crafted by Adolf Dassler"
-    ],
-    "source": "gemini_original"
-  },
-  {
     "format": "one_decision",
     "person": "Roald Amundsen",
     "premise": "An explorer secretly reroutes his entire polar expedition to Antarctica after learning his original target has already been reached.",
@@ -87,6 +35,48 @@
       "Kept his change of destination secret from his financial backers and crew until reaching Madeira in 1910",
       "Established his base camp at the Bay of Whales, relying on expert dog-sledding teams",
       "Reached the South Pole on December 14, 1911, five weeks ahead of Robert Falcon Scott"
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "one_decision",
+    "person": "Homi J. Bhabha",
+    "premise": "While vacationing in India in 1939, a brilliant Cambridge physicist chose not to return to Europe, redirecting India's scientific trajectory.",
+    "hook": "A brief holiday in 1939 trapped him in India when World War II broke out—and he chose to stay and build a nation's scientific future.",
+    "key_facts": [
+      "Conducted pioneering cosmic ray research alongside Niels Bohr and Wolfgang Pauli in Europe during the 1930s.",
+      "Was visiting India on holiday when World War II began in September 1939.",
+      "Decided to accept a newly created readership position at the Indian Institute of Science in Bangalore instead of returning to Cambridge.",
+      "Persuaded the Sir Dorabji Tata Trust to help establish the Tata Institute of Fundamental Research (TIFR) in 1945.",
+      "Established the Atomic Energy Commission of India in 1948 and spearheaded the Trombay nuclear center."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "one_decision",
+    "person": "Amelia Earhart",
+    "premise": "Given an offer to be a mere passenger on a transatlantic flight, an ambitious pilot took the risk and used the platform to break records herself.",
+    "hook": "In 1928, she was offered a flight ticket across the Atlantic—with the humiliating condition that she touch none of the controls.",
+    "key_facts": [
+      "Took her first airplane ride in Long Beach, California, in 1920 and purchased a yellow Kinner Airstream biplane in 1921.",
+      "Accepted an invitation in 1928 to accompany pilot Wilmer Stultz and mechanic Louis Gordon across the Atlantic as flight log keeper.",
+      "Referred to herself frankly as 'a sack of potatoes' after the 1928 flight due to her lack of cockpit time.",
+      "Decided in 1932 to make the solo crossing herself, flying a red Lockheed Vega 5B from Newfoundland to Northern Ireland.",
+      "Became the first woman to fly solo nonstop across the Atlantic Ocean in May 1932."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "one_decision",
+    "person": "Garry Kasparov",
+    "premise": "The reigning world chess champion agreed to a 1997 rematch against an upgraded supercomputer, marking a pivotal moment in human-machine rivalry.",
+    "hook": "Game two of their rematch featured a subtle positional move so uncharacteristic of computers that the champion suspected human intervention.",
+    "key_facts": [
+      "Became the youngest undisputed World Chess Champion in history in 1985 at age 22 by defeating Anatoly Karpov.",
+      "Defeated IBM's Deep Blue in Philadelphia in 1996 with a 4-2 scoreline despite losing the opening game.",
+      "Agreed to a high-stakes, televised six-game rematch in New York City in May 1997 against an upgraded Deep Blue machine.",
+      "Deep Blue calculated up to 200 million chess positions per second using specialized hardware accelerators.",
+      "Lost game six in just 19 moves, resulting in the first match defeat of a reigning world chess champion by a computer."
     ],
     "source": "gemini_original"
   }

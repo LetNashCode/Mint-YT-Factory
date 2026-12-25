@@ -4992,8 +4992,8 @@
       "source_url": "https://archive.org/details/cg_0740-Mountain_Biking_at_Amelia_Earhart_Park",
       "person": "Amelia Earhart",
       "start": 0.7,
-      "reason": "The video footage is from a modern promotional clip about mountain biking at Amelia Earhart Park (named after the aviation pioneer), completely unrelated to the life, history, or biography of Amelia Earhart herself.",
-      "reviewed_at": 1792141061.4071064
+      "reason": "The video shows modern mountain bikers at Amelia Earhart Park, which shares a name with the historical aviation figure but has no connection to Amelia Earhart's life or history.",
+      "reviewed_at": 1798201320.9664702
     },
     "392b92896a5c19f6cfacbfa2": {
       "kind": "segment_rejection",
@@ -6000,8 +6000,8 @@
       "source_url": "https://archive.org/details/lAuHWL4U8jv7b6h7wprCTfYWIoCQnH",
       "person": "Amelia Earhart",
       "start": 92.71,
-      "reason": "The footage shows archival newsreel coverage of flooding in London in 1937, which has no concrete or defensible historical connection to the life or biography of Amelia Earhart.",
-      "reviewed_at": 1792231167.6908402
+      "reason": "The footage shows archival newsreel coverage of floods in London and the US in 1937, which has no connection to Amelia Earhart's biography.",
+      "reviewed_at": 1798201287.6974804
     },
     "300ea1c74bb4aa37e9ba1e97": {
       "kind": "segment_rejection",
@@ -6009,8 +6009,8 @@
       "source_url": "https://archive.org/details/lAuHWL4U8jv7b6h7wprCTfYWIoCQnH",
       "person": "Amelia Earhart",
       "start": 136.56,
-      "reason": "The footage shows general newsreel content from 1937 about floods and historical events, but has no connection to Amelia Earhart.",
-      "reviewed_at": 1792231173.9428208
+      "reason": "The video segment shows general historical newsreel footage of floods and rescues in 1937, but Amelia Earhart is not visible, and there is no concrete or defensible connection between these flood events and the biography of Amelia Earhart.",
+      "reviewed_at": 1798201293.5879383
     },
     "32538881f938cb1888bc20f9": {
       "kind": "segment_rejection",
@@ -6018,8 +6018,8 @@
       "source_url": "https://archive.org/details/42424-europes-powder-keg-vwr",
       "person": "Amelia Earhart",
       "start": 92.71,
-      "reason": "The footage shows archival newsreel coverage of floods in London from 1937, which has no connection to Amelia Earhart's biography beyond being in the same general compilation newsreel.",
-      "reviewed_at": 1792231183.2179472
+      "reason": "The video segment shows archival footage of flooded streets in London, which has no connection to Amelia Earhart's biography or events.",
+      "reviewed_at": 1798201299.81297
     },
     "ac76a10a9f7ad71cefa1b32f": {
       "kind": "segment_rejection",
@@ -6027,8 +6027,8 @@
       "source_url": "https://archive.org/details/42424-europes-powder-keg-vwr",
       "person": "Amelia Earhart",
       "start": 136.56,
-      "reason": "The footage shows general archival newsreel content about floods and rescue efforts in 1937, with no appearance of Amelia Earhart or any direct connection to her biography.",
-      "reviewed_at": 1792231189.2622845
+      "reason": "The footage shows archival newsreel clips of floods, rescue boats, and cars in the US, but Amelia Earhart is not visible and there is no concrete connection to her biography beyond her name appearing in the video title/metadata.",
+      "reviewed_at": 1798201305.9984999
     },
     "475a2a8921d55129b7940849": {
       "kind": "segment_rejection",
@@ -11569,8 +11569,8 @@
       "source_url": "https://archive.org/details/Mayor_Michael_S._Yenni_welcomes_WWII_veterans_at_the_Louis_Armstrong_International_Airport",
       "person": "Louis Armstrong",
       "start": 85.84,
-      "reason": "The footage shows a modern political event at the Louis Armstrong International Airport featuring Mayor Michael S. Yenni, not Louis Armstrong himself.",
-      "reviewed_at": 1793659951.3412824
+      "reason": "The video shows modern archival footage of Mayor Michael S. Yenni speaking at the Louis Armstrong International Airport, not Louis Armstrong himself.",
+      "reviewed_at": 1798200600.3951592
     },
     "f99f99165f7a9752b9d2ca94": {
       "kind": "segment_rejection",
@@ -11578,8 +11578,8 @@
       "source_url": "https://archive.org/details/Mayor_Michael_S._Yenni_welcomes_WWII_veterans_at_the_Louis_Armstrong_International_Airport",
       "person": "Louis Armstrong",
       "start": 112.79,
-      "reason": "The video shows modern archival footage of Mayor Michael S. Yenni welcoming WWII veterans at the Louis Armstrong International Airport in 2015. It does not feature Louis Armstrong, who died in 1971, and has no biographical connection to his life.",
-      "reviewed_at": 1793659959.5188248
+      "reason": "The video footage shows Mayor Michael S. Yenni welcoming WWII veterans at the Louis Armstrong International Airport in 2015, which has no connection to Louis Armstrong himself beyond the airport name.",
+      "reviewed_at": 1798200605.2054665
     },
     "e75a19c77c6846f6254e4f21": {
       "kind": "segment_rejection",
@@ -13415,8 +13415,8 @@
       "source_url": "https://archive.org/details/Opera_s_Influence_on_Louis_Armstrong",
       "person": "Louis Armstrong",
       "start": 92.77,
-      "reason": "The video features Jon Batiste playing a melodica, whereas the narration is about Louis Armstrong. Since Louis Armstrong is not visible and the footage depicts a different contemporary musician rather than historical context related to Armstrong, the segment is unusable.",
-      "reviewed_at": 1794658650.9235492
+      "reason": "The video features Jon Batiste performing at the Aspen Ideas Festival, but the subject of the biography is Louis Armstrong. Therefore, the footage does not depict the named person and is not usable.",
+      "reviewed_at": 1798200585.45638
     },
     "e9543f5342c72ff8ffc2263c": {
       "kind": "segment_rejection",
@@ -13424,8 +13424,8 @@
       "source_url": "https://archive.org/details/Opera_s_Influence_on_Louis_Armstrong",
       "person": "Louis Armstrong",
       "start": 112.27,
-      "reason": "The footage shows Jon Batiste performing at the Aspen Ideas Festival, not Louis Armstrong.",
-      "reviewed_at": 1794658657.1763241
+      "reason": "The footage shows musician Jon Batiste performing in 2014, but the subject of the biography is Louis Armstrong. Therefore, the person visible is incorrect and the segment is irrelevant.",
+      "reviewed_at": 1798200592.0991566
     },
     "5e342fc55a24b69034ed6505": {
       "kind": "segment_rejection",
@@ -13487,8 +13487,8 @@
       "source_url": "https://archive.org/details/amelia.-earhart.-docu.-final",
       "person": "Amelia Earhart",
       "start": 192.56,
-      "reason": "The footage shows modern students recording a podcast or youth media project in a studio, not Amelia Earhart or genuine historical context related to her life.",
-      "reviewed_at": 1794658886.8386993
+      "reason": "The video segment shows modern students recording a podcast about Amelia Earhart, but Amelia Earhart herself is not visible in any frame, and modern student podcast footage does not depict the historical context of Amelia Earhart's life.",
+      "reviewed_at": 1798201265.4077177
     },
     "4fc859dfbbdf3690fe053052": {
       "kind": "segment_rejection",
@@ -13496,8 +13496,8 @@
       "source_url": "https://archive.org/details/amelia.-earhart.-docu.-final",
       "person": "Amelia Earhart",
       "start": 272.95,
-      "reason": "The footage shows contemporary students/podcasters in a studio setting discussing Amelia Earhart, not Amelia Earhart herself or genuine historical context depicting her life.",
-      "reviewed_at": 1794658894.3860815
+      "reason": "The video segment shows modern students recording a podcast/discussion about Amelia Earhart, but Amelia Earhart herself is not visible, and the modern studio discussion does not constitute direct historical context or archival footage of the subject.",
+      "reviewed_at": 1798201270.882784
     },
     "4bfa9c793860b6019ac1d593": {
       "kind": "segment_rejection",
@@ -18869,6 +18869,177 @@
       "start": 591.23,
       "reason": "The frames show a static photograph of a Life magazine cover featuring Audie Murphy, which violates the rule against using static photographs.",
       "reviewed_at": 1798134194.480323
+    },
+    "516ce65b5e8a4ef3657070ee": {
+      "kind": "segment_rejection",
+      "source_id": "archive:the-right-stuff-credents-justitiam-amv",
+      "source_url": "https://archive.org/details/the-right-stuff-credents-justitiam-amv",
+      "person": "Chuck Yeager",
+      "start": 69.0,
+      "reason": "The clip consists of fictional movie footage ('The Right Stuff') and random sky shots, featuring a dramatized pilot wearing an oxygen mask where Chuck Yeager's face is obscured. It lacks clear identification of the named subject and real historical archival footage.",
+      "reviewed_at": 1798200357.8184981
+    },
+    "24512b1f9c0f56c24ddcdd3e": {
+      "kind": "segment_rejection",
+      "source_id": "archive:the-right-stuff-credents-justitiam-amv",
+      "source_url": "https://archive.org/details/the-right-stuff-credents-justitiam-amv",
+      "person": "Chuck Yeager",
+      "start": 101.0,
+      "reason": "The footage is from a dramatic feature film (The Right Stuff) rather than archival documentary footage of the actual Chuck Yeager, making it dramatized re-enactment imagery rather than genuine historical footage.",
+      "reviewed_at": 1798200375.1466997
+    },
+    "4124a5f7a3faff5cdcd541c0": {
+      "kind": "segment_rejection",
+      "source_id": "archive:the-right-stuff-credents-justitiam-amv",
+      "source_url": "https://archive.org/details/the-right-stuff-credents-justitiam-amv",
+      "person": "Chuck Yeager",
+      "start": 133.0,
+      "reason": "The clip consists of cinematic/dramatized footage from a movie ('The Right Stuff'), showing abstract sky shots, a pilot in a helmet and goggles where the face is obscured, landscape shots, and framed photographs rather than clear identity footage of Chuck Yeager himself in motion.",
+      "reviewed_at": 1798200389.4343326
+    },
+    "93fca8a3d39e8d6263ffd41f": {
+      "kind": "segment_rejection",
+      "source_id": "archive:hctv23va-HCTV_Celebrates_Black_History_Month_-_Jesse_Owens",
+      "source_url": "https://archive.org/details/hctv23va-HCTV_Celebrates_Black_History_Month_-_Jesse_Owens",
+      "person": "Jesse Owens",
+      "start": 4.93,
+      "reason": "The clip features public access television hosts discussing Jesse Owens with archival footage overlaid, but the footage transitions into a static photograph inserted into the studio background, failing to provide usable moving archival footage of the subject for the full segment.",
+      "reviewed_at": 1798200872.6460114
+    },
+    "1cfa9573badffceed3986373": {
+      "kind": "segment_rejection",
+      "source_id": "archive:transcript-helen-keller-speech-at-the-afb-cornerstone-ceremony",
+      "source_url": "https://archive.org/details/transcript-helen-keller-speech-at-the-afb-cornerstone-ceremony",
+      "person": "Helen Keller",
+      "start": 13.92,
+      "reason": "The video shows a 3D digital rendering or model of a time capsule box on a black background rather than actual historical archival footage of Helen Keller or the event.",
+      "reviewed_at": 1798200980.7391057
+    },
+    "a5dce2c15a4ac6fb396e6399": {
+      "kind": "segment_rejection",
+      "source_id": "archive:transcript-helen-keller-speech-at-the-afb-cornerstone-ceremony",
+      "source_url": "https://archive.org/details/transcript-helen-keller-speech-at-the-afb-cornerstone-ceremony",
+      "person": "Helen Keller",
+      "start": 1.49,
+      "reason": "The video shows actual archival footage of the AFB cornerstone / time capsule ceremony from 1934 relevant to Helen Keller's life, but Helen Keller herself is not visible in the sampled frames.",
+      "reviewed_at": 1798200996.1427963
+    },
+    "c04022d8c0badf5ed1faac03": {
+      "kind": "segment_rejection",
+      "source_id": "archive:ttval-Helen_Keller_Unveiled_-_TROY_TrojanVision_News",
+      "source_url": "https://archive.org/details/ttval-Helen_Keller_Unveiled_-_TROY_TrojanVision_News",
+      "person": "Helen Keller",
+      "start": 42.51,
+      "reason": "The footage shows modern dancers and an interview with a choreographer at a university event in 2016, not Helen Keller herself. Helen Keller is not visible in any frame.",
+      "reviewed_at": 1798201005.0915682
+    },
+    "373fa7e121fecf987e013e4b": {
+      "kind": "segment_rejection",
+      "source_id": "archive:ttval-Helen_Keller_Unveiled_-_TROY_TrojanVision_News",
+      "source_url": "https://archive.org/details/ttval-Helen_Keller_Unveiled_-_TROY_TrojanVision_News",
+      "person": "Helen Keller",
+      "start": 61.27,
+      "reason": "The footage shows a contemporary dance performance and interview about Helen Keller, not Helen Keller herself. The person visible is a modern performer (Brooke Whigham), so this does not depict the historical subject.",
+      "reviewed_at": 1798201015.1431816
+    },
+    "850c715833e18ddfa5942f99": {
+      "kind": "segment_rejection",
+      "source_id": "archive:ttval-Helen_Keller_Lecture_-_TROY_TrojanVision_News",
+      "source_url": "https://archive.org/details/ttval-Helen_Keller_Lecture_-_TROY_TrojanVision_News",
+      "person": "Helen Keller",
+      "start": 59.39,
+      "reason": "The video shows an interview about the Helen Keller Lecture at Troy University, but Helen Keller passed away in 1968 and is not the person visible in the footage. Therefore, the footage does not depict Helen Keller.",
+      "reviewed_at": 1798201022.1738715
+    },
+    "4c8ed8252e4768241d554294": {
+      "kind": "segment_rejection",
+      "source_id": "archive:ttval-Helen_Keller_Lecture_-_TROY_TrojanVision_News",
+      "source_url": "https://archive.org/details/ttval-Helen_Keller_Lecture_-_TROY_TrojanVision_News",
+      "person": "Helen Keller",
+      "start": 86.58,
+      "reason": "The video segment shows an unidentified man speaking in an interview setting related to a university lecture event, but Helen Keller (who passed away in 1968) is not visible in any of the frames.",
+      "reviewed_at": 1798201028.6094837
+    },
+    "8339c9335dceb1b57757cc5d": {
+      "kind": "segment_rejection",
+      "source_id": "archive:ttval-Lulu_Gribbin_headlines_Helen_Keller_Lecture_Series_-_TROY_TrojanVision_News",
+      "source_url": "https://archive.org/details/ttval-Lulu_Gribbin_headlines_Helen_Keller_Lecture_Series_-_TROY_TrojanVision_News",
+      "person": "Helen Keller",
+      "start": 44.02,
+      "reason": "The video footage shows modern news coverage of a contemporary lecture series about Helen Keller, featuring modern speakers such as Lulu Gribbin, not historical footage or a depiction of Helen Keller herself.",
+      "reviewed_at": 1798201036.6894784
+    },
+    "2a03ad64aa9e19f126c5bc7f": {
+      "kind": "segment_rejection",
+      "source_id": "archive:ttval-Lulu_Gribbin_headlines_Helen_Keller_Lecture_Series_-_TROY_TrojanVision_News",
+      "source_url": "https://archive.org/details/ttval-Lulu_Gribbin_headlines_Helen_Keller_Lecture_Series_-_TROY_TrojanVision_News",
+      "person": "Helen Keller",
+      "start": 63.52,
+      "reason": "The video segment shows modern news footage from a contemporary lecture series at Troy University featuring modern speakers and an Alabama shark attack survivor. It does not depict Helen Keller nor genuine historical context related to her life, making it completely irrelevant and unusable for a biography about Helen Keller.",
+      "reviewed_at": 1798201045.3328087
+    },
+    "39ceb1f581d88e00a38f4383": {
+      "kind": "segment_rejection",
+      "source_id": "archive:htvtx-Women_s_History_-_Helen_Keller",
+      "source_url": "https://archive.org/details/htvtx-Women_s_History_-_Helen_Keller",
+      "person": "Helen Keller",
+      "start": 0.68,
+      "reason": "The segment consists of static title cards and a static photograph used in a slideshow presentation, lacking real moving footage or valid archival video context.",
+      "reviewed_at": 1798201053.1601462
+    },
+    "fa0252c8871bdf42012d99a0": {
+      "kind": "segment_rejection",
+      "source_id": "archive:wtvlca-Hal_Women_s_History_Helen_Keller",
+      "source_url": "https://archive.org/details/wtvlca-Hal_Women_s_History_Helen_Keller",
+      "person": "Helen Keller",
+      "start": 25.77,
+      "reason": "The sampled frames consist entirely of static photographs rather than moving film footage, violating the core requirement for real video footage.",
+      "reviewed_at": 1798201064.9136927
+    },
+    "3bdbb58f9f9c3441312c7d31": {
+      "kind": "segment_rejection",
+      "source_id": "archive:wtvlca-Hal_Women_s_History_Helen_Keller",
+      "source_url": "https://archive.org/details/wtvlca-Hal_Women_s_History_Helen_Keller",
+      "person": "Helen Keller",
+      "start": 4.78,
+      "reason": "The segment consists of static photographs and digital slideshow title cards rather than genuine moving archival footage.",
+      "reviewed_at": 1798201080.8688524
+    },
+    "51727dda4af34857fb6e80bf": {
+      "kind": "segment_rejection",
+      "source_id": "archive:dli.MoI.films.007991",
+      "source_url": "https://archive.org/details/dli.MoI.films.007991",
+      "person": "Vikram Sarabhai",
+      "start": 2150.37,
+      "reason": "The footage shows archival scenes of technicians working on satellite or radar hardware and large radar dishes, representing Vikram Sarabhai's work in space research and physics, though Vikram Sarabhai himself is not clearly identifiable in the sampled frames.",
+      "reviewed_at": 1798201157.0175931
+    },
+    "39a8582b154ccd2bbd2e81b1": {
+      "kind": "segment_rejection",
+      "source_id": "archive:dli.MoI.films.007991",
+      "source_url": "https://archive.org/details/dli.MoI.films.007991",
+      "person": "Vikram Sarabhai",
+      "start": 2345.41,
+      "reason": "The footage shows archival space/satellite equipment and a memorial title card, but Vikram Sarabhai himself is not clearly visible in any of the sampled frames.",
+      "reviewed_at": 1798201165.6062505
+    },
+    "fe4804d0580dd01fd9a45bdd": {
+      "kind": "segment_rejection",
+      "source_id": "commons:83398160",
+      "source_url": "https://commons.wikimedia.org/wiki/File:En.Wikipedia-VideoWiki-Vikram_Sarabhai.webm",
+      "person": "Vikram Sarabhai",
+      "start": 156.7,
+      "reason": "The sampled frames consist of static photographs (a medal and a portrait of Vikram Sarabhai with Mrinalini Sarabhai), which violates the requirement for real moving footage and rejects slideshows/static photographs.",
+      "reviewed_at": 1798201177.8330376
+    },
+    "9c2aeccfd411c97ea8452f76": {
+      "kind": "segment_rejection",
+      "source_id": "commons:83398160",
+      "source_url": "https://commons.wikimedia.org/wiki/File:En.Wikipedia-VideoWiki-Vikram_Sarabhai.webm",
+      "person": "Vikram Sarabhai",
+      "start": 170.49,
+      "reason": "The frames show generic outdoor architecture and trees which do not clearly relate to Vikram Sarabhai, and the person shown in the first few frames is not Vikram Sarabhai.",
+      "reviewed_at": 1798201182.338727
     }
   }
 }

@@ -1,19 +1,6 @@
 [
   {
     "format": "one_decision",
-    "person": "Satyajit Ray",
-    "premise": "A commercial graphic designer on a temporary assignment in London sees one foreign film and decides to risk everything on independent cinema.",
-    "hook": "He stepped into a London cinema as an advertising visualizer and walked out determined to make India's most celebrated film.",
-    "key_facts": [
-      "Worked as a commercial artist at the British advertising agency D.J. Keymer",
-      "Watched Vittorio De Sica's Bicycle Thieves in London in 1950",
-      "Pawned his personal life insurance policies and his wife's jewelry to finance Pather Panchali",
-      "Won the Best Human Document award at the 1956 Cannes Film Festival"
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "one_decision",
     "person": "Roald Amundsen",
     "premise": "An explorer secretly reroutes his entire polar expedition to Antarctica after learning his original target has already been reached.",
     "hook": "He set sail with his crew believing they were bound for the Arctic, until he opened the secret orders at sea.",
@@ -41,20 +28,6 @@
   },
   {
     "format": "one_decision",
-    "person": "Amelia Earhart",
-    "premise": "Given an offer to be a mere passenger on a transatlantic flight, an ambitious pilot took the risk and used the platform to break records herself.",
-    "hook": "In 1928, she was offered a flight ticket across the Atlantic—with the humiliating condition that she touch none of the controls.",
-    "key_facts": [
-      "Took her first airplane ride in Long Beach, California, in 1920 and purchased a yellow Kinner Airstream biplane in 1921.",
-      "Accepted an invitation in 1928 to accompany pilot Wilmer Stultz and mechanic Louis Gordon across the Atlantic as flight log keeper.",
-      "Referred to herself frankly as 'a sack of potatoes' after the 1928 flight due to her lack of cockpit time.",
-      "Decided in 1932 to make the solo crossing herself, flying a red Lockheed Vega 5B from Newfoundland to Northern Ireland.",
-      "Became the first woman to fly solo nonstop across the Atlantic Ocean in May 1932."
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "one_decision",
     "person": "Garry Kasparov",
     "premise": "The reigning world chess champion agreed to a 1997 rematch against an upgraded supercomputer, marking a pivotal moment in human-machine rivalry.",
     "hook": "Game two of their rematch featured a subtle positional move so uncharacteristic of computers that the champion suspected human intervention.",
@@ -64,45 +37,6 @@
       "Agreed to a high-stakes, televised six-game rematch in New York City in May 1997 against an upgraded Deep Blue machine.",
       "Deep Blue calculated up to 200 million chess positions per second using specialized hardware accelerators.",
       "Lost game six in just 19 moves, resulting in the first match defeat of a reigning world chess champion by a computer."
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "rise_from_nothing",
-    "person": "Milkha Singh",
-    "premise": "Orphaned during the Partition of India, a young man enlisted in the army, discovered running during recruit training, and became the nation's most celebrated track athlete.",
-    "hook": "Before he was known as the 'Flying Sikh', he ran barefoot along train tracks just to survive.",
-    "key_facts": [
-      "Lost both parents during the violence of Partition in 1947",
-      "Introduced to organized athletics after joining the Indian Army's Electrical Mechanical Engineers in 1951",
-      "Won India's first individual Commonwealth Games gold medal in the 440 yards in 1958",
-      "Finished fourth in the 400m final at the 1960 Rome Olympics, setting an Indian national record"
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "impossible_odds",
-    "person": "Jesse Owens",
-    "premise": "A sharecropper's son traveled to the 1936 Berlin Games under hostile racial ideology and dismantled the host nation's propaganda with four Olympic gold medals.",
-    "hook": "Facing intense hostile propaganda inside a stadium built to project Aryan supremacy, he silenced 100,000 spectators on the track.",
-    "key_facts": [
-      "Grandson of an enslaved person, born in Oakville, Alabama",
-      "Set three world records and tied a fourth within 45 minutes at the 1935 Big Ten meet",
-      "Won four gold medals (100m, 200m, 4x100m relay, long jump) at the 1936 Berlin Olympics",
-      "Received friendly advice on his takeoff mark from German competitor Luz Long during the long jump final"
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "rise_from_nothing",
-    "person": "Louis Armstrong",
-    "premise": "Arrested as an impoverished child in New Orleans and sent to a reform school, a young boy picked up a cornet and redefined American music.",
-    "hook": "A boy who spent New Year's Eve in a detention home transformed his brass horn into the universal sound of jazz.",
-    "key_facts": [
-      "Grew up in extreme poverty in an area of New Orleans nicknamed 'the Battlefield'",
-      "Learned the cornet at the Colored Waif's Home after firing a blank cartridge into the air at age 11",
-      "Joined King Oliver's Creole Jazz Band in Chicago in 1922",
-      "Revolutionized ensemble jazz by making the improvised solo its central focus"
     ],
     "source": "gemini_original"
   },
@@ -120,45 +54,6 @@
     "source": "gemini_original"
   },
   {
-    "format": "one_decision",
-    "person": "Chuck Yeager",
-    "premise": "Two days before an attempt to break the sound barrier, an experimental test pilot broke two ribs in a horseback fall and flew the mission in secret agony.",
-    "hook": "With two broken ribs and a broom handle taped to his hand to latch the cockpit door, he flew straight at the sound barrier.",
-    "key_facts": [
-      "World War II fighter ace who shot down five German planes in a single day",
-      "Broke two ribs during a nighttime fall from a horse shortly before his test flight",
-      "Used a severed broom handle to gain enough leverage to close the X-1 hatch",
-      "Became the first human confirmed to exceed the speed of sound in level flight on October 14, 1947"
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "impossible_odds",
-    "person": "Ramanathan Krishnan",
-    "premise": "Equipped with tactical touch and precise groundstrokes rather than overwhelming power, an Indian amateur repeatedly reached the final four at Wimbledon.",
-    "hook": "In an era dominated by powerhouse servers, his 'touch tennis' outwitted the world's best on grass.",
-    "key_facts": [
-      "Became the first Asian player to win the Wimbledon Junior Championship in 1954",
-      "Reached the men's singles semifinals at Wimbledon in consecutive years, 1960 and 1961",
-      "Relied on touch, anticipation, and angled groundstrokes rather than heavy topspin or pace",
-      "Led the Indian Davis Cup team to the Challenge Round final in 1966"
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "rise_from_nothing",
-    "person": "A.P.J. Abdul Kalam",
-    "premise": "A boy who distributed morning newspapers in a coastal temple town became the chief architect of his nation's satellite and missile programs.",
-    "hook": "He sold newspapers to pay his school fees—then grew up to launch his country's first satellite into space.",
-    "key_facts": [
-      "Raised in Rameswaram, Tamil Nadu, where his father was a local boat owner",
-      "Served as Project Director for India's first Satellite Launch Vehicle (SLV-III) at ISRO",
-      "Directed the Integrated Guided Missile Development Programme at DRDO",
-      "Served as the 11th President of India from 2002 to 2007"
-    ],
-    "source": "gemini_original"
-  },
-  {
     "format": "strange_turning_point",
     "person": "Jacques Cousteau",
     "premise": "A catastrophic automobile accident ended a young French naval aviator's flying dreams and pushed him to rehabilitate in the Mediterranean waters.",
@@ -172,19 +67,6 @@
     "source": "gemini_original"
   },
   {
-    "format": "impossible_odds",
-    "person": "Kapil Dev",
-    "premise": "Leading a 66-to-1 underdog team that had won only one World Cup match in history, a 24-year-old captain sparked a sports revolution.",
-    "hook": "With his team collapsing at 17 runs for 5 wickets on an untelevised ground, one man swung his bat to alter sports history.",
-    "key_facts": [
-      "Named Indian cricket captain at age 24 ahead of the 1983 Cricket World Cup",
-      "Scored 175 not out against Zimbabwe after India collapsed to 17/5 at Tunbridge Wells",
-      "Took the match-winning backward-running catch to dismiss Viv Richards in the final",
-      "Captained India to defeat the two-time reigning champion West Indies at Lord's"
-    ],
-    "source": "gemini_original"
-  },
-  {
     "format": "before_they_were_famous",
     "person": "Dev Anand",
     "premise": "A clerk earning 65 rupees a month in a military censor's office navigated the chaotic streets of Bombay to chase his cinema ambitions.",
@@ -194,32 +76,6 @@
       "Worked as a clerk at the military censor's office in Mumbai's Churchgate area",
       "Secured his acting breakthrough in Prabhat Films' 'Hum Ek Hain' in 1946",
       "Co-founded Navketan Films in 1949, remaining a prolific filmmaker for over six decades"
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "one_decision",
-    "person": "Vikram Sarabhai",
-    "premise": "A visionary physicist convinced a newly independent nation that an ambitious space program was not a luxury, but a necessity for social development.",
-    "hook": "When asked why a developing country needed rockets, he set up a launch pad in a small church by a fishing beach.",
-    "key_facts": [
-      "Completed doctoral research on cosmic rays under Nobel laureate C.V. Raman",
-      "Persuaded Prime Minister Nehru to establish the Indian National Committee for Space Research in 1962",
-      "Launched India's first sounding rocket from Thumba Equatorial Rocket Launching Station, housed in a local church in 1963",
-      "Conceptualized the Satellite Instructional Television Experiment (SITE) to broadcast educational programs to rural villages"
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "impossible_odds",
-    "person": "Helen Keller",
-    "premise": "Left deaf and blind by an infant illness, a young girl broke through total isolation to learn speech, graduate college, and tour the globe as an author.",
-    "hook": "Cut off from sight and sound before age two, she learned the connection between human thought and the rush of cold water across her palm.",
-    "key_facts": [
-      "Lost both sight and hearing at 19 months following an acute febrile illness",
-      "Connected the physical spelling of 'w-a-t-e-r' on her hand with cool pump water in April 1887",
-      "Graduated cum laude from Radcliffe College of Harvard University in 1904",
-      "Published twelve books and delivered international lectures demonstrated in early sound newsreels"
     ],
     "source": "gemini_original"
   }

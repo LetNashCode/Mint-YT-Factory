@@ -19,130 +19,6 @@
         "identity_score": 13.0,
         "archival_signal": 0
       },
-      "start": 638.07,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The footage shows Desmond Doss clearly in archival interview/documentary video (frames 1-2) alongside footage of the Medal of Honor he received, directly supporting the biographical narration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "761c92deecf2d637a640563b05b64cb5569cc2c4ba6cc8330e36e9217ef01eaa",
-      "reviewed_at": 1793559912.8248847
-    },
-    {
-      "person": "Desmond Doss",
-      "source": {
-        "id": "archive:Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998/Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998.mp4",
-        "source_url": "https://archive.org/details/Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998",
-        "title": "Unlikely Hero, The Story of Desmond Doss and the Medal of Honor, November 1998",
-        "description": "Desmond Thomas Doss (February 7, 1919 – March 23, 2006)[1] was a United States Army corporal who served as a combat medic with an infantry company in World War II. Due to his religious beliefs, he refused to carry a weapon. He was twice awarded the Bronze Star Medal for actions on Guam and in the Philippines. Doss further distinguished himself in the Battle of Okinawa by saving an estimated 75 men,[a] acting on his own, becoming the first of only three conscientious objectors to receive the Medal of Honor for this and other actions, the others being Thomas W. Bennett and Joseph G. LaPointe Jr., who were posthumously awarded the Medal of Honor during the Vietnam War. His life has been the subject of books, the 2004 documentary The Conscientious Objector, and the 2016 Oscar-winning film Hacksaw Ridge, in which he was portrayed by Andrew Garfield. ['Montana', 'Missoula', 'Missoula Community Access Television', 'MCAT', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2025']",
-        "creator": "Missoula Community Access Television",
-        "license": "",
-        "subject": "['Montana', 'Missoula', 'Missoula Community Access Television', 'MCAT', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2025']",
-        "runtime": "01:08:49",
-        "direct_subject": true,
-        "duration_hint": 4128.928929,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 954.6,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video features archival interview footage of Desmond Doss himself seated on a couch with an interviewer, providing genuine biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "fdc31d38dc1c5ebeeb015b8aff3984b1853ad8a564d3f5445969a089d26b64e1",
-      "reviewed_at": 1793559959.72328
-    },
-    {
-      "person": "Desmond Doss",
-      "source": {
-        "id": "archive:Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998/Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998.mp4",
-        "source_url": "https://archive.org/details/Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998",
-        "title": "Unlikely Hero, The Story of Desmond Doss and the Medal of Honor, November 1998",
-        "description": "Desmond Thomas Doss (February 7, 1919 – March 23, 2006)[1] was a United States Army corporal who served as a combat medic with an infantry company in World War II. Due to his religious beliefs, he refused to carry a weapon. He was twice awarded the Bronze Star Medal for actions on Guam and in the Philippines. Doss further distinguished himself in the Battle of Okinawa by saving an estimated 75 men,[a] acting on his own, becoming the first of only three conscientious objectors to receive the Medal of Honor for this and other actions, the others being Thomas W. Bennett and Joseph G. LaPointe Jr., who were posthumously awarded the Medal of Honor during the Vietnam War. His life has been the subject of books, the 2004 documentary The Conscientious Objector, and the 2016 Oscar-winning film Hacksaw Ridge, in which he was portrayed by Andrew Garfield. ['Montana', 'Missoula', 'Missoula Community Access Television', 'MCAT', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2025']",
-        "creator": "Missoula Community Access Television",
-        "license": "",
-        "subject": "['Montana', 'Missoula', 'Missoula Community Access Television', 'MCAT', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2025']",
-        "runtime": "01:08:49",
-        "direct_subject": true,
-        "duration_hint": 4128.928929,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 1271.13,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The segment features genuine archival video of Desmond Doss (seated in the center wearing a jacket and medal) participating in an interview, making it valid biographical illustration footage.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "52a73439d37300fd1700721429574988ecf229851b285da8cf20a123b2ce8cba",
-      "reviewed_at": 1793560002.9485946
-    },
-    {
-      "person": "Desmond Doss",
-      "source": {
-        "id": "archive:Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998/Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998.mp4",
-        "source_url": "https://archive.org/details/Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998",
-        "title": "Unlikely Hero, The Story of Desmond Doss and the Medal of Honor, November 1998",
-        "description": "Desmond Thomas Doss (February 7, 1919 – March 23, 2006)[1] was a United States Army corporal who served as a combat medic with an infantry company in World War II. Due to his religious beliefs, he refused to carry a weapon. He was twice awarded the Bronze Star Medal for actions on Guam and in the Philippines. Doss further distinguished himself in the Battle of Okinawa by saving an estimated 75 men,[a] acting on his own, becoming the first of only three conscientious objectors to receive the Medal of Honor for this and other actions, the others being Thomas W. Bennett and Joseph G. LaPointe Jr., who were posthumously awarded the Medal of Honor during the Vietnam War. His life has been the subject of books, the 2004 documentary The Conscientious Objector, and the 2016 Oscar-winning film Hacksaw Ridge, in which he was portrayed by Andrew Garfield. ['Montana', 'Missoula', 'Missoula Community Access Television', 'MCAT', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2025']",
-        "creator": "Missoula Community Access Television",
-        "license": "",
-        "subject": "['Montana', 'Missoula', 'Missoula Community Access Television', 'MCAT', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2025']",
-        "runtime": "01:08:49",
-        "direct_subject": true,
-        "duration_hint": 4128.928929,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 1587.66,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9.0,
-        "reason": "The footage features a clear, identifiable interview clip of Desmond Doss speaking about his life and experiences, wearing his Medal of Honor. It is authentic archival material well-suited for biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "af0d48c0a194a5948ab06988d80a9da949941d6cfda8b906beaeff57feddcc6b",
-      "reviewed_at": 1793560016.911472
-    },
-    {
-      "person": "Desmond Doss",
-      "source": {
-        "id": "archive:Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998/Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998.mp4",
-        "source_url": "https://archive.org/details/Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998",
-        "title": "Unlikely Hero, The Story of Desmond Doss and the Medal of Honor, November 1998",
-        "description": "Desmond Thomas Doss (February 7, 1919 – March 23, 2006)[1] was a United States Army corporal who served as a combat medic with an infantry company in World War II. Due to his religious beliefs, he refused to carry a weapon. He was twice awarded the Bronze Star Medal for actions on Guam and in the Philippines. Doss further distinguished himself in the Battle of Okinawa by saving an estimated 75 men,[a] acting on his own, becoming the first of only three conscientious objectors to receive the Medal of Honor for this and other actions, the others being Thomas W. Bennett and Joseph G. LaPointe Jr., who were posthumously awarded the Medal of Honor during the Vietnam War. His life has been the subject of books, the 2004 documentary The Conscientious Objector, and the 2016 Oscar-winning film Hacksaw Ridge, in which he was portrayed by Andrew Garfield. ['Montana', 'Missoula', 'Missoula Community Access Television', 'MCAT', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2025']",
-        "creator": "Missoula Community Access Television",
-        "license": "",
-        "subject": "['Montana', 'Missoula', 'Missoula Community Access Television', 'MCAT', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2025']",
-        "runtime": "01:08:49",
-        "direct_subject": true,
-        "duration_hint": 4128.928929,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
       "start": 1904.2,
       "length": 8.0,
       "verification": {
@@ -17802,574 +17678,6 @@
       "reviewed_at": 1798114998.2566388
     },
     {
-      "person": "Louis Armstrong",
-      "source": {
-        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
-        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
-        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "creator": "",
-        "license": "",
-        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 373.833333,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 171.08,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video features genuine archival footage of Louis Armstrong performing with his trumpet in Paris Blues (1961), clearly showing him in multiple frames.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "f8415fc15757364ffdca1d8dd4848cb1d118edbe7d45be2de5c6a448ba537bf3",
-      "reviewed_at": 1798115304.304222
-    },
-    {
-      "person": "Louis Armstrong",
-      "source": {
-        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
-        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
-        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "creator": "",
-        "license": "",
-        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 373.833333,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 226.44,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The footage clearly shows Louis Armstrong playing the trumpet in archival film footage from Paris Blues (1961), perfectly illustrating his musical career.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "5d6f3cf1bafed06c5de425571a54916e0b3c08de86ef9f57d6bdf74949e74e7c",
-      "reviewed_at": 1798115364.85814
-    },
-    {
-      "person": "Louis Armstrong",
-      "source": {
-        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
-        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
-        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "creator": "",
-        "license": "",
-        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 373.833333,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 254.12,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video segment features archival footage of Louis Armstrong performing in the 1961 film Paris Blues, making him clearly visible and directly relevant to his biographical narrative.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "61b4ddad6c8165e74fcaf3b38a53650b0970e94b619fc47c23b75ba9ea9f38ed",
-      "reviewed_at": 1798115377.854593
-    },
-    {
-      "person": "Louis Armstrong",
-      "source": {
-        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
-        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
-        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "creator": "",
-        "license": "",
-        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 373.833333,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 281.79,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The footage clearly shows Louis Armstrong playing the trumpet alongside Paul Newman in a scene from the 1961 film Paris Blues, perfectly illustrating his career and musical performances.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "a8b06ce3cbbed4af233a77410bf86ecce014514bfd4130a5bf43448696e53809",
-      "reviewed_at": 1798115392.6646798
-    },
-    {
-      "person": "Louis Armstrong",
-      "source": {
-        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
-        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
-        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "creator": "",
-        "license": "",
-        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 373.833333,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 309.47,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "Louis Armstrong is clearly visible playing the trumpet in the first frame, while subsequent frames show Paul Newman in the same jazz film context (Paris Blues 1961), providing valid biographical illustration of Armstrong's career and musical appearances.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "b4a9fa129c4aa511f852112e71648af1064a799f65b2cd186721d0006d2ad339",
-      "reviewed_at": 1798115408.2332456
-    },
-    {
-      "person": "Louis Armstrong",
-      "source": {
-        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
-        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
-        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "creator": "",
-        "license": "",
-        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 373.833333,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 337.15,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "Louis Armstrong is clearly visible performing in archival footage from the 1961 film Paris Blues, making this direct and authentic footage of the subject.",
-        "usage": "direct_event"
-      },
-      "review_key": "34dd0795d01a4abd6cd50c0724dd1c0091c26f158d2c98ec77c056d40a6e38a2",
-      "reviewed_at": 1798115422.3932912
-    },
-    {
-      "person": "Louis Armstrong",
-      "source": {
-        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
-        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
-        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "creator": "",
-        "license": "",
-        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 373.833333,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 198.76,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The sampled frames clearly show genuine archival footage of Louis Armstrong performing and making a cameo appearance in Paris Blues (1961), perfectly illustrating his musical career for a biography short.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "fce3689ed00f0df8ae61924c46ac724132683510ed41e7964f405f86c3e03434",
-      "reviewed_at": 1798115435.3586195
-    },
-    {
-      "person": "Louis Armstrong",
-      "source": {
-        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
-        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
-        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "creator": "",
-        "license": "",
-        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 373.833333,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 32.68,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "Louis Armstrong is clearly visible performing his trumpet cameo in the 1961 film Paris Blues, accompanied by other actors like Sidney Poitier and Paul Newman in subsequent scenes. This is authentic historical film footage suitable for a biography short.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "fef1c1054b2f21a3b45af3309dffbe0f5978c5c94012c6499e6e9ebfe12494b5",
-      "reviewed_at": 1798115449.686783
-    },
-    {
-      "person": "Louis Armstrong",
-      "source": {
-        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
-        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
-        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "creator": "",
-        "license": "",
-        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 373.833333,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 60.36,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The footage clearly and prominently features Louis Armstrong performing on the trumpet in a scene from Paris Blues (1961), providing direct and authentic biographical illustration of his musical career.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "0db6e113c8e625ce42b576044158fae5af33a8aea598274c82975fd1182787c0",
-      "reviewed_at": 1798115467.7768753
-    },
-    {
-      "person": "Louis Armstrong",
-      "source": {
-        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
-        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
-        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "creator": "",
-        "license": "",
-        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 373.833333,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 88.04,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The sampled frames clearly feature Louis Armstrong playing his trumpet in archival film footage from Paris Blues (1961), directly illustrating his career and musical performances.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "17e1131503f3191dbc72b0b03fe9bcc8374fad30d774b7214b79dd209adb372f",
-      "reviewed_at": 1798115480.5464425
-    },
-    {
-      "person": "Louis Armstrong",
-      "source": {
-        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
-        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
-        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "creator": "",
-        "license": "",
-        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 373.833333,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 143.4,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The footage features archival film of Louis Armstrong performing (clearly visible in frames 3 and 4), perfectly matching the biography topic.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "70fe7940063036260e4f68549fa188118aa870f670bbbcf6f0c6e12da1018a50",
-      "reviewed_at": 1798115493.4129982
-    },
-    {
-      "person": "Louis Armstrong",
-      "source": {
-        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
-        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
-        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "creator": "",
-        "license": "",
-        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 373.833333,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 115.72,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The footage clearly shows Louis Armstrong performing on the trumpet in authentic archival film content, directly supporting a biographical short about his life and career.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "af73845e88a5cc7ae3f3b714becf85e74e9ffffc9c50a833c51fbc22a93e87f2",
-      "reviewed_at": 1798115508.721904
-    },
-    {
-      "person": "Milkha Singh",
-      "source": {
-        "id": "archive:dli.MoI.films.136",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/dli.MoI.films.136/Flying%20Sikh.ia.mp4",
-        "source_url": "https://archive.org/details/dli.MoI.films.136",
-        "title": "Flying Sikh (Milkha Singh)",
-        "description": "['The film depicts life and activities of Milkha Singh, his Childhood, his exciting career as an athletic and as the Deputy Director of Sports, Govt. of Punjab. Directed by Shankar Gangooli / S. P. Gangooli.', 'From the Government of India, Ministry of Information, Films Division'] GoI Films",
-        "creator": "Ministry of Information, Films Division",
-        "license": "",
-        "subject": "GoI Films",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 840.08,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": [
-          "https://archive.org/download/dli.MoI.films.136/Flying%20Sikh.mp4"
-        ]
-      },
-      "start": 386.27,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The footage features archival shots of Milkha Singh speaking in early frames, followed by historical crowd footage, serving as biographical illustration of his life and career.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "568b3fbfd489b85a096a9fb90328a38042bb1c7806812a776c128002ea7b1ffe",
-      "reviewed_at": 1798115645.0856595
-    },
-    {
-      "person": "Chuck Yeager",
-      "source": {
-        "id": "archive:2359779-chuck-yeager-eerste-mens-door-de-geluidsbarriere",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/2359779-chuck-yeager-eerste-mens-door-de-geluidsbarriere/2359779-chuck-yeager-eerste-mens-door-de-geluidsbarriere.mp4",
-        "source_url": "https://archive.org/details/2359779-chuck-yeager-eerste-mens-door-de-geluidsbarriere",
-        "title": "Chuck Yeager: eerste mens door de geluidsbarrière",
-        "description": "Description (Dutch): Bekijk hier beelden van vluchten die Yeager maakte met de X1 in 1947 en 1948. De missies waren strikt geheim. De beelden kwamen pas later vrij. Description (English): View images of flights Yeager made with the X1 in 1947 and 1948. The missions were strictly secret. The images were released later. ['NOS', 'News']",
-        "creator": "NOS",
-        "license": "",
-        "subject": "['NOS', 'News']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 22.32,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": []
-      },
-      "start": 1.43,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The footage shows authentic archival recordings of Chuck Yeager entering the Bell X-1 cockpit and subsequent flight operations, directly illustrating his historic record flights.",
-        "usage": "direct_event"
-      },
-      "review_key": "e8f058db8bb3e875cbca5ea93cb2ee79cf3e310638ffb167210f06a06dd9ad79",
-      "reviewed_at": 1798115724.4020154
-    },
-    {
-      "person": "Jesse Owens",
-      "source": {
-        "id": "archive:jesseowensadolfhitler",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/jesseowensadolfhitler/American%20National%20Socialism%20-%20Jesse%20Owens.ia.mp4",
-        "source_url": "https://archive.org/details/jesseowensadolfhitler",
-        "title": "Jesse Owens & Adolf Hitler (The True Story - History Documentary)",
-        "description": "Created by https://www.bitchute.com/channel/adolfhitlerthegreateststoryevertold/ ['tgsnt', 'the greatest story never told', 'adolf hitler', 'hitler', 'jesse owens', 'movies', 'the movie', 'documentary', 'nazis', 'nazi germany', 'conspiracy', 'story', 'narrative', 'news', 'holohoax', 'national socialism', 'national socialist', 'nationalism', 'third reich', 'olympics', 'olympic history', 'awards', 'freedom fighters']",
-        "creator": "",
-        "license": "",
-        "subject": "['tgsnt', 'the greatest story never told', 'adolf hitler', 'hitler', 'jesse owens', 'movies', 'the movie', 'documentary', 'nazis', 'nazi germany', 'conspiracy', 'story', 'narrative', 'news', 'holohoax', 'national socialism', 'national socialist', 'nationalism', 'third reich', 'olympics', 'olympic history', 'awards', 'freedom fighters']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 542.866667,
-        "identity_score": 13.0,
-        "archival_signal": 2,
-        "alternate_urls": [
-          "https://archive.org/download/jesseowensadolfhitler/American%20National%20Socialism%20-%20Jesse%20Owens.mp4"
-        ]
-      },
-      "start": 45.68,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The sampled frames clearly show archival footage of Jesse Owens on the podium at the 1936 Berlin Olympics, directly illustrating his life and historical achievements.",
-        "usage": "direct_event"
-      },
-      "review_key": "c904395d0b9c844046daaa8f01e79237180e68dc7c6c71fa811e96190ee83369",
-      "reviewed_at": 1798116020.793399
-    },
-    {
-      "person": "Jesse Owens",
-      "source": {
-        "id": "archive:tvrec0003_202004",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/tvrec0003_202004/TVREC0003.mp4",
-        "source_url": "https://archive.org/details/tvrec0003_202004",
-        "title": "Jesse Owens - American Experience (VHS Recording)",
-        "description": "Taken from a VHS Recording (Small glitch at 11:53) Documentary",
-        "creator": "",
-        "license": "",
-        "subject": "Documentary",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 3119.2,
-        "identity_score": 13.0,
-        "archival_signal": 1,
-        "alternate_urls": []
-      },
-      "start": 2393.62,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 7.0,
-        "reason": "The first frame clearly depicts Jesse Owens (along with another athlete in USA uniform), making him visibly present in the sampled sequence, followed by documentary interview footage.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "fae00d64c3eb91f6b98dd2be93274e6aaef2833cf70527040de7bedeea6c1921",
-      "reviewed_at": 1798116029.120468
-    },
-    {
-      "person": "Jesse Owens",
-      "source": {
-        "id": "archive:wptvca-Black_History_Month_-_Jesse_Owens",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/wptvca-Black_History_Month_-_Jesse_Owens/Black_History_Month_-_Jesse_Owens.mp4",
-        "source_url": "https://archive.org/details/wptvca-Black_History_Month_-_Jesse_Owens",
-        "title": "Black History Month - Jesse Owens",
-        "description": "As part of Black History Month, the COHS Black Student Union honor Jesse Ownes. ------------------------------------------------------------------------------------------------------------ § 107 . Limitations on exclusive rights: Fair use The fair use of a copyrighted work, for purposes such as criticism, comment, news reporting, teaching, scholarship, or research, is not an infringement of copyright. (http://www.copyright.gov/title17/92chap1.html#107) ['California', 'Elk Grove', 'Wolfpack TV', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Cohs', 'wptv', 'Wolfpacktv', 'cosumnes oaks high school', 'egusd', 'elk grove unified school district', '2026']",
-        "creator": "Wolfpack TV",
-        "license": "",
-        "subject": "['California', 'Elk Grove', 'Wolfpack TV', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Cohs', 'wptv', 'Wolfpacktv', 'cosumnes oaks high school', 'egusd', 'elk grove unified school district', '2026']",
-        "runtime": "00:00:38",
-        "direct_subject": true,
-        "duration_hint": 38.073394,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": []
-      },
-      "start": 16.04,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9.5,
-        "reason": "The video features archival footage and photographs of Jesse Owens competing and at the 1936 Olympics, directly illustrating his athletic career and the narrated history.",
-        "usage": "direct_event"
-      },
-      "review_key": "19ecd9ebee1fd75c08644ee8009cb01be89284672d08eb3c0f779f41c844c7c3",
-      "reviewed_at": 1798116042.538576
-    },
-    {
-      "person": "Jesse Owens",
-      "source": {
-        "id": "archive:wptvca-Black_History_Month_-_Jesse_Owens",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/wptvca-Black_History_Month_-_Jesse_Owens/Black_History_Month_-_Jesse_Owens.mp4",
-        "source_url": "https://archive.org/details/wptvca-Black_History_Month_-_Jesse_Owens",
-        "title": "Black History Month - Jesse Owens",
-        "description": "As part of Black History Month, the COHS Black Student Union honor Jesse Ownes. ------------------------------------------------------------------------------------------------------------ § 107 . Limitations on exclusive rights: Fair use The fair use of a copyrighted work, for purposes such as criticism, comment, news reporting, teaching, scholarship, or research, is not an infringement of copyright. (http://www.copyright.gov/title17/92chap1.html#107) ['California', 'Elk Grove', 'Wolfpack TV', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Cohs', 'wptv', 'Wolfpacktv', 'cosumnes oaks high school', 'egusd', 'elk grove unified school district', '2026']",
-        "creator": "Wolfpack TV",
-        "license": "",
-        "subject": "['California', 'Elk Grove', 'Wolfpack TV', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Cohs', 'wptv', 'Wolfpacktv', 'cosumnes oaks high school', 'egusd', 'elk grove unified school district', '2026']",
-        "runtime": "00:00:38",
-        "direct_subject": true,
-        "duration_hint": 38.073394,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": []
-      },
-      "start": 29.07,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The segment includes archival moving footage of Jesse Owens starting a race, directly illustrating his athletic career and historical significance.",
-        "usage": "direct_event"
-      },
-      "review_key": "47641a470c6f99541a94a341a387122c0fc6202ab6e2869e747d14411f4a7063",
-      "reviewed_at": 1798116047.4993412
-    },
-    {
       "person": "Jesse Owens",
       "source": {
         "id": "archive:hctv23va-HCTV_Celebrates_Black_History_Month_-_Jesse_Owens",
@@ -18400,102 +17708,6 @@
       },
       "review_key": "9672d0e8dff47dfab35fd92250c321f14c17d2138694bce7e6bcf62264d1bc5b",
       "reviewed_at": 1798116055.4334154
-    },
-    {
-      "person": "Jesse Owens",
-      "source": {
-        "id": "archive:cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix/Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix.mp4",
-        "source_url": "https://archive.org/details/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
-        "title": "Black History Month - Jesse Owens and His Lasting Impact on Phoenix",
-        "description": "#JesseOwens was a legendary track and field athlete and #humanitarian. He moved to #Phoenix in 1972 and left a lasting impact. Jesse's four olympic gold medals are often showcased at local track meets to inspire student athletes. Please Subscribe to this YouTube Channel! Stay connected with us: Latest News: http://www.phoenix.gov/newsroom Web: Phoenix.gov Social: @CityofPhoenixAZ on Facebook, Twitter and Instagram 24/7 Live and on-demand programming: https://www.Phoenix.gov/PHXTV *Please note: The city does not have control over the ads that are played on this platform by YouTube. *Please be aware of our terms of use before commenting: Phoenix.gov/Social/Terms ['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
-        "creator": "City of Phoenix",
-        "license": "",
-        "subject": "['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
-        "runtime": "00:01:17",
-        "direct_subject": true,
-        "duration_hint": 76.476476,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": []
-      },
-      "start": 36.24,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The segment features authentic archival footage of Jesse Owens running in track events, clearly showing him competing and visible in multiple sampled frames, matching the biographical narration.",
-        "usage": "direct_event"
-      },
-      "review_key": "07b0aa0f06769de665a9871a60ef644e6a5637ac0da14de3a7d9f1d0b35326a4",
-      "reviewed_at": 1798116065.156336
-    },
-    {
-      "person": "Jesse Owens",
-      "source": {
-        "id": "archive:cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix/Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix.mp4",
-        "source_url": "https://archive.org/details/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
-        "title": "Black History Month - Jesse Owens and His Lasting Impact on Phoenix",
-        "description": "#JesseOwens was a legendary track and field athlete and #humanitarian. He moved to #Phoenix in 1972 and left a lasting impact. Jesse's four olympic gold medals are often showcased at local track meets to inspire student athletes. Please Subscribe to this YouTube Channel! Stay connected with us: Latest News: http://www.phoenix.gov/newsroom Web: Phoenix.gov Social: @CityofPhoenixAZ on Facebook, Twitter and Instagram 24/7 Live and on-demand programming: https://www.Phoenix.gov/PHXTV *Please note: The city does not have control over the ads that are played on this platform by YouTube. *Please be aware of our terms of use before commenting: Phoenix.gov/Social/Terms ['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
-        "creator": "City of Phoenix",
-        "license": "",
-        "subject": "['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
-        "runtime": "00:01:17",
-        "direct_subject": true,
-        "duration_hint": 76.476476,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": []
-      },
-      "start": 15.41,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The footage features authentic historical archival video of Jesse Owens running and competing in track and field events, directly matching the biography and narration.",
-        "usage": "direct_event"
-      },
-      "review_key": "07c669ecde8199109b023d3a6fba07aa814a16bdd92f2d371172367147c681be",
-      "reviewed_at": 1798116074.063923
-    },
-    {
-      "person": "Jesse Owens",
-      "source": {
-        "id": "archive:cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix/Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix.mp4",
-        "source_url": "https://archive.org/details/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
-        "title": "Black History Month - Jesse Owens and His Lasting Impact on Phoenix",
-        "description": "#JesseOwens was a legendary track and field athlete and #humanitarian. He moved to #Phoenix in 1972 and left a lasting impact. Jesse's four olympic gold medals are often showcased at local track meets to inspire student athletes. Please Subscribe to this YouTube Channel! Stay connected with us: Latest News: http://www.phoenix.gov/newsroom Web: Phoenix.gov Social: @CityofPhoenixAZ on Facebook, Twitter and Instagram 24/7 Live and on-demand programming: https://www.Phoenix.gov/PHXTV *Please note: The city does not have control over the ads that are played on this platform by YouTube. *Please be aware of our terms of use before commenting: Phoenix.gov/Social/Terms ['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
-        "creator": "City of Phoenix",
-        "license": "",
-        "subject": "['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
-        "runtime": "00:01:17",
-        "direct_subject": true,
-        "duration_hint": 76.476476,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": []
-      },
-      "start": 25.83,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The sampled frames clearly feature archival moving footage of the legendary track and athlete Jesse Owens competing in his athletic events, directly illustrating his life and achievements.",
-        "usage": "direct_event"
-      },
-      "review_key": "01d20735f9296ab977a25d812534b842aaf4fba95329617c35364db563d62e4d",
-      "reviewed_at": 1798116080.3573258
     },
     {
       "person": "C.V. Raman",
@@ -19428,6 +18640,798 @@
       },
       "review_key": "2e41283942da336709da40d5b1937dc29afc769a917d14da6d7aef06dc003632",
       "reviewed_at": 1798134206.7426221
+    },
+    {
+      "person": "Chuck Yeager",
+      "source": {
+        "id": "archive:2359779-chuck-yeager-eerste-mens-door-de-geluidsbarriere",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/2359779-chuck-yeager-eerste-mens-door-de-geluidsbarriere/2359779-chuck-yeager-eerste-mens-door-de-geluidsbarriere.mp4",
+        "source_url": "https://archive.org/details/2359779-chuck-yeager-eerste-mens-door-de-geluidsbarriere",
+        "title": "Chuck Yeager: eerste mens door de geluidsbarrière",
+        "description": "Description (Dutch): Bekijk hier beelden van vluchten die Yeager maakte met de X1 in 1947 en 1948. De missies waren strikt geheim. De beelden kwamen pas later vrij. Description (English): View images of flights Yeager made with the X1 in 1947 and 1948. The missions were strictly secret. The images were released later. ['NOS', 'News']",
+        "creator": "NOS",
+        "license": "",
+        "subject": "['NOS', 'News']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 22.32,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 1.43,
+      "length": 8.0,
+      "verification": {
+        "person_visible": false,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The footage shows authentic archival material of Chuck Yeager's X-1 aircraft flights from 1947-1948, depicting the cockpit preparations and flight operations directly relevant to his historical achievements, although his face is not clearly identifiable in the frames.",
+        "usage": "direct_event"
+      },
+      "review_key": "09efdbf6f96f4aa9bc364c64af8ebf54ba04678133f18db9f1ebebcf8c8eb3b3",
+      "reviewed_at": 1798200139.2938092
+    },
+    {
+      "person": "Chuck Yeager",
+      "source": {
+        "id": "archive:the-right-stuff-credents-justitiam-amv",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/the-right-stuff-credents-justitiam-amv/Mahou%20Shoujo%20Chuck%20Yeager%20Breaks%20the%20Sound%20Barrier%20%28The%20Right%20Stuff%20%2B%20Credens%20Justitiam%29%20-%20High%20Quality.mp4",
+        "source_url": "https://archive.org/details/the-right-stuff-credents-justitiam-amv",
+        "title": "The Right Stuff AMV - Mahou Shoujo Chuck Yeager Breaks The Sound Barrier",
+        "description": "An AMV of The Right Stuff + Credens Justitiam. Inspired by the realization that Credens Justitiam is great music for anytime someone goes REALLY FAST. The Film: The Right Stuff Song: Credens Justitiam By: 梶浦由記 (Yuki Kajiura) From: (Puella Magi Madoka Magica) Music Collection (2013) ['AMV', 'Live Action', 'The RIght Stuff']",
+        "creator": "Created by Me",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "subject": "['AMV', 'Live Action', 'The RIght Stuff']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 222.0,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 85.0,
+      "length": 8.0,
+      "verification": {
+        "person_visible": false,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The footage features dramatized historical scenes from 'The Right Stuff' depicting the Bell X-1 aircraft and a pilot in flight gear, directly illustrating Chuck Yeager's historic flight. Although Chuck Yeager's face is obscured by a flight helmet and oxygen mask in the cockpit shot, the footage provides genuine and relevant historical context of his aircraft and flight.",
+        "usage": "direct_event"
+      },
+      "review_key": "39334448dac2ad8bed5ba5ba09bedb99ba1b4db304bbd7ab4d85db371f865c40",
+      "reviewed_at": 1798200363.9194393
+    },
+    {
+      "person": "Milkha Singh",
+      "source": {
+        "id": "archive:dli.MoI.films.136",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/dli.MoI.films.136/Flying%20Sikh.ia.mp4",
+        "source_url": "https://archive.org/details/dli.MoI.films.136",
+        "title": "Flying Sikh (Milkha Singh)",
+        "description": "['The film depicts life and activities of Milkha Singh, his Childhood, his exciting career as an athletic and as the Deputy Director of Sports, Govt. of Punjab. Directed by Shankar Gangooli / S. P. Gangooli.', 'From the Government of India, Ministry of Information, Films Division'] GoI Films",
+        "creator": "Ministry of Information, Films Division",
+        "license": "",
+        "subject": "GoI Films",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 840.08,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/dli.MoI.films.136/Flying%20Sikh.mp4"
+        ]
+      },
+      "start": 386.27,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The footage features Milkha Singh speaking in archival interview footage, followed by related historical footage of a crowd, providing authentic biographical context for a documentary short.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "ac1f8ca947d201a9bf10bdea824008214c106c3ba307a35907608525267d07c7",
+      "reviewed_at": 1798200484.422127
+    },
+    {
+      "person": "Louis Armstrong",
+      "source": {
+        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
+        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
+        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "creator": "",
+        "license": "",
+        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 373.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 171.08,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The video features archival footage from Paris Blues (1961) clearly showing Louis Armstrong playing the trumpet with his band, directly illustrating his musical career.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "9d17157b89a1172a1aec99d2b0e30485cf1c86b664589fdac2c096533d3fd0d8",
+      "reviewed_at": 1798200575.6237144
+    },
+    {
+      "person": "Louis Armstrong",
+      "source": {
+        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
+        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
+        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "creator": "",
+        "license": "",
+        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 373.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 226.44,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The footage shows Louis Armstrong playing the trumpet in archival film footage, directly illustrating his career and musical performances.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "99ae7266d2ad3b12197821362490d32fbe29251ebfc0815eb7a80e043c311b04",
+      "reviewed_at": 1798200614.251082
+    },
+    {
+      "person": "Louis Armstrong",
+      "source": {
+        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
+        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
+        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "creator": "",
+        "license": "",
+        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 373.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 254.12,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The footage features Louis Armstrong performing in the 1961 film Paris Blues, clearly showing him playing/singing in frames 1, 2, and 5. Although frames 3 and 4 feature Paul Newman, Louis Armstrong is clearly identifiable in multiple frames of the segment.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "ab1b87c72f0f3370bebbacee3e0aa9d8410734e38ae7abf36c396244e5cd13f5",
+      "reviewed_at": 1798200625.1688254
+    },
+    {
+      "person": "Louis Armstrong",
+      "source": {
+        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
+        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
+        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "creator": "",
+        "license": "",
+        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 373.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 281.79,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The footage features genuine archival film from the 1961 movie Paris Blues, clearly showing Louis Armstrong playing the trumpet alongside Paul Newman, perfectly illustrating his musical career.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "4b2b3c6900697ee616f2ddac33371cfb21919175050b5ee15cf17717a0d4ba30",
+      "reviewed_at": 1798200636.5369308
+    },
+    {
+      "person": "Louis Armstrong",
+      "source": {
+        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
+        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
+        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "creator": "",
+        "license": "",
+        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 373.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 309.47,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "Louis Armstrong is clearly visible in the first frame playing his trumpet, while subsequent frames show Paul Newman in the same scene from Paris Blues (1961), providing valid archival/biographical illustration footage.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "fec817734cbbb26c70758a3ff0c1253e8c3a17addbe0774a6d119cddcf7f3971",
+      "reviewed_at": 1798200647.6038713
+    },
+    {
+      "person": "Louis Armstrong",
+      "source": {
+        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
+        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
+        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "creator": "",
+        "license": "",
+        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 373.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 337.15,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "Louis Armstrong is clearly visible performing on trumpet in multiple frames from this archival film clip, providing authentic biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "26abe425ebb05fed7733f67732e795ea95a7f88abfbe3458de9caa5d7b9fda96",
+      "reviewed_at": 1798200659.322032
+    },
+    {
+      "person": "Louis Armstrong",
+      "source": {
+        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
+        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
+        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "creator": "",
+        "license": "",
+        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 373.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 198.76,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The footage clearly shows Louis Armstrong performing in archival film footage from Paris Blues (1961), directly illustrating his musical career.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "0aa6f307dde4d45ad7a5877e41e1d704bde63a959caedf6a4b2e6e4bbf6dd8b1",
+      "reviewed_at": 1798200669.6407344
+    },
+    {
+      "person": "Louis Armstrong",
+      "source": {
+        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
+        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
+        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "creator": "",
+        "license": "",
+        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 373.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 32.68,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The footage features authentic archival film from Paris Blues (1961) clearly showing Louis Armstrong performing on trumpet in frame 2, making it valid biographical illustration for his life and career.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "51049899a3afe27f7e2e7cd69b49633c3d7cfc88b6a4ab9ab0e9ed9aa9a42633",
+      "reviewed_at": 1798200681.163098
+    },
+    {
+      "person": "Louis Armstrong",
+      "source": {
+        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
+        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
+        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "creator": "",
+        "license": "",
+        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 373.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 60.36,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The footage clearly shows Louis Armstrong playing the trumpet in a live archival performance, perfectly matching the narration.",
+        "usage": "direct_event"
+      },
+      "review_key": "4227cc5252a6042dafcd56195516783e35562de71ff3696fe6359a34410ef7b0",
+      "reviewed_at": 1798200693.3989065
+    },
+    {
+      "person": "Louis Armstrong",
+      "source": {
+        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
+        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
+        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "creator": "",
+        "license": "",
+        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 373.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 88.04,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The sampled frames clearly feature genuine historical film footage of Louis Armstrong performing with his trumpet in the 1961 film Paris Blues, matching the biography narration.",
+        "usage": "direct_event"
+      },
+      "review_key": "44c41b3e5af9a44f0b6a2c02e07ff9504415f8963ff07ec1e7ddafbb93df237a",
+      "reviewed_at": 1798200704.861087
+    },
+    {
+      "person": "Louis Armstrong",
+      "source": {
+        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
+        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
+        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "creator": "",
+        "license": "",
+        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 373.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 143.4,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The sampled frames clearly feature Louis Armstrong performing in archival film footage from Paris Blues (1961), making it genuine and usable biographical illustration footage.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "943252cece50a1e9cbc147ff03850fb5ba25cc0eb42d3ea11076f570cd517a6b",
+      "reviewed_at": 1798200716.8620663
+    },
+    {
+      "person": "Louis Armstrong",
+      "source": {
+        "id": "archive:louisarmstrongmakesacameoappearanceinparisblues1961",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/louisarmstrongmakesacameoappearanceinparisblues1961/ParisBlues1961.mp4",
+        "source_url": "https://archive.org/details/louisarmstrongmakesacameoappearanceinparisblues1961",
+        "title": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "description": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961 Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "creator": "",
+        "license": "",
+        "subject": "Z-Louis Armstrong makes a cameo appearance in Paris Blues 1961",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 373.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 115.72,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The segment features authentic archival film footage of Louis Armstrong playing the trumpet in Paris Blues (1961), clearly showing him in multiple frames, making it suitable biographical illustration for a Short.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "754d84536b729d4e83eb606443d2af462ae60ef4c2a3d10cd3aadc48733a708c",
+      "reviewed_at": 1798200729.1750195
+    },
+    {
+      "person": "Jesse Owens",
+      "source": {
+        "id": "archive:jesseowensadolfhitler",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/jesseowensadolfhitler/American%20National%20Socialism%20-%20Jesse%20Owens.ia.mp4",
+        "source_url": "https://archive.org/details/jesseowensadolfhitler",
+        "title": "Jesse Owens & Adolf Hitler (The True Story - History Documentary)",
+        "description": "Created by https://www.bitchute.com/channel/adolfhitlerthegreateststoryevertold/ ['tgsnt', 'the greatest story never told', 'adolf hitler', 'hitler', 'jesse owens', 'movies', 'the movie', 'documentary', 'nazis', 'nazi germany', 'conspiracy', 'story', 'narrative', 'news', 'holohoax', 'national socialism', 'national socialist', 'nationalism', 'third reich', 'olympics', 'olympic history', 'awards', 'freedom fighters']",
+        "creator": "",
+        "license": "",
+        "subject": "['tgsnt', 'the greatest story never told', 'adolf hitler', 'hitler', 'jesse owens', 'movies', 'the movie', 'documentary', 'nazis', 'nazi germany', 'conspiracy', 'story', 'narrative', 'news', 'holohoax', 'national socialism', 'national socialist', 'nationalism', 'third reich', 'olympics', 'olympic history', 'awards', 'freedom fighters']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 542.866667,
+        "identity_score": 13.0,
+        "archival_signal": 2,
+        "alternate_urls": [
+          "https://archive.org/download/jesseowensadolfhitler/American%20National%20Socialism%20-%20Jesse%20Owens.mp4"
+        ]
+      },
+      "start": 45.68,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The frames clearly depict Jesse Owens standing on the podium at the 1936 Berlin Olympics receiving a medal, perfectly matching the biographical subject and historical context.",
+        "usage": "direct_event"
+      },
+      "review_key": "cd782fc2a9c21313527e3bd59e1f32cd986987de9a98cb1d7f38f5a1e50e58fb",
+      "reviewed_at": 1798200840.1985662
+    },
+    {
+      "person": "Jesse Owens",
+      "source": {
+        "id": "archive:tvrec0003_202004",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/tvrec0003_202004/TVREC0003.mp4",
+        "source_url": "https://archive.org/details/tvrec0003_202004",
+        "title": "Jesse Owens - American Experience (VHS Recording)",
+        "description": "Taken from a VHS Recording (Small glitch at 11:53) Documentary",
+        "creator": "",
+        "license": "",
+        "subject": "Documentary",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 3119.2,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": []
+      },
+      "start": 2393.62,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 7,
+        "reason": "The first frame features archival footage of Jesse Owens, while the remaining frames show a historian discussing the subject. The archival footage is relevant biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "efe01da4f280b99c75a236ddcaf8f5df89600f1740c4204f90eb466affd61c57",
+      "reviewed_at": 1798200849.14149
+    },
+    {
+      "person": "Jesse Owens",
+      "source": {
+        "id": "archive:wptvca-Black_History_Month_-_Jesse_Owens",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/wptvca-Black_History_Month_-_Jesse_Owens/Black_History_Month_-_Jesse_Owens.mp4",
+        "source_url": "https://archive.org/details/wptvca-Black_History_Month_-_Jesse_Owens",
+        "title": "Black History Month - Jesse Owens",
+        "description": "As part of Black History Month, the COHS Black Student Union honor Jesse Ownes. ------------------------------------------------------------------------------------------------------------ § 107 . Limitations on exclusive rights: Fair use The fair use of a copyrighted work, for purposes such as criticism, comment, news reporting, teaching, scholarship, or research, is not an infringement of copyright. (http://www.copyright.gov/title17/92chap1.html#107) ['California', 'Elk Grove', 'Wolfpack TV', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Cohs', 'wptv', 'Wolfpacktv', 'cosumnes oaks high school', 'egusd', 'elk grove unified school district', '2026']",
+        "creator": "Wolfpack TV",
+        "license": "",
+        "subject": "['California', 'Elk Grove', 'Wolfpack TV', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Cohs', 'wptv', 'Wolfpacktv', 'cosumnes oaks high school', 'egusd', 'elk grove unified school district', '2026']",
+        "runtime": "00:00:38",
+        "direct_subject": true,
+        "duration_hint": 38.073394,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 16.04,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The segment features genuine archival footage of Jesse Owens competing and on the podium at the 1936 Olympics, directly illustrating his athletic career and the biographical narration.",
+        "usage": "direct_event"
+      },
+      "review_key": "b262fbc36dae3490c5e973698739911a4d00333883c441d2610d4310e358eda2",
+      "reviewed_at": 1798200854.6310499
+    },
+    {
+      "person": "Jesse Owens",
+      "source": {
+        "id": "archive:wptvca-Black_History_Month_-_Jesse_Owens",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/wptvca-Black_History_Month_-_Jesse_Owens/Black_History_Month_-_Jesse_Owens.mp4",
+        "source_url": "https://archive.org/details/wptvca-Black_History_Month_-_Jesse_Owens",
+        "title": "Black History Month - Jesse Owens",
+        "description": "As part of Black History Month, the COHS Black Student Union honor Jesse Ownes. ------------------------------------------------------------------------------------------------------------ § 107 . Limitations on exclusive rights: Fair use The fair use of a copyrighted work, for purposes such as criticism, comment, news reporting, teaching, scholarship, or research, is not an infringement of copyright. (http://www.copyright.gov/title17/92chap1.html#107) ['California', 'Elk Grove', 'Wolfpack TV', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Cohs', 'wptv', 'Wolfpacktv', 'cosumnes oaks high school', 'egusd', 'elk grove unified school district', '2026']",
+        "creator": "Wolfpack TV",
+        "license": "",
+        "subject": "['California', 'Elk Grove', 'Wolfpack TV', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', 'Cohs', 'wptv', 'Wolfpacktv', 'cosumnes oaks high school', 'egusd', 'elk grove unified school district', '2026']",
+        "runtime": "00:00:38",
+        "direct_subject": true,
+        "duration_hint": 38.073394,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 29.07,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The segment features archival footage of Jesse Owens in the first frame, followed by student presentation commentary discussing his legacy, making it usable as biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "914f4134a2e968beab969ca4fb31103abc76cc6c83734aea96c6700ae564f0e6",
+      "reviewed_at": 1798200861.390099
+    },
+    {
+      "person": "Jesse Owens",
+      "source": {
+        "id": "archive:cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix/Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix.mp4",
+        "source_url": "https://archive.org/details/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
+        "title": "Black History Month - Jesse Owens and His Lasting Impact on Phoenix",
+        "description": "#JesseOwens was a legendary track and field athlete and #humanitarian. He moved to #Phoenix in 1972 and left a lasting impact. Jesse's four olympic gold medals are often showcased at local track meets to inspire student athletes. Please Subscribe to this YouTube Channel! Stay connected with us: Latest News: http://www.phoenix.gov/newsroom Web: Phoenix.gov Social: @CityofPhoenixAZ on Facebook, Twitter and Instagram 24/7 Live and on-demand programming: https://www.Phoenix.gov/PHXTV *Please note: The city does not have control over the ads that are played on this platform by YouTube. *Please be aware of our terms of use before commenting: Phoenix.gov/Social/Terms ['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
+        "creator": "City of Phoenix",
+        "license": "",
+        "subject": "['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
+        "runtime": "00:01:17",
+        "direct_subject": true,
+        "duration_hint": 76.476476,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 36.24,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The segment features genuine historical archival footage showing Jesse Owens running in track events, directly illustrating his athletic career and achievements.",
+        "usage": "direct_event"
+      },
+      "review_key": "0e7d42eda0cb791aad97d69a57ac339cc99418eeafcc786396a0c22327a1ed43",
+      "reviewed_at": 1798200877.8007808
+    },
+    {
+      "person": "Jesse Owens",
+      "source": {
+        "id": "archive:cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix/Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix.mp4",
+        "source_url": "https://archive.org/details/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
+        "title": "Black History Month - Jesse Owens and His Lasting Impact on Phoenix",
+        "description": "#JesseOwens was a legendary track and field athlete and #humanitarian. He moved to #Phoenix in 1972 and left a lasting impact. Jesse's four olympic gold medals are often showcased at local track meets to inspire student athletes. Please Subscribe to this YouTube Channel! Stay connected with us: Latest News: http://www.phoenix.gov/newsroom Web: Phoenix.gov Social: @CityofPhoenixAZ on Facebook, Twitter and Instagram 24/7 Live and on-demand programming: https://www.Phoenix.gov/PHXTV *Please note: The city does not have control over the ads that are played on this platform by YouTube. *Please be aware of our terms of use before commenting: Phoenix.gov/Social/Terms ['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
+        "creator": "City of Phoenix",
+        "license": "",
+        "subject": "['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
+        "runtime": "00:01:17",
+        "direct_subject": true,
+        "duration_hint": 76.476476,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 15.41,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The segment features genuine archival footage of Jesse Owens competing in track and field events, clearly identifying him in multiple frames. It directly illustrates his athletic career and historical achievements.",
+        "usage": "direct_event"
+      },
+      "review_key": "bfc96723c40dda47f9bef9ef8f6badd7b5f692224ef12e2bb3d96f3caeed768b",
+      "reviewed_at": 1798200885.0123558
+    },
+    {
+      "person": "Jesse Owens",
+      "source": {
+        "id": "archive:cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix/Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix.mp4",
+        "source_url": "https://archive.org/details/cpaz-Black_History_Month_Jesse_Owens_and_His_Lasting_Impact_on_Phoenix",
+        "title": "Black History Month - Jesse Owens and His Lasting Impact on Phoenix",
+        "description": "#JesseOwens was a legendary track and field athlete and #humanitarian. He moved to #Phoenix in 1972 and left a lasting impact. Jesse's four olympic gold medals are often showcased at local track meets to inspire student athletes. Please Subscribe to this YouTube Channel! Stay connected with us: Latest News: http://www.phoenix.gov/newsroom Web: Phoenix.gov Social: @CityofPhoenixAZ on Facebook, Twitter and Instagram 24/7 Live and on-demand programming: https://www.Phoenix.gov/PHXTV *Please note: The city does not have control over the ads that are played on this platform by YouTube. *Please be aware of our terms of use before commenting: Phoenix.gov/Social/Terms ['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
+        "creator": "City of Phoenix",
+        "license": "",
+        "subject": "['Arizona', 'Phoenix', 'City of Phoenix', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Phoenix Arizona', 'PHX', 'CityofPhoenixAZ', 'PHXTV', 'Phoenix Channel 11', 'Government TV', 'LocalTV', 'PSAs', 'Phoenix City Channel', 'Newsfeed', 'Phoenix City Services', 'Phoenix Newsroom', 'PHXTV Livestream', 'PHXTV Live', 'LIVE TV', 'Free Gov Tv', 'Jesse Owens', 'Black History Month', 'Humanitarian', 'Olympic Athlete', '2023']",
+        "runtime": "00:01:17",
+        "direct_subject": true,
+        "duration_hint": 76.476476,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 25.83,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The segment features genuine historical archival footage of Jesse Owens participating in track and field events, clearly showing him competing and smiling in multiple frames.",
+        "usage": "direct_event"
+      },
+      "review_key": "1588f21d85a0f0c6b0c70f5d5e2d6d570cf2199c590e7f1ad980b88f4f08e6c6",
+      "reviewed_at": 1798200890.484542
+    },
+    {
+      "person": "Helen Keller",
+      "source": {
+        "id": "archive:wtvlca-Hal_Women_s_History_Helen_Keller",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/wtvlca-Hal_Women_s_History_Helen_Keller/Hal_Women_s_History_Helen_Keller.mp4",
+        "source_url": "https://archive.org/details/wtvlca-Hal_Women_s_History_Helen_Keller",
+        "title": "Hal Women's History Helen Keller",
+        "description": " ['California', 'Woodside', 'Woodside TV Live', 'student run tv', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', '2015']",
+        "creator": "Woodside TV Live",
+        "license": "",
+        "subject": "['California', 'Woodside', 'Woodside TV Live', 'student run tv', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', '2015']",
+        "runtime": "00:00:56",
+        "direct_subject": true,
+        "duration_hint": 55.754796,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 36.26,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The video features genuine archival footage and photographs documenting Helen Keller's life, education, and notable interactions, making it highly relevant and usable for a biographical short.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "e4b67832fb5f81b482e92234d2240890641b7dda4d53fb3d3b163c26ae6760b7",
+      "reviewed_at": 1798201070.075685
+    },
+    {
+      "person": "Helen Keller",
+      "source": {
+        "id": "archive:wtvlca-Hal_Women_s_History_Helen_Keller",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/wtvlca-Hal_Women_s_History_Helen_Keller/Hal_Women_s_History_Helen_Keller.mp4",
+        "source_url": "https://archive.org/details/wtvlca-Hal_Women_s_History_Helen_Keller",
+        "title": "Hal Women's History Helen Keller",
+        "description": " ['California', 'Woodside', 'Woodside TV Live', 'student run tv', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', '2015']",
+        "creator": "Woodside TV Live",
+        "license": "",
+        "subject": "['California', 'Woodside', 'Woodside TV Live', 'student run tv', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', '2015']",
+        "runtime": "00:00:56",
+        "direct_subject": true,
+        "duration_hint": 55.754796,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 15.27,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The footage clearly shows Helen Keller interacting with her teacher Anne Sullivan in authentic historical archival moving footage.",
+        "usage": "direct_event"
+      },
+      "review_key": "affea752d6bdca803fe55db13dd1bd4294d177a75a7f2190560243bb0ebdb3f1",
+      "reviewed_at": 1798201084.627791
+    },
+    {
+      "person": "Helen Keller",
+      "source": {
+        "id": "archive:wtvlca-Hal_Women_s_History_Helen_Keller",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/wtvlca-Hal_Women_s_History_Helen_Keller/Hal_Women_s_History_Helen_Keller.mp4",
+        "source_url": "https://archive.org/details/wtvlca-Hal_Women_s_History_Helen_Keller",
+        "title": "Hal Women's History Helen Keller",
+        "description": " ['California', 'Woodside', 'Woodside TV Live', 'student run tv', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', '2015']",
+        "creator": "Woodside TV Live",
+        "license": "",
+        "subject": "['California', 'Woodside', 'Woodside TV Live', 'student run tv', 'Educational Access TV', 'Community Media', 'PEG', 'Youtube', '2015']",
+        "runtime": "00:00:56",
+        "direct_subject": true,
+        "duration_hint": 55.754796,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 46.75,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The segment includes archival footage clearly showing Helen Keller alongside historical context and a commemorative plaque, providing good biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "8f3994585a278fb19c7b8e5036e89c68f0d343e7f43c20536c47d5873bf2317d",
+      "reviewed_at": 1798201093.1566715
     }
   ]
 }

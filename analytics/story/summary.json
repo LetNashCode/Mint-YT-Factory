@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-25T13:16:29.823582+00:00",
-  "refresh_attempted_at": "2026-12-25T13:16:29.823582+00:00",
+  "generated_at": "2026-12-25T18:21:48.545776+00:00",
+  "refresh_attempted_at": "2026-12-25T18:21:48.545776+00:00",
   "refresh_status": "success",
-  "video_count": 56,
+  "video_count": 57,
   "optimization_ready": true,
   "live_metrics_ready": true,
   "advanced_metrics_videos": 53,
   "reason": "",
   "totals": {
-    "views": 19738,
-    "likes": 446,
+    "views": 19774,
+    "likes": 447,
     "comments": 11
   },
   "averages": {
-    "views": 352.46,
-    "likes": 7.96,
-    "comments": 0.2,
-    "average_view_percentage": 62.61,
-    "subscribers_gained": 0.38,
+    "views": 346.91,
+    "likes": 7.84,
+    "comments": 0.19,
+    "average_view_percentage": 61.51,
+    "subscribers_gained": 0.37,
     "shares": 0.04
   },
   "top_videos": [
@@ -299,8 +299,8 @@
       "video_height": null,
       "resolution": "",
       "creative_strategy": "",
-      "views": 1007,
-      "views_after_24h": null,
+      "views": 1012,
+      "views_after_24h": 1012,
       "views_after_7d": null,
       "likes": 28,
       "comments": 0,
@@ -309,7 +309,7 @@
       "average_view_percentage": 0.0,
       "subscribers_gained": 0,
       "subscribers_lost": 0,
-      "engagement_rate": 2.7805
+      "engagement_rate": 2.7668
     }
   ],
   "topic_performance": [
@@ -591,8 +591,8 @@
       "video_height": null,
       "resolution": "",
       "creative_strategy": "",
-      "views": 1007,
-      "views_after_24h": null,
+      "views": 1012,
+      "views_after_24h": 1012,
       "views_after_7d": null,
       "likes": 28,
       "comments": 0,
@@ -601,7 +601,7 @@
       "average_view_percentage": 0.0,
       "subscribers_gained": 0,
       "subscribers_lost": 0,
-      "engagement_rate": 2.7805
+      "engagement_rate": 2.7668
     },
     {
       "topic": "Billie Jean King: Faced with stark prize-money disparities between male and female tennis players, a world-ranked champion accepted a televised winner-take-all challenge match.",
@@ -620,7 +620,7 @@
       "video_height": null,
       "resolution": "",
       "creative_strategy": "",
-      "views": 917,
+      "views": 919,
       "views_after_24h": 917,
       "views_after_7d": null,
       "likes": 16,
@@ -630,7 +630,7 @@
       "average_view_percentage": 0.0,
       "subscribers_gained": 0,
       "subscribers_lost": 0,
-      "engagement_rate": 1.7448
+      "engagement_rate": 1.741
     },
     {
       "topic": "Babe Ruth: An unruly waterfront child placed in a Baltimore reform school learns baseball fundamentals from an imposing Catholic monk.",
@@ -707,7 +707,7 @@
       "video_height": null,
       "resolution": "",
       "creative_strategy": "",
-      "views": 547,
+      "views": 572,
       "views_after_24h": 550,
       "views_after_7d": null,
       "likes": 11,
@@ -717,7 +717,7 @@
       "average_view_percentage": 0.0,
       "subscribers_gained": 0,
       "subscribers_lost": 0,
-      "engagement_rate": 2.011
+      "engagement_rate": 1.9231
     },
     {
       "topic": "Audrey Hepburn: Walking away from a lucrative Hollywood contract to dedicate the rest of her life to UNICEF field work.",
@@ -940,8 +940,8 @@
       "resolution": "",
       "creative_strategy": "",
       "views": 276,
-      "views_after_24h": 261,
-      "views_after_7d": 261,
+      "views_after_24h": 264,
+      "views_after_7d": 264,
       "likes": 3,
       "comments": 0,
       "shares": 0,
@@ -969,7 +969,7 @@
       "resolution": "",
       "creative_strategy": "",
       "views": 271,
-      "views_after_24h": 253,
+      "views_after_24h": 267,
       "views_after_7d": 269,
       "likes": 8,
       "comments": 1,
@@ -1287,7 +1287,7 @@
       "video_height": null,
       "resolution": "",
       "creative_strategy": "",
-      "views": 93,
+      "views": 94,
       "views_after_24h": 93,
       "views_after_7d": 93,
       "likes": 5,
@@ -1297,7 +1297,7 @@
       "average_view_percentage": 43.67,
       "subscribers_gained": 1,
       "subscribers_lost": 0,
-      "engagement_rate": 5.3763
+      "engagement_rate": 5.3191
     },
     {
       "topic": "J.R.R. Tolkien: While grading monotonous student exam papers, an Oxford professor happens upon a blank page and writes an impromptu opening line about a hobbit in a hole.",
@@ -1768,7 +1768,7 @@
     "target_average_view_percentage": 70.0,
     "metric": "average_view_percentage",
     "eligible_video_count": 53,
-    "immature_or_missing_metric_count": 3,
+    "immature_or_missing_metric_count": 4,
     "videos_meeting_target_count": 11,
     "target_hit_rate_percentage": 20.75,
     "average_view_percentage": 66.15,
@@ -1781,7 +1781,7 @@
         "average_view_percentage": 19.81,
         "average_view_duration": 8.0,
         "views": 27,
-        "age_hours": 1314.0,
+        "age_hours": 1319.1,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1793,7 +1793,7 @@
         "average_view_percentage": 26.56,
         "average_view_duration": 10.0,
         "views": 16,
-        "age_hours": 1409.4,
+        "age_hours": 1414.5,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1805,7 +1805,7 @@
         "average_view_percentage": 28.13,
         "average_view_duration": 12.0,
         "views": 194,
-        "age_hours": 1742.1,
+        "age_hours": 1747.2,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1817,7 +1817,7 @@
         "average_view_percentage": 33.66,
         "average_view_duration": 15.0,
         "views": 25,
-        "age_hours": 1431.8,
+        "age_hours": 1436.9,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1829,7 +1829,7 @@
         "average_view_percentage": 35.87,
         "average_view_duration": 13.0,
         "views": 107,
-        "age_hours": 1530.1,
+        "age_hours": 1535.2,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1841,7 +1841,7 @@
         "average_view_percentage": 37.76,
         "average_view_duration": 16.0,
         "views": 14,
-        "age_hours": 2485.7,
+        "age_hours": 2490.8,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1853,7 +1853,7 @@
         "average_view_percentage": 37.94,
         "average_view_duration": 17.0,
         "views": 53,
-        "age_hours": 646.7,
+        "age_hours": 651.8,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1865,7 +1865,7 @@
         "average_view_percentage": 38.03,
         "average_view_duration": 15.0,
         "views": 376,
-        "age_hours": 2510.8,
+        "age_hours": 2515.9,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1877,7 +1877,7 @@
         "average_view_percentage": 38.94,
         "average_view_duration": 17.0,
         "views": 118,
-        "age_hours": 1627.7,
+        "age_hours": 1632.8,
         "target_met": false,
         "status": "needs_improvement"
       },
@@ -1889,7 +1889,7 @@
         "average_view_percentage": 40.42,
         "average_view_duration": 13.0,
         "views": 299,
-        "age_hours": 1601.2,
+        "age_hours": 1606.3,
         "target_met": false,
         "status": "needs_improvement"
       }
@@ -1903,7 +1903,7 @@
         "average_view_percentage": 597.81,
         "average_view_duration": 221.0,
         "views": 109,
-        "age_hours": 1338.8,
+        "age_hours": 1343.9,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1915,7 +1915,7 @@
         "average_view_percentage": 218.63,
         "average_view_duration": 98.0,
         "views": 154,
-        "age_hours": 623.0,
+        "age_hours": 628.0,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1927,7 +1927,7 @@
         "average_view_percentage": 118.77,
         "average_view_duration": 49.0,
         "views": 78,
-        "age_hours": 1724.8,
+        "age_hours": 1729.9,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1939,7 +1939,7 @@
         "average_view_percentage": 87.98,
         "average_view_duration": 32.0,
         "views": 45,
-        "age_hours": 1433.0,
+        "age_hours": 1438.1,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1951,7 +1951,7 @@
         "average_view_percentage": 86.37,
         "average_view_duration": 38.0,
         "views": 1043,
-        "age_hours": 1796.0,
+        "age_hours": 1801.1,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1963,7 +1963,7 @@
         "average_view_percentage": 82.7,
         "average_view_duration": 37.0,
         "views": 1103,
-        "age_hours": 351.7,
+        "age_hours": 356.8,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1975,7 +1975,7 @@
         "average_view_percentage": 81.18,
         "average_view_duration": 30.0,
         "views": 13,
-        "age_hours": 1412.1,
+        "age_hours": 1417.2,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1987,7 +1987,7 @@
         "average_view_percentage": 79.11,
         "average_view_duration": 33.0,
         "views": 1429,
-        "age_hours": 980.0,
+        "age_hours": 985.1,
         "target_met": true,
         "status": "goal_met"
       },
@@ -1999,7 +1999,7 @@
         "average_view_percentage": 76.78,
         "average_view_duration": 33.0,
         "views": 9,
-        "age_hours": 693.6,
+        "age_hours": 698.7,
         "target_met": true,
         "status": "goal_met"
       },
@@ -2011,7 +2011,7 @@
         "average_view_percentage": 71.81,
         "average_view_duration": 32.0,
         "views": 35,
-        "age_hours": 1826.7,
+        "age_hours": 1831.8,
         "target_met": true,
         "status": "goal_met"
       }

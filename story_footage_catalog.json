@@ -2,254 +2,6 @@
   "schema_version": 1,
   "segments": [
     {
-      "person": "Desmond Doss",
-      "source": {
-        "id": "archive:Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998/Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998.mp4",
-        "source_url": "https://archive.org/details/Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998",
-        "title": "Unlikely Hero, The Story of Desmond Doss and the Medal of Honor, November 1998",
-        "description": "Desmond Thomas Doss (February 7, 1919 – March 23, 2006)[1] was a United States Army corporal who served as a combat medic with an infantry company in World War II. Due to his religious beliefs, he refused to carry a weapon. He was twice awarded the Bronze Star Medal for actions on Guam and in the Philippines. Doss further distinguished himself in the Battle of Okinawa by saving an estimated 75 men,[a] acting on his own, becoming the first of only three conscientious objectors to receive the Medal of Honor for this and other actions, the others being Thomas W. Bennett and Joseph G. LaPointe Jr., who were posthumously awarded the Medal of Honor during the Vietnam War. His life has been the subject of books, the 2004 documentary The Conscientious Objector, and the 2016 Oscar-winning film Hacksaw Ridge, in which he was portrayed by Andrew Garfield. ['Montana', 'Missoula', 'Missoula Community Access Television', 'MCAT', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2025']",
-        "creator": "Missoula Community Access Television",
-        "license": "",
-        "subject": "['Montana', 'Missoula', 'Missoula Community Access Television', 'MCAT', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2025']",
-        "runtime": "01:08:49",
-        "direct_subject": true,
-        "duration_hint": 4128.928929,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 1904.2,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video features archival interview footage of the actual subject, Desmond Doss, sitting and speaking on a television program, making it highly relevant biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "2526643e11211793845f19013fc4a4988db9d1bf88c5d9d3350517b5cc2ef1cf",
-      "reviewed_at": 1793560029.0078394
-    },
-    {
-      "person": "Desmond Doss",
-      "source": {
-        "id": "archive:Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998/Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998.mp4",
-        "source_url": "https://archive.org/details/Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998",
-        "title": "Unlikely Hero, The Story of Desmond Doss and the Medal of Honor, November 1998",
-        "description": "Desmond Thomas Doss (February 7, 1919 – March 23, 2006)[1] was a United States Army corporal who served as a combat medic with an infantry company in World War II. Due to his religious beliefs, he refused to carry a weapon. He was twice awarded the Bronze Star Medal for actions on Guam and in the Philippines. Doss further distinguished himself in the Battle of Okinawa by saving an estimated 75 men,[a] acting on his own, becoming the first of only three conscientious objectors to receive the Medal of Honor for this and other actions, the others being Thomas W. Bennett and Joseph G. LaPointe Jr., who were posthumously awarded the Medal of Honor during the Vietnam War. His life has been the subject of books, the 2004 documentary The Conscientious Objector, and the 2016 Oscar-winning film Hacksaw Ridge, in which he was portrayed by Andrew Garfield. ['Montana', 'Missoula', 'Missoula Community Access Television', 'MCAT', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2025']",
-        "creator": "Missoula Community Access Television",
-        "license": "",
-        "subject": "['Montana', 'Missoula', 'Missoula Community Access Television', 'MCAT', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2025']",
-        "runtime": "01:08:49",
-        "direct_subject": true,
-        "duration_hint": 4128.928929,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 2537.26,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The sampled frames clearly feature Desmond Doss being interviewed in archival footage, making it suitable as biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "463ef3cc0147db6d5a4fdc4d202534c1ef12567f0a1d055f797390b64434d579",
-      "reviewed_at": 1793560039.4811368
-    },
-    {
-      "person": "Desmond Doss",
-      "source": {
-        "id": "archive:Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998/Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998.mp4",
-        "source_url": "https://archive.org/details/Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998",
-        "title": "Unlikely Hero, The Story of Desmond Doss and the Medal of Honor, November 1998",
-        "description": "Desmond Thomas Doss (February 7, 1919 – March 23, 2006)[1] was a United States Army corporal who served as a combat medic with an infantry company in World War II. Due to his religious beliefs, he refused to carry a weapon. He was twice awarded the Bronze Star Medal for actions on Guam and in the Philippines. Doss further distinguished himself in the Battle of Okinawa by saving an estimated 75 men,[a] acting on his own, becoming the first of only three conscientious objectors to receive the Medal of Honor for this and other actions, the others being Thomas W. Bennett and Joseph G. LaPointe Jr., who were posthumously awarded the Medal of Honor during the Vietnam War. His life has been the subject of books, the 2004 documentary The Conscientious Objector, and the 2016 Oscar-winning film Hacksaw Ridge, in which he was portrayed by Andrew Garfield. ['Montana', 'Missoula', 'Missoula Community Access Television', 'MCAT', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2025']",
-        "creator": "Missoula Community Access Television",
-        "license": "",
-        "subject": "['Montana', 'Missoula', 'Missoula Community Access Television', 'MCAT', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2025']",
-        "runtime": "01:08:49",
-        "direct_subject": true,
-        "duration_hint": 4128.928929,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 2853.8,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 7,
-        "reason": "The segment features archival interview footage of Desmond Doss himself seated on the left alongside an interviewer, providing genuine historical identity footage, although subsequent frames show a book illustration rather than moving event footage.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "e03412dd9d6156615f41f58eec4979dbf5a519de12c6a1326e0887f9f49faae9",
-      "reviewed_at": 1793560052.8977592
-    },
-    {
-      "person": "Desmond Doss",
-      "source": {
-        "id": "archive:Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998/Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998.mp4",
-        "source_url": "https://archive.org/details/Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998",
-        "title": "Unlikely Hero, The Story of Desmond Doss and the Medal of Honor, November 1998",
-        "description": "Desmond Thomas Doss (February 7, 1919 – March 23, 2006)[1] was a United States Army corporal who served as a combat medic with an infantry company in World War II. Due to his religious beliefs, he refused to carry a weapon. He was twice awarded the Bronze Star Medal for actions on Guam and in the Philippines. Doss further distinguished himself in the Battle of Okinawa by saving an estimated 75 men,[a] acting on his own, becoming the first of only three conscientious objectors to receive the Medal of Honor for this and other actions, the others being Thomas W. Bennett and Joseph G. LaPointe Jr., who were posthumously awarded the Medal of Honor during the Vietnam War. His life has been the subject of books, the 2004 documentary The Conscientious Objector, and the 2016 Oscar-winning film Hacksaw Ridge, in which he was portrayed by Andrew Garfield. ['Montana', 'Missoula', 'Missoula Community Access Television', 'MCAT', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2025']",
-        "creator": "Missoula Community Access Television",
-        "license": "",
-        "subject": "['Montana', 'Missoula', 'Missoula Community Access Television', 'MCAT', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2025']",
-        "runtime": "01:08:49",
-        "direct_subject": true,
-        "duration_hint": 4128.928929,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 3170.33,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 7,
-        "reason": "The segment features genuine archival video footage of the real Desmond Doss being interviewed and demonstrating rope tying on a public access program in November 1998. While it is not combat footage from World War II, it is valuable biographical illustration showing the real subject later in life.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "896ec93c490e22d44dabc3a2f0e9724739c6f6d5334698d90408e73c8261f54f",
-      "reviewed_at": 1793560078.1237943
-    },
-    {
-      "person": "Desmond Doss",
-      "source": {
-        "id": "archive:Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998/Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998.mp4",
-        "source_url": "https://archive.org/details/Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998",
-        "title": "Unlikely Hero, The Story of Desmond Doss and the Medal of Honor, November 1998",
-        "description": "Desmond Thomas Doss (February 7, 1919 – March 23, 2006)[1] was a United States Army corporal who served as a combat medic with an infantry company in World War II. Due to his religious beliefs, he refused to carry a weapon. He was twice awarded the Bronze Star Medal for actions on Guam and in the Philippines. Doss further distinguished himself in the Battle of Okinawa by saving an estimated 75 men,[a] acting on his own, becoming the first of only three conscientious objectors to receive the Medal of Honor for this and other actions, the others being Thomas W. Bennett and Joseph G. LaPointe Jr., who were posthumously awarded the Medal of Honor during the Vietnam War. His life has been the subject of books, the 2004 documentary The Conscientious Objector, and the 2016 Oscar-winning film Hacksaw Ridge, in which he was portrayed by Andrew Garfield. ['Montana', 'Missoula', 'Missoula Community Access Television', 'MCAT', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2025']",
-        "creator": "Missoula Community Access Television",
-        "license": "",
-        "subject": "['Montana', 'Missoula', 'Missoula Community Access Television', 'MCAT', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2025']",
-        "runtime": "01:08:49",
-        "direct_subject": true,
-        "duration_hint": 4128.928929,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 3486.86,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The footage features actual archival interview recording of Desmond Doss himself seated on a couch, making it genuine and usable biographical illustration material.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "b151d087abf02ee7959670a1f43c22a4962b9311de68c779d472dd89c214aed5",
-      "reviewed_at": 1793560094.8356047
-    },
-    {
-      "person": "Desmond Doss",
-      "source": {
-        "id": "archive:Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998/Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998.mp4",
-        "source_url": "https://archive.org/details/Unlikely_Hero_The_Story_of_Desmond_Doss_and_the_Medal_of_Honor_November_1998",
-        "title": "Unlikely Hero, The Story of Desmond Doss and the Medal of Honor, November 1998",
-        "description": "Desmond Thomas Doss (February 7, 1919 – March 23, 2006)[1] was a United States Army corporal who served as a combat medic with an infantry company in World War II. Due to his religious beliefs, he refused to carry a weapon. He was twice awarded the Bronze Star Medal for actions on Guam and in the Philippines. Doss further distinguished himself in the Battle of Okinawa by saving an estimated 75 men,[a] acting on his own, becoming the first of only three conscientious objectors to receive the Medal of Honor for this and other actions, the others being Thomas W. Bennett and Joseph G. LaPointe Jr., who were posthumously awarded the Medal of Honor during the Vietnam War. His life has been the subject of books, the 2004 documentary The Conscientious Objector, and the 2016 Oscar-winning film Hacksaw Ridge, in which he was portrayed by Andrew Garfield. ['Montana', 'Missoula', 'Missoula Community Access Television', 'MCAT', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2025']",
-        "creator": "Missoula Community Access Television",
-        "license": "",
-        "subject": "['Montana', 'Missoula', 'Missoula Community Access Television', 'MCAT', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2025']",
-        "runtime": "01:08:49",
-        "direct_subject": true,
-        "duration_hint": 4128.928929,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 3803.4,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video features archival interview footage of Desmond Doss wearing his Medal of Honor, which directly illustrates his life and history as a biography subject.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "6ddaaa908f34eb081fbfeb2f1f2475b66b1028e801ed8a2d2fe8bb7ac9d37a57",
-      "reviewed_at": 1793560115.1058602
-    },
-    {
-      "person": "Marie Curie",
-      "source": {
-        "id": "archive:btvin-Marie_Curie_A_Scientific_Hero",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/btvin-Marie_Curie_A_Scientific_Hero/Marie_Curie_A_Scientific_Hero.mp4",
-        "source_url": "https://archive.org/details/btvin-Marie_Curie_A_Scientific_Hero",
-        "title": "Marie Curie A Scientific Hero",
-        "description": "This is a documentary about scientific hero Marie Curie for the My Hero International Film Festival. ['Batecholr Middle School - Batchelor Television', 'Indiana', 'Bloomington', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Batchelor Middle School', 'science', 'Marie Curie', 'unsung hero', '2024']",
-        "creator": "Bloomington",
-        "license": "",
-        "subject": "['Batecholr Middle School - Batchelor Television', 'Indiana', 'Bloomington', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Batchelor Middle School', 'science', 'Marie Curie', 'unsung hero', '2024']",
-        "runtime": "00:02:12",
-        "direct_subject": true,
-        "duration_hint": 132.3,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 23.2,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The segment shows archival photographs and historical context related to Marie Curie and Pierre Curie, making it usable as biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "f8b050a9589811baa38079c3b7f58f93a2dc47c2b01ea4022be495017505fad1",
-      "reviewed_at": 1793659730.422682
-    },
-    {
-      "person": "Marie Curie",
-      "source": {
-        "id": "archive:btvin-Marie_Curie_A_Scientific_Hero",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/btvin-Marie_Curie_A_Scientific_Hero/Marie_Curie_A_Scientific_Hero.mp4",
-        "source_url": "https://archive.org/details/btvin-Marie_Curie_A_Scientific_Hero",
-        "title": "Marie Curie A Scientific Hero",
-        "description": "This is a documentary about scientific hero Marie Curie for the My Hero International Film Festival. ['Batecholr Middle School - Batchelor Television', 'Indiana', 'Bloomington', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Batchelor Middle School', 'science', 'Marie Curie', 'unsung hero', '2024']",
-        "creator": "Bloomington",
-        "license": "",
-        "subject": "['Batecholr Middle School - Batchelor Television', 'Indiana', 'Bloomington', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'Batchelor Middle School', 'science', 'Marie Curie', 'unsung hero', '2024']",
-        "runtime": "00:02:12",
-        "direct_subject": true,
-        "duration_hint": 132.3,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 32.3,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The sampled frames clearly feature archival photographs and historical footage of Marie Curie (alongside Pierre Curie), directly matching the biographical subject and narration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "9f853092abf75ddb5a9a56a4dc91e73e61516e925c9afb1cb78ccae674f1514d",
-      "reviewed_at": 1793659749.3502712
-    },
-    {
       "person": "Bob Ross",
       "source": {
         "id": "archive:bob-ross-ad-straight-talk-wireless-mtv-and-mountain-dew",
@@ -19432,6 +19184,259 @@
       },
       "review_key": "8f3994585a278fb19c7b8e5036e89c68f0d343e7f43c20536c47d5873bf2317d",
       "reviewed_at": 1798201093.1566715
+    },
+    {
+      "person": "Helen Keller",
+      "source": {
+        "id": "archive:macsdca-helen_keller",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/macsdca-helen_keller/helen_keller.mp4",
+        "source_url": "https://archive.org/details/macsdca-helen_keller",
+        "title": "helen keller",
+        "description": "Visit us online at www.digitalgym.org and www.mediaartscenter.org ['California', 'San Diego', 'Media Arts Center San Diego', 'MACSD', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'macsd', 'media arts center san diego', 'digital storytelling', 'san diego', 'media', 'youth media', 'video production', '2017']",
+        "creator": "MACSD",
+        "license": "",
+        "subject": "['California', 'San Diego', 'Media Arts Center San Diego', 'MACSD', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'macsd', 'media arts center san diego', 'digital storytelling', 'san diego', 'media', 'youth media', 'video production', '2017']",
+        "runtime": "00:01:11",
+        "direct_subject": true,
+        "duration_hint": 70.937604,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 33.47,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 6,
+        "reason": "The first frame clearly shows Helen Keller in an archival photograph, fulfilling the requirement for identity footage, while the subsequent frames show historical buildings related to her context.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "1588dcf468de7e1c9ad403db956538b4f196b7e212af5d387098691c14ed8772",
+      "reviewed_at": 1798220302.3547595
+    },
+    {
+      "person": "Helen Keller",
+      "source": {
+        "id": "archive:macsdca-helen_keller",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/macsdca-helen_keller/helen_keller.mp4",
+        "source_url": "https://archive.org/details/macsdca-helen_keller",
+        "title": "helen keller",
+        "description": "Visit us online at www.digitalgym.org and www.mediaartscenter.org ['California', 'San Diego', 'Media Arts Center San Diego', 'MACSD', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'macsd', 'media arts center san diego', 'digital storytelling', 'san diego', 'media', 'youth media', 'video production', '2017']",
+        "creator": "MACSD",
+        "license": "",
+        "subject": "['California', 'San Diego', 'Media Arts Center San Diego', 'MACSD', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', 'macsd', 'media arts center san diego', 'digital storytelling', 'san diego', 'media', 'youth media', 'video production', '2017']",
+        "runtime": "00:01:11",
+        "direct_subject": true,
+        "duration_hint": 70.937604,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 5.0,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The video shows genuine archival footage of Helen Keller smiling, which directly illustrates her life and matches the narration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "fc4117af14bc95e2910253e5ba397b9579631e2a94290c5c181888483796b857",
+      "reviewed_at": 1798220314.6126246
+    },
+    {
+      "person": "Satyajit Ray",
+      "source": {
+        "id": "archive:aufstx-Essential_Cinema_-_The_Films_of_Satyajit_Ray_Part_2",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/aufstx-Essential_Cinema_-_The_Films_of_Satyajit_Ray_Part_2/Essential_Cinema_-_The_Films_of_Satyajit_Ray_Part_2.mp4",
+        "source_url": "https://archive.org/details/aufstx-Essential_Cinema_-_The_Films_of_Satyajit_Ray_Part_2",
+        "title": "Essential Cinema: The Films of Satyajit Ray, Part 2",
+        "description": "AFS ESSENTIAL CINEMA: FILMS OF SATYAJIT RAY For tickets and more information see: https://www.austinfilm.org/essential-cinema/essential-cinema-films-of-satyajit-ray October 2 - November 6, 2014 Thursdays at 7:30 PM *Please note, KAPURUSH is on Tuesday, October 14* AFS at the Marchesa (6226 Middle Fiskville Rd) The very first “foreign” film I remember seeing (films from Mexico and Britain didn’t fit into that category) was PATHER PANCHALI (1955), directed by Satyajit Ray. Though that black & white film I was transported into the life of a small boy in a rural village in India. Through his family was poor, they were very loving toward one another (except for the nagging old aunt). Hearing a language I had never experienced and seeing people living in an area I had only heard of in geography textbooks was so fascinating that I didn’t mind reading the film’s subtitles at all. I felt that an entirely new and wonderful world was being opened for me. I was very fortunate that the director offering me that gift was the very talented and humanistic Bengali director Satyajit Ray. Not only would I see the other two parts of his “Apu” trilogy – APARAJITO (1956) and APU (1959) – but I would be on the verge of seeing hundreds of magnificent films as the 1960s brought an unprecedented number of subtitled films from all over Europe, Asia, and Latin America. Global cinema was finally within my grasp and Satyajit Ray had been the gracious man who opened the door to the treasure house. Thus, he has always held a special place in my heart and memory. Aside from his world-famous trilogy and a f ['Texas', 'Austin', 'Austin Film Society', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2014']",
+        "creator": "Austin Film Society",
+        "license": "",
+        "subject": "['Texas', 'Austin', 'Austin Film Society', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2014']",
+        "runtime": "00:01:05",
+        "direct_subject": true,
+        "duration_hint": 64.553795,
+        "identity_score": 13.0,
+        "archival_signal": 0
+      },
+      "start": 45.44,
+      "length": 8.0,
+      "verification": {
+        "person_visible": false,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 7.5,
+        "reason": "Satyajit Ray is not visibly present in the sampled frames, but the footage contains authentic film clips from his directed works, including Nayak and Mahapurush, providing direct historical context of his filmmaking career.",
+        "usage": "direct_event"
+      },
+      "review_key": "6654d58cdf2685c870b7d39d86243ca24d358622a426bd7fa621686742a459ab",
+      "reviewed_at": 1798221593.8985045
+    },
+    {
+      "person": "Satyajit Ray",
+      "source": {
+        "id": "archive:aufstx-Essential_Cinema_-_The_Films_of_Satyajit_Ray_Part_2",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/aufstx-Essential_Cinema_-_The_Films_of_Satyajit_Ray_Part_2/Essential_Cinema_-_The_Films_of_Satyajit_Ray_Part_2.mp4",
+        "source_url": "https://archive.org/details/aufstx-Essential_Cinema_-_The_Films_of_Satyajit_Ray_Part_2",
+        "title": "Essential Cinema: The Films of Satyajit Ray, Part 2",
+        "description": "AFS ESSENTIAL CINEMA: FILMS OF SATYAJIT RAY For tickets and more information see: https://www.austinfilm.org/essential-cinema/essential-cinema-films-of-satyajit-ray October 2 - November 6, 2014 Thursdays at 7:30 PM *Please note, KAPURUSH is on Tuesday, October 14* AFS at the Marchesa (6226 Middle Fiskville Rd) The very first “foreign” film I remember seeing (films from Mexico and Britain didn’t fit into that category) was PATHER PANCHALI (1955), directed by Satyajit Ray. Though that black & white film I was transported into the life of a small boy in a rural village in India. Through his family was poor, they were very loving toward one another (except for the nagging old aunt). Hearing a language I had never experienced and seeing people living in an area I had only heard of in geography textbooks was so fascinating that I didn’t mind reading the film’s subtitles at all. I felt that an entirely new and wonderful world was being opened for me. I was very fortunate that the director offering me that gift was the very talented and humanistic Bengali director Satyajit Ray. Not only would I see the other two parts of his “Apu” trilogy – APARAJITO (1956) and APU (1959) – but I would be on the verge of seeing hundreds of magnificent films as the 1960s brought an unprecedented number of subtitled films from all over Europe, Asia, and Latin America. Global cinema was finally within my grasp and Satyajit Ray had been the gracious man who opened the door to the treasure house. Thus, he has always held a special place in my heart and memory. Aside from his world-famous trilogy and a f ['Texas', 'Austin', 'Austin Film Society', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2014']",
+        "creator": "Austin Film Society",
+        "license": "",
+        "subject": "['Texas', 'Austin', 'Austin Film Society', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2014']",
+        "runtime": "00:01:05",
+        "direct_subject": true,
+        "duration_hint": 64.553795,
+        "identity_score": 13.0,
+        "archival_signal": 0
+      },
+      "start": 15.11,
+      "length": 8.0,
+      "verification": {
+        "person_visible": false,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "Satyajit Ray is not visible in the sampled frames; instead, the clip features scenes from his directed films (such as Nayak and Mahapurush), serving as valid context illustrating his directorial work.",
+        "usage": "direct_event"
+      },
+      "review_key": "f8426aaa175f52f0d75721349deafb3caf95c0885d78f417195c90525f1bd0cd",
+      "reviewed_at": 1798221622.763688
+    },
+    {
+      "person": "Satyajit Ray",
+      "source": {
+        "id": "archive:aufstx-Essential_Cinema_-_The_Films_of_Satyajit_Ray_Part_2",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/aufstx-Essential_Cinema_-_The_Films_of_Satyajit_Ray_Part_2/Essential_Cinema_-_The_Films_of_Satyajit_Ray_Part_2.mp4",
+        "source_url": "https://archive.org/details/aufstx-Essential_Cinema_-_The_Films_of_Satyajit_Ray_Part_2",
+        "title": "Essential Cinema: The Films of Satyajit Ray, Part 2",
+        "description": "AFS ESSENTIAL CINEMA: FILMS OF SATYAJIT RAY For tickets and more information see: https://www.austinfilm.org/essential-cinema/essential-cinema-films-of-satyajit-ray October 2 - November 6, 2014 Thursdays at 7:30 PM *Please note, KAPURUSH is on Tuesday, October 14* AFS at the Marchesa (6226 Middle Fiskville Rd) The very first “foreign” film I remember seeing (films from Mexico and Britain didn’t fit into that category) was PATHER PANCHALI (1955), directed by Satyajit Ray. Though that black & white film I was transported into the life of a small boy in a rural village in India. Through his family was poor, they were very loving toward one another (except for the nagging old aunt). Hearing a language I had never experienced and seeing people living in an area I had only heard of in geography textbooks was so fascinating that I didn’t mind reading the film’s subtitles at all. I felt that an entirely new and wonderful world was being opened for me. I was very fortunate that the director offering me that gift was the very talented and humanistic Bengali director Satyajit Ray. Not only would I see the other two parts of his “Apu” trilogy – APARAJITO (1956) and APU (1959) – but I would be on the verge of seeing hundreds of magnificent films as the 1960s brought an unprecedented number of subtitled films from all over Europe, Asia, and Latin America. Global cinema was finally within my grasp and Satyajit Ray had been the gracious man who opened the door to the treasure house. Thus, he has always held a special place in my heart and memory. Aside from his world-famous trilogy and a f ['Texas', 'Austin', 'Austin Film Society', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2014']",
+        "creator": "Austin Film Society",
+        "license": "",
+        "subject": "['Texas', 'Austin', 'Austin Film Society', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2014']",
+        "runtime": "00:01:05",
+        "direct_subject": true,
+        "duration_hint": 64.553795,
+        "identity_score": 13.0,
+        "archival_signal": 0
+      },
+      "start": 25.22,
+      "length": 8.0,
+      "verification": {
+        "person_visible": false,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 7,
+        "reason": "Satyajit Ray is not visible in the frames, but the footage features scenes from his classic films such as Nayak and Mahanagar, providing direct context for his cinematic work.",
+        "usage": "direct_event"
+      },
+      "review_key": "2e64c2382e788b3a2a41ee18f4de6f2307f139f1ec29eb13fffe82dae4d06a31",
+      "reviewed_at": 1798221656.0986102
+    },
+    {
+      "person": "Satyajit Ray",
+      "source": {
+        "id": "archive:aufstx-Essential_Cinema_-_The_Films_of_Satyajit_Ray_Part_1",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/aufstx-Essential_Cinema_-_The_Films_of_Satyajit_Ray_Part_1/Essential_Cinema_-_The_Films_of_Satyajit_Ray_Part_1.mp4",
+        "source_url": "https://archive.org/details/aufstx-Essential_Cinema_-_The_Films_of_Satyajit_Ray_Part_1",
+        "title": "Essential Cinema: The Films of Satyajit Ray, Part 1",
+        "description": "AFS ESSENTIAL CINEMA: FILMS OF SATYAJIT RAY For tickets and more information see: https://www.austinfilm.org/essential-cinema/essential-cinema-films-of-satyajit-ray October 2 - November 6, 2014 Thursdays at 7:30 PM *Please note, KAPURUSH is on Tuesday, October 14* AFS at the Marchesa (6226 Middle Fiskville Rd) The very first “foreign” film I remember seeing (films from Mexico and Britain didn’t fit into that category) was PATHER PANCHALI (1955), directed by Satyajit Ray. Though that black & white film I was transported into the life of a small boy in a rural village in India. Through his family was poor, they were very loving toward one another (except for the nagging old aunt). Hearing a language I had never experienced and seeing people living in an area I had only heard of in geography textbooks was so fascinating that I didn’t mind reading the film’s subtitles at all. I felt that an entirely new and wonderful world was being opened for me. I was very fortunate that the director offering me that gift was the very talented and humanistic Bengali director Satyajit Ray. Not only would I see the other two parts of his “Apu” trilogy – APARAJITO (1956) and APU (1959) – but I would be on the verge of seeing hundreds of magnificent films as the 1960s brought an unprecedented number of subtitled films from all over Europe, Asia, and Latin America. Global cinema was finally within my grasp and Satyajit Ray had been the gracious man who opened the door to the treasure house. Thus, he has always held a special place in my heart and memory. Aside from his world-famous trilogy and a f ['Texas', 'Austin', 'Austin Film Society', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2014']",
+        "creator": "Austin Film Society",
+        "license": "",
+        "subject": "['Texas', 'Austin', 'Austin Film Society', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2014']",
+        "runtime": "00:01:06",
+        "direct_subject": true,
+        "duration_hint": 66.263553,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 36.36,
+      "length": 8.0,
+      "verification": {
+        "person_visible": false,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 7.5,
+        "reason": "Satyajit Ray himself is not visible in the sampled frames, but the footage consists of real clips from his acclaimed feature films (Mahanagar and Charulata), serving as valid historical context for his cinematic work.",
+        "usage": "direct_event"
+      },
+      "review_key": "d1d5d83aecbb26c51731ff4236f2d715e17ebecdfba2a111a448d377eaa0f4f1",
+      "reviewed_at": 1798221843.9890265
+    },
+    {
+      "person": "Satyajit Ray",
+      "source": {
+        "id": "archive:aufstx-Essential_Cinema_-_The_Films_of_Satyajit_Ray_Part_1",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/aufstx-Essential_Cinema_-_The_Films_of_Satyajit_Ray_Part_1/Essential_Cinema_-_The_Films_of_Satyajit_Ray_Part_1.mp4",
+        "source_url": "https://archive.org/details/aufstx-Essential_Cinema_-_The_Films_of_Satyajit_Ray_Part_1",
+        "title": "Essential Cinema: The Films of Satyajit Ray, Part 1",
+        "description": "AFS ESSENTIAL CINEMA: FILMS OF SATYAJIT RAY For tickets and more information see: https://www.austinfilm.org/essential-cinema/essential-cinema-films-of-satyajit-ray October 2 - November 6, 2014 Thursdays at 7:30 PM *Please note, KAPURUSH is on Tuesday, October 14* AFS at the Marchesa (6226 Middle Fiskville Rd) The very first “foreign” film I remember seeing (films from Mexico and Britain didn’t fit into that category) was PATHER PANCHALI (1955), directed by Satyajit Ray. Though that black & white film I was transported into the life of a small boy in a rural village in India. Through his family was poor, they were very loving toward one another (except for the nagging old aunt). Hearing a language I had never experienced and seeing people living in an area I had only heard of in geography textbooks was so fascinating that I didn’t mind reading the film’s subtitles at all. I felt that an entirely new and wonderful world was being opened for me. I was very fortunate that the director offering me that gift was the very talented and humanistic Bengali director Satyajit Ray. Not only would I see the other two parts of his “Apu” trilogy – APARAJITO (1956) and APU (1959) – but I would be on the verge of seeing hundreds of magnificent films as the 1960s brought an unprecedented number of subtitled films from all over Europe, Asia, and Latin America. Global cinema was finally within my grasp and Satyajit Ray had been the gracious man who opened the door to the treasure house. Thus, he has always held a special place in my heart and memory. Aside from his world-famous trilogy and a f ['Texas', 'Austin', 'Austin Film Society', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2014']",
+        "creator": "Austin Film Society",
+        "license": "",
+        "subject": "['Texas', 'Austin', 'Austin Film Society', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2014']",
+        "runtime": "00:01:06",
+        "direct_subject": true,
+        "duration_hint": 66.263553,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 25.91,
+      "length": 8.0,
+      "verification": {
+        "person_visible": false,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 7,
+        "usage": "direct_event",
+        "reason": "Satyajit Ray is not personally visible in the frames, which instead depict scenes featuring actors (including Soumitra Chatterjee) from his classic cinema. This serves as valid direct historical context of his filmmaking output."
+      },
+      "review_key": "bb1c550ad956e2d2f333272ef0d6a4f88b2179d78303724e674db534df7b3b19",
+      "reviewed_at": 1798221868.140616
+    },
+    {
+      "person": "Satyajit Ray",
+      "source": {
+        "id": "archive:aufstx-Essential_Cinema_-_The_Films_of_Satyajit_Ray_Part_1",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/aufstx-Essential_Cinema_-_The_Films_of_Satyajit_Ray_Part_1/Essential_Cinema_-_The_Films_of_Satyajit_Ray_Part_1.mp4",
+        "source_url": "https://archive.org/details/aufstx-Essential_Cinema_-_The_Films_of_Satyajit_Ray_Part_1",
+        "title": "Essential Cinema: The Films of Satyajit Ray, Part 1",
+        "description": "AFS ESSENTIAL CINEMA: FILMS OF SATYAJIT RAY For tickets and more information see: https://www.austinfilm.org/essential-cinema/essential-cinema-films-of-satyajit-ray October 2 - November 6, 2014 Thursdays at 7:30 PM *Please note, KAPURUSH is on Tuesday, October 14* AFS at the Marchesa (6226 Middle Fiskville Rd) The very first “foreign” film I remember seeing (films from Mexico and Britain didn’t fit into that category) was PATHER PANCHALI (1955), directed by Satyajit Ray. Though that black & white film I was transported into the life of a small boy in a rural village in India. Through his family was poor, they were very loving toward one another (except for the nagging old aunt). Hearing a language I had never experienced and seeing people living in an area I had only heard of in geography textbooks was so fascinating that I didn’t mind reading the film’s subtitles at all. I felt that an entirely new and wonderful world was being opened for me. I was very fortunate that the director offering me that gift was the very talented and humanistic Bengali director Satyajit Ray. Not only would I see the other two parts of his “Apu” trilogy – APARAJITO (1956) and APU (1959) – but I would be on the verge of seeing hundreds of magnificent films as the 1960s brought an unprecedented number of subtitled films from all over Europe, Asia, and Latin America. Global cinema was finally within my grasp and Satyajit Ray had been the gracious man who opened the door to the treasure house. Thus, he has always held a special place in my heart and memory. Aside from his world-famous trilogy and a f ['Texas', 'Austin', 'Austin Film Society', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2014']",
+        "creator": "Austin Film Society",
+        "license": "",
+        "subject": "['Texas', 'Austin', 'Austin Film Society', 'Public Access TV', 'Community Media', 'PEG', 'Youtube', '2014']",
+        "runtime": "00:01:06",
+        "direct_subject": true,
+        "duration_hint": 66.263553,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 46.81,
+      "length": 8.0,
+      "verification": {
+        "person_visible": false,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The frames feature genuine movie clips from Satyajit Ray's directed films, Charulata and Kapurush, depicting his acclaimed cinematic work as historical context, though Ray himself is not visible in front of the camera.",
+        "usage": "direct_event"
+      },
+      "review_key": "7e5b3c5b8755040e05e85fbd12433961998254440b22d422ee76a5660ab0053d",
+      "reviewed_at": 1798221891.6949022
     }
   ]
 }

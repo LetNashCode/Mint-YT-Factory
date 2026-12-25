@@ -78,5 +78,65 @@
       "Co-founded Navketan Films in 1949, remaining a prolific filmmaker for over six decades"
     ],
     "source": "gemini_original"
+  },
+  {
+    "format": "impossible_odds",
+    "person": "Wilma Rudolph",
+    "premise": "Stricken by infantile paralysis and told she would never walk again, a young girl discarded her leg braces and became the fastest woman in the world.",
+    "hook": "Doctors told her mother she would never take an unassisted step again—fourteen years later, she shattered world sprint records.",
+    "key_facts": [
+      "Contracted polio as a child and wore a corrective leg brace until age nine.",
+      "Competed at the 1956 Melbourne Olympics at age 16, winning a bronze in the 4x100m relay.",
+      "Won three gold medals in the 100m, 200m, and 4x100m relay at the 1960 Rome Olympics."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "strange_turning_point",
+    "person": "Vikram Sarabhai",
+    "premise": "A visionary physicist persuaded a local bishop to hand over a Catholic church in a sleepy coastal fishing village to establish India's very first rocket-launching station.",
+    "hook": "India's space programme did not begin in a high-tech lab—it was launched from the altar of a small seaside church.",
+    "key_facts": [
+      "Acquired the St. Mary Magdalene Church in Thumba, Kerala, converting the bishop's house into an office and the prayer hall into a workshop.",
+      "Transported rocket components and payloads by bicycle and bullock cart during early tests.",
+      "Successfully launched India's first sounding rocket (Nike-Apache) from Thumba on November 21, 1963."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "one_decision",
+    "person": "Jonas Salk",
+    "premise": "After years of relentless laboratory trials produced the first safe and effective polio vaccine, a scientist chose not to patent it, foregoing a massive personal fortune to ensure universal access.",
+    "hook": "Asked on live national television who owned the patent to the world's most anticipated medical breakthrough, he replied: 'The people, I would say.'",
+    "key_facts": [
+      "Developed the formal inactivated polio vaccine at the University of Pittsburgh.",
+      "Announced the vaccine as safe and effective following nationwide trials on April 12, 1955.",
+      "Refused to patent the formulation, allowing rapid, inexpensive global mass production."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "strange_turning_point",
+    "person": "C. V. Raman",
+    "premise": "A full-time government civil servant spent his morning and evening hours conducting optical research in a small spare room, discovering the molecular scattering of light.",
+    "hook": "He spent his daylight hours crunching ledgers as a government accountant—and his nights proving why the ocean is blue.",
+    "key_facts": [
+      "Passed the Indian Financial Civil Service examination and served as Assistant Accountant General in Calcutta starting in 1907.",
+      "Carried out independent physical research before and after office hours at the Indian Association for the Cultivation of Science.",
+      "Discovered the inelastic scattering of photons (the Raman Effect) in 1928, winning the Nobel Prize in Physics in 1930."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "before_they_were_famous",
+    "person": "Ramanathan Krishnan",
+    "premise": "Playing with an antique wooden racquet and relying on finesse rather than raw power, a young player from Madras emerged to challenge the post-war world tennis establishment.",
+    "hook": "Without power serves or athletic brute force, he used pure touch to become the first Asian player to win a Wimbledon title.",
+    "key_facts": [
+      "Coached exclusively by his father, T.K. Ramanathan, on basic clay and sand courts in Madras.",
+      "Became the first Asian to win the Wimbledon Boys' Singles Championship in 1954.",
+      "Reached the Wimbledon men's singles semifinals in consecutive years, 1960 and 1961."
+    ],
+    "source": "gemini_original"
   }
 ]

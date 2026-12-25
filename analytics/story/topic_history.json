@@ -852,5 +852,21 @@
     "video_id": "9qgBPXtMKv4",
     "workdir": "",
     "published_at": 1798135040
+  },
+  {
+    "topic": "Satyajit Ray: An advertising illustrator with zero directing experience pawned his wife's jewelry and shot on weekends over three years to complete a cinematic masterpiece.",
+    "normalized": "satyajit ray an advertising illustrator with zero directing experience pawned his wife s jewelry and shot on weekends over three years to complete a cinematic masterpiece",
+    "workflow": "story",
+    "status": "published",
+    "reserved_at": 1798221534,
+    "recorded_at": 1798221534,
+    "metadata": {
+      "person": "Satyajit Ray",
+      "pillar": "impossible_odds"
+    },
+    "title": "Satyajit Ray: An advertising illustrator with zero directing experience pawned his wife's jewelry and shot on weekends over three years to complete a cinematic masterpiece.",
+    "video_id": "aKzlW--pJOY",
+    "workdir": "",
+    "published_at": 1798222906
   }
 ]

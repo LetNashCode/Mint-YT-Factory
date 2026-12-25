@@ -2242,8 +2242,8 @@
       "source_url": "https://archive.org/details/SUKUMARRAY1987DocumentaryBySatyajitRayYouTube360p",
       "person": "Satyajit Ray",
       "start": 929.54,
-      "reason": "The frames show static manuscript text and documents (a slideshow/documentary overlay) rather than moving filmed footage, and Satyajit Ray is not visible in any frame.",
-      "reviewed_at": 1794675619.7754307
+      "reason": "The sampled frames show a static image of a manuscript/document with overlaid subtitles rather than actual moving footage or the subject Satyajit Ray, making it unsuitable for direct biography footage.",
+      "reviewed_at": 1798221551.0435069
     },
     "c3e7f8699b05a41dc895b9f3": {
       "kind": "segment_rejection",
@@ -2251,8 +2251,8 @@
       "source_url": "https://archive.org/details/SUKUMARRAY1987DocumentaryBySatyajitRayYouTube360p",
       "person": "Satyajit Ray",
       "start": 1325.77,
-      "reason": "The sampled frames show historical text in Bengali script being panned across, representing archival footage related to Satyajit Ray's family/documentary work, but Satyajit Ray himself is not visible in these frames, making it usable as biographical illustration context.",
-      "reviewed_at": 1794675629.9753304
+      "reason": "The sampled frames show only static text in Bengali (poetry), and the subject Satyajit Ray is not visible. Since person_visible is false and direct_event is required, but this is merely a text illustration rather than a direct depiction of the historical event, it is not usable.",
+      "reviewed_at": 1798221563.5682602
     },
     "3d73a6ad3ba7480390bc1f57": {
       "kind": "segment_rejection",
@@ -2278,8 +2278,8 @@
       "source_url": "https://archive.org/details/aufstx-Essential_Cinema_-_The_Films_of_Satyajit_Ray_Part_2",
       "person": "Satyajit Ray",
       "start": 35.33,
-      "reason": "The footage consists of promotional title cards, clips from feature films, and blurry archival footage that does not clearly depict Satyajit Ray himself, making it unsuitable as direct identity or contextual documentary footage for a biographical short.",
-      "reviewed_at": 1794675652.7592201
+      "reason": "The frames show clips from Satyajit Ray's films (such as Mahapurush) with promotional text overlays for a film festival screening, rather than Satyajit Ray himself or direct historical footage of his life.",
+      "reviewed_at": 1798221589.5985677
     },
     "e99219278670888b5cef5a17": {
       "kind": "segment_rejection",
@@ -2323,8 +2323,8 @@
       "source_url": "https://archive.org/details/aufstx-Essential_Cinema_-_The_Films_of_Satyajit_Ray_Part_1",
       "person": "Satyajit Ray",
       "start": 57.26,
-      "reason": "The footage shows scenes from a Satyajit Ray film (Charulata) rather than Satyajit Ray himself, and ends with a title card. Since the subject is not visible and it's a clip from his film rather than direct historical footage of the person, it is not suitable as biographical identity footage.",
-      "reviewed_at": 1791931552.3410842
+      "reason": "Satyajit Ray is not visible in any of the sampled frames; the footage consists of a film clip featuring actress Madhabi Mukherjee from Charulata followed by promotional title cards.",
+      "reviewed_at": 1798221976.4317713
     },
     "04f18f5546fcce1a7b69e34a": {
       "kind": "segment_rejection",
@@ -5991,8 +5991,8 @@
       "source_url": "https://archive.org/details/amelia.-earhart.-docu.-final",
       "person": "Amelia Earhart",
       "start": 85.38,
-      "reason": "The video segment shows a modern student or documentary participant speaking about Amelia Earhart, but Amelia Earhart herself is not visible in the footage. Therefore, person_visible is false and the segment is unusable for depicting Earhart directly.",
-      "reviewed_at": 1792231160.0134726
+      "reason": "The footage shows an unidentified modern student or interviewee speaking in a documentary, not Amelia Earhart herself, making it unusable as direct biographical illustration or historical footage for Earhart.",
+      "reviewed_at": 1798220555.706437
     },
     "1e1de322e452e14549278926": {
       "kind": "segment_rejection",
@@ -6959,8 +6959,8 @@
       "source_url": "https://archive.org/details/dli.MoI.SatyajitRay_Eng",
       "person": "Satyajit Ray",
       "start": 1814.85,
-      "reason": "The sampled frames consist entirely of illustrated line drawings and animated sketches rather than real filmed footage or usable historical context.",
-      "reviewed_at": 1792676528.5845106
+      "reason": "The frames consist of static 2D illustrations and sketches rather than actual filmed footage of Satyajit Ray or live historical events.",
+      "reviewed_at": 1798221812.630622
     },
     "cd057e66e46410c6b341b5d1": {
       "kind": "segment_rejection",
@@ -7661,8 +7661,8 @@
       "source_url": "https://archive.org/details/dli.MoI.SatyajitRay_Eng",
       "person": "Satyajit Ray",
       "start": 3021.42,
-      "reason": "The footage is archival and shows a person acting in a dramatic or illustrative scene representing the subject's life/milieu, but Satyajit Ray himself is not visibly present in the frames; it serves as biographical illustration.",
-      "reviewed_at": 1792702479.8481698
+      "reason": "Satyajit Ray himself is not visible in these frames; instead, the footage shows an actor in a dramatic sequence from archival documentary film footage. Because the subject is not visible, usage must be set to direct_event, serving as archival context depicting scenes related to Ray's cinematic work.",
+      "reviewed_at": 1798221837.8198657
     },
     "bebd28c3dc1b40c861837c36": {
       "kind": "segment_rejection",
@@ -7842,8 +7842,8 @@
       "source_url": "https://archive.org/details/42424-europes-powder-keg-vwr",
       "person": "Amelia Earhart",
       "start": 180.42,
-      "reason": "The video segment shows archival footage of King George VI and Queen Elizabeth reviewing the Grand Fleet in 1937, which has no connection to Amelia Earhart.",
-      "reviewed_at": 1792702895.520264
+      "reason": "The segment shows archival footage of King George VI and Queen Elizabeth reviewing the Grand Fleet, which has no connection to Amelia Earhart.",
+      "reviewed_at": 1798220576.6206706
     },
     "9eec8dd87feaf41852b5fdea": {
       "kind": "segment_rejection",
@@ -7851,8 +7851,8 @@
       "source_url": "https://archive.org/details/42424-europes-powder-keg-vwr",
       "person": "Amelia Earhart",
       "start": 224.27,
-      "reason": "The sampled frames consist entirely of a title card ('U.S. LABOR STRIKES') from a 1937 newsreel, with no footage of Amelia Earhart or any relevant biographical context.",
-      "reviewed_at": 1792702925.7757826
+      "reason": "The sampled frames consist entirely of a static title card (\"U.S. LABOR STRIKES\") from a 1937 newsreel. Amelia Earhart is not visible, and the content is completely unrelated to her biography, making it unusable.",
+      "reviewed_at": 1798220583.0843642
     },
     "4415ca1a4221e643e1dc71b3": {
       "kind": "segment_rejection",
@@ -7860,8 +7860,8 @@
       "source_url": "https://archive.org/details/lAuHWL4U8jv7b6h7wprCTfYWIoCQnH",
       "person": "Amelia Earhart",
       "start": 180.42,
-      "reason": "The footage shows archival newsreel content about British royalty and general 1937 events, but Amelia Earhart is not visible in any of the frames, making this segment irrelevant to her biography.",
-      "reviewed_at": 1792702937.048086
+      "reason": "The footage shows King George VI and Queen Elizabeth reviewing the grand fleet, which is unrelated to Amelia Earhart.",
+      "reviewed_at": 1798220590.1222363
     },
     "4116fda731bf0608597dac80": {
       "kind": "segment_rejection",
@@ -7869,8 +7869,8 @@
       "source_url": "https://archive.org/details/lAuHWL4U8jv7b6h7wprCTfYWIoCQnH",
       "person": "Amelia Earhart",
       "start": 224.27,
-      "reason": "The sampled frames consist entirely of title cards ('U.S. LABOR STRIKES') rather than actual moving footage, and the segment lacks any connection to Amelia Earhart.",
-      "reviewed_at": 1792702981.125488
+      "reason": "The sampled frames consist entirely of a static title card (\"U.S. LABOR STRIKES\") from a 1937 newsreel, with no footage of Amelia Earhart or any relevant historical context pertaining to her biography.",
+      "reviewed_at": 1798220596.4875164
     },
     "e9d7410a83e2e75d8a3b37c1": {
       "kind": "segment_rejection",
@@ -12451,8 +12451,8 @@
       "source_url": "https://archive.org/details/Mayor_Michael_S._Yenni_welcomes_WWII_veterans_at_the_Louis_Armstrong_International_Airport",
       "person": "Louis Armstrong",
       "start": 126.26,
-      "reason": "The footage shows modern airport welcome events for WWII veterans, with no relation to Louis Armstrong other than the airport's name. Louis Armstrong is not visible, and the footage is not biographical illustration for him.",
-      "reviewed_at": 1793798602.5737903
+      "reason": "The video shows local news footage of an airport greeting for WWII veterans, named after Louis Armstrong, but Louis Armstrong himself is neither alive during the event nor visible in the footage.",
+      "reviewed_at": 1798220727.5757737
     },
     "24e1532900ce30058abe35e1": {
       "kind": "segment_rejection",
@@ -12460,8 +12460,8 @@
       "source_url": "https://archive.org/details/Mayor_Michael_S._Yenni_welcomes_WWII_veterans_at_the_Louis_Armstrong_International_Airport",
       "person": "Louis Armstrong",
       "start": 153.21,
-      "reason": "The footage shows local politicians and veterans at the Louis Armstrong International Airport in 2015. While it features the airport named after Louis Armstrong, the jazz musician himself is not present in the frames (which is chronologically impossible given the date).",
-      "reviewed_at": 1793798616.0197222
+      "reason": "The video shows a modern local government press conference at the Louis Armstrong International Airport featuring Mayor Michael S. Yenni welcoming WWII veterans, with no archival footage or depiction of Louis Armstrong himself.",
+      "reviewed_at": 1798220732.9440985
     },
     "4586f8b3ff7bed8743887df1": {
       "kind": "segment_rejection",
@@ -19040,6 +19040,195 @@
       "start": 170.49,
       "reason": "The frames show generic outdoor architecture and trees which do not clearly relate to Vikram Sarabhai, and the person shown in the first few frames is not Vikram Sarabhai.",
       "reviewed_at": 1798201182.338727
+    },
+    "41063e986f3154af4ef88f84": {
+      "kind": "segment_rejection",
+      "source_id": "archive:ttval-Helen_Keller_Lecture_-_TROY_TrojanVision_News",
+      "source_url": "https://archive.org/details/ttval-Helen_Keller_Lecture_-_TROY_TrojanVision_News",
+      "person": "Helen Keller",
+      "start": 5.0,
+      "reason": "The footage shows modern news coverage and attendees at a Helen Keller lecture at Troy University from 2018, not Helen Keller herself. It provides biographical illustration context about her legacy, but the subject is not visible.",
+      "reviewed_at": 1798220256.5359957
+    },
+    "0a05865f06ccbe718d5b59ad": {
+      "kind": "segment_rejection",
+      "source_id": "archive:ttval-Helen_Keller_Lecture_-_TROY_TrojanVision_News",
+      "source_url": "https://archive.org/details/ttval-Helen_Keller_Lecture_-_TROY_TrojanVision_News",
+      "person": "Helen Keller",
+      "start": 14.06,
+      "reason": "The video segment shows a modern news report about a Helen Keller Lecture featuring a different individual (Cameron Stovall), not Helen Keller herself. Helen Keller is neither visible nor is this archival footage of her life.",
+      "reviewed_at": 1798220266.8400083
+    },
+    "0db9393bb77cc76415eea375": {
+      "kind": "segment_rejection",
+      "source_id": "archive:ttval-Helen_Keller_Lecture_with_Erik_Weihenmayer_-_TROY_TrojanVision_News",
+      "source_url": "https://archive.org/details/ttval-Helen_Keller_Lecture_with_Erik_Weihenmayer_-_TROY_TrojanVision_News",
+      "person": "Helen Keller",
+      "start": 61.81,
+      "reason": "The video features Erik Weihenmayer, an unrelated contemporary mountaineer, rather than Helen Keller.",
+      "reviewed_at": 1798220275.715085
+    },
+    "3124006c1fa9f8dca3a81f52": {
+      "kind": "segment_rejection",
+      "source_id": "archive:ttval-Helen_Keller_Lecture_with_Erik_Weihenmayer_-_TROY_TrojanVision_News",
+      "source_url": "https://archive.org/details/ttval-Helen_Keller_Lecture_with_Erik_Weihenmayer_-_TROY_TrojanVision_News",
+      "person": "Helen Keller",
+      "start": 90.21,
+      "reason": "The video footage shows Erik Weihenmayer speaking and B-roll of outdoor activities, which has no connection to Helen Keller, making it completely irrelevant and unusable for a biography of Helen Keller.",
+      "reviewed_at": 1798220282.7520144
+    },
+    "36162cbeda20c90fa510f1d4": {
+      "kind": "segment_rejection",
+      "source_id": "archive:macsdca-helen_keller",
+      "source_url": "https://archive.org/details/macsdca-helen_keller",
+      "person": "Helen Keller",
+      "start": 14.49,
+      "reason": "The video segment consists exclusively of static photographs presented as a slideshow, which violates the requirement to reject slideshows and static photographs.",
+      "reviewed_at": 1798220328.892589
+    },
+    "aaa94d3732522a1b239911df": {
+      "kind": "segment_rejection",
+      "source_id": "archive:macsdca-helen_keller",
+      "source_url": "https://archive.org/details/macsdca-helen_keller",
+      "person": "Helen Keller",
+      "start": 23.98,
+      "reason": "The sampled frames consist entirely of static photographs (or a Ken Burns style zoom on a still photograph), not moving archival footage or real film footage as required.",
+      "reviewed_at": 1798220336.6098614
+    },
+    "050f984cdd28d1cb2564c3f4": {
+      "kind": "segment_rejection",
+      "source_id": "archive:the-right-stuff-credents-justitiam-amv",
+      "source_url": "https://archive.org/details/the-right-stuff-credents-justitiam-amv",
+      "person": "Chuck Yeager",
+      "start": 149.0,
+      "reason": "The footage contains dramatized fictional scenes from the film 'The Right Stuff' rather than actual archival footage of Chuck Yeager, making it unsuitable for a biographical short.",
+      "reviewed_at": 1798220456.5774152
+    },
+    "5ccfe587eac22402b79eb93b": {
+      "kind": "segment_rejection",
+      "source_id": "archive:the-right-stuff-credents-justitiam-amv",
+      "source_url": "https://archive.org/details/the-right-stuff-credents-justitiam-amv",
+      "person": "Chuck Yeager",
+      "start": 181.0,
+      "reason": "The segment consists of dramatic film clips (from 'The Right Stuff') rather than genuine archival footage or actual historical recordings of Chuck Yeager, making it unsuitable for a biographical short.",
+      "reviewed_at": 1798220464.0032618
+    },
+    "14dd3cbeaaa8d2c694a0cdba": {
+      "kind": "segment_rejection",
+      "source_id": "archive:amelia.-earhart.-docu.-final",
+      "source_url": "https://archive.org/details/amelia.-earhart.-docu.-final",
+      "person": "Amelia Earhart",
+      "start": 58.59,
+      "reason": "The video segment shows a contemporary youth speaker being interviewed for a student documentary project, not Amelia Earhart or historical footage related to her life.",
+      "reviewed_at": 1798220547.552086
+    },
+    "e8472a40ce314c3055333d9c": {
+      "kind": "segment_rejection",
+      "source_id": "archive:brc13pa-BRC_News_13_-_Jim_Thorpe_School_District_Addresses_Racism_Concerns",
+      "source_url": "https://archive.org/details/brc13pa-BRC_News_13_-_Jim_Thorpe_School_District_Addresses_Racism_Concerns",
+      "person": "Jim Thorpe",
+      "start": 96.48,
+      "reason": "The footage shows modern local news coverage and school board meetings related to the Jim Thorpe School District, having no connection to the historical athlete Jim Thorpe himself.",
+      "reviewed_at": 1798221338.2058432
+    },
+    "dd0c35f5e1298493ed83ce84": {
+      "kind": "segment_rejection",
+      "source_id": "archive:brc13pa-BRC_News_13_-_Jim_Thorpe_School_District_Addresses_Racism_Concerns",
+      "source_url": "https://archive.org/details/brc13pa-BRC_News_13_-_Jim_Thorpe_School_District_Addresses_Racism_Concerns",
+      "person": "Jim Thorpe",
+      "start": 135.68,
+      "reason": "The footage shows a modern school board meeting addressing racism concerns in the Jim Thorpe School District (named after the athlete). Jim Thorpe himself (the historical subject) is not visible in any frame, nor is this historical footage of his life; it is contemporary news coverage from 2026 about a school district sharing his name.",
+      "reviewed_at": 1798221347.4720087
+    },
+    "bb35d7120ee985025b5114b0": {
+      "kind": "segment_rejection",
+      "source_id": "archive:sports-century-jim-thorpe",
+      "source_url": "https://archive.org/details/sports-century-jim-thorpe",
+      "person": "Jim Thorpe",
+      "start": 1784.75,
+      "reason": "The video segment contains archival footage and interviews (featuring Wellington Mara discussing Jim Thorpe and historical football footage), but the subject Jim Thorpe is not visibly present in the sampled frames. It provides relevant historical context and biographical illustration.",
+      "reviewed_at": 1798221365.9814048
+    },
+    "c5b84ad3e3831938cc0c7e5c": {
+      "kind": "segment_rejection",
+      "source_id": "archive:sports-century-jim-thorpe",
+      "source_url": "https://archive.org/details/sports-century-jim-thorpe",
+      "person": "Jim Thorpe",
+      "start": 2547.5,
+      "reason": "The video segment contains unrelated fictional/comedic footage featuring characters in bug costumes and porch scenes, with no relation to Jim Thorpe or his biography.",
+      "reviewed_at": 1798221373.209765
+    },
+    "78196d215f8ac5bc5bd091e8": {
+      "kind": "segment_rejection",
+      "source_id": "archive:colbca-Native_American_Heritage_Month_Spotlight_-_Jim_Thorpe",
+      "source_url": "https://archive.org/details/colbca-Native_American_Heritage_Month_Spotlight_-_Jim_Thorpe",
+      "person": "Jim Thorpe",
+      "start": 12.22,
+      "reason": "The video consists entirely of static graphic text overlays and a static photograph used as a slideshow, which violates the requirement for moving archival footage and real filmed identity/context.",
+      "reviewed_at": 1798221382.463162
+    },
+    "fe4e5c18bbbbd87e428cb65d": {
+      "kind": "segment_rejection",
+      "source_id": "archive:colbca-Native_American_Heritage_Month_Spotlight_-_Jim_Thorpe",
+      "source_url": "https://archive.org/details/colbca-Native_American_Heritage_Month_Spotlight_-_Jim_Thorpe",
+      "person": "Jim Thorpe",
+      "start": 22.13,
+      "reason": "The sampled frames consist entirely of a static photograph of Jim Thorpe alongside text cards and graphic channel logos. There is no actual filmed moving footage or usable historical context video.",
+      "reviewed_at": 1798221388.8601985
+    },
+    "cec64ddef199370064afbc56": {
+      "kind": "segment_rejection",
+      "source_id": "archive:brc13pa-BRC_News_13_-_Toddler_of_the_Year_in_Jim_Thorpe",
+      "source_url": "https://archive.org/details/brc13pa-BRC_News_13_-_Toddler_of_the_Year_in_Jim_Thorpe",
+      "person": "Jim Thorpe",
+      "start": 32.82,
+      "reason": "The video segment shows unrelated modern footage of a toddler contest on local news, completely disconnected from the biographical subject Jim Thorpe.",
+      "reviewed_at": 1798221396.4706032
+    },
+    "8c717b6c4949a59e3f9b8c9e": {
+      "kind": "segment_rejection",
+      "source_id": "archive:brc13pa-BRC_News_13_-_Toddler_of_the_Year_in_Jim_Thorpe",
+      "source_url": "https://archive.org/details/brc13pa-BRC_News_13_-_Toddler_of_the_Year_in_Jim_Thorpe",
+      "person": "Jim Thorpe",
+      "start": 42.09,
+      "reason": "The footage features unrelated content about a 'Toddler of the Year' voting campaign and has no connection to Jim Thorpe.",
+      "reviewed_at": 1798221404.113292
+    },
+    "6000bc95f29e73a3ad012f2d": {
+      "kind": "segment_rejection",
+      "source_id": "archive:brc13pa-BRC_News_13_-_Jim_Thorpe_Fishing_Derby",
+      "source_url": "https://archive.org/details/brc13pa-BRC_News_13_-_Jim_Thorpe_Fishing_Derby",
+      "person": "Jim Thorpe",
+      "start": 21.67,
+      "reason": "The footage features modern local news coverage about a fishing derby in a town named Jim Thorpe (Carbon County), not the historical athlete Jim Thorpe himself. The person named is not present in the video.",
+      "reviewed_at": 1798221410.7119663
+    },
+    "4342d20af2b2badf6123df1a": {
+      "kind": "segment_rejection",
+      "source_id": "archive:brc13pa-BRC_News_13_-_Jim_Thorpe_Fishing_Derby",
+      "source_url": "https://archive.org/details/brc13pa-BRC_News_13_-_Jim_Thorpe_Fishing_Derby",
+      "person": "Jim Thorpe",
+      "start": 30.91,
+      "reason": "The footage features contemporary news coverage of a local fishing derby and sportsmens club event in the town of Jim Thorpe, Pennsylvania. It does not depict the historical athlete Jim Thorpe.",
+      "reviewed_at": 1798221417.8043473
+    },
+    "ec5fd0b0fa4979124e1650cb": {
+      "kind": "segment_rejection",
+      "source_id": "archive:brc13pa-BRC_News_13_-_Jim_Thorpe_139th_Birthday_Celebration",
+      "source_url": "https://archive.org/details/brc13pa-BRC_News_13_-_Jim_Thorpe_139th_Birthday_Celebration",
+      "person": "Jim Thorpe",
+      "start": 25.49,
+      "reason": "The footage shows local news coverage and interviews regarding a birthday celebration and monument for Jim Thorpe in the town named after him. Jim Thorpe himself is not visibly present (as he passed away long before this modern news broadcast), but the segment provides valid contextual B-roll and interviews about his legacy and memorial.",
+      "reviewed_at": 1798221424.8945246
+    },
+    "16a3a71858e481bfe902c13f": {
+      "kind": "segment_rejection",
+      "source_id": "archive:brc13pa-BRC_News_13_-_Jim_Thorpe_139th_Birthday_Celebration",
+      "source_url": "https://archive.org/details/brc13pa-BRC_News_13_-_Jim_Thorpe_139th_Birthday_Celebration",
+      "person": "Jim Thorpe",
+      "start": 35.87,
+      "reason": "The footage shows Jim Thorpe's tomb, memorial plaques, and a statue rather than the living person, making it usable as biographical illustration for his life and legacy.",
+      "reviewed_at": 1798221430.6074684
     }
   }
 }

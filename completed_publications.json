@@ -1,11 +1,5 @@
 [
   {
-    "workdir": "output/1792529477",
-    "video_id": "-rw2bayz-9M",
-    "topic": "Why do garlic smells linger",
-    "completed_at": 1792531354
-  },
-  {
     "workdir": "output/1792613722",
     "video_id": "nKde8-wG3PE",
     "topic": "How do pinecones close up in rain",
@@ -598,5 +592,11 @@
     "video_id": "QNIlj4njEj0",
     "topic": "Why do car windows fog outside",
     "completed_at": 1798174812
+  },
+  {
+    "workdir": "output/1798210989",
+    "video_id": "tvaSxpamp8w",
+    "topic": "Why do metal forks spark microwaves",
+    "completed_at": 1798212263
   }
 ]

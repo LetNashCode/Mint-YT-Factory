@@ -26589,6 +26589,116 @@
       "shot": 2,
       "query": "car simply freezing hard",
       "recorded_at": 1798173234
+    },
+    {
+      "asset_key": "pexels:video:854105",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/854105/854105-hd_1280_720_25fps.mp4",
+      "scene": 1,
+      "shot": 1,
+      "query": "metal forks spark nothing says breakfast panic",
+      "recorded_at": 1798211036
+    },
+    {
+      "asset_key": "pexels:video:7491574",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/7491574/7491574-hd_1280_720_25fps.mp4",
+      "scene": 1,
+      "shot": 2,
+      "query": "metal forks spark quite like fork casually",
+      "recorded_at": 1798211039
+    },
+    {
+      "asset_key": "pexels:video:5780294",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/5780294/5780294-hd_1280_720_24fps.mp4",
+      "scene": 2,
+      "shot": 1,
+      "query": "metal forks spark you toss leftover burrito",
+      "recorded_at": 1798211042
+    },
+    {
+      "asset_key": "pexels:video:34771890",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/34771890/14742066_1280_720_32fps.mp4",
+      "scene": 2,
+      "shot": 2,
+      "query": "metal forks spark suddenly your appliance auditions",
+      "recorded_at": 1798211048
+    },
+    {
+      "asset_key": "pexels:video:2541967",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/2541967/2541967-hd_1280_720_24fps.mp4",
+      "scene": 3,
+      "shot": 1,
+      "query": "metal forks spark microwaves bounce invisible waves",
+      "recorded_at": 1798211052
+    },
+    {
+      "asset_key": "pexels:video:7686592",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/7686592/7686592-hd_1280_720_24fps.mp4",
+      "scene": 3,
+      "shot": 2,
+      "query": "metal forks spark but doesn absorb",
+      "recorded_at": 1798211055
+    },
+    {
+      "asset_key": "pexels:video:40858539",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/40858539/17462372_720_1280_60fps.mp4",
+      "scene": 4,
+      "shot": 1,
+      "query": "metal forks spark flat trays usually",
+      "recorded_at": 1798211059
+    },
+    {
+      "asset_key": "pexels:video:8148684",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/8148684/8148684-hd_1280_720_24fps.mp4",
+      "scene": 4,
+      "shot": 2,
+      "query": "metal forks spark but packed sharp",
+      "recorded_at": 1798211063
+    },
+    {
+      "asset_key": "pexels:video:31025288",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/31025288/13261783_1280_720_24fps.mp4",
+      "scene": 5,
+      "shot": 1,
+      "query": "metal forks spark voltage piles like traffic",
+      "recorded_at": 1798211067
+    },
+    {
+      "asset_key": "pexels:video:2386581",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/2386581/2386581-hd_1366_720_24fps.mp4",
+      "scene": 5,
+      "shot": 2,
+      "query": "metal forks spark until air itself gives",
+      "recorded_at": 1798211070
+    },
+    {
+      "asset_key": "pexels:video:32549521",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/32549521/13880754_720_1280_25fps.mp4",
+      "scene": 6,
+      "shot": 2,
+      "query": "metal forks spark hates amateur cutlery placement",
+      "recorded_at": 1798211077
     }
   ]
 }

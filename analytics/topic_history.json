@@ -3480,18 +3480,6 @@
     "published_at": 1791413984
   },
   {
-    "topic": "Why does cold air hurt",
-    "normalized": "why does cold air hurt",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1798087623,
-    "recorded_at": 1798087623,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
     "topic": "Why do house keys feel cold",
     "normalized": "why do house keys feel cold",
     "workflow": "publish",
@@ -3522,6 +3510,18 @@
     "status": "reserved",
     "reserved_at": 1798173070,
     "recorded_at": 1798173070,
+    "metadata": {
+      "source": "publish_topic_selector",
+      "attempt": 1
+    }
+  },
+  {
+    "topic": "Why do metal forks spark microwaves",
+    "normalized": "why do metal forks spark microwaves",
+    "workflow": "publish",
+    "status": "reserved",
+    "reserved_at": 1798210931,
+    "recorded_at": 1798210931,
     "metadata": {
       "source": "publish_topic_selector",
       "attempt": 1

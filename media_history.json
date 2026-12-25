@@ -26489,6 +26489,106 @@
       "shot": 2,
       "query": "hot food while cold keeps",
       "recorded_at": 1798141390
+    },
+    {
+      "asset_key": "pexels:video:6872066",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/6872066/6872066-hd_1280_720_25fps.mp4",
+      "scene": 1,
+      "shot": 1,
+      "query": "car you wipe condensation off",
+      "recorded_at": 1798173209
+    },
+    {
+      "asset_key": "pexels:video:41168127",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/41168127/17631190_720_1280_60fps.mp4",
+      "scene": 1,
+      "shot": 2,
+      "query": "car realize fog outside water",
+      "recorded_at": 1798173218
+    },
+    {
+      "asset_key": "pexels:video:2453844",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/2453844/2453844-hd_1280_720_24fps.mp4",
+      "scene": 2,
+      "shot": 1,
+      "query": "car brilliant nature has somehow",
+      "recorded_at": 1798173226
+    },
+    {
+      "asset_key": "pexels:video:7844143",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/7844143/7844143-hd_1280_720_25fps.mp4",
+      "scene": 2,
+      "shot": 2,
+      "query": "car water your wrong",
+      "recorded_at": 1798173227
+    },
+    {
+      "asset_key": "pexels:video:40057138",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/40057138/17098239_720_1280_60fps.mp4",
+      "scene": 3,
+      "shot": 2,
+      "query": "car but outside glass plunges",
+      "recorded_at": 1798173229
+    },
+    {
+      "asset_key": "pexels:video:8865243",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/8865243/8865243-hd_1366_720_25fps.mp4",
+      "scene": 4,
+      "shot": 1,
+      "query": "car your body acts",
+      "recorded_at": 1798173229
+    },
+    {
+      "asset_key": "pexels:video:8470694",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/8470694/8470694-hd_1280_720_25fps.mp4",
+      "scene": 4,
+      "shot": 2,
+      "query": "car meanwhile glass facing open",
+      "recorded_at": 1798173230
+    },
+    {
+      "asset_key": "pexels:video:4818028",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/4818028/4818028-hd_1280_720_30fps.mp4",
+      "scene": 5,
+      "shot": 1,
+      "query": "car glass becomes ice-cold frost",
+      "recorded_at": 1798173231
+    },
+    {
+      "asset_key": "pexels:video:4863280",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/4863280/4863280-hd_1280_720_30fps.mp4",
+      "scene": 5,
+      "shot": 2,
+      "query": "car moisture passing air bumps",
+      "recorded_at": 1798173232
+    },
+    {
+      "asset_key": "pexels:video:35864035",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/35864035/15209695_1280_720_24fps.mp4",
+      "scene": 6,
+      "shot": 2,
+      "query": "car simply freezing hard",
+      "recorded_at": 1798173234
     }
   ]
 }

@@ -1,11 +1,5 @@
 [
   {
-    "workdir": "output/1792519747",
-    "video_id": "0S3ojWFDiME",
-    "topic": "Why do paper napkins tear",
-    "completed_at": 1792521316
-  },
-  {
     "workdir": "output/1792529477",
     "video_id": "-rw2bayz-9M",
     "topic": "Why do garlic smells linger",
@@ -598,5 +592,11 @@
     "video_id": "Wb7mqEu_Pfo",
     "topic": "Why does hot food smell stronger",
     "completed_at": 1798142874
+  },
+  {
+    "workdir": "output/1798173141",
+    "video_id": "QNIlj4njEj0",
+    "topic": "Why do car windows fog outside",
+    "completed_at": 1798174812
   }
 ]

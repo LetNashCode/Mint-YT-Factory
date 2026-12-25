@@ -3480,18 +3480,6 @@
     "published_at": 1791413984
   },
   {
-    "topic": "Why do brown bananas smell sweet",
-    "normalized": "why do brown bananas smell sweet",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1798054963,
-    "recorded_at": 1798054963,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
     "topic": "Why does cold air hurt",
     "normalized": "why does cold air hurt",
     "workflow": "publish",
@@ -3522,6 +3510,18 @@
     "status": "reserved",
     "reserved_at": 1798141209,
     "recorded_at": 1798141209,
+    "metadata": {
+      "source": "publish_topic_selector",
+      "attempt": 1
+    }
+  },
+  {
+    "topic": "Why do car windows fog outside",
+    "normalized": "why do car window fog outside",
+    "workflow": "publish",
+    "status": "reserved",
+    "reserved_at": 1798173070,
+    "recorded_at": 1798173070,
     "metadata": {
       "source": "publish_topic_selector",
       "attempt": 1

@@ -1,11 +1,5 @@
 [
   {
-    "workdir": "output/1792613722",
-    "video_id": "nKde8-wG3PE",
-    "topic": "How do pinecones close up in rain",
-    "completed_at": 1792614981
-  },
-  {
     "workdir": "output/1792616056",
     "video_id": "f4sOoj4T8ZE",
     "topic": "Why do metal faucets drip slowly",
@@ -598,5 +592,11 @@
     "video_id": "tvaSxpamp8w",
     "topic": "Why do metal forks spark microwaves",
     "completed_at": 1798212263
+  },
+  {
+    "workdir": "output/1798227885",
+    "video_id": "YxpcB_4u98s",
+    "topic": "Why do plastic coat hangers snap",
+    "completed_at": 1798229250
   }
 ]

@@ -19229,6 +19229,42 @@
       "start": 35.87,
       "reason": "The footage shows Jim Thorpe's tomb, memorial plaques, and a statue rather than the living person, making it usable as biographical illustration for his life and legacy.",
       "reviewed_at": 1798221430.6074684
+    },
+    "bb36570410175e9cfd1b60a5": {
+      "kind": "segment_rejection",
+      "source_id": "archive:guide-1965-dev-anand-waheeda-rehman-vijay-anand-r-k-narayan-classic-hindi-film",
+      "source_url": "https://archive.org/details/guide-1965-dev-anand-waheeda-rehman-vijay-anand-r-k-narayan-classic-hindi-film",
+      "person": "Dev Anand",
+      "start": 584.54,
+      "reason": "The candidate footage features Waheeda Rehman dancing in a film sequence from Guide (1965). Dev Anand is not visible in any of the sampled frames, and the generic narration does not establish direct historical context for this specific dance sequence without him.",
+      "reviewed_at": 1798284988.5139306
+    },
+    "89ea5e6c68e272b91775a592": {
+      "kind": "segment_rejection",
+      "source_id": "archive:baat-ek-raat-ki-1962-dev-anand-hindi-classic-film-hemant-kumar-waheeda-rehman-shanker-mukerjee",
+      "source_url": "https://archive.org/details/baat-ek-raat-ki-1962-dev-anand-hindi-classic-film-hemant-kumar-waheeda-rehman-shanker-mukerjee",
+      "person": "Dev Anand",
+      "start": 864.9,
+      "reason": "The clip features actual archival footage of Dev Anand from the classic film Baat Ek Raat Ki (1962), making it usable as biographical illustration for a Short about his life and career.",
+      "reviewed_at": 1798285210.4428024
+    },
+    "7ffbf866b603e87b7d760d10": {
+      "kind": "segment_rejection",
+      "source_id": "archive:baat-ek-raat-ki-1962-dev-anand-hindi-classic-film-hemant-kumar-waheeda-rehman-shanker-mukerjee",
+      "source_url": "https://archive.org/details/baat-ek-raat-ki-1962-dev-anand-hindi-classic-film-hemant-kumar-waheeda-rehman-shanker-mukerjee",
+      "person": "Dev Anand",
+      "start": 1079.88,
+      "reason": "The clip features Waheeda Rehman and a silhouette of Dev Anand, but Dev Anand is not clearly identifiable in any of the sampled frames (frames show Waheeda Rehman and distant silhouettes). Since person_visible is false, direct_event is required, but the segment only illustrates general filmography.",
+      "reviewed_at": 1798285232.4992464
+    },
+    "13e4adbe48cff366001526e2": {
+      "kind": "segment_rejection",
+      "source_id": "archive:baat-ek-raat-ki-1962-dev-anand-hindi-classic-film-hemant-kumar-waheeda-rehman-shanker-mukerjee",
+      "source_url": "https://archive.org/details/baat-ek-raat-ki-1962-dev-anand-hindi-classic-film-hemant-kumar-waheeda-rehman-shanker-mukerjee",
+      "person": "Dev Anand",
+      "start": 1187.37,
+      "reason": "The video shows extremely dark and obscure footage from a classic film where the subject, Dev Anand, is not clearly identifiable in any of the sampled frames due to poor lighting and silhouette effect.",
+      "reviewed_at": 1798285241.9262347
     }
   }
 }

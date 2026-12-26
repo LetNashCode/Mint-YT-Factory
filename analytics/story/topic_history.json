@@ -868,5 +868,18 @@
     "video_id": "aKzlW--pJOY",
     "workdir": "",
     "published_at": 1798222906
+  },
+  {
+    "topic": "Dev Anand: A clerk earning 65 rupees a month in a military censor's office navigated the chaotic streets of Bombay to chase his cinema ambitions.",
+    "normalized": "dev anand a clerk earning 65 rupees a month in a military censor s office navigated the chaotic streets of bombay to chase his cinema ambitions",
+    "workflow": "story",
+    "status": "reserved",
+    "reserved_at": 1798284851,
+    "recorded_at": 1798284851,
+    "metadata": {
+      "person": "Dev Anand",
+      "pillar": "before_they_were_famous",
+      "source": "story_topic_selection"
+    }
   }
 ]

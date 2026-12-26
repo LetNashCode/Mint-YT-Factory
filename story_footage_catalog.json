@@ -2,254 +2,6 @@
   "schema_version": 1,
   "segments": [
     {
-      "person": "Bob Ross",
-      "source": {
-        "id": "archive:bob-ross-ad-straight-talk-wireless-mtv-and-mountain-dew",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/bob-ross-ad-straight-talk-wireless-mtv-and-mountain-dew/Bob%20Ross%20Ad%20Straight%20Talk%20Wireless%20MTV%20and%20mountain%20dew.ia.mp4",
-        "source_url": "https://archive.org/details/bob-ross-ad-straight-talk-wireless-mtv-and-mountain-dew",
-        "title": "Bob Ross Ad Straight Talk Wireless MTV And Mountain Dew",
-        "description": "Video Used: MTV Promo Bob Ross Mtn Dew \"Bob Ross\" 30 ['Jacob04 Edit', 'Commerical']",
-        "creator": "",
-        "license": "",
-        "subject": "['Jacob04 Edit', 'Commerical']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 91.466633,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 43.73,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The footage clearly shows Bob Ross painting on canvas, directly illustrating his life and work.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "f86bf916e4e5d928970588480a1031e7ee2a88997e2b1829a1ca3add33b565f7",
-      "reviewed_at": 1793660673.5611453
-    },
-    {
-      "person": "Bob Ross",
-      "source": {
-        "id": "archive:TomFrankStudiosJacobPaintswithBobRoss",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/TomFrankStudiosJacobPaintswithBobRoss/JacobPaints_512kb.mp4",
-        "source_url": "https://archive.org/details/TomFrankStudiosJacobPaintswithBobRoss",
-        "title": "Jacob Paints with Bob Ross",
-        "description": "Jacob Paints with Bob Ross from \"The Joy of Painting\" ['Bob Ross', 'The Joy of Painting']",
-        "creator": "Tom Frank Studios",
-        "license": "http://creativecommons.org/licenses/by-sa/2.5/",
-        "subject": "['Bob Ross', 'The Joy of Painting']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 491.491491,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 188.65,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video features Bob Ross painting on set, clearly showing his iconic appearance and painting process across multiple frames.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "15432d04d295e5ba21f0750985917ae46418b16eaec153568d7760e9f967d5bc",
-      "reviewed_at": 1793660692.0954988
-    },
-    {
-      "person": "Bob Ross",
-      "source": {
-        "id": "archive:TomFrankStudiosJacobPaintswithBobRoss",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/TomFrankStudiosJacobPaintswithBobRoss/JacobPaints_512kb.mp4",
-        "source_url": "https://archive.org/details/TomFrankStudiosJacobPaintswithBobRoss",
-        "title": "Jacob Paints with Bob Ross",
-        "description": "Jacob Paints with Bob Ross from \"The Joy of Painting\" ['Bob Ross', 'The Joy of Painting']",
-        "creator": "Tom Frank Studios",
-        "license": "http://creativecommons.org/licenses/by-sa/2.5/",
-        "subject": "['Bob Ross', 'The Joy of Painting']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 491.491491,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 372.3,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The footage features Bob Ross himself painting on set, clearly identifiable in the second frame, making it authentic archival material illustrating his life and work.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "9bc9561414cdf8eeb1e5511164a15804707efede8ad5b1c680a4a5c779688d7b",
-      "reviewed_at": 1793660712.7068293
-    },
-    {
-      "person": "Bob Ross",
-      "source": {
-        "id": "archive:bob-ross-ad-straight-talk-wireless-mtv-and-mountain-dew",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/bob-ross-ad-straight-talk-wireless-mtv-and-mountain-dew/Bob%20Ross%20Ad%20Straight%20Talk%20Wireless%20MTV%20and%20mountain%20dew.ia.mp4",
-        "source_url": "https://archive.org/details/bob-ross-ad-straight-talk-wireless-mtv-and-mountain-dew",
-        "title": "Bob Ross Ad Straight Talk Wireless MTV And Mountain Dew",
-        "description": "Video Used: MTV Promo Bob Ross Mtn Dew \"Bob Ross\" 30 ['Jacob04 Edit', 'Commerical']",
-        "creator": "",
-        "license": "",
-        "subject": "['Jacob04 Edit', 'Commerical']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 91.466633,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 72.78,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The video shows real archival footage of Bob Ross painting in his signature style, making it valid biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "8eb974c3d99e3016a4fd2c53c807af6dd7a9c1f5dbf6f3e2ea595eae34620d21",
-      "reviewed_at": 1793660728.3285913
-    },
-    {
-      "person": "Hrithik Roshan",
-      "source": {
-        "id": "archive:LAUNCHOFMPOWEREVERYDAYHEROESCAMPAIGNFEATURINGHRITHIKROSHAN",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/LAUNCHOFMPOWEREVERYDAYHEROESCAMPAIGNFEATURINGHRITHIKROSHAN/LAUNCH%20OF%20MPOWER%20%20EVERYDAYHEROES%20CAMPAIGN%20FEATURING%20HRITHIK%20ROSHAN.mp4",
-        "source_url": "https://archive.org/details/LAUNCHOFMPOWEREVERYDAYHEROESCAMPAIGNFEATURINGHRITHIKROSHAN",
-        "title": "Hrithik Roshan At The Launch of MPower Everyday Heroes Campaign",
-        "description": "Hrithik Roshan along with Neerja Birla at the launch of MPower Everyday Heroes campaign. ['Hrithik Roshan', 'Neerja Birla', 'MPower Everyday Heroes Campaign']",
-        "creator": "",
-        "license": "",
-        "subject": "['Hrithik Roshan', 'Neerja Birla', 'MPower Everyday Heroes Campaign']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 89.88,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 61.91,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6,
-        "reason": "The video shows Hrithik Roshan speaking at a campaign event, which serves as biographical illustration of his public appearances and advocacy work.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "b1ed78888ba868b192c4af789bd1cd50f0e747be1aa9dbe3389b718e47f79ae1",
-      "reviewed_at": 1793661039.5266485
-    },
-    {
-      "person": "Hrithik Roshan",
-      "source": {
-        "id": "archive:bestofhrvcd",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/bestofhrvcd/1%20%28Track%2006%29.mp4",
-        "source_url": "https://archive.org/details/bestofhrvcd",
-        "title": "Best of Hrithik Roshan vol 1 (Video Channel) VCD",
-        "description": "VC-727 sha1 track4: 6315F061B7CE6AB49CAF3AF4CF528B2A0FE0AE44 mastering code: VC 727 mastering sid: - ['vcd', 'video cd', 'video-cd']",
-        "creator": "Video Channel",
-        "license": "",
-        "subject": "['vcd', 'video cd', 'video-cd']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 395.8955,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 210.64,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6,
-        "reason": "The footage shows real archival film clips of Hrithik Roshan performing, but contains a noticeable lower-left watermark ('VIDEO CHANNEL'), making it suitable as biographical illustration rather than direct event footage.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "c5b1cc2fcdb335acc49a3fa3d959c45b62a38f2ecf213b9b41feed5fe7988f92",
-      "reviewed_at": 1793661079.6177406
-    },
-    {
-      "person": "Hrithik Roshan",
-      "source": {
-        "id": "archive:LAUNCHOFMPOWEREVERYDAYHEROESCAMPAIGNFEATURINGHRITHIKROSHAN",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/LAUNCHOFMPOWEREVERYDAYHEROESCAMPAIGNFEATURINGHRITHIKROSHAN/LAUNCH%20OF%20MPOWER%20%20EVERYDAYHEROES%20CAMPAIGN%20FEATURING%20HRITHIK%20ROSHAN.mp4",
-        "source_url": "https://archive.org/details/LAUNCHOFMPOWEREVERYDAYHEROESCAMPAIGNFEATURINGHRITHIKROSHAN",
-        "title": "Hrithik Roshan At The Launch of MPower Everyday Heroes Campaign",
-        "description": "Hrithik Roshan along with Neerja Birla at the launch of MPower Everyday Heroes campaign. ['Hrithik Roshan', 'Neerja Birla', 'MPower Everyday Heroes Campaign']",
-        "creator": "",
-        "license": "",
-        "subject": "['Hrithik Roshan', 'Neerja Birla', 'MPower Everyday Heroes Campaign']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 89.88,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 23.97,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6,
-        "reason": "The video shows actual filmed footage of Hrithik Roshan speaking at a campaign event, making it suitable as biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "81bc8b95cc0e2cad4d20088847d13f6cf2ab70ac37a66969a5e2d2e50d7d9a0d",
-      "reviewed_at": 1793661142.6029253
-    },
-    {
-      "person": "Hrithik Roshan",
-      "source": {
-        "id": "archive:bestofhrvcd",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/bestofhrvcd/1%20%28Track%2006%29.mp4",
-        "source_url": "https://archive.org/details/bestofhrvcd",
-        "title": "Best of Hrithik Roshan vol 1 (Video Channel) VCD",
-        "description": "VC-727 sha1 track4: 6315F061B7CE6AB49CAF3AF4CF528B2A0FE0AE44 mastering code: VC 727 mastering sid: - ['vcd', 'video cd', 'video-cd']",
-        "creator": "Video Channel",
-        "license": "",
-        "subject": "['vcd', 'video cd', 'video-cd']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 395.8955,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 34.38,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The sampled frames clearly feature actor Hrithik Roshan in archival video footage from his career, making it usable as biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "349dee063e52f04014909b83cad31752580c14f810e3bc44891835e865ef6c52",
-      "reviewed_at": 1793661205.9185452
-    },
-    {
       "person": "Hrithik Roshan",
       "source": {
         "id": "archive:LAUNCHOFMPOWEREVERYDAYHEROESCAMPAIGNFEATURINGHRITHIKROSHAN",
@@ -19437,6 +19189,286 @@
       },
       "review_key": "7e5b3c5b8755040e05e85fbd12433961998254440b22d422ee76a5660ab0053d",
       "reviewed_at": 1798221891.6949022
+    },
+    {
+      "person": "Dev Anand",
+      "source": {
+        "id": "archive:guide-1965-dev-anand-waheeda-rehman-vijay-anand-r-k-narayan-classic-hindi-film",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/guide-1965-dev-anand-waheeda-rehman-vijay-anand-r-k-narayan-classic-hindi-film/VTS_01_3.mp4",
+        "source_url": "https://archive.org/details/guide-1965-dev-anand-waheeda-rehman-vijay-anand-r-k-narayan-classic-hindi-film",
+        "title": "Guide(1965)[Dev Anand & Waheeda Rehman]",
+        "description": "Studio-T-Series ['The Guide(1965)', 'Guide(1965)', 'Dev Anand', 'Classic Hindi Film', 'Classic Hindi Movie', 'Hindi Movie', 'Hindi Film', 'Guide', 'The Guide', 'Waheeda Rehman', 'Navketan', 'S.D. Burman', 'Vijay Anand']",
+        "creator": "Vijay Anand",
+        "license": "",
+        "subject": "['The Guide(1965)', 'Guide(1965)', 'Dev Anand', 'Classic Hindi Film', 'Classic Hindi Movie', 'Hindi Movie', 'Hindi Film', 'Guide', 'The Guide', 'Waheeda Rehman', 'Navketan', 'S.D. Burman', 'Vijay Anand']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 2525.356167,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/guide-1965-dev-anand-waheeda-rehman-vijay-anand-r-k-narayan-classic-hindi-film/VTS_01_2.mp4",
+          "https://archive.org/download/guide-1965-dev-anand-waheeda-rehman-vijay-anand-r-k-narayan-classic-hindi-film/VTS_01_1.mp4"
+        ]
+      },
+      "start": 777.72,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The sampled frames feature genuine archival film footage from the classic movie Guide (1965) starring Dev Anand, making it suitable as biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "adca6c4e5278d920402a98bdf31fb27a667d0bef655390611320482dc24bdb75",
+      "reviewed_at": 1798284996.089798
+    },
+    {
+      "person": "Dev Anand",
+      "source": {
+        "id": "archive:guide-1965-dev-anand-waheeda-rehman-vijay-anand-r-k-narayan-classic-hindi-film",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/guide-1965-dev-anand-waheeda-rehman-vijay-anand-r-k-narayan-classic-hindi-film/VTS_01_3.mp4",
+        "source_url": "https://archive.org/details/guide-1965-dev-anand-waheeda-rehman-vijay-anand-r-k-narayan-classic-hindi-film",
+        "title": "Guide(1965)[Dev Anand & Waheeda Rehman]",
+        "description": "Studio-T-Series ['The Guide(1965)', 'Guide(1965)', 'Dev Anand', 'Classic Hindi Film', 'Classic Hindi Movie', 'Hindi Movie', 'Hindi Film', 'Guide', 'The Guide', 'Waheeda Rehman', 'Navketan', 'S.D. Burman', 'Vijay Anand']",
+        "creator": "Vijay Anand",
+        "license": "",
+        "subject": "['The Guide(1965)', 'Guide(1965)', 'Dev Anand', 'Classic Hindi Film', 'Classic Hindi Movie', 'Hindi Movie', 'Hindi Film', 'Guide', 'The Guide', 'Waheeda Rehman', 'Navketan', 'S.D. Burman', 'Vijay Anand']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 2525.356167,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/guide-1965-dev-anand-waheeda-rehman-vijay-anand-r-k-narayan-classic-hindi-film/VTS_01_2.mp4",
+          "https://archive.org/download/guide-1965-dev-anand-waheeda-rehman-vijay-anand-r-k-narayan-classic-hindi-film/VTS_01_1.mp4"
+        ]
+      },
+      "start": 970.91,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The video segment features archival footage from the classic 1965 Hindi film Guide, starring Dev Anand (seen in the red sweater) and Waheeda Rehman. It serves as authentic biographical illustration of Dev Anand's film career.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "d27bd7a21e51a1631a012ab31c1a0d039f7d0c5c03ddfa9a74026aef24460d64",
+      "reviewed_at": 1798285168.9269185
+    },
+    {
+      "person": "Dev Anand",
+      "source": {
+        "id": "archive:guide-1965-dev-anand-waheeda-rehman-vijay-anand-r-k-narayan-classic-hindi-film",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/guide-1965-dev-anand-waheeda-rehman-vijay-anand-r-k-narayan-classic-hindi-film/VTS_01_3.mp4",
+        "source_url": "https://archive.org/details/guide-1965-dev-anand-waheeda-rehman-vijay-anand-r-k-narayan-classic-hindi-film",
+        "title": "Guide(1965)[Dev Anand & Waheeda Rehman]",
+        "description": "Studio-T-Series ['The Guide(1965)', 'Guide(1965)', 'Dev Anand', 'Classic Hindi Film', 'Classic Hindi Movie', 'Hindi Movie', 'Hindi Film', 'Guide', 'The Guide', 'Waheeda Rehman', 'Navketan', 'S.D. Burman', 'Vijay Anand']",
+        "creator": "Vijay Anand",
+        "license": "",
+        "subject": "['The Guide(1965)', 'Guide(1965)', 'Dev Anand', 'Classic Hindi Film', 'Classic Hindi Movie', 'Hindi Movie', 'Hindi Film', 'Guide', 'The Guide', 'Waheeda Rehman', 'Navketan', 'S.D. Burman', 'Vijay Anand']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 2525.356167,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/guide-1965-dev-anand-waheeda-rehman-vijay-anand-r-k-narayan-classic-hindi-film/VTS_01_2.mp4",
+          "https://archive.org/download/guide-1965-dev-anand-waheeda-rehman-vijay-anand-r-k-narayan-classic-hindi-film/VTS_01_1.mp4"
+        ]
+      },
+      "start": 1164.09,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The sampled frames clearly feature Dev Anand acting in a scene from the classic film 'Guide', providing authentic biographical illustration material.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "f227fdad4495ec3e2c5607fc913aa1c6bd4724b02d209a4c9e69ffb6dea9d140",
+      "reviewed_at": 1798285179.9725657
+    },
+    {
+      "person": "Dev Anand",
+      "source": {
+        "id": "archive:baat-ek-raat-ki-1962-dev-anand-hindi-classic-film-hemant-kumar-waheeda-rehman-shanker-mukerjee",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/baat-ek-raat-ki-1962-dev-anand-hindi-classic-film-hemant-kumar-waheeda-rehman-shanker-mukerjee/VTS_02_4.mp4",
+        "source_url": "https://archive.org/details/baat-ek-raat-ki-1962-dev-anand-hindi-classic-film-hemant-kumar-waheeda-rehman-shanker-mukerjee",
+        "title": "Baat Ek Raat Ki(1962)[Dev Anand & Waheeda Rehman]",
+        "description": "Studio-Captain Video ['Dev Anand', 'Hemant Kumar', 'Baat Ek Raat Ki', 'Baat Ek Raat Ki(1962)', 'Waheeda Rehman', 'Classic Hindi Film', 'Classic Hindi Movie', 'Hindi Film', 'Hindi Movie']",
+        "creator": "Shanker Mukerjee",
+        "license": "",
+        "subject": "['Dev Anand', 'Hemant Kumar', 'Baat Ek Raat Ki', 'Baat Ek Raat Ki(1962)', 'Waheeda Rehman', 'Classic Hindi Film', 'Classic Hindi Movie', 'Hindi Film', 'Hindi Movie']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1411.343267,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/baat-ek-raat-ki-1962-dev-anand-hindi-classic-film-hemant-kumar-waheeda-rehman-shanker-mukerjee/VTS_02_5.mp4",
+          "https://archive.org/download/baat-ek-raat-ki-1962-dev-anand-hindi-classic-film-hemant-kumar-waheeda-rehman-shanker-mukerjee/VTS_02_6.mp4"
+        ]
+      },
+      "start": 649.93,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The sampled frames feature genuine archival footage from the classic film 'Baat Ek Raat Ki' (1962), clearly showing Dev Anand in the later frames, making it suitable as biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "fcc4ff126969124c41217fd6cede3eeee4af1e3d151e77e6c58b2ffd251ffb34",
+      "reviewed_at": 1798285188.4710045
+    },
+    {
+      "person": "Dev Anand",
+      "source": {
+        "id": "archive:guide-1965-dev-anand-waheeda-rehman-vijay-anand-r-k-narayan-classic-hindi-film",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/guide-1965-dev-anand-waheeda-rehman-vijay-anand-r-k-narayan-classic-hindi-film/VTS_01_3.mp4",
+        "source_url": "https://archive.org/details/guide-1965-dev-anand-waheeda-rehman-vijay-anand-r-k-narayan-classic-hindi-film",
+        "title": "Guide(1965)[Dev Anand & Waheeda Rehman]",
+        "description": "Studio-T-Series ['The Guide(1965)', 'Guide(1965)', 'Dev Anand', 'Classic Hindi Film', 'Classic Hindi Movie', 'Hindi Movie', 'Hindi Film', 'Guide', 'The Guide', 'Waheeda Rehman', 'Navketan', 'S.D. Burman', 'Vijay Anand']",
+        "creator": "Vijay Anand",
+        "license": "",
+        "subject": "['The Guide(1965)', 'Guide(1965)', 'Dev Anand', 'Classic Hindi Film', 'Classic Hindi Movie', 'Hindi Movie', 'Hindi Film', 'Guide', 'The Guide', 'Waheeda Rehman', 'Navketan', 'S.D. Burman', 'Vijay Anand']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 2525.356167,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/guide-1965-dev-anand-waheeda-rehman-vijay-anand-r-k-narayan-classic-hindi-film/VTS_01_2.mp4",
+          "https://archive.org/download/guide-1965-dev-anand-waheeda-rehman-vijay-anand-r-k-narayan-classic-hindi-film/VTS_01_1.mp4"
+        ]
+      },
+      "start": 1550.45,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The sampled frames clearly feature Dev Anand (in the suit and tie) playing a role in a scene from the classic Hindi film 'Guide' (1965), providing valid biographical illustration footage of his acting career.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "a963f93606694ec8bd6368192dc7463222b4d0bb0896ad248139d367e0fdafd0",
+      "reviewed_at": 1798285196.5048583
+    },
+    {
+      "person": "Dev Anand",
+      "source": {
+        "id": "archive:baat-ek-raat-ki-1962-dev-anand-hindi-classic-film-hemant-kumar-waheeda-rehman-shanker-mukerjee",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/baat-ek-raat-ki-1962-dev-anand-hindi-classic-film-hemant-kumar-waheeda-rehman-shanker-mukerjee/VTS_02_4.mp4",
+        "source_url": "https://archive.org/details/baat-ek-raat-ki-1962-dev-anand-hindi-classic-film-hemant-kumar-waheeda-rehman-shanker-mukerjee",
+        "title": "Baat Ek Raat Ki(1962)[Dev Anand & Waheeda Rehman]",
+        "description": "Studio-Captain Video ['Dev Anand', 'Hemant Kumar', 'Baat Ek Raat Ki', 'Baat Ek Raat Ki(1962)', 'Waheeda Rehman', 'Classic Hindi Film', 'Classic Hindi Movie', 'Hindi Film', 'Hindi Movie']",
+        "creator": "Shanker Mukerjee",
+        "license": "",
+        "subject": "['Dev Anand', 'Hemant Kumar', 'Baat Ek Raat Ki', 'Baat Ek Raat Ki(1962)', 'Waheeda Rehman', 'Classic Hindi Film', 'Classic Hindi Movie', 'Hindi Film', 'Hindi Movie']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1411.343267,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/baat-ek-raat-ki-1962-dev-anand-hindi-classic-film-hemant-kumar-waheeda-rehman-shanker-mukerjee/VTS_02_5.mp4",
+          "https://archive.org/download/baat-ek-raat-ki-1962-dev-anand-hindi-classic-film-hemant-kumar-waheeda-rehman-shanker-mukerjee/VTS_02_6.mp4"
+        ]
+      },
+      "start": 972.39,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 7,
+        "reason": "The clip features genuine archival film footage from 'Baat Ek Raat Ki' starring Dev Anand, clearly showing him in the first four frames, making it suitable for biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "aaa9a9efdf15c9450256e80b06c60dce99feb5032d047ae513d07910fd66adc4",
+      "reviewed_at": 1798285215.974636
+    },
+    {
+      "person": "Dev Anand",
+      "source": {
+        "id": "archive:guide-1965-dev-anand-waheeda-rehman-vijay-anand-r-k-narayan-classic-hindi-film",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/guide-1965-dev-anand-waheeda-rehman-vijay-anand-r-k-narayan-classic-hindi-film/VTS_01_3.mp4",
+        "source_url": "https://archive.org/details/guide-1965-dev-anand-waheeda-rehman-vijay-anand-r-k-narayan-classic-hindi-film",
+        "title": "Guide(1965)[Dev Anand & Waheeda Rehman]",
+        "description": "Studio-T-Series ['The Guide(1965)', 'Guide(1965)', 'Dev Anand', 'Classic Hindi Film', 'Classic Hindi Movie', 'Hindi Movie', 'Hindi Film', 'Guide', 'The Guide', 'Waheeda Rehman', 'Navketan', 'S.D. Burman', 'Vijay Anand']",
+        "creator": "Vijay Anand",
+        "license": "",
+        "subject": "['The Guide(1965)', 'Guide(1965)', 'Dev Anand', 'Classic Hindi Film', 'Classic Hindi Movie', 'Hindi Movie', 'Hindi Film', 'Guide', 'The Guide', 'Waheeda Rehman', 'Navketan', 'S.D. Burman', 'Vijay Anand']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 2525.356167,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/guide-1965-dev-anand-waheeda-rehman-vijay-anand-r-k-narayan-classic-hindi-film/VTS_01_2.mp4",
+          "https://archive.org/download/guide-1965-dev-anand-waheeda-rehman-vijay-anand-r-k-narayan-classic-hindi-film/VTS_01_1.mp4"
+        ]
+      },
+      "start": 1743.63,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The clip features genuine archival film footage from the classic movie 'Guide' (1965) starring Dev Anand, who is clearly visible and identifiable throughout the sampled frames, making it suitable as biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "76806e98272656fe011c52214f2dc2833d0f6746afe2dabbb7fbef02f50bda51",
+      "reviewed_at": 1798285221.0773222
+    },
+    {
+      "person": "Dev Anand",
+      "source": {
+        "id": "archive:guide-1965-dev-anand-waheeda-rehman-vijay-anand-r-k-narayan-classic-hindi-film",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/guide-1965-dev-anand-waheeda-rehman-vijay-anand-r-k-narayan-classic-hindi-film/VTS_01_3.mp4",
+        "source_url": "https://archive.org/details/guide-1965-dev-anand-waheeda-rehman-vijay-anand-r-k-narayan-classic-hindi-film",
+        "title": "Guide(1965)[Dev Anand & Waheeda Rehman]",
+        "description": "Studio-T-Series ['The Guide(1965)', 'Guide(1965)', 'Dev Anand', 'Classic Hindi Film', 'Classic Hindi Movie', 'Hindi Movie', 'Hindi Film', 'Guide', 'The Guide', 'Waheeda Rehman', 'Navketan', 'S.D. Burman', 'Vijay Anand']",
+        "creator": "Vijay Anand",
+        "license": "",
+        "subject": "['The Guide(1965)', 'Guide(1965)', 'Dev Anand', 'Classic Hindi Film', 'Classic Hindi Movie', 'Hindi Movie', 'Hindi Film', 'Guide', 'The Guide', 'Waheeda Rehman', 'Navketan', 'S.D. Burman', 'Vijay Anand']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 2525.356167,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/guide-1965-dev-anand-waheeda-rehman-vijay-anand-r-k-narayan-classic-hindi-film/VTS_01_2.mp4",
+          "https://archive.org/download/guide-1965-dev-anand-waheeda-rehman-vijay-anand-r-k-narayan-classic-hindi-film/VTS_01_1.mp4"
+        ]
+      },
+      "start": 1936.81,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The sampled frames clearly feature Dev Anand acting in a scene from the classic film 'Guide' (1965), which serves as biographical illustration material for a video about his life and career.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "fbe23858587ae4dd152378508dca9095cf68bb7a9393c6ab1dbb67f1c358528e",
+      "reviewed_at": 1798285246.7597659
     }
   ]
 }

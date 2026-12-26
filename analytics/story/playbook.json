@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-25T18:21:48.678184+00:00",
+  "generated_at": "2026-12-26T11:44:06.985370+00:00",
   "video_count": 57,
-  "learning_sample_size": 39,
+  "learning_sample_size": 40,
   "learning_ready": true,
   "metrics_available": true,
   "comparative_learning_ready": true,
-  "advanced_metrics_videos": 39,
+  "advanced_metrics_videos": 40,
   "creative_learning_version": "v6",
   "objective": "maximize viral growth signals — retention, sustainable views, shares and subscriber growth — while preserving originality",
   "strategy": {
@@ -17,7 +17,7 @@
   "weak_patterns": [
     {
       "pattern": "hook_type:curiosity_claim_hook + story_format:seven_scene_story + payoff_position:mid + explanation_position:mid + script_length:short + narration_pace:natural",
-      "score": 21.316,
+      "score": 21.268,
       "sample_size": 10
     }
   ],
@@ -32,9 +32,9 @@
     "Muhammad Ali: Facing an undefeated, younger power-puncher in the 1974 African heat, an aging former champion deliberately leaned against the ring ropes to absorb punishment.",
     "Diana, Princess of Wales: Deciding to walk through a cleared Angolan minefield in 1997 to force global attention onto the hidden horrors of landmines.",
     "Sylvester Stallone: Writing the script for Rocky while living in extreme poverty and refusing to sell it unless he played the lead role.",
+    "Alan Shepard: America's first astronaut in space loses his flight status to an inner ear condition, undergoes risky corrective surgery, and walks on the Moon a decade later.",
     "Dolly Parton: Growing up in a one-room cabin with twelve siblings in the Great Smoky Mountains before becoming a global country music icon.",
-    "Luciano Pavarotti: Overcoming a severe pulmonary illness and years of rejection before becoming the world's most famous tenor.",
-    "Phil Knight: A College Track Athlete Who Borrowed $50 to Import Japanese Running Shoes."
+    "Luciano Pavarotti: Overcoming a severe pulmonary illness and years of rejection before becoming the world's most famous tenor."
   ],
   "avoid_topics": [
     "Buster Keaton: During the filming of 'Steamboat Bill, Jr.', Keaton risked his life on a single unrepeatable physical stunt with zero safety nets.",

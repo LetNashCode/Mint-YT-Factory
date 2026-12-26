@@ -1,19 +1,6 @@
 [
   {
     "format": "one_decision",
-    "person": "Roald Amundsen",
-    "premise": "An explorer secretly reroutes his entire polar expedition to Antarctica after learning his original target has already been reached.",
-    "hook": "He set sail with his crew believing they were bound for the Arctic, until he opened the secret orders at sea.",
-    "key_facts": [
-      "Planned a North Pole voyage until Robert Peary and Frederick Cook claimed the prize in 1909",
-      "Kept his change of destination secret from his financial backers and crew until reaching Madeira in 1910",
-      "Established his base camp at the Bay of Whales, relying on expert dog-sledding teams",
-      "Reached the South Pole on December 14, 1911, five weeks ahead of Robert Falcon Scott"
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "one_decision",
     "person": "Homi J. Bhabha",
     "premise": "While vacationing in India in 1939, a brilliant Cambridge physicist chose not to return to Europe, redirecting India's scientific trajectory.",
     "hook": "A brief holiday in 1939 trapped him in India when World War II broke out—and he chose to stay and build a nation's scientific future.",
@@ -67,19 +54,6 @@
     "source": "gemini_original"
   },
   {
-    "format": "before_they_were_famous",
-    "person": "Dev Anand",
-    "premise": "A clerk earning 65 rupees a month in a military censor's office navigated the chaotic streets of Bombay to chase his cinema ambitions.",
-    "hook": "He spent his workdays opening wartime letters for the military before walking across town to audition for film studios.",
-    "key_facts": [
-      "Graduated with an English literature degree from Government College, Lahore",
-      "Worked as a clerk at the military censor's office in Mumbai's Churchgate area",
-      "Secured his acting breakthrough in Prabhat Films' 'Hum Ek Hain' in 1946",
-      "Co-founded Navketan Films in 1949, remaining a prolific filmmaker for over six decades"
-    ],
-    "source": "gemini_original"
-  },
-  {
     "format": "impossible_odds",
     "person": "Wilma Rudolph",
     "premise": "Stricken by infantile paralysis and told she would never walk again, a young girl discarded her leg braces and became the fastest woman in the world.",
@@ -124,18 +98,6 @@
       "Passed the Indian Financial Civil Service examination and served as Assistant Accountant General in Calcutta starting in 1907.",
       "Carried out independent physical research before and after office hours at the Indian Association for the Cultivation of Science.",
       "Discovered the inelastic scattering of photons (the Raman Effect) in 1928, winning the Nobel Prize in Physics in 1930."
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "before_they_were_famous",
-    "person": "Ramanathan Krishnan",
-    "premise": "Playing with an antique wooden racquet and relying on finesse rather than raw power, a young player from Madras emerged to challenge the post-war world tennis establishment.",
-    "hook": "Without power serves or athletic brute force, he used pure touch to become the first Asian player to win a Wimbledon title.",
-    "key_facts": [
-      "Coached exclusively by his father, T.K. Ramanathan, on basic clay and sand courts in Madras.",
-      "Became the first Asian to win the Wimbledon Boys' Singles Championship in 1954.",
-      "Reached the Wimbledon men's singles semifinals in consecutive years, 1960 and 1961."
     ],
     "source": "gemini_original"
   }

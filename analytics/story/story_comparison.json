@@ -1,7 +1,7 @@
 {
   "story_shorts": {
     "videos": 57,
-    "avg_views": 364.12,
+    "avg_views": 364.56,
     "avg_comments": 0.19,
     "avg_shares": 0.04,
     "avg_likes": 8.07,
@@ -17,7 +17,7 @@
   },
   "impossible_odds": {
     "videos": 8,
-    "avg_views": 264.0,
+    "avg_views": 266.88,
     "avg_comments": 0.0,
     "avg_shares": 0.0,
     "avg_likes": 2.38,
@@ -33,18 +33,18 @@
   },
   "one_decision": {
     "videos": 13,
-    "avg_views": 501.77,
+    "avg_views": 501.85,
     "avg_comments": 0.31,
     "avg_shares": 0.0,
     "avg_likes": 11.92,
     "avg_view_percentage": 61.59
   },
   "before_they_were_famous": {
-    "videos": 13,
-    "avg_views": 376.69,
-    "avg_comments": 0.15,
+    "videos": 14,
+    "avg_views": 349.86,
+    "avg_comments": 0.14,
     "avg_shares": 0.0,
-    "avg_likes": 9.38,
-    "avg_view_percentage": 93.06
+    "avg_likes": 8.71,
+    "avg_view_percentage": 86.41
   }
 }

@@ -4,37 +4,6 @@
     {
       "person": "Hrithik Roshan",
       "source": {
-        "id": "archive:LAUNCHOFMPOWEREVERYDAYHEROESCAMPAIGNFEATURINGHRITHIKROSHAN",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/LAUNCHOFMPOWEREVERYDAYHEROESCAMPAIGNFEATURINGHRITHIKROSHAN/LAUNCH%20OF%20MPOWER%20%20EVERYDAYHEROES%20CAMPAIGN%20FEATURING%20HRITHIK%20ROSHAN.mp4",
-        "source_url": "https://archive.org/details/LAUNCHOFMPOWEREVERYDAYHEROESCAMPAIGNFEATURINGHRITHIKROSHAN",
-        "title": "Hrithik Roshan At The Launch of MPower Everyday Heroes Campaign",
-        "description": "Hrithik Roshan along with Neerja Birla at the launch of MPower Everyday Heroes campaign. ['Hrithik Roshan', 'Neerja Birla', 'MPower Everyday Heroes Campaign']",
-        "creator": "",
-        "license": "",
-        "subject": "['Hrithik Roshan', 'Neerja Birla', 'MPower Everyday Heroes Campaign']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 89.88,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 14.48,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 7,
-        "reason": "The video shows Hrithik Roshan speaking at a public event (MPower Everyday Heroes campaign launch), which serves as valid biographical illustration footage.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "63a22305829923259b9606d5ae776195848765ca9bf330222f69eab097abae25",
-      "reviewed_at": 1793661249.935381
-    },
-    {
-      "person": "Hrithik Roshan",
-      "source": {
         "id": "archive:bestofhrvcd",
         "provider": "Internet Archive",
         "url": "https://archive.org/download/bestofhrvcd/1%20%28Track%2006%29.mp4",
@@ -19469,6 +19438,41 @@
       },
       "review_key": "fbe23858587ae4dd152378508dca9095cf68bb7a9393c6ab1dbb67f1c358528e",
       "reviewed_at": 1798285246.7597659
+    },
+    {
+      "person": "Dev Anand",
+      "source": {
+        "id": "archive:baat-ek-raat-ki-1962-dev-anand-hindi-classic-film-hemant-kumar-waheeda-rehman-shanker-mukerjee",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/baat-ek-raat-ki-1962-dev-anand-hindi-classic-film-hemant-kumar-waheeda-rehman-shanker-mukerjee/VTS_02_4.mp4",
+        "source_url": "https://archive.org/details/baat-ek-raat-ki-1962-dev-anand-hindi-classic-film-hemant-kumar-waheeda-rehman-shanker-mukerjee",
+        "title": "Baat Ek Raat Ki(1962)[Dev Anand & Waheeda Rehman]",
+        "description": "Studio-Captain Video ['Dev Anand', 'Hemant Kumar', 'Baat Ek Raat Ki', 'Baat Ek Raat Ki(1962)', 'Waheeda Rehman', 'Classic Hindi Film', 'Classic Hindi Movie', 'Hindi Film', 'Hindi Movie']",
+        "creator": "Shanker Mukerjee",
+        "license": "",
+        "subject": "['Dev Anand', 'Hemant Kumar', 'Baat Ek Raat Ki', 'Baat Ek Raat Ki(1962)', 'Waheeda Rehman', 'Classic Hindi Film', 'Classic Hindi Movie', 'Hindi Film', 'Hindi Movie']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1411.343267,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/baat-ek-raat-ki-1962-dev-anand-hindi-classic-film-hemant-kumar-waheeda-rehman-shanker-mukerjee/VTS_02_5.mp4",
+          "https://archive.org/download/baat-ek-raat-ki-1962-dev-anand-hindi-classic-film-hemant-kumar-waheeda-rehman-shanker-mukerjee/VTS_02_6.mp4"
+        ]
+      },
+      "start": 1294.86,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The sampled frames clearly feature Dev Anand in historical film footage from 'Baat Ek Raat Ki' (1962), making it suitable for biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "6a1d4645d80dff8d3c0dbab05fea9d9b967fc756d497e8e116502a1ac03121f0",
+      "reviewed_at": 1798303813.7181582
     }
   ]
 }

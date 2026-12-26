@@ -1,11 +1,5 @@
 [
   {
-    "workdir": "output/1792692684",
-    "video_id": "iiTpSrrXveI",
-    "topic": "Why do apples squeak when polished",
-    "completed_at": 1792694354
-  },
-  {
     "workdir": "output/1792711381",
     "video_id": "hDNI79r2n-I",
     "topic": "Why do rubber erasers smudge graphite",
@@ -598,5 +592,11 @@
     "video_id": "sunXQBur2a4",
     "topic": "Why do metal paperclips bend flat",
     "completed_at": 1798260947
+  },
+  {
+    "workdir": "output/1798309220",
+    "video_id": "St6lBt-jUwg",
+    "topic": "Why do cotton shirts shrink",
+    "completed_at": 1798311462
   }
 ]

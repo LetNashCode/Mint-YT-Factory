@@ -3480,18 +3480,6 @@
     "published_at": 1791413984
   },
   {
-    "topic": "Why do metal forks spark microwaves",
-    "normalized": "why do metal forks spark microwaves",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1798210931,
-    "recorded_at": 1798210931,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
     "topic": "Why do plastic coat hangers snap",
     "normalized": "why do plastic coat hangers snap",
     "workflow": "publish",
@@ -3522,6 +3510,18 @@
     "status": "reserved",
     "reserved_at": 1798295114,
     "recorded_at": 1798295114,
+    "metadata": {
+      "source": "publish_topic_selector",
+      "attempt": 1
+    }
+  },
+  {
+    "topic": "Why do cotton shirts shrink",
+    "normalized": "why do cotton shirts shrink",
+    "workflow": "publish",
+    "status": "reserved",
+    "reserved_at": 1798309157,
+    "recorded_at": 1798309157,
     "metadata": {
       "source": "publish_topic_selector",
       "attempt": 1

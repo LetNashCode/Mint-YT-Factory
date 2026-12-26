@@ -3480,18 +3480,6 @@
     "published_at": 1791413984
   },
   {
-    "topic": "Why does hot food smell stronger",
-    "normalized": "why does hot food smell stronger",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1798141209,
-    "recorded_at": 1798141209,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
     "topic": "Why do car windows fog outside",
     "normalized": "why do car window fog outside",
     "workflow": "publish",
@@ -3522,6 +3510,18 @@
     "status": "reserved",
     "reserved_at": 1798226827,
     "recorded_at": 1798226827,
+    "metadata": {
+      "source": "publish_topic_selector",
+      "attempt": 1
+    }
+  },
+  {
+    "topic": "Why do metal paperclips bend flat",
+    "normalized": "why do metal paperclips bend flat",
+    "workflow": "publish",
+    "status": "reserved",
+    "reserved_at": 1798259350,
+    "recorded_at": 1798259350,
     "metadata": {
       "source": "publish_topic_selector",
       "attempt": 1

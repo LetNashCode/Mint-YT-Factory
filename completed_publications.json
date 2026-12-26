@@ -1,11 +1,5 @@
 [
   {
-    "workdir": "output/1792616056",
-    "video_id": "f4sOoj4T8ZE",
-    "topic": "Why do metal faucets drip slowly",
-    "completed_at": 1792617450
-  },
-  {
     "workdir": "output/1792692684",
     "video_id": "iiTpSrrXveI",
     "topic": "Why do apples squeak when polished",
@@ -598,5 +592,11 @@
     "video_id": "YxpcB_4u98s",
     "topic": "Why do plastic coat hangers snap",
     "completed_at": 1798229250
+  },
+  {
+    "workdir": "output/1798259421",
+    "video_id": "sunXQBur2a4",
+    "topic": "Why do metal paperclips bend flat",
+    "completed_at": 1798260947
   }
 ]

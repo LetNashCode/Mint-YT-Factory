@@ -3480,18 +3480,6 @@
     "published_at": 1791413984
   },
   {
-    "topic": "Why do car windows fog outside",
-    "normalized": "why do car window fog outside",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1798173070,
-    "recorded_at": 1798173070,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
     "topic": "Why do metal forks spark microwaves",
     "normalized": "why do metal forks spark microwaves",
     "workflow": "publish",
@@ -3522,6 +3510,18 @@
     "status": "reserved",
     "reserved_at": 1798259350,
     "recorded_at": 1798259350,
+    "metadata": {
+      "source": "publish_topic_selector",
+      "attempt": 1
+    }
+  },
+  {
+    "topic": "Why do garlic bulbs smell strong",
+    "normalized": "why do garlic bulbs smell strong",
+    "workflow": "publish",
+    "status": "reserved",
+    "reserved_at": 1798295114,
+    "recorded_at": 1798295114,
     "metadata": {
       "source": "publish_topic_selector",
       "attempt": 1

@@ -1,11 +1,5 @@
 [
   {
-    "workdir": "output/1793051548",
-    "video_id": "omDs1XgCn7s",
-    "topic": "Why do metal zippers feel cold",
-    "completed_at": 1793052901
-  },
-  {
     "workdir": "output/1793119045",
     "video_id": "VA6VAstmCmM",
     "topic": "How do wooden stairs always squeak",
@@ -598,5 +592,11 @@
     "video_id": "f7KdOQnVEq0",
     "topic": "Why do denim jeans fade at knees",
     "completed_at": 1798384233
+  },
+  {
+    "workdir": "output/1798396729",
+    "video_id": "jsU8rZCBhE4",
+    "topic": "Why do garlic cloves peel so easily",
+    "completed_at": 1798398624
   }
 ]

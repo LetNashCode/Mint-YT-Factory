@@ -3480,18 +3480,6 @@
     "published_at": 1791413984
   },
   {
-    "topic": "Why do cotton shirts shrink",
-    "normalized": "why do cotton shirts shrink",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1798309157,
-    "recorded_at": 1798309157,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
     "topic": "Why do hair brushes collect fuzz",
     "normalized": "why do hair brushes collect fuzz",
     "workflow": "publish",
@@ -3510,6 +3498,18 @@
     "status": "reserved",
     "reserved_at": 1798382845,
     "recorded_at": 1798382845,
+    "metadata": {
+      "source": "publish_topic_selector",
+      "attempt": 1
+    }
+  },
+  {
+    "topic": "Why do garlic cloves peel so easily",
+    "normalized": "why do garlic cloves peel so easily",
+    "workflow": "publish",
+    "status": "reserved",
+    "reserved_at": 1798396578,
+    "recorded_at": 1798396578,
     "metadata": {
       "source": "publish_topic_selector",
       "attempt": 1

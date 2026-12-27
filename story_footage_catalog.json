@@ -19,223 +19,6 @@
         "identity_score": 13.0,
         "archival_signal": 0
       },
-      "start": 63.75,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6,
-        "reason": "The sampled frames clearly feature actor Hrithik Roshan in archival film footage climbing a ladder outdoors, making it suitable as biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "1fc53b8a35387cfe764f8455e9c806b4200594457837f30f1edf5f1df4491b3b",
-      "reviewed_at": 1793661271.9706836
-    },
-    {
-      "person": "Hrithik Roshan",
-      "source": {
-        "id": "archive:LAUNCHOFMPOWEREVERYDAYHEROESCAMPAIGNFEATURINGHRITHIKROSHAN",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/LAUNCHOFMPOWEREVERYDAYHEROESCAMPAIGNFEATURINGHRITHIKROSHAN/LAUNCH%20OF%20MPOWER%20%20EVERYDAYHEROES%20CAMPAIGN%20FEATURING%20HRITHIK%20ROSHAN.mp4",
-        "source_url": "https://archive.org/details/LAUNCHOFMPOWEREVERYDAYHEROESCAMPAIGNFEATURINGHRITHIKROSHAN",
-        "title": "Hrithik Roshan At The Launch of MPower Everyday Heroes Campaign",
-        "description": "Hrithik Roshan along with Neerja Birla at the launch of MPower Everyday Heroes campaign. ['Hrithik Roshan', 'Neerja Birla', 'MPower Everyday Heroes Campaign']",
-        "creator": "",
-        "license": "",
-        "subject": "['Hrithik Roshan', 'Neerja Birla', 'MPower Everyday Heroes Campaign']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 89.88,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 33.45,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6,
-        "reason": "The video shows actual filmed footage of Hrithik Roshan speaking at a campaign event, making it usable as biographical illustration, though it lacks direct connection to specific historical events in his biography.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "4705c7ff3ba091f7d32a0df6bd5b5f6996767a90d8f507fb2e13cfaf6d537490",
-      "reviewed_at": 1793661352.479657
-    },
-    {
-      "person": "Hrithik Roshan",
-      "source": {
-        "id": "archive:bestofhrvcd",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/bestofhrvcd/1%20%28Track%2006%29.mp4",
-        "source_url": "https://archive.org/details/bestofhrvcd",
-        "title": "Best of Hrithik Roshan vol 1 (Video Channel) VCD",
-        "description": "VC-727 sha1 track4: 6315F061B7CE6AB49CAF3AF4CF528B2A0FE0AE44 mastering code: VC 727 mastering sid: - ['vcd', 'video cd', 'video-cd']",
-        "creator": "Video Channel",
-        "license": "",
-        "subject": "['vcd', 'video cd', 'video-cd']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 395.8955,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 93.13,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The segment features genuine archival film footage showing Hrithik Roshan dancing with a group, directly supporting a biographical video about him.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "8d52de2ecf40e9f743bcca82e9b0e730771ae9691d6da74431fef8714e55dd76",
-      "reviewed_at": 1793661374.6081543
-    },
-    {
-      "person": "Hrithik Roshan",
-      "source": {
-        "id": "archive:LAUNCHOFMPOWEREVERYDAYHEROESCAMPAIGNFEATURINGHRITHIKROSHAN",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/LAUNCHOFMPOWEREVERYDAYHEROESCAMPAIGNFEATURINGHRITHIKROSHAN/LAUNCH%20OF%20MPOWER%20%20EVERYDAYHEROES%20CAMPAIGN%20FEATURING%20HRITHIK%20ROSHAN.mp4",
-        "source_url": "https://archive.org/details/LAUNCHOFMPOWEREVERYDAYHEROESCAMPAIGNFEATURINGHRITHIKROSHAN",
-        "title": "Hrithik Roshan At The Launch of MPower Everyday Heroes Campaign",
-        "description": "Hrithik Roshan along with Neerja Birla at the launch of MPower Everyday Heroes campaign. ['Hrithik Roshan', 'Neerja Birla', 'MPower Everyday Heroes Campaign']",
-        "creator": "",
-        "license": "",
-        "subject": "['Hrithik Roshan', 'Neerja Birla', 'MPower Everyday Heroes Campaign']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 89.88,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 71.39,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The video features real archival footage of Hrithik Roshan speaking at the MPower Everyday Heroes campaign launch. He is clearly visible in multiple sampled frames, making it suitable as biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "fae3c38b727744ed2f6d4abe27ccc96bde75a3548e0ead066d72e18e824499c9",
-      "reviewed_at": 1793661478.1167138
-    },
-    {
-      "person": "Hrithik Roshan",
-      "source": {
-        "id": "archive:bestofhrvcd",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/bestofhrvcd/1%20%28Track%2006%29.mp4",
-        "source_url": "https://archive.org/details/bestofhrvcd",
-        "title": "Best of Hrithik Roshan vol 1 (Video Channel) VCD",
-        "description": "VC-727 sha1 track4: 6315F061B7CE6AB49CAF3AF4CF528B2A0FE0AE44 mastering code: VC 727 mastering sid: - ['vcd', 'video cd', 'video-cd']",
-        "creator": "Video Channel",
-        "license": "",
-        "subject": "['vcd', 'video cd', 'video-cd']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 395.8955,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 122.51,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The sampled frames feature Hrithik Roshan alongside co-stars in archival film/music footage, suitable for illustrating his biography.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "c34390a3df1f5b0c2a1da1636193a45ddd98a0c716fcfe9b0e8e1beaa7bd99f2",
-      "reviewed_at": 1793661486.5383341
-    },
-    {
-      "person": "Hrithik Roshan",
-      "source": {
-        "id": "archive:LAUNCHOFMPOWEREVERYDAYHEROESCAMPAIGNFEATURINGHRITHIKROSHAN",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/LAUNCHOFMPOWEREVERYDAYHEROESCAMPAIGNFEATURINGHRITHIKROSHAN/LAUNCH%20OF%20MPOWER%20%20EVERYDAYHEROES%20CAMPAIGN%20FEATURING%20HRITHIK%20ROSHAN.mp4",
-        "source_url": "https://archive.org/details/LAUNCHOFMPOWEREVERYDAYHEROESCAMPAIGNFEATURINGHRITHIKROSHAN",
-        "title": "Hrithik Roshan At The Launch of MPower Everyday Heroes Campaign",
-        "description": "Hrithik Roshan along with Neerja Birla at the launch of MPower Everyday Heroes campaign. ['Hrithik Roshan', 'Neerja Birla', 'MPower Everyday Heroes Campaign']",
-        "creator": "",
-        "license": "",
-        "subject": "['Hrithik Roshan', 'Neerja Birla', 'MPower Everyday Heroes Campaign']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 89.88,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 80.88,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "Hrithik Roshan is clearly visible in the first two sampled frames attending a campaign launch event, making the footage suitable as biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "9ea14ca6c89fda39a1af338fe491027ae230e0868038e55f0e04f57d1c537f09",
-      "reviewed_at": 1793661498.4307876
-    },
-    {
-      "person": "Hrithik Roshan",
-      "source": {
-        "id": "archive:bestofhrvcd",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/bestofhrvcd/1%20%28Track%2006%29.mp4",
-        "source_url": "https://archive.org/details/bestofhrvcd",
-        "title": "Best of Hrithik Roshan vol 1 (Video Channel) VCD",
-        "description": "VC-727 sha1 track4: 6315F061B7CE6AB49CAF3AF4CF528B2A0FE0AE44 mastering code: VC 727 mastering sid: - ['vcd', 'video cd', 'video-cd']",
-        "creator": "Video Channel",
-        "license": "",
-        "subject": "['vcd', 'video cd', 'video-cd']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 395.8955,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 151.88,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 7.0,
-        "reason": "The segment shows archival film footage featuring Hrithik Roshan dancing in a scene, though the video quality is low and has a watermark.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "0299a96b01f6e010a4c848bbabfb2cdfdf037496c43a04a38fc59da551cbf91a",
-      "reviewed_at": 1793661507.258042
-    },
-    {
-      "person": "Hrithik Roshan",
-      "source": {
-        "id": "archive:bestofhrvcd",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/bestofhrvcd/1%20%28Track%2006%29.mp4",
-        "source_url": "https://archive.org/details/bestofhrvcd",
-        "title": "Best of Hrithik Roshan vol 1 (Video Channel) VCD",
-        "description": "VC-727 sha1 track4: 6315F061B7CE6AB49CAF3AF4CF528B2A0FE0AE44 mastering code: VC 727 mastering sid: - ['vcd', 'video cd', 'video-cd']",
-        "creator": "Video Channel",
-        "license": "",
-        "subject": "['vcd', 'video cd', 'video-cd']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 395.8955,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
       "start": 181.26,
       "length": 8.0,
       "verification": {
@@ -2356,409 +2139,6 @@
       },
       "review_key": "e4da60c7f59a1184111fe7a6326d25e2d3c227633ad5f5683501dad089320681",
       "reviewed_at": 1794325014.7667027
-    },
-    {
-      "person": "Yuri Gagarin",
-      "source": {
-        "id": "archive:twitter-1249255658702147584",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/twitter-1249255658702147584/1249255658702147584.mp4",
-        "source_url": "https://archive.org/details/twitter-1249255658702147584",
-        "title": "Russia 🇷🇺 - 📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️",
-        "description": "📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️ https://t.co/qFcrJyqNgN https://t.co/DJOYqk4RGu Source: https://twitter.com/Russia/status/1249255658702147584 Uploader: Russia 🇷🇺 ['Twitter', 'video', 'Gagarin']",
-        "creator": "Russia 🇷🇺",
-        "license": "",
-        "subject": "['Twitter', 'video', 'Gagarin']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 418.36,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 222.73,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The video segment shows archival footage of Yuri Gagarin in an interview during his visit to the UK in July 1961, making it directly relevant biographical footage where the subject is clearly visible in the final frame.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "0f92be41ebd0ae6bfb5d44d115b9082f666d98c9de76e6ed2c9e6651d1dce822",
-      "reviewed_at": 1794336754.7111614
-    },
-    {
-      "person": "Yuri Gagarin",
-      "source": {
-        "id": "archive:twitter-1249255658702147584",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/twitter-1249255658702147584/1249255658702147584.mp4",
-        "source_url": "https://archive.org/details/twitter-1249255658702147584",
-        "title": "Russia 🇷🇺 - 📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️",
-        "description": "📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️ https://t.co/qFcrJyqNgN https://t.co/DJOYqk4RGu Source: https://twitter.com/Russia/status/1249255658702147584 Uploader: Russia 🇷🇺 ['Twitter', 'video', 'Gagarin']",
-        "creator": "Russia 🇷🇺",
-        "license": "",
-        "subject": "['Twitter', 'video', 'Gagarin']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 418.36,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 5.0,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video segment is genuine archival footage featuring an interview with Yuri Gagarin (visible in frames 4 and 5, while the interviewer is visible in frames 1-3). It directly illustrates his life and experiences following his historic spaceflight.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "d06e323f3cf1206357b1e85cd552f940ebb40ceef977febd1e357d34f346d5b5",
-      "reviewed_at": 1794336828.8155603
-    },
-    {
-      "person": "Yuri Gagarin",
-      "source": {
-        "id": "archive:twitter-1249255658702147584",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/twitter-1249255658702147584/1249255658702147584.mp4",
-        "source_url": "https://archive.org/details/twitter-1249255658702147584",
-        "title": "Russia 🇷🇺 - 📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️",
-        "description": "📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️ https://t.co/qFcrJyqNgN https://t.co/DJOYqk4RGu Source: https://twitter.com/Russia/status/1249255658702147584 Uploader: Russia 🇷🇺 ['Twitter', 'video', 'Gagarin']",
-        "creator": "Russia 🇷🇺",
-        "license": "",
-        "subject": "['Twitter', 'video', 'Gagarin']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 418.36,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 67.21,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video shows genuine archival footage of Yuri Gagarin during an interview, making it usable and highly relevant as biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "e244ff7f12779ff2e9831cb99512d915fac2935361a43fa5ee1bf39e39ca0a33",
-      "reviewed_at": 1794336836.4316776
-    },
-    {
-      "person": "Yuri Gagarin",
-      "source": {
-        "id": "archive:twitter-1249255658702147584",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/twitter-1249255658702147584/1249255658702147584.mp4",
-        "source_url": "https://archive.org/details/twitter-1249255658702147584",
-        "title": "Russia 🇷🇺 - 📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️",
-        "description": "📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️ https://t.co/qFcrJyqNgN https://t.co/DJOYqk4RGu Source: https://twitter.com/Russia/status/1249255658702147584 Uploader: Russia 🇷🇺 ['Twitter', 'video', 'Gagarin']",
-        "creator": "Russia 🇷🇺",
-        "license": "",
-        "subject": "['Twitter', 'video', 'Gagarin']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 418.36,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 98.31,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The segment features authentic archival footage of Yuri Gagarin being interviewed in 1961, clearly showing him throughout the frames. It is highly relevant for a biographical video.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "b588b34f0437eb08c22b709179923e970a103ee80a7af6191d6ecb8424bc8983",
-      "reviewed_at": 1794336849.8688848
-    },
-    {
-      "person": "Yuri Gagarin",
-      "source": {
-        "id": "archive:twitter-1249255658702147584",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/twitter-1249255658702147584/1249255658702147584.mp4",
-        "source_url": "https://archive.org/details/twitter-1249255658702147584",
-        "title": "Russia 🇷🇺 - 📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️",
-        "description": "📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️ https://t.co/qFcrJyqNgN https://t.co/DJOYqk4RGu Source: https://twitter.com/Russia/status/1249255658702147584 Uploader: Russia 🇷🇺 ['Twitter', 'video', 'Gagarin']",
-        "creator": "Russia 🇷🇺",
-        "license": "",
-        "subject": "['Twitter', 'video', 'Gagarin']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 418.36,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 129.42,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video segment clearly shows archival interview footage of Yuri Gagarin talking, which is genuine, high-relevance historical content suitable for biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "053131ae457625bbafa91fd499ea0c56079d21248855a10b92e863480be01ac1",
-      "reviewed_at": 1794336858.5610366
-    },
-    {
-      "person": "Yuri Gagarin",
-      "source": {
-        "id": "archive:twitter-1249255658702147584",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/twitter-1249255658702147584/1249255658702147584.mp4",
-        "source_url": "https://archive.org/details/twitter-1249255658702147584",
-        "title": "Russia 🇷🇺 - 📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️",
-        "description": "📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️ https://t.co/qFcrJyqNgN https://t.co/DJOYqk4RGu Source: https://twitter.com/Russia/status/1249255658702147584 Uploader: Russia 🇷🇺 ['Twitter', 'video', 'Gagarin']",
-        "creator": "Russia 🇷🇺",
-        "license": "",
-        "subject": "['Twitter', 'video', 'Gagarin']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 418.36,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 160.52,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video features genuine archival footage of Yuri Gagarin participating in a BBC interview in July 1961, making him clearly identifiable in the sampled frames.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "889a0af25cf965841c1d9b4e0ac68fd2c3b9c3d3b42cf320373ac80db795a9bc",
-      "reviewed_at": 1794336865.7338338
-    },
-    {
-      "person": "Yuri Gagarin",
-      "source": {
-        "id": "archive:twitter-1249255658702147584",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/twitter-1249255658702147584/1249255658702147584.mp4",
-        "source_url": "https://archive.org/details/twitter-1249255658702147584",
-        "title": "Russia 🇷🇺 - 📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️",
-        "description": "📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️ https://t.co/qFcrJyqNgN https://t.co/DJOYqk4RGu Source: https://twitter.com/Russia/status/1249255658702147584 Uploader: Russia 🇷🇺 ['Twitter', 'video', 'Gagarin']",
-        "creator": "Russia 🇷🇺",
-        "license": "",
-        "subject": "['Twitter', 'video', 'Gagarin']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 418.36,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 191.63,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The footage shows genuine historical interview footage of Yuri Gagarin from 1961, clearly depicting the subject and providing excellent biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "55c5174a6c8d37ae27f99d4e9b3a9a5e8f24f398f3c110363eab02fa283f235a",
-      "reviewed_at": 1794336871.7993572
-    },
-    {
-      "person": "Yuri Gagarin",
-      "source": {
-        "id": "archive:twitter-1249255658702147584",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/twitter-1249255658702147584/1249255658702147584.mp4",
-        "source_url": "https://archive.org/details/twitter-1249255658702147584",
-        "title": "Russia 🇷🇺 - 📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️",
-        "description": "📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️ https://t.co/qFcrJyqNgN https://t.co/DJOYqk4RGu Source: https://twitter.com/Russia/status/1249255658702147584 Uploader: Russia 🇷🇺 ['Twitter', 'video', 'Gagarin']",
-        "creator": "Russia 🇷🇺",
-        "license": "",
-        "subject": "['Twitter', 'video', 'Gagarin']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 418.36,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 253.84,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video shows genuine archival footage of Yuri Gagarin during a television interview, clearly identifiable across the frames and highly relevant for a biographical short.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "85e920339f87f4bb602fc2e41f43f4c18a23c54318943bbaa66a6e3623514b27",
-      "reviewed_at": 1794336878.797786
-    },
-    {
-      "person": "Yuri Gagarin",
-      "source": {
-        "id": "archive:twitter-1249255658702147584",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/twitter-1249255658702147584/1249255658702147584.mp4",
-        "source_url": "https://archive.org/details/twitter-1249255658702147584",
-        "title": "Russia 🇷🇺 - 📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️",
-        "description": "📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️ https://t.co/qFcrJyqNgN https://t.co/DJOYqk4RGu Source: https://twitter.com/Russia/status/1249255658702147584 Uploader: Russia 🇷🇺 ['Twitter', 'video', 'Gagarin']",
-        "creator": "Russia 🇷🇺",
-        "license": "",
-        "subject": "['Twitter', 'video', 'Gagarin']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 418.36,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 284.94,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video segment shows genuine archival footage of Yuri Gagarin during an interview, with the subject clearly identifiable in the first three sampled frames, making it directly relevant biographical footage.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "1c9bfc5ca47e3b8e9b18b5c7b53141b23ecec46715000c7e152152e8db29932b",
-      "reviewed_at": 1794336886.6679947
-    },
-    {
-      "person": "Yuri Gagarin",
-      "source": {
-        "id": "archive:twitter-1249255658702147584",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/twitter-1249255658702147584/1249255658702147584.mp4",
-        "source_url": "https://archive.org/details/twitter-1249255658702147584",
-        "title": "Russia 🇷🇺 - 📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️",
-        "description": "📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️ https://t.co/qFcrJyqNgN https://t.co/DJOYqk4RGu Source: https://twitter.com/Russia/status/1249255658702147584 Uploader: Russia 🇷🇺 ['Twitter', 'video', 'Gagarin']",
-        "creator": "Russia 🇷🇺",
-        "license": "",
-        "subject": "['Twitter', 'video', 'Gagarin']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 418.36,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 316.05,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video segment clearly shows archival interview footage of Yuri Gagarin (the named subject) during his visit to the UK in 1961, making it highly relevant and usable as biographical illustration for a Short.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "3d4bad7664b83dcb0ba955a17597c40c583d1e0cc90fe1b20d8495fc704764b4",
-      "reviewed_at": 1794336896.9623897
-    },
-    {
-      "person": "Yuri Gagarin",
-      "source": {
-        "id": "archive:twitter-1249255658702147584",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/twitter-1249255658702147584/1249255658702147584.mp4",
-        "source_url": "https://archive.org/details/twitter-1249255658702147584",
-        "title": "Russia 🇷🇺 - 📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️",
-        "description": "📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️ https://t.co/qFcrJyqNgN https://t.co/DJOYqk4RGu Source: https://twitter.com/Russia/status/1249255658702147584 Uploader: Russia 🇷🇺 ['Twitter', 'video', 'Gagarin']",
-        "creator": "Russia 🇷🇺",
-        "license": "",
-        "subject": "['Twitter', 'video', 'Gagarin']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 418.36,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 347.15,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The sampled frames clearly feature archival interview footage of Yuri Gagarin talking, making it suitable as biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "e73e7686287d7eab3859f62f66d6e9cb2e272c96d8f6716190ed62b70fb472b6",
-      "reviewed_at": 1794336903.4819863
-    },
-    {
-      "person": "Yuri Gagarin",
-      "source": {
-        "id": "archive:twitter-1249255658702147584",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/twitter-1249255658702147584/1249255658702147584.mp4",
-        "source_url": "https://archive.org/details/twitter-1249255658702147584",
-        "title": "Russia 🇷🇺 - 📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️",
-        "description": "📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️ https://t.co/qFcrJyqNgN https://t.co/DJOYqk4RGu Source: https://twitter.com/Russia/status/1249255658702147584 Uploader: Russia 🇷🇺 ['Twitter', 'video', 'Gagarin']",
-        "creator": "Russia 🇷🇺",
-        "license": "",
-        "subject": "['Twitter', 'video', 'Gagarin']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 418.36,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 378.26,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video features genuine archival footage of Yuri Gagarin participating in a televised interview with the BBC in 1961, making him clearly identifiable across the sampled frames and highly relevant for biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "44e5a9a4011f6890e0c0732d6a4833dd99b00f0bd379a991b7daf5e630b237d6",
-      "reviewed_at": 1794336956.25789
-    },
-    {
-      "person": "Yuri Gagarin",
-      "source": {
-        "id": "archive:twitter-1249255658702147584",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/twitter-1249255658702147584/1249255658702147584.mp4",
-        "source_url": "https://archive.org/details/twitter-1249255658702147584",
-        "title": "Russia 🇷🇺 - 📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️",
-        "description": "📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️ https://t.co/qFcrJyqNgN https://t.co/DJOYqk4RGu Source: https://twitter.com/Russia/status/1249255658702147584 Uploader: Russia 🇷🇺 ['Twitter', 'video', 'Gagarin']",
-        "creator": "Russia 🇷🇺",
-        "license": "",
-        "subject": "['Twitter', 'video', 'Gagarin']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 418.36,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 409.36,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video features genuine archival footage of Yuri Gagarin being interviewed in 1961, clearly showing him in multiple frames. It serves as biographical illustration for his life and spaceflight legacy.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "9cfcac33db40b631f003e01021b911041421109ad869eefe2c43ade2b1027cdf",
-      "reviewed_at": 1794336961.7058165
     },
     {
       "person": "Grace Hopper",
@@ -6886,37 +6266,6 @@
         "identity_score": 13.0,
         "archival_signal": 0
       },
-      "start": 287.51,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video segment shows authentic historical archival footage from the 1952 Swiss Mount Everest expedition, including Tenzing Norgay clearly visible amongst the climbing team in the sampled frames. This directly illustrates his early mountaineering career and participation in the historic expedition prior to his 1953 summit.",
-        "usage": "direct_event"
-      },
-      "review_key": "cc735e0def65c078b2117ec1494ce31ffc36cb715d6869f2d9ae761972e1dd14",
-      "reviewed_at": 1795535426.617376
-    },
-    {
-      "person": "Tenzing Norgay",
-      "source": {
-        "id": "archive:44754ManAgainstMountEverest",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/44754ManAgainstMountEverest/44754%20Man%20Against%20Mount%20Everest.mp4",
-        "source_url": "https://archive.org/details/44754ManAgainstMountEverest",
-        "title": "\"MAN AGAINST EVEREST\" 1952 SWISS MOUNT EVEREST EXPEDITION TENZING NORGAY EDOUARD WYSS DUNANT 44754",
-        "description": "Directed by Dr. Futer, \"Man Against Everest\" shows the 1952 Swiss Mount Everest expedition led by Edouard Wyss-Dunant. His team including Raymond Lambert and Sherpa Tenzing Norgay reached a height of about 8,595 metres (28,199 ft) on the southeast ridge, setting a new climbing altitude record, opening up a new route to Mount Everest and paving the way for further successes by other expeditions. In 1952, a Swiss expedition set out from Kathmandu, Nepal, to attempt the first ascent of Mount Everest from the south, carrying five tons of equipment. After a grueling 175-mile trek through rugged terrain, the climbers established a base camp 2.5 miles below the summit. With only 22 Sherpas continuing alongside them, they navigated the treacherous Icefall and ascended the 4,000-foot Lhotse face to reach the South Col ridge. As monsoon winds and freezing conditions closed in, the team made a final push toward the summit, battling exhaustion, brutal cold, and high-altitude challenges. Despite reaching over 28,000 feet—the highest point any human had reached—they were forced to turn back just 900 feet from the top due to a lack of oxygen and strength. Though the expedition failed to summit, it paved the way for future success, laying the groundwork for Tenzing Norgay and Edmund Hillary’s historic climb the following year. 0:00 – The expedition begins in Kathmandu, Nepal, a city rarely visited by Westerners, where five tons of climbing equipment has arrived for an attempt to scale Mount Everest. 0:55 – From Kathmandu, the team embarks on a 175-mile uphill trek on foot to reach the Ever ['Stock Footage', 'High Definition']",
-        "creator": "",
-        "license": "",
-        "subject": "['Stock Footage', 'High Definition']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 538.657214,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
       "start": 126.07,
       "length": 8.0,
       "verification": {
@@ -6929,68 +6278,6 @@
       },
       "review_key": "b55f682ff18453632e67eba111fd4f5b016d02b05397a1926e65dcf1983e3ef6",
       "reviewed_at": 1795535617.625799
-    },
-    {
-      "person": "Tenzing Norgay",
-      "source": {
-        "id": "archive:44754ManAgainstMountEverest",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/44754ManAgainstMountEverest/44754%20Man%20Against%20Mount%20Everest.mp4",
-        "source_url": "https://archive.org/details/44754ManAgainstMountEverest",
-        "title": "\"MAN AGAINST EVEREST\" 1952 SWISS MOUNT EVEREST EXPEDITION TENZING NORGAY EDOUARD WYSS DUNANT 44754",
-        "description": "Directed by Dr. Futer, \"Man Against Everest\" shows the 1952 Swiss Mount Everest expedition led by Edouard Wyss-Dunant. His team including Raymond Lambert and Sherpa Tenzing Norgay reached a height of about 8,595 metres (28,199 ft) on the southeast ridge, setting a new climbing altitude record, opening up a new route to Mount Everest and paving the way for further successes by other expeditions. In 1952, a Swiss expedition set out from Kathmandu, Nepal, to attempt the first ascent of Mount Everest from the south, carrying five tons of equipment. After a grueling 175-mile trek through rugged terrain, the climbers established a base camp 2.5 miles below the summit. With only 22 Sherpas continuing alongside them, they navigated the treacherous Icefall and ascended the 4,000-foot Lhotse face to reach the South Col ridge. As monsoon winds and freezing conditions closed in, the team made a final push toward the summit, battling exhaustion, brutal cold, and high-altitude challenges. Despite reaching over 28,000 feet—the highest point any human had reached—they were forced to turn back just 900 feet from the top due to a lack of oxygen and strength. Though the expedition failed to summit, it paved the way for future success, laying the groundwork for Tenzing Norgay and Edmund Hillary’s historic climb the following year. 0:00 – The expedition begins in Kathmandu, Nepal, a city rarely visited by Westerners, where five tons of climbing equipment has arrived for an attempt to scale Mount Everest. 0:55 – From Kathmandu, the team embarks on a 175-mile uphill trek on foot to reach the Ever ['Stock Footage', 'High Definition']",
-        "creator": "",
-        "license": "",
-        "subject": "['Stock Footage', 'High Definition']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 538.657214,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 247.15,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The sampled archival footage shows authentic historical documentary footage of the 1952 Swiss Mount Everest expedition, with Tenzing Norgay clearly identifiable in close-up frames (such as frame 5), directly illustrating his mountaineering career and participation in the expedition.",
-        "usage": "direct_event"
-      },
-      "review_key": "461e20eceffd495f7d07502bcd34b8c2a0a81db77857f8e8400d8e767045894d",
-      "reviewed_at": 1795535622.9548523
-    },
-    {
-      "person": "Tenzing Norgay",
-      "source": {
-        "id": "archive:44754ManAgainstMountEverest",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/44754ManAgainstMountEverest/44754%20Man%20Against%20Mount%20Everest.mp4",
-        "source_url": "https://archive.org/details/44754ManAgainstMountEverest",
-        "title": "\"MAN AGAINST EVEREST\" 1952 SWISS MOUNT EVEREST EXPEDITION TENZING NORGAY EDOUARD WYSS DUNANT 44754",
-        "description": "Directed by Dr. Futer, \"Man Against Everest\" shows the 1952 Swiss Mount Everest expedition led by Edouard Wyss-Dunant. His team including Raymond Lambert and Sherpa Tenzing Norgay reached a height of about 8,595 metres (28,199 ft) on the southeast ridge, setting a new climbing altitude record, opening up a new route to Mount Everest and paving the way for further successes by other expeditions. In 1952, a Swiss expedition set out from Kathmandu, Nepal, to attempt the first ascent of Mount Everest from the south, carrying five tons of equipment. After a grueling 175-mile trek through rugged terrain, the climbers established a base camp 2.5 miles below the summit. With only 22 Sherpas continuing alongside them, they navigated the treacherous Icefall and ascended the 4,000-foot Lhotse face to reach the South Col ridge. As monsoon winds and freezing conditions closed in, the team made a final push toward the summit, battling exhaustion, brutal cold, and high-altitude challenges. Despite reaching over 28,000 feet—the highest point any human had reached—they were forced to turn back just 900 feet from the top due to a lack of oxygen and strength. Though the expedition failed to summit, it paved the way for future success, laying the groundwork for Tenzing Norgay and Edmund Hillary’s historic climb the following year. 0:00 – The expedition begins in Kathmandu, Nepal, a city rarely visited by Westerners, where five tons of climbing equipment has arrived for an attempt to scale Mount Everest. 0:55 – From Kathmandu, the team embarks on a 175-mile uphill trek on foot to reach the Ever ['Stock Footage', 'High Definition']",
-        "creator": "",
-        "license": "",
-        "subject": "['Stock Footage', 'High Definition']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 538.657214,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 327.87,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The archival footage clearly shows Tenzing Norgay during the 1952 Swiss Mount Everest expedition, directly illustrating a key historical event in his life and mountaineering career.",
-        "usage": "direct_event"
-      },
-      "review_key": "bc249e48305e8f6745ec6c5ea9a8918ef96d89cded0a36c9365f1b0305c0bb7f",
-      "reviewed_at": 1795535633.0221593
     },
     {
       "person": "Tenzing Norgay",
@@ -7472,161 +6759,6 @@
       },
       "review_key": "b07ad96dac29661c1b93107b4bf5b5b4f8f6db7ea6c1fcc956ede8c4460bf722",
       "reviewed_at": 1795554642.5427856
-    },
-    {
-      "person": "Jonas Salk",
-      "source": {
-        "id": "archive:jonas-edward-salk",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/jonas-edward-salk/JONAS%20EDWARD%20SALK.mp4",
-        "source_url": "https://archive.org/details/jonas-edward-salk",
-        "title": "JONAS EDWARD SALK",
-        "description": "INVENTOR OF THE POLIO VACCINE JONAS SALK",
-        "creator": "",
-        "license": "",
-        "subject": "JONAS SALK",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 79.16,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 42.23,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The footage clearly shows Jonas Salk in a laboratory and clinical setting interacting with a patient, perfectly illustrating his work on the polio vaccine.",
-        "usage": "direct_event"
-      },
-      "review_key": "3767329e81213c03c0cacc58c24787bf85b06e863ec101247a115bf3c33dd6d1",
-      "reviewed_at": 1795554871.4079554
-    },
-    {
-      "person": "Jonas Salk",
-      "source": {
-        "id": "archive:israel-wohltater-der-menschheit",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/israel-wohltater-der-menschheit/Israel_Wohlt%C3%A4ter_der_Menschheit.mp4",
-        "source_url": "https://archive.org/details/israel-wohltater-der-menschheit",
-        "title": "Israel ist Wohltäter der Menschheit ( JONAS SALK )",
-        "description": "Israel ist nicht Gaza ; Kolonialismus ; Gewalt und Leid sondern Wohltäter der Menscheit. ( z.B.: Jonas Salk ) Israel is not Gaza; colonialism; violence and suffering but a benefactor of humanity. (e.g., Jonas Salk) Israël n’est pas Gaza ; colonialisme ; violence et souffrance mais bienfaiteur de l’humanité. (ex. : Jonas Salk) ['Israel benefactor of humanity', 'Israel , polio vaccination', 'Jonas Salk', 'Polio']",
-        "creator": "BBC ( England )",
-        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "subject": "['Israel benefactor of humanity', 'Israel , polio vaccination', 'Jonas Salk', 'Polio']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 249.233333,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 131.66,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The segment features archival photographs of Jonas Salk with his family and authentic interview footage of his son, Dr. Peter Salk, discussing Jonas Salk's achievements for BBC News, making it highly relevant biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "b23fdf1148bc31c9190ec6b77107d9c69041f6fb81034ee662f5bdcec7eebb65",
-      "reviewed_at": 1795554880.4726794
-    },
-    {
-      "person": "Jonas Salk",
-      "source": {
-        "id": "archive:jonas-edward-salk",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/jonas-edward-salk/JONAS%20EDWARD%20SALK.mp4",
-        "source_url": "https://archive.org/details/jonas-edward-salk",
-        "title": "JONAS EDWARD SALK",
-        "description": "INVENTOR OF THE POLIO VACCINE JONAS SALK",
-        "creator": "",
-        "license": "",
-        "subject": "JONAS SALK",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 79.16,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 23.62,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The footage clearly shows Jonas Salk in a laboratory setting working with scientific equipment and a vial, perfectly matching the biographical subject and narration.",
-        "usage": "direct_event"
-      },
-      "review_key": "4a99e4607fab0625d76fa13029616c06d7493bcf4ee44163270fa35754e2223e",
-      "reviewed_at": 1795554893.13635
-    },
-    {
-      "person": "Jonas Salk",
-      "source": {
-        "id": "archive:israel-wohltater-der-menschheit",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/israel-wohltater-der-menschheit/Israel_Wohlt%C3%A4ter_der_Menschheit.mp4",
-        "source_url": "https://archive.org/details/israel-wohltater-der-menschheit",
-        "title": "Israel ist Wohltäter der Menschheit ( JONAS SALK )",
-        "description": "Israel ist nicht Gaza ; Kolonialismus ; Gewalt und Leid sondern Wohltäter der Menscheit. ( z.B.: Jonas Salk ) Israel is not Gaza; colonialism; violence and suffering but a benefactor of humanity. (e.g., Jonas Salk) Israël n’est pas Gaza ; colonialisme ; violence et souffrance mais bienfaiteur de l’humanité. (ex. : Jonas Salk) ['Israel benefactor of humanity', 'Israel , polio vaccination', 'Jonas Salk', 'Polio']",
-        "creator": "BBC ( England )",
-        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "subject": "['Israel benefactor of humanity', 'Israel , polio vaccination', 'Jonas Salk', 'Polio']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 249.233333,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 41.19,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video features archival footage and interview context regarding Jonas Salk, with his son Dr. Peter Salk speaking about him and historical imagery of Jonas Salk in the lab visible in the sampled frames.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "6d3a804744830fa4837c77a5ede12030188d0dfbe8d3be7cd3996f4932ee37a1",
-      "reviewed_at": 1795554899.1763856
-    },
-    {
-      "person": "Jonas Salk",
-      "source": {
-        "id": "archive:jonas-edward-salk",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/jonas-edward-salk/JONAS%20EDWARD%20SALK.mp4",
-        "source_url": "https://archive.org/details/jonas-edward-salk",
-        "title": "JONAS EDWARD SALK",
-        "description": "INVENTOR OF THE POLIO VACCINE JONAS SALK",
-        "creator": "",
-        "license": "",
-        "subject": "JONAS SALK",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 79.16,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 32.93,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The footage clearly shows Jonas Salk in a laboratory setting working with scientific equipment and bottles, matching the biographical context and narration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "6eeea22c2b864846231ac894b966fd5eb13a7c1f18720ae744e44e5883793596",
-      "reviewed_at": 1795554910.918563
     },
     {
       "person": "Narayana Murthy",
@@ -8429,166 +7561,6 @@
       "reviewed_at": 1795651327.4658477
     },
     {
-      "person": "Chuck Yeager",
-      "source": {
-        "id": "archive:40844c-chuck-yeager-sound-barrier-flight-vwr",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/40844c-chuck-yeager-sound-barrier-flight-vwr/40844c%20Chuck%20Yeager%20Sound%20Barrier%20Flight_vwr.mp4",
-        "source_url": "https://archive.org/details/40844c-chuck-yeager-sound-barrier-flight-vwr",
-        "title": "BREAKING THE SOUND BARRIER OCTOBER 14, 1947 CHUCK YEAGER BELL X-1 AIRCRAFT MACH 1 40844c",
-        "description": "Highlights of the aviation age, Chuck Yeager breaks the sound barrier at Muroc, California. On 14 October 1947, travelling 45,000 feet above the Mojave desert in California, Major Chuck Yeager of the United States Air Force broke the sound barrier. He was flying the Bell X-1, which had been dropped from a modified B-29 bomber at 26,000 feet, before sequentially opening the taps on the aircraft's four rockets. Charles Elwood \"Chuck\" Yeager, born February 13, 1923, is a retired major general in the United States Air Force and noted test pilot. He was the first pilot to travel faster than sound (1947). Originally retiring in 1975 as a brigadier general, Yeager was promoted to major general on the Air Force's retired list in 2005 for his military achievements. His career began in World War II as a private in the United States Army Air Forces. After serving as an aircraft mechanic, in September 1942 he entered enlisted pilot training and upon graduation was promoted to the rank of flight officer (the World War II USAAF equivalent to warrant officer) and became a North American P-51 Mustang fighter pilot. After the war he became a test pilot of many kinds of aircraft and rocket planes. Yeager was the first man to break the sound barrier on October 14, 1947, flying the experimental Bell X-1 at Mach 1 at an altitude of 45,000 ft (13,700 m). Although Scott Crossfield was the first man to fly faster than Mach 2 in 1953, Yeager shortly thereafter set a new record of Mach 2.44. We encourage viewers to add comments and, especially, to provide additional information about our videos by a ['Chuck Yeager', 'Barrier Flight', 'Bell X-1', 'Rocket Aircraft', 'Stock Footage']",
-        "creator": "PeriscopeFilm",
-        "license": "",
-        "subject": "['Chuck Yeager', 'Barrier Flight', 'Bell X-1', 'Rocket Aircraft', 'Stock Footage']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 75.89658,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": []
-      },
-      "start": 35.95,
-      "length": 8.0,
-      "verification": {
-        "person_visible": false,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The footage shows authentic archival moving imagery of the Bell X-1 aircraft being dropped from a B-29 and firing its rockets, directly illustrating Chuck Yeager's historic sound barrier flight. Chuck Yeager is not clearly identifiable inside the cockpit in the sampled frames, but the footage serves as high-relevance direct historical context for the event.",
-        "usage": "direct_event"
-      },
-      "review_key": "e49562e6f5dab52b98a3611422cc8d9609cff7dd768f1dc113dcf7d244897687",
-      "reviewed_at": 1795704994.3124046
-    },
-    {
-      "person": "Chuck Yeager",
-      "source": {
-        "id": "archive:40844c-chuck-yeager-sound-barrier-flight-vwr",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/40844c-chuck-yeager-sound-barrier-flight-vwr/40844c%20Chuck%20Yeager%20Sound%20Barrier%20Flight_vwr.mp4",
-        "source_url": "https://archive.org/details/40844c-chuck-yeager-sound-barrier-flight-vwr",
-        "title": "BREAKING THE SOUND BARRIER OCTOBER 14, 1947 CHUCK YEAGER BELL X-1 AIRCRAFT MACH 1 40844c",
-        "description": "Highlights of the aviation age, Chuck Yeager breaks the sound barrier at Muroc, California. On 14 October 1947, travelling 45,000 feet above the Mojave desert in California, Major Chuck Yeager of the United States Air Force broke the sound barrier. He was flying the Bell X-1, which had been dropped from a modified B-29 bomber at 26,000 feet, before sequentially opening the taps on the aircraft's four rockets. Charles Elwood \"Chuck\" Yeager, born February 13, 1923, is a retired major general in the United States Air Force and noted test pilot. He was the first pilot to travel faster than sound (1947). Originally retiring in 1975 as a brigadier general, Yeager was promoted to major general on the Air Force's retired list in 2005 for his military achievements. His career began in World War II as a private in the United States Army Air Forces. After serving as an aircraft mechanic, in September 1942 he entered enlisted pilot training and upon graduation was promoted to the rank of flight officer (the World War II USAAF equivalent to warrant officer) and became a North American P-51 Mustang fighter pilot. After the war he became a test pilot of many kinds of aircraft and rocket planes. Yeager was the first man to break the sound barrier on October 14, 1947, flying the experimental Bell X-1 at Mach 1 at an altitude of 45,000 ft (13,700 m). Although Scott Crossfield was the first man to fly faster than Mach 2 in 1953, Yeager shortly thereafter set a new record of Mach 2.44. We encourage viewers to add comments and, especially, to provide additional information about our videos by a ['Chuck Yeager', 'Barrier Flight', 'Bell X-1', 'Rocket Aircraft', 'Stock Footage']",
-        "creator": "PeriscopeFilm",
-        "license": "",
-        "subject": "['Chuck Yeager', 'Barrier Flight', 'Bell X-1', 'Rocket Aircraft', 'Stock Footage']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 75.89658,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": []
-      },
-      "start": 15.32,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The footage clearly shows Chuck Yeager and the Bell X-1 aircraft in authentic historical footage, directly depicting his achievement of breaking the sound barrier.",
-        "usage": "direct_event"
-      },
-      "review_key": "34dd337fe61a0bc4ff6f01cd23a741831b37ea6d24c66116f1bfd5d099dd96bd",
-      "reviewed_at": 1795705007.7586956
-    },
-    {
-      "person": "Chuck Yeager",
-      "source": {
-        "id": "archive:40844c-chuck-yeager-sound-barrier-flight-vwr",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/40844c-chuck-yeager-sound-barrier-flight-vwr/40844c%20Chuck%20Yeager%20Sound%20Barrier%20Flight_vwr.mp4",
-        "source_url": "https://archive.org/details/40844c-chuck-yeager-sound-barrier-flight-vwr",
-        "title": "BREAKING THE SOUND BARRIER OCTOBER 14, 1947 CHUCK YEAGER BELL X-1 AIRCRAFT MACH 1 40844c",
-        "description": "Highlights of the aviation age, Chuck Yeager breaks the sound barrier at Muroc, California. On 14 October 1947, travelling 45,000 feet above the Mojave desert in California, Major Chuck Yeager of the United States Air Force broke the sound barrier. He was flying the Bell X-1, which had been dropped from a modified B-29 bomber at 26,000 feet, before sequentially opening the taps on the aircraft's four rockets. Charles Elwood \"Chuck\" Yeager, born February 13, 1923, is a retired major general in the United States Air Force and noted test pilot. He was the first pilot to travel faster than sound (1947). Originally retiring in 1975 as a brigadier general, Yeager was promoted to major general on the Air Force's retired list in 2005 for his military achievements. His career began in World War II as a private in the United States Army Air Forces. After serving as an aircraft mechanic, in September 1942 he entered enlisted pilot training and upon graduation was promoted to the rank of flight officer (the World War II USAAF equivalent to warrant officer) and became a North American P-51 Mustang fighter pilot. After the war he became a test pilot of many kinds of aircraft and rocket planes. Yeager was the first man to break the sound barrier on October 14, 1947, flying the experimental Bell X-1 at Mach 1 at an altitude of 45,000 ft (13,700 m). Although Scott Crossfield was the first man to fly faster than Mach 2 in 1953, Yeager shortly thereafter set a new record of Mach 2.44. We encourage viewers to add comments and, especially, to provide additional information about our videos by a ['Chuck Yeager', 'Barrier Flight', 'Bell X-1', 'Rocket Aircraft', 'Stock Footage']",
-        "creator": "PeriscopeFilm",
-        "license": "",
-        "subject": "['Chuck Yeager', 'Barrier Flight', 'Bell X-1', 'Rocket Aircraft', 'Stock Footage']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 75.89658,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": []
-      },
-      "start": 25.63,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The archival footage clearly shows Chuck Yeager both inside the cockpit and exiting the Bell X-1 aircraft, directly illustrating his historic test pilot career and achievements.",
-        "usage": "direct_event"
-      },
-      "review_key": "3b97df34664a3e76a0a433687b1df6327fc06fcb8bfd7c3ebeee5d14269129a6",
-      "reviewed_at": 1795705014.0535207
-    },
-    {
-      "person": "Chuck Yeager",
-      "source": {
-        "id": "archive:40844c-chuck-yeager-sound-barrier-flight-vwr",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/40844c-chuck-yeager-sound-barrier-flight-vwr/40844c%20Chuck%20Yeager%20Sound%20Barrier%20Flight_vwr.mp4",
-        "source_url": "https://archive.org/details/40844c-chuck-yeager-sound-barrier-flight-vwr",
-        "title": "BREAKING THE SOUND BARRIER OCTOBER 14, 1947 CHUCK YEAGER BELL X-1 AIRCRAFT MACH 1 40844c",
-        "description": "Highlights of the aviation age, Chuck Yeager breaks the sound barrier at Muroc, California. On 14 October 1947, travelling 45,000 feet above the Mojave desert in California, Major Chuck Yeager of the United States Air Force broke the sound barrier. He was flying the Bell X-1, which had been dropped from a modified B-29 bomber at 26,000 feet, before sequentially opening the taps on the aircraft's four rockets. Charles Elwood \"Chuck\" Yeager, born February 13, 1923, is a retired major general in the United States Air Force and noted test pilot. He was the first pilot to travel faster than sound (1947). Originally retiring in 1975 as a brigadier general, Yeager was promoted to major general on the Air Force's retired list in 2005 for his military achievements. His career began in World War II as a private in the United States Army Air Forces. After serving as an aircraft mechanic, in September 1942 he entered enlisted pilot training and upon graduation was promoted to the rank of flight officer (the World War II USAAF equivalent to warrant officer) and became a North American P-51 Mustang fighter pilot. After the war he became a test pilot of many kinds of aircraft and rocket planes. Yeager was the first man to break the sound barrier on October 14, 1947, flying the experimental Bell X-1 at Mach 1 at an altitude of 45,000 ft (13,700 m). Although Scott Crossfield was the first man to fly faster than Mach 2 in 1953, Yeager shortly thereafter set a new record of Mach 2.44. We encourage viewers to add comments and, especially, to provide additional information about our videos by a ['Chuck Yeager', 'Barrier Flight', 'Bell X-1', 'Rocket Aircraft', 'Stock Footage']",
-        "creator": "PeriscopeFilm",
-        "license": "",
-        "subject": "['Chuck Yeager', 'Barrier Flight', 'Bell X-1', 'Rocket Aircraft', 'Stock Footage']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 75.89658,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": []
-      },
-      "start": 46.26,
-      "length": 8.0,
-      "verification": {
-        "person_visible": false,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The footage shows the Bell X-1 aircraft in flight, which is the exact subject and vehicle used by Chuck Yeager when breaking the sound barrier on October 14, 1947. Although Yeager himself is inside the aircraft and not visibly identifiable, the archival footage provides direct, concrete visual context for his most famous historical achievement.",
-        "usage": "direct_event"
-      },
-      "review_key": "72bd8d8bfcd474e5694808d7c7ce47f58b2cd848b5f0ed17ba2763d35f65d852",
-      "reviewed_at": 1795705021.7165987
-    },
-    {
-      "person": "Chuck Yeager",
-      "source": {
-        "id": "archive:40844c-chuck-yeager-sound-barrier-flight-vwr",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/40844c-chuck-yeager-sound-barrier-flight-vwr/40844c%20Chuck%20Yeager%20Sound%20Barrier%20Flight_vwr.mp4",
-        "source_url": "https://archive.org/details/40844c-chuck-yeager-sound-barrier-flight-vwr",
-        "title": "BREAKING THE SOUND BARRIER OCTOBER 14, 1947 CHUCK YEAGER BELL X-1 AIRCRAFT MACH 1 40844c",
-        "description": "Highlights of the aviation age, Chuck Yeager breaks the sound barrier at Muroc, California. On 14 October 1947, travelling 45,000 feet above the Mojave desert in California, Major Chuck Yeager of the United States Air Force broke the sound barrier. He was flying the Bell X-1, which had been dropped from a modified B-29 bomber at 26,000 feet, before sequentially opening the taps on the aircraft's four rockets. Charles Elwood \"Chuck\" Yeager, born February 13, 1923, is a retired major general in the United States Air Force and noted test pilot. He was the first pilot to travel faster than sound (1947). Originally retiring in 1975 as a brigadier general, Yeager was promoted to major general on the Air Force's retired list in 2005 for his military achievements. His career began in World War II as a private in the United States Army Air Forces. After serving as an aircraft mechanic, in September 1942 he entered enlisted pilot training and upon graduation was promoted to the rank of flight officer (the World War II USAAF equivalent to warrant officer) and became a North American P-51 Mustang fighter pilot. After the war he became a test pilot of many kinds of aircraft and rocket planes. Yeager was the first man to break the sound barrier on October 14, 1947, flying the experimental Bell X-1 at Mach 1 at an altitude of 45,000 ft (13,700 m). Although Scott Crossfield was the first man to fly faster than Mach 2 in 1953, Yeager shortly thereafter set a new record of Mach 2.44. We encourage viewers to add comments and, especially, to provide additional information about our videos by a ['Chuck Yeager', 'Barrier Flight', 'Bell X-1', 'Rocket Aircraft', 'Stock Footage']",
-        "creator": "PeriscopeFilm",
-        "license": "",
-        "subject": "['Chuck Yeager', 'Barrier Flight', 'Bell X-1', 'Rocket Aircraft', 'Stock Footage']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 75.89658,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": []
-      },
-      "start": 56.58,
-      "length": 8.0,
-      "verification": {
-        "person_visible": false,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The footage shows historical archival moving images of the Bell X-1 aircraft in flight, which directly illustrates Chuck Yeager's most famous historic achievement of breaking the sound barrier, even though Chuck Yeager himself is not clearly visible inside the cockpit in these specific external shots.",
-        "usage": "direct_event"
-      },
-      "review_key": "b33753d3f1a394428cfdd36026123950b51a32c61f1306dd59b88de6f582bec0",
-      "reviewed_at": 1795705029.378859
-    },
-    {
       "person": "Alan Shepard",
       "source": {
         "id": "archive:50444aTheRaceToSpace",
@@ -8675,40 +7647,6 @@
           "https://archive.org/download/61824LandscapesOfSilence8mmMos/61824%2BLandscapes%2BOf%2BSilence%2B8mm_mos.ogv"
         ]
       },
-      "start": 500.09,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The segment features genuine historical archival footage from Jacques Cousteau's 1947 documentary 'Silent Landscapes', showing Cousteau himself diving and interacting with marine life underwater. The footage directly illustrates his pioneering underwater exploration.",
-        "usage": "direct_event"
-      },
-      "review_key": "54776d0ac60f270b460e3e40b87fc003b01c45d16cc5ad2b613b073aa9faab3b",
-      "reviewed_at": 1795705485.6411436
-    },
-    {
-      "person": "Jacques Cousteau",
-      "source": {
-        "id": "archive:61824LandscapesOfSilence8mmMos",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/61824LandscapesOfSilence8mmMos/61824%2BLandscapes%2BOf%2BSilence%2B8mm_mos.mp4",
-        "source_url": "https://archive.org/details/61824LandscapesOfSilence8mmMos",
-        "title": "EARLY JACQUES COUSTEAU FILM \"SILENT LANDSCAPES\" 1947 AQUA-LUNG DOCUMENTARY 61824",
-        "description": "Made in 1947, SILENT LANDSCAPES / PAYSAGES DU SILENCE is one of the earliest films made by Jacques Cousteau. The film was shot at a depth of up to 60 meters depth in the Mediterranean sea. This version is entirely silent, but the theatrical release version has an accompanying soundtrack.The plot of the film is simple enough as a team of divers explores undersea animal and plant life and revels in the majesty of the underwater world. Cousteau had made his first underwater short \"18 Meters Deep\" in 1943, using a waterproof camera and no breathing apparatus. During the war, Cousteau developed the aqua-lung, the precursor to scuba gear, and established the first version of the Underwater Research Group that would eventually make him famous worldwide. In 1946 he released a film entitled \"Shipwrecks\" and followed it with “Silent Landscapes” the following year. He released a series of films in 1949 including “Seals of Rio d’Oro,” “Dolphins and Cretaceous,” “Off the Coast of Tunesiennes,” and “Around a Reef.” In 1950 he modified a former minesweeper as the Calypso, and began making films in deadly earnest. We encourage viewers to add comments and, especially, to provide additional information about our videos by adding a comment! See something interesting? Tell people what it is and what they can see by writing something for example: \"01:00:12:00 -- President Roosevelt is seen meeting with Winston Churchill at the Quebec Conference.\" This film is part of the Periscope Film LLC archive, one of the largest historic military, transportation, and aviation stock footage collections in t ['Stock Footage', 'High Definition']",
-        "creator": "",
-        "license": "",
-        "subject": "['Stock Footage', 'High Definition']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 657.611111,
-        "identity_score": 13.0,
-        "archival_signal": 1,
-        "alternate_urls": [
-          "https://archive.org/download/61824LandscapesOfSilence8mmMos/61824%2BLandscapes%2BOf%2BSilence%2B8mm_mos.ogv"
-        ]
-      },
       "start": 54.51,
       "length": 8.0,
       "verification": {
@@ -8721,74 +7659,6 @@
       },
       "review_key": "5db01fa2bdb20b44d9c6b54e2757457a9a1c555ef71ea6804c807314463e1fa5",
       "reviewed_at": 1795705511.540875
-    },
-    {
-      "person": "Jacques Cousteau",
-      "source": {
-        "id": "archive:whales_201705",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/whales_201705/whales_201705.mp4",
-        "source_url": "https://archive.org/details/whales_201705",
-        "title": "The Undersea World of Jacques Cousteau: Whales",
-        "description": "CLICK HERE TO SEE THE STUDY GUIDE FOR THIS FILM During the past sixty millions years, the whale evolved from a seagoing animal to a land animal. More recently, it has reversed the process and reentered the sea. The whale is the largest animal to ever evolve on the Earth. The purpose of the cruise of the Calypso in this film is to gather data on the biology, physiology and natural history of this remarkable animal. Divers film, for the first time, giant finback whales underwater. They also attach marking buoys to try to track the migratory patterns of the whale. Underwater listening devices are used to record the peculiar sounds produced by whales. Whales",
-        "creator": "Metromedia Producers Corporation",
-        "license": "",
-        "subject": "Whales",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 3085.541667,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": [
-          "https://archive.org/download/whales_201705/whales_201705.ogv"
-        ]
-      },
-      "start": 2367.72,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video segment shows real archival footage of Jacques Cousteau aboard the Calypso and working with documents/research materials related to his marine expeditions, making it directly relevant biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "61dc4b591e354ff0c86a915c8c608703b5a374a59e4c613c4bb95b9b9fdd1175",
-      "reviewed_at": 1795705575.7420402
-    },
-    {
-      "person": "Jacques Cousteau",
-      "source": {
-        "id": "archive:whales_201705",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/whales_201705/whales_201705.mp4",
-        "source_url": "https://archive.org/details/whales_201705",
-        "title": "The Undersea World of Jacques Cousteau: Whales",
-        "description": "CLICK HERE TO SEE THE STUDY GUIDE FOR THIS FILM During the past sixty millions years, the whale evolved from a seagoing animal to a land animal. More recently, it has reversed the process and reentered the sea. The whale is the largest animal to ever evolve on the Earth. The purpose of the cruise of the Calypso in this film is to gather data on the biology, physiology and natural history of this remarkable animal. Divers film, for the first time, giant finback whales underwater. They also attach marking buoys to try to track the migratory patterns of the whale. Underwater listening devices are used to record the peculiar sounds produced by whales. Whales",
-        "creator": "Metromedia Producers Corporation",
-        "license": "",
-        "subject": "Whales",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 3085.541667,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": [
-          "https://archive.org/download/whales_201705/whales_201705.ogv"
-        ]
-      },
-      "start": 241.27,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The footage is authentic archival material from Jacques Cousteau's own documentary 'The Undersea World of Jacques Cousteau', clearly showing Cousteau himself wearing his signature red cap on the Calypso alongside his crew and archival footage of whales.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "67f8318e1065341e2cf74f5e7f1fcaebccc2239892e5d5d4d39448ea20f2cdaa",
-      "reviewed_at": 1795705602.4303296
     },
     {
       "person": "Ravi Shankar",
@@ -8953,176 +7823,6 @@
       },
       "review_key": "a28fe1ec2a2d09c990dcbe4bf911cba14ca3de07ac33bcb39a44173467b744b1",
       "reviewed_at": 1795706225.0155044
-    },
-    {
-      "person": "Milkha Singh",
-      "source": {
-        "id": "archive:dli.MoI.films.136",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/dli.MoI.films.136/Flying%20Sikh.ia.mp4",
-        "source_url": "https://archive.org/details/dli.MoI.films.136",
-        "title": "Flying Sikh (Milkha Singh)",
-        "description": "['The film depicts life and activities of Milkha Singh, his Childhood, his exciting career as an athletic and as the Deputy Director of Sports, Govt. of Punjab. Directed by Shankar Gangooli / S. P. Gangooli.', 'From the Government of India, Ministry of Information, Films Division'] GoI Films",
-        "creator": "Ministry of Information, Films Division",
-        "license": "",
-        "subject": "GoI Films",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 840.08,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": [
-          "https://archive.org/download/dli.MoI.films.136/Flying%20Sikh.mp4"
-        ]
-      },
-      "start": 449.81,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The archival footage clearly shows Milkha Singh running on a track and posing in athletic attire, directly illustrating his career as an athlete.",
-        "usage": "direct_event"
-      },
-      "review_key": "5cf7de1aa77dfcf005f4470db3175f480e77b984c539dd0654df1b59956615bb",
-      "reviewed_at": 1795706319.99247
-    },
-    {
-      "person": "Milkha Singh",
-      "source": {
-        "id": "archive:dli.MoI.films.136",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/dli.MoI.films.136/Flying%20Sikh.ia.mp4",
-        "source_url": "https://archive.org/details/dli.MoI.films.136",
-        "title": "Flying Sikh (Milkha Singh)",
-        "description": "['The film depicts life and activities of Milkha Singh, his Childhood, his exciting career as an athletic and as the Deputy Director of Sports, Govt. of Punjab. Directed by Shankar Gangooli / S. P. Gangooli.', 'From the Government of India, Ministry of Information, Films Division'] GoI Films",
-        "creator": "Ministry of Information, Films Division",
-        "license": "",
-        "subject": "GoI Films",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 840.08,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": [
-          "https://archive.org/download/dli.MoI.films.136/Flying%20Sikh.mp4"
-        ]
-      },
-      "start": 68.54,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The archival footage clearly shows Milkha Singh on a running track preparing to sprint, matching the biographical subject and narration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "87a67e46877b52ca060b65f3cbc1c35ab3dad89c2f9b4f07757b710e680d7e6e",
-      "reviewed_at": 1795706362.7077827
-    },
-    {
-      "person": "Milkha Singh",
-      "source": {
-        "id": "archive:dli.MoI.films.136",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/dli.MoI.films.136/Flying%20Sikh.ia.mp4",
-        "source_url": "https://archive.org/details/dli.MoI.films.136",
-        "title": "Flying Sikh (Milkha Singh)",
-        "description": "['The film depicts life and activities of Milkha Singh, his Childhood, his exciting career as an athletic and as the Deputy Director of Sports, Govt. of Punjab. Directed by Shankar Gangooli / S. P. Gangooli.', 'From the Government of India, Ministry of Information, Films Division'] GoI Films",
-        "creator": "Ministry of Information, Films Division",
-        "license": "",
-        "subject": "GoI Films",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 840.08,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": [
-          "https://archive.org/download/dli.MoI.films.136/Flying%20Sikh.mp4"
-        ]
-      },
-      "start": 195.63,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video segment shows archival footage of Milkha Singh with his family at home, including dining together, which directly illustrates his personal life and biography.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "22ac35b8df3413037c9d2f0fdb690c09ba629095e04d35b156133209e3dff7a9",
-      "reviewed_at": 1795706387.9837897
-    },
-    {
-      "person": "Milkha Singh",
-      "source": {
-        "id": "archive:dli.MoI.films.136",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/dli.MoI.films.136/Flying%20Sikh.ia.mp4",
-        "source_url": "https://archive.org/details/dli.MoI.films.136",
-        "title": "Flying Sikh (Milkha Singh)",
-        "description": "['The film depicts life and activities of Milkha Singh, his Childhood, his exciting career as an athletic and as the Deputy Director of Sports, Govt. of Punjab. Directed by Shankar Gangooli / S. P. Gangooli.', 'From the Government of India, Ministry of Information, Films Division'] GoI Films",
-        "creator": "Ministry of Information, Films Division",
-        "license": "",
-        "subject": "GoI Films",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 840.08,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": [
-          "https://archive.org/download/dli.MoI.films.136/Flying%20Sikh.mp4"
-        ]
-      },
-      "start": 322.72,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The frames show authentic archival footage of Milkha Singh during his professional life, suitable as biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "e01af7e44f8f185468b8c29072aa20e339ba3cd70352f6baee68591ac5ea674e",
-      "reviewed_at": 1795706432.2393725
-    },
-    {
-      "person": "Milkha Singh",
-      "source": {
-        "id": "archive:dli.MoI.films.136",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/dli.MoI.films.136/Flying%20Sikh.ia.mp4",
-        "source_url": "https://archive.org/details/dli.MoI.films.136",
-        "title": "Flying Sikh (Milkha Singh)",
-        "description": "['The film depicts life and activities of Milkha Singh, his Childhood, his exciting career as an athletic and as the Deputy Director of Sports, Govt. of Punjab. Directed by Shankar Gangooli / S. P. Gangooli.', 'From the Government of India, Ministry of Information, Films Division'] GoI Films",
-        "creator": "Ministry of Information, Films Division",
-        "license": "",
-        "subject": "GoI Films",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 840.08,
-        "identity_score": 13.0,
-        "archival_signal": 0,
-        "alternate_urls": [
-          "https://archive.org/download/dli.MoI.films.136/Flying%20Sikh.mp4"
-        ]
-      },
-      "start": 513.36,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 10,
-        "reason": "The video segment contains authentic archival footage directly showing Milkha Singh running on the track, smiling in close-ups wearing his India jersey, and standing on the podium, perfectly matching the narration.",
-        "usage": "direct_event"
-      },
-      "review_key": "4fd0299b16e36928cf0bbe3a364844550d1bc4f74e4bf060cdd7968985e89c93",
-      "reviewed_at": 1795706446.0266476
     },
     {
       "person": "J. Robert Oppenheimer",
@@ -19473,6 +18173,1323 @@
       },
       "review_key": "6a1d4645d80dff8d3c0dbab05fea9d9b967fc756d497e8e116502a1ac03121f0",
       "reviewed_at": 1798303813.7181582
+    },
+    {
+      "person": "Chuck Yeager",
+      "source": {
+        "id": "archive:40844c-chuck-yeager-sound-barrier-flight-vwr",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/40844c-chuck-yeager-sound-barrier-flight-vwr/40844c%20Chuck%20Yeager%20Sound%20Barrier%20Flight_vwr.mp4",
+        "source_url": "https://archive.org/details/40844c-chuck-yeager-sound-barrier-flight-vwr",
+        "title": "BREAKING THE SOUND BARRIER OCTOBER 14, 1947 CHUCK YEAGER BELL X-1 AIRCRAFT MACH 1 40844c",
+        "description": "Highlights of the aviation age, Chuck Yeager breaks the sound barrier at Muroc, California. On 14 October 1947, travelling 45,000 feet above the Mojave desert in California, Major Chuck Yeager of the United States Air Force broke the sound barrier. He was flying the Bell X-1, which had been dropped from a modified B-29 bomber at 26,000 feet, before sequentially opening the taps on the aircraft's four rockets. Charles Elwood \"Chuck\" Yeager, born February 13, 1923, is a retired major general in the United States Air Force and noted test pilot. He was the first pilot to travel faster than sound (1947). Originally retiring in 1975 as a brigadier general, Yeager was promoted to major general on the Air Force's retired list in 2005 for his military achievements. His career began in World War II as a private in the United States Army Air Forces. After serving as an aircraft mechanic, in September 1942 he entered enlisted pilot training and upon graduation was promoted to the rank of flight officer (the World War II USAAF equivalent to warrant officer) and became a North American P-51 Mustang fighter pilot. After the war he became a test pilot of many kinds of aircraft and rocket planes. Yeager was the first man to break the sound barrier on October 14, 1947, flying the experimental Bell X-1 at Mach 1 at an altitude of 45,000 ft (13,700 m). Although Scott Crossfield was the first man to fly faster than Mach 2 in 1953, Yeager shortly thereafter set a new record of Mach 2.44. We encourage viewers to add comments and, especially, to provide additional information about our videos by a ['Chuck Yeager', 'Barrier Flight', 'Bell X-1', 'Rocket Aircraft', 'Stock Footage']",
+        "creator": "PeriscopeFilm",
+        "license": "",
+        "subject": "['Chuck Yeager', 'Barrier Flight', 'Bell X-1', 'Rocket Aircraft', 'Stock Footage']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 75.89658,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 35.95,
+      "length": 8.0,
+      "verification": {
+        "person_visible": false,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The footage shows authentic archival footage of the Bell X-1 aircraft being dropped from a B-29 and firing its rockets, directly illustrating Chuck Yeager's historic sound barrier flight. Chuck Yeager is not clearly identifiable as a person in the frames, but the historical context and action directly depict the event.",
+        "usage": "direct_event"
+      },
+      "review_key": "e49562e6f5dab52b98a3611422cc8d9609cff7dd768f1dc113dcf7d244897687",
+      "reviewed_at": 1798372210.0668032
+    },
+    {
+      "person": "Chuck Yeager",
+      "source": {
+        "id": "archive:2359779-chuck-yeager-eerste-mens-door-de-geluidsbarriere",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/2359779-chuck-yeager-eerste-mens-door-de-geluidsbarriere/2359779-chuck-yeager-eerste-mens-door-de-geluidsbarriere.mp4",
+        "source_url": "https://archive.org/details/2359779-chuck-yeager-eerste-mens-door-de-geluidsbarriere",
+        "title": "Chuck Yeager: eerste mens door de geluidsbarrière",
+        "description": "Description (Dutch): Bekijk hier beelden van vluchten die Yeager maakte met de X1 in 1947 en 1948. De missies waren strikt geheim. De beelden kwamen pas later vrij. Description (English): View images of flights Yeager made with the X1 in 1947 and 1948. The missions were strictly secret. The images were released later. ['NOS', 'News']",
+        "creator": "NOS",
+        "license": "",
+        "subject": "['NOS', 'News']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 22.32,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 13.32,
+      "length": 8.0,
+      "verification": {
+        "person_visible": false,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The footage shows authentic archival material of the Bell X-1 rocket plane in flight and cockpit instrumentation from Chuck Yeager's historic flights in 1947-1948, providing strong historical context despite Yeager's face not being clearly identifiable.",
+        "usage": "direct_event"
+      },
+      "review_key": "a0344d154b4ba2ce054a3aaad61b91796a8a2bd87f955174a715be1921fe759a",
+      "reviewed_at": 1798372386.8467963
+    },
+    {
+      "person": "Chuck Yeager",
+      "source": {
+        "id": "archive:40844c-chuck-yeager-sound-barrier-flight-vwr",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/40844c-chuck-yeager-sound-barrier-flight-vwr/40844c%20Chuck%20Yeager%20Sound%20Barrier%20Flight_vwr.mp4",
+        "source_url": "https://archive.org/details/40844c-chuck-yeager-sound-barrier-flight-vwr",
+        "title": "BREAKING THE SOUND BARRIER OCTOBER 14, 1947 CHUCK YEAGER BELL X-1 AIRCRAFT MACH 1 40844c",
+        "description": "Highlights of the aviation age, Chuck Yeager breaks the sound barrier at Muroc, California. On 14 October 1947, travelling 45,000 feet above the Mojave desert in California, Major Chuck Yeager of the United States Air Force broke the sound barrier. He was flying the Bell X-1, which had been dropped from a modified B-29 bomber at 26,000 feet, before sequentially opening the taps on the aircraft's four rockets. Charles Elwood \"Chuck\" Yeager, born February 13, 1923, is a retired major general in the United States Air Force and noted test pilot. He was the first pilot to travel faster than sound (1947). Originally retiring in 1975 as a brigadier general, Yeager was promoted to major general on the Air Force's retired list in 2005 for his military achievements. His career began in World War II as a private in the United States Army Air Forces. After serving as an aircraft mechanic, in September 1942 he entered enlisted pilot training and upon graduation was promoted to the rank of flight officer (the World War II USAAF equivalent to warrant officer) and became a North American P-51 Mustang fighter pilot. After the war he became a test pilot of many kinds of aircraft and rocket planes. Yeager was the first man to break the sound barrier on October 14, 1947, flying the experimental Bell X-1 at Mach 1 at an altitude of 45,000 ft (13,700 m). Although Scott Crossfield was the first man to fly faster than Mach 2 in 1953, Yeager shortly thereafter set a new record of Mach 2.44. We encourage viewers to add comments and, especially, to provide additional information about our videos by a ['Chuck Yeager', 'Barrier Flight', 'Bell X-1', 'Rocket Aircraft', 'Stock Footage']",
+        "creator": "PeriscopeFilm",
+        "license": "",
+        "subject": "['Chuck Yeager', 'Barrier Flight', 'Bell X-1', 'Rocket Aircraft', 'Stock Footage']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 75.89658,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 15.32,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The archival footage clearly shows Chuck Yeager himself in the cockpit of the Bell X-1 aircraft, directly illustrating his historic aviation achievements.",
+        "usage": "direct_event"
+      },
+      "review_key": "34dd337fe61a0bc4ff6f01cd23a741831b37ea6d24c66116f1bfd5d099dd96bd",
+      "reviewed_at": 1798372392.9492347
+    },
+    {
+      "person": "Chuck Yeager",
+      "source": {
+        "id": "archive:40844c-chuck-yeager-sound-barrier-flight-vwr",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/40844c-chuck-yeager-sound-barrier-flight-vwr/40844c%20Chuck%20Yeager%20Sound%20Barrier%20Flight_vwr.mp4",
+        "source_url": "https://archive.org/details/40844c-chuck-yeager-sound-barrier-flight-vwr",
+        "title": "BREAKING THE SOUND BARRIER OCTOBER 14, 1947 CHUCK YEAGER BELL X-1 AIRCRAFT MACH 1 40844c",
+        "description": "Highlights of the aviation age, Chuck Yeager breaks the sound barrier at Muroc, California. On 14 October 1947, travelling 45,000 feet above the Mojave desert in California, Major Chuck Yeager of the United States Air Force broke the sound barrier. He was flying the Bell X-1, which had been dropped from a modified B-29 bomber at 26,000 feet, before sequentially opening the taps on the aircraft's four rockets. Charles Elwood \"Chuck\" Yeager, born February 13, 1923, is a retired major general in the United States Air Force and noted test pilot. He was the first pilot to travel faster than sound (1947). Originally retiring in 1975 as a brigadier general, Yeager was promoted to major general on the Air Force's retired list in 2005 for his military achievements. His career began in World War II as a private in the United States Army Air Forces. After serving as an aircraft mechanic, in September 1942 he entered enlisted pilot training and upon graduation was promoted to the rank of flight officer (the World War II USAAF equivalent to warrant officer) and became a North American P-51 Mustang fighter pilot. After the war he became a test pilot of many kinds of aircraft and rocket planes. Yeager was the first man to break the sound barrier on October 14, 1947, flying the experimental Bell X-1 at Mach 1 at an altitude of 45,000 ft (13,700 m). Although Scott Crossfield was the first man to fly faster than Mach 2 in 1953, Yeager shortly thereafter set a new record of Mach 2.44. We encourage viewers to add comments and, especially, to provide additional information about our videos by a ['Chuck Yeager', 'Barrier Flight', 'Bell X-1', 'Rocket Aircraft', 'Stock Footage']",
+        "creator": "PeriscopeFilm",
+        "license": "",
+        "subject": "['Chuck Yeager', 'Barrier Flight', 'Bell X-1', 'Rocket Aircraft', 'Stock Footage']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 75.89658,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 25.63,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The footage shows authentic archival material of Chuck Yeager inside the cockpit and stepping out of the Bell X-1 aircraft, directly depicting the historical event and subject of the narration.",
+        "usage": "direct_event"
+      },
+      "review_key": "3b97df34664a3e76a0a433687b1df6327fc06fcb8bfd7c3ebeee5d14269129a6",
+      "reviewed_at": 1798372402.0453026
+    },
+    {
+      "person": "Chuck Yeager",
+      "source": {
+        "id": "archive:40844c-chuck-yeager-sound-barrier-flight-vwr",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/40844c-chuck-yeager-sound-barrier-flight-vwr/40844c%20Chuck%20Yeager%20Sound%20Barrier%20Flight_vwr.mp4",
+        "source_url": "https://archive.org/details/40844c-chuck-yeager-sound-barrier-flight-vwr",
+        "title": "BREAKING THE SOUND BARRIER OCTOBER 14, 1947 CHUCK YEAGER BELL X-1 AIRCRAFT MACH 1 40844c",
+        "description": "Highlights of the aviation age, Chuck Yeager breaks the sound barrier at Muroc, California. On 14 October 1947, travelling 45,000 feet above the Mojave desert in California, Major Chuck Yeager of the United States Air Force broke the sound barrier. He was flying the Bell X-1, which had been dropped from a modified B-29 bomber at 26,000 feet, before sequentially opening the taps on the aircraft's four rockets. Charles Elwood \"Chuck\" Yeager, born February 13, 1923, is a retired major general in the United States Air Force and noted test pilot. He was the first pilot to travel faster than sound (1947). Originally retiring in 1975 as a brigadier general, Yeager was promoted to major general on the Air Force's retired list in 2005 for his military achievements. His career began in World War II as a private in the United States Army Air Forces. After serving as an aircraft mechanic, in September 1942 he entered enlisted pilot training and upon graduation was promoted to the rank of flight officer (the World War II USAAF equivalent to warrant officer) and became a North American P-51 Mustang fighter pilot. After the war he became a test pilot of many kinds of aircraft and rocket planes. Yeager was the first man to break the sound barrier on October 14, 1947, flying the experimental Bell X-1 at Mach 1 at an altitude of 45,000 ft (13,700 m). Although Scott Crossfield was the first man to fly faster than Mach 2 in 1953, Yeager shortly thereafter set a new record of Mach 2.44. We encourage viewers to add comments and, especially, to provide additional information about our videos by a ['Chuck Yeager', 'Barrier Flight', 'Bell X-1', 'Rocket Aircraft', 'Stock Footage']",
+        "creator": "PeriscopeFilm",
+        "license": "",
+        "subject": "['Chuck Yeager', 'Barrier Flight', 'Bell X-1', 'Rocket Aircraft', 'Stock Footage']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 75.89658,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 46.26,
+      "length": 8.0,
+      "verification": {
+        "person_visible": false,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9.0,
+        "reason": "The footage shows historical archival moving images of the Bell X-1 aircraft in flight, which is directly tied to Chuck Yeager's historic breaking of the sound barrier. Although Yeager himself is not visibly identifiable inside the cockpit in these shots, it serves as high-quality direct contextual footage of the event.",
+        "usage": "direct_event"
+      },
+      "review_key": "72bd8d8bfcd474e5694808d7c7ce47f58b2cd848b5f0ed17ba2763d35f65d852",
+      "reviewed_at": 1798372408.892125
+    },
+    {
+      "person": "Chuck Yeager",
+      "source": {
+        "id": "archive:40844c-chuck-yeager-sound-barrier-flight-vwr",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/40844c-chuck-yeager-sound-barrier-flight-vwr/40844c%20Chuck%20Yeager%20Sound%20Barrier%20Flight_vwr.mp4",
+        "source_url": "https://archive.org/details/40844c-chuck-yeager-sound-barrier-flight-vwr",
+        "title": "BREAKING THE SOUND BARRIER OCTOBER 14, 1947 CHUCK YEAGER BELL X-1 AIRCRAFT MACH 1 40844c",
+        "description": "Highlights of the aviation age, Chuck Yeager breaks the sound barrier at Muroc, California. On 14 October 1947, travelling 45,000 feet above the Mojave desert in California, Major Chuck Yeager of the United States Air Force broke the sound barrier. He was flying the Bell X-1, which had been dropped from a modified B-29 bomber at 26,000 feet, before sequentially opening the taps on the aircraft's four rockets. Charles Elwood \"Chuck\" Yeager, born February 13, 1923, is a retired major general in the United States Air Force and noted test pilot. He was the first pilot to travel faster than sound (1947). Originally retiring in 1975 as a brigadier general, Yeager was promoted to major general on the Air Force's retired list in 2005 for his military achievements. His career began in World War II as a private in the United States Army Air Forces. After serving as an aircraft mechanic, in September 1942 he entered enlisted pilot training and upon graduation was promoted to the rank of flight officer (the World War II USAAF equivalent to warrant officer) and became a North American P-51 Mustang fighter pilot. After the war he became a test pilot of many kinds of aircraft and rocket planes. Yeager was the first man to break the sound barrier on October 14, 1947, flying the experimental Bell X-1 at Mach 1 at an altitude of 45,000 ft (13,700 m). Although Scott Crossfield was the first man to fly faster than Mach 2 in 1953, Yeager shortly thereafter set a new record of Mach 2.44. We encourage viewers to add comments and, especially, to provide additional information about our videos by a ['Chuck Yeager', 'Barrier Flight', 'Bell X-1', 'Rocket Aircraft', 'Stock Footage']",
+        "creator": "PeriscopeFilm",
+        "license": "",
+        "subject": "['Chuck Yeager', 'Barrier Flight', 'Bell X-1', 'Rocket Aircraft', 'Stock Footage']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 75.89658,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 56.58,
+      "length": 8.0,
+      "verification": {
+        "person_visible": false,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 7,
+        "reason": "The footage shows archival moving images of the Bell X-1 aircraft in flight, which is directly relevant to Chuck Yeager's historic breaking of the sound barrier, although Chuck Yeager himself is not clearly visible in the sampled frames.",
+        "usage": "direct_event"
+      },
+      "review_key": "b33753d3f1a394428cfdd36026123950b51a32c61f1306dd59b88de6f582bec0",
+      "reviewed_at": 1798372419.1869862
+    },
+    {
+      "person": "C. V. Raman",
+      "source": {
+        "id": "archive:dli.MoI.CVRamanEng",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/dli.MoI.CVRamanEng/CVRamanEng.mp4",
+        "source_url": "https://archive.org/details/dli.MoI.CVRamanEng",
+        "title": "C. V. Raman",
+        "description": "From the Government of India, Ministry of Information, Films Division. A biographical film on CV Raman, India's great scientist. CV Raman was born at Tiruvanaikkaval, near Trichinapally in Tamil nadu on November 7, 1888. He had a brilliant academic career.He got the prestigious position of Assistant Accountant Generalat Calcutta when he was only 18. Later Raman joined theIndian Association for the Cultivation of Science. This Association was founded in 1876 by Mahendra Lal Sarkar for the cultivationof science through original research. CV Raman became world famous for his discovery on the new radiation (the Raman Effect) in 1928.For this discovery he was awarded the Nobel Prize for Physics onDecember 11, 1930. He received innumerable international and national awards, including the Bharat Ratna. Prof. CV Ramanpassed away on November 21, 1970. ['Persons of Eminence', 'GoI Films', 'Biography']",
+        "creator": "Ministry of Information, Films Division",
+        "license": "",
+        "subject": "['Persons of Eminence', 'GoI Films', 'Biography']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1049.0,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/dli.MoI.CVRamanEng/CVRamanEng.ogv"
+        ]
+      },
+      "start": 482.69,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 7,
+        "reason": "The first frame clearly shows C. V. Raman, while the subsequent frames provide historical contextual footage related to his studies on light scattering (the sea and waves).",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "49c6d447bf27a56558f2112ce525bd813ef1d6fbcc9774594df5cd5089d083a3",
+      "reviewed_at": 1798372504.8071146
+    },
+    {
+      "person": "C. V. Raman",
+      "source": {
+        "id": "archive:dli.MoI.CVRamanEng",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/dli.MoI.CVRamanEng/CVRamanEng.mp4",
+        "source_url": "https://archive.org/details/dli.MoI.CVRamanEng",
+        "title": "C. V. Raman",
+        "description": "From the Government of India, Ministry of Information, Films Division. A biographical film on CV Raman, India's great scientist. CV Raman was born at Tiruvanaikkaval, near Trichinapally in Tamil nadu on November 7, 1888. He had a brilliant academic career.He got the prestigious position of Assistant Accountant Generalat Calcutta when he was only 18. Later Raman joined theIndian Association for the Cultivation of Science. This Association was founded in 1876 by Mahendra Lal Sarkar for the cultivationof science through original research. CV Raman became world famous for his discovery on the new radiation (the Raman Effect) in 1928.For this discovery he was awarded the Nobel Prize for Physics onDecember 11, 1930. He received innumerable international and national awards, including the Bharat Ratna. Prof. CV Ramanpassed away on November 21, 1970. ['Persons of Eminence', 'GoI Films', 'Biography']",
+        "creator": "Ministry of Information, Films Division",
+        "license": "",
+        "subject": "['Persons of Eminence', 'GoI Films', 'Biography']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1049.0,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/dli.MoI.CVRamanEng/CVRamanEng.ogv"
+        ]
+      },
+      "start": 721.54,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 7,
+        "reason": "The sampled frames include archival group and lecture hall photographs clearly showing C. V. Raman, followed by close-ups of his published scientific papers, providing valid biographical illustration of his life and work.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "b0717909649ed3b924f82a3f07448694caba19f0ffad887b333c84bbefcf91f8",
+      "reviewed_at": 1798372529.0286138
+    },
+    {
+      "person": "C. V. Raman",
+      "source": {
+        "id": "archive:dli.MoI.CVRamanEng",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/dli.MoI.CVRamanEng/CVRamanEng.mp4",
+        "source_url": "https://archive.org/details/dli.MoI.CVRamanEng",
+        "title": "C. V. Raman",
+        "description": "From the Government of India, Ministry of Information, Films Division. A biographical film on CV Raman, India's great scientist. CV Raman was born at Tiruvanaikkaval, near Trichinapally in Tamil nadu on November 7, 1888. He had a brilliant academic career.He got the prestigious position of Assistant Accountant Generalat Calcutta when he was only 18. Later Raman joined theIndian Association for the Cultivation of Science. This Association was founded in 1876 by Mahendra Lal Sarkar for the cultivationof science through original research. CV Raman became world famous for his discovery on the new radiation (the Raman Effect) in 1928.For this discovery he was awarded the Nobel Prize for Physics onDecember 11, 1930. He received innumerable international and national awards, including the Bharat Ratna. Prof. CV Ramanpassed away on November 21, 1970. ['Persons of Eminence', 'GoI Films', 'Biography']",
+        "creator": "Ministry of Information, Films Division",
+        "license": "",
+        "subject": "['Persons of Eminence', 'GoI Films', 'Biography']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1049.0,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/dli.MoI.CVRamanEng/CVRamanEng.ogv"
+        ]
+      },
+      "start": 960.38,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The footage clearly shows C. V. Raman walking outdoors in archival moving footage from a biographical film, making it highly usable for biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "2f802ae94e403d894d67b76584e9fbc02ba70000fdc6429bea9de05fd07a7d9a",
+      "reviewed_at": 1798372550.1596148
+    },
+    {
+      "person": "Sir Donald Bradman",
+      "source": {
+        "id": "archive:vid-20220406-172754",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/vid-20220406-172754/VID_20220531_091724.ia.mp4",
+        "source_url": "https://archive.org/details/vid-20220406-172754",
+        "title": "Cricketing Legends: Sir Donald Bradman (1991 UK VHS)",
+        "description": "(c) TCCB ['UK', 'VHS', 'BBC Sports', 'Cricketing Legends', 'TCCB', 'BBCV4483']",
+        "creator": "BBC Video",
+        "license": "",
+        "subject": "['UK', 'VHS', 'BBC Sports', 'Cricketing Legends', 'TCCB', 'BBCV4483']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 5174.791,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/vid-20220406-172754/VID_20220531_091724.mp4"
+        ]
+      },
+      "start": 2783.89,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The footage features genuine historical archival cricket footage of Sir Donald Bradman batting and walking on the pitch during a match, matching the biographical subject and context.",
+        "usage": "direct_event"
+      },
+      "review_key": "f2a9d6dc78b737f613e7289a5f056b18c2d338a6a26344eda87af85d1533e25b",
+      "reviewed_at": 1798372647.0380876
+    },
+    {
+      "person": "Jacques Cousteau",
+      "source": {
+        "id": "archive:61824LandscapesOfSilence8mmMos",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/61824LandscapesOfSilence8mmMos/61824%2BLandscapes%2BOf%2BSilence%2B8mm_mos.mp4",
+        "source_url": "https://archive.org/details/61824LandscapesOfSilence8mmMos",
+        "title": "EARLY JACQUES COUSTEAU FILM \"SILENT LANDSCAPES\" 1947 AQUA-LUNG DOCUMENTARY 61824",
+        "description": "Made in 1947, SILENT LANDSCAPES / PAYSAGES DU SILENCE is one of the earliest films made by Jacques Cousteau. The film was shot at a depth of up to 60 meters depth in the Mediterranean sea. This version is entirely silent, but the theatrical release version has an accompanying soundtrack.The plot of the film is simple enough as a team of divers explores undersea animal and plant life and revels in the majesty of the underwater world. Cousteau had made his first underwater short \"18 Meters Deep\" in 1943, using a waterproof camera and no breathing apparatus. During the war, Cousteau developed the aqua-lung, the precursor to scuba gear, and established the first version of the Underwater Research Group that would eventually make him famous worldwide. In 1946 he released a film entitled \"Shipwrecks\" and followed it with “Silent Landscapes” the following year. He released a series of films in 1949 including “Seals of Rio d’Oro,” “Dolphins and Cretaceous,” “Off the Coast of Tunesiennes,” and “Around a Reef.” In 1950 he modified a former minesweeper as the Calypso, and began making films in deadly earnest. We encourage viewers to add comments and, especially, to provide additional information about our videos by adding a comment! See something interesting? Tell people what it is and what they can see by writing something for example: \"01:00:12:00 -- President Roosevelt is seen meeting with Winston Churchill at the Quebec Conference.\" This film is part of the Periscope Film LLC archive, one of the largest historic military, transportation, and aviation stock footage collections in t ['Stock Footage', 'High Definition']",
+        "creator": "",
+        "license": "",
+        "subject": "['Stock Footage', 'High Definition']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 657.611111,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/61824LandscapesOfSilence8mmMos/61824%2BLandscapes%2BOf%2BSilence%2B8mm_mos.ogv"
+        ]
+      },
+      "start": 500.09,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The footage features actual archival material from Jacques Cousteau's 1947 early documentary 'Silent Landscapes', showing him diving and interacting with marine life underwater, making it directly relevant and usable as direct event footage for his biography.",
+        "usage": "direct_event"
+      },
+      "review_key": "54776d0ac60f270b460e3e40b87fc003b01c45d16cc5ad2b613b073aa9faab3b",
+      "reviewed_at": 1798372903.250408
+    },
+    {
+      "person": "Jacques Cousteau",
+      "source": {
+        "id": "archive:16834nasaoceansearchvwr",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/16834nasaoceansearchvwr/16835%20NASA%20Ocean%20Research_scan_vwr.mp4",
+        "source_url": "https://archive.org/details/16834nasaoceansearchvwr",
+        "title": "JACQUES COUSTEAU DEEP SEA RESEARCH IN ANTARCTICA for NASA 16835",
+        "description": "This short film from NASA shows the agency's collaboration with deep sea explorer and researcher Jacques Cousteau in 1973. At :30 the famed vessel Calypso is shown during a trip to the Antarctic. At :49 Cousteau discusses his research, measuring chlorophyll content and temperature in arctic sea water. At 2:00 a FAX machine is used to transmit information to the Ames Research Center in California. At 2:19 Cousteau discusses a near disaster the Calypso suffered after it collided with an iceberg. The ship was monitored by satellites until it reached a safe port in South America; the incident highlighted the importance of satellite communication and weather reporting technology for research and humanitarian communications purposes. We encourage viewers to add comments and, especially, to provide additional information about our videos by adding a comment! See something interesting? Tell people what it is and what they can see by writing something for example: \"01:00:12:00 -- President Roosevelt is seen meeting with Winston Churchill at the Quebec Conference.\" This film is part of the Periscope Film LLC archive, one of the largest historic military, transportation, and aviation stock footage collections in the USA. Entirely film backed, this material is available for licensing in 24p HD, 2k and 4k. For more information visit http://www.PeriscopeFilm.com Stock Footage",
+        "creator": "",
+        "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "subject": "Stock Footage",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 289.324437,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": []
+      },
+      "start": 153.25,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The video segment shows archival footage of Jacques Cousteau aboard the Calypso in Antarctic waters, with Cousteau clearly visible and identifiable in multiple frames (such as frames 2 and 3 looking at icebergs), matching the biographical narration.",
+        "usage": "direct_event"
+      },
+      "review_key": "859580d7406dfc5c01269567234e076d56de473e496572b5e600dd6c42a41c79",
+      "reviewed_at": 1798372993.2795336
+    },
+    {
+      "person": "Jacques Cousteau",
+      "source": {
+        "id": "archive:whales_201705",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/whales_201705/whales_201705.mp4",
+        "source_url": "https://archive.org/details/whales_201705",
+        "title": "The Undersea World of Jacques Cousteau: Whales",
+        "description": "CLICK HERE TO SEE THE STUDY GUIDE FOR THIS FILM During the past sixty millions years, the whale evolved from a seagoing animal to a land animal. More recently, it has reversed the process and reentered the sea. The whale is the largest animal to ever evolve on the Earth. The purpose of the cruise of the Calypso in this film is to gather data on the biology, physiology and natural history of this remarkable animal. Divers film, for the first time, giant finback whales underwater. They also attach marking buoys to try to track the migratory patterns of the whale. Underwater listening devices are used to record the peculiar sounds produced by whales. Whales",
+        "creator": "Metromedia Producers Corporation",
+        "license": "",
+        "subject": "Whales",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 3085.541667,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/whales_201705/whales_201705.ogv"
+        ]
+      },
+      "start": 2367.72,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The footage features genuine archival documentary material clearly showing Jacques Cousteau working and looking out at sea during his expedition, directly illustrating his life and work.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "61dc4b591e354ff0c86a915c8c608703b5a374a59e4c613c4bb95b9b9fdd1175",
+      "reviewed_at": 1798373015.3948267
+    },
+    {
+      "person": "Jacques Cousteau",
+      "source": {
+        "id": "archive:whales_201705",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/whales_201705/whales_201705.mp4",
+        "source_url": "https://archive.org/details/whales_201705",
+        "title": "The Undersea World of Jacques Cousteau: Whales",
+        "description": "CLICK HERE TO SEE THE STUDY GUIDE FOR THIS FILM During the past sixty millions years, the whale evolved from a seagoing animal to a land animal. More recently, it has reversed the process and reentered the sea. The whale is the largest animal to ever evolve on the Earth. The purpose of the cruise of the Calypso in this film is to gather data on the biology, physiology and natural history of this remarkable animal. Divers film, for the first time, giant finback whales underwater. They also attach marking buoys to try to track the migratory patterns of the whale. Underwater listening devices are used to record the peculiar sounds produced by whales. Whales",
+        "creator": "Metromedia Producers Corporation",
+        "license": "",
+        "subject": "Whales",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 3085.541667,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/whales_201705/whales_201705.ogv"
+        ]
+      },
+      "start": 241.27,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "Jacques Cousteau is clearly visible wearing his signature red cap on the deck of the Calypso in frames 2 and 3, and the segment features authentic archival expedition footage matching the biographical narration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "67f8318e1065341e2cf74f5e7f1fcaebccc2239892e5d5d4d39448ea20f2cdaa",
+      "reviewed_at": 1798373026.5764394
+    },
+    {
+      "person": "Milkha Singh",
+      "source": {
+        "id": "archive:dli.MoI.films.136",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/dli.MoI.films.136/Flying%20Sikh.ia.mp4",
+        "source_url": "https://archive.org/details/dli.MoI.films.136",
+        "title": "Flying Sikh (Milkha Singh)",
+        "description": "['The film depicts life and activities of Milkha Singh, his Childhood, his exciting career as an athletic and as the Deputy Director of Sports, Govt. of Punjab. Directed by Shankar Gangooli / S. P. Gangooli.', 'From the Government of India, Ministry of Information, Films Division'] GoI Films",
+        "creator": "Ministry of Information, Films Division",
+        "license": "",
+        "subject": "GoI Films",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 840.08,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/dli.MoI.films.136/Flying%20Sikh.mp4"
+        ]
+      },
+      "start": 449.81,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The archival footage clearly shows Milkha Singh running on a track and posing in a sports vest during his athletic career, providing direct and authentic historical illustration of his life as an athlete.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "5cf7de1aa77dfcf005f4470db3175f480e77b984c539dd0654df1b59956615bb",
+      "reviewed_at": 1798373771.4373903
+    },
+    {
+      "person": "Milkha Singh",
+      "source": {
+        "id": "archive:milkha-singh-lifes-distraction-to-ultimate-success",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/milkha-singh-lifes-distraction-to-ultimate-success/Milkha%20Singh%20life%27s%20distraction%20to%20ultimate%20success.ia.mp4",
+        "source_url": "https://archive.org/details/milkha-singh-lifes-distraction-to-ultimate-success",
+        "title": "Milkha Singh Life's Distraction To Ultimate Success",
+        "description": "Milkha falls in chamdi matter then rise again chamdi matter",
+        "creator": "",
+        "license": "",
+        "subject": "chamdi matter",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 59.5,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/milkha-singh-lifes-distraction-to-ultimate-success/Milkha%20Singh%20life%27s%20distraction%20to%20ultimate%20success.mp4"
+        ]
+      },
+      "start": 41.4,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 7,
+        "reason": "The segment includes archival or historical-style footage showing Milkha Singh, fulfilling the biographical illustration requirements.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "fcabadc6f9f792123dd3a31f870d7ce5e6b05c3cb932a4c7b0e0ba8056a513fe",
+      "reviewed_at": 1798373780.2983148
+    },
+    {
+      "person": "Milkha Singh",
+      "source": {
+        "id": "archive:dli.MoI.films.136",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/dli.MoI.films.136/Flying%20Sikh.ia.mp4",
+        "source_url": "https://archive.org/details/dli.MoI.films.136",
+        "title": "Flying Sikh (Milkha Singh)",
+        "description": "['The film depicts life and activities of Milkha Singh, his Childhood, his exciting career as an athletic and as the Deputy Director of Sports, Govt. of Punjab. Directed by Shankar Gangooli / S. P. Gangooli.', 'From the Government of India, Ministry of Information, Films Division'] GoI Films",
+        "creator": "Ministry of Information, Films Division",
+        "license": "",
+        "subject": "GoI Films",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 840.08,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/dli.MoI.films.136/Flying%20Sikh.mp4"
+        ]
+      },
+      "start": 68.54,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The archival footage clearly depicts Milkha Singh on a running track coaching or practicing athletics, directly matching the biographical narration about his athletic career.",
+        "usage": "direct_event"
+      },
+      "review_key": "87a67e46877b52ca060b65f3cbc1c35ab3dad89c2f9b4f07757b710e680d7e6e",
+      "reviewed_at": 1798373791.511793
+    },
+    {
+      "person": "Milkha Singh",
+      "source": {
+        "id": "archive:dli.MoI.films.136",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/dli.MoI.films.136/Flying%20Sikh.ia.mp4",
+        "source_url": "https://archive.org/details/dli.MoI.films.136",
+        "title": "Flying Sikh (Milkha Singh)",
+        "description": "['The film depicts life and activities of Milkha Singh, his Childhood, his exciting career as an athletic and as the Deputy Director of Sports, Govt. of Punjab. Directed by Shankar Gangooli / S. P. Gangooli.', 'From the Government of India, Ministry of Information, Films Division'] GoI Films",
+        "creator": "Ministry of Information, Films Division",
+        "license": "",
+        "subject": "GoI Films",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 840.08,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/dli.MoI.films.136/Flying%20Sikh.mp4"
+        ]
+      },
+      "start": 195.63,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The footage shows archival scenes of Milkha Singh with his family at home, including eating dinner together, which directly illustrates his personal life as narrated.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "22ac35b8df3413037c9d2f0fdb690c09ba629095e04d35b156133209e3dff7a9",
+      "reviewed_at": 1798373799.8020413
+    },
+    {
+      "person": "Milkha Singh",
+      "source": {
+        "id": "archive:dli.MoI.films.136",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/dli.MoI.films.136/Flying%20Sikh.ia.mp4",
+        "source_url": "https://archive.org/details/dli.MoI.films.136",
+        "title": "Flying Sikh (Milkha Singh)",
+        "description": "['The film depicts life and activities of Milkha Singh, his Childhood, his exciting career as an athletic and as the Deputy Director of Sports, Govt. of Punjab. Directed by Shankar Gangooli / S. P. Gangooli.', 'From the Government of India, Ministry of Information, Films Division'] GoI Films",
+        "creator": "Ministry of Information, Films Division",
+        "license": "",
+        "subject": "GoI Films",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 840.08,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/dli.MoI.films.136/Flying%20Sikh.mp4"
+        ]
+      },
+      "start": 322.72,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The sampled archival video frames clearly depict Milkha Singh, perfectly aligning with the biographical narration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "e01af7e44f8f185468b8c29072aa20e339ba3cd70352f6baee68591ac5ea674e",
+      "reviewed_at": 1798373812.770627
+    },
+    {
+      "person": "Milkha Singh",
+      "source": {
+        "id": "archive:dli.MoI.films.136",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/dli.MoI.films.136/Flying%20Sikh.ia.mp4",
+        "source_url": "https://archive.org/details/dli.MoI.films.136",
+        "title": "Flying Sikh (Milkha Singh)",
+        "description": "['The film depicts life and activities of Milkha Singh, his Childhood, his exciting career as an athletic and as the Deputy Director of Sports, Govt. of Punjab. Directed by Shankar Gangooli / S. P. Gangooli.', 'From the Government of India, Ministry of Information, Films Division'] GoI Films",
+        "creator": "Ministry of Information, Films Division",
+        "license": "",
+        "subject": "GoI Films",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 840.08,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/dli.MoI.films.136/Flying%20Sikh.mp4"
+        ]
+      },
+      "start": 513.36,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9.0,
+        "reason": "The segment features genuine archival film footage and photographs of Milkha Singh running on a track, smiling in an Indian athletics vest, and standing on a podium representing India, directly illustrating his athletic career.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "4fd0299b16e36928cf0bbe3a364844550d1bc4f74e4bf060cdd7968985e89c93",
+      "reviewed_at": 1798373837.5432625
+    },
+    {
+      "person": "Jonas Salk",
+      "source": {
+        "id": "archive:jonas-edward-salk",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/jonas-edward-salk/JONAS%20EDWARD%20SALK.mp4",
+        "source_url": "https://archive.org/details/jonas-edward-salk",
+        "title": "JONAS EDWARD SALK",
+        "description": "INVENTOR OF THE POLIO VACCINE JONAS SALK",
+        "creator": "",
+        "license": "",
+        "subject": "JONAS SALK",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 79.16,
+        "identity_score": 13.0,
+        "archival_signal": 0
+      },
+      "start": 42.23,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10.0,
+        "reason": "The footage clearly depicts Jonas Salk in a laboratory/medical setting administering a vaccination, directly illustrating his life and work on the polio vaccine.",
+        "usage": "direct_event"
+      },
+      "review_key": "3767329e81213c03c0cacc58c24787bf85b06e863ec101247a115bf3c33dd6d1",
+      "reviewed_at": 1798374184.8544455
+    },
+    {
+      "person": "Jonas Salk",
+      "source": {
+        "id": "archive:israel-wohltater-der-menschheit",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/israel-wohltater-der-menschheit/Israel_Wohlt%C3%A4ter_der_Menschheit.mp4",
+        "source_url": "https://archive.org/details/israel-wohltater-der-menschheit",
+        "title": "Israel ist Wohltäter der Menschheit ( JONAS SALK )",
+        "description": "Israel ist nicht Gaza ; Kolonialismus ; Gewalt und Leid sondern Wohltäter der Menscheit. ( z.B.: Jonas Salk ) Israel is not Gaza; colonialism; violence and suffering but a benefactor of humanity. (e.g., Jonas Salk) Israël n’est pas Gaza ; colonialisme ; violence et souffrance mais bienfaiteur de l’humanité. (ex. : Jonas Salk) ['Israel benefactor of humanity', 'Israel , polio vaccination', 'Jonas Salk', 'Polio']",
+        "creator": "BBC ( England )",
+        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "subject": "['Israel benefactor of humanity', 'Israel , polio vaccination', 'Jonas Salk', 'Polio']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 249.233333,
+        "identity_score": 13.0,
+        "archival_signal": 0
+      },
+      "start": 131.66,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The segment features historical archival photographs of Jonas Salk and interviews with his son, Peter Salk, providing authentic biographical context about his life and work on the polio vaccine.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "b3c589a815fdc4ee75acb9224fc19923f5a00a09e63669a3e01cd399a4e39502",
+      "reviewed_at": 1798374205.3995984
+    },
+    {
+      "person": "Jonas Salk",
+      "source": {
+        "id": "archive:jonas-edward-salk",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/jonas-edward-salk/JONAS%20EDWARD%20SALK.mp4",
+        "source_url": "https://archive.org/details/jonas-edward-salk",
+        "title": "JONAS EDWARD SALK",
+        "description": "INVENTOR OF THE POLIO VACCINE JONAS SALK",
+        "creator": "",
+        "license": "",
+        "subject": "JONAS SALK",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 79.16,
+        "identity_score": 13.0,
+        "archival_signal": 0
+      },
+      "start": 23.62,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The sampled frames clearly feature Jonas Salk in a laboratory setting handling chemical samples, directly illustrating his life and work.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "4a99e4607fab0625d76fa13029616c06d7493bcf4ee44163270fa35754e2223e",
+      "reviewed_at": 1798374218.8664284
+    },
+    {
+      "person": "Jonas Salk",
+      "source": {
+        "id": "archive:israel-wohltater-der-menschheit",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/israel-wohltater-der-menschheit/Israel_Wohlt%C3%A4ter_der_Menschheit.mp4",
+        "source_url": "https://archive.org/details/israel-wohltater-der-menschheit",
+        "title": "Israel ist Wohltäter der Menschheit ( JONAS SALK )",
+        "description": "Israel ist nicht Gaza ; Kolonialismus ; Gewalt und Leid sondern Wohltäter der Menscheit. ( z.B.: Jonas Salk ) Israel is not Gaza; colonialism; violence and suffering but a benefactor of humanity. (e.g., Jonas Salk) Israël n’est pas Gaza ; colonialisme ; violence et souffrance mais bienfaiteur de l’humanité. (ex. : Jonas Salk) ['Israel benefactor of humanity', 'Israel , polio vaccination', 'Jonas Salk', 'Polio']",
+        "creator": "BBC ( England )",
+        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "subject": "['Israel benefactor of humanity', 'Israel , polio vaccination', 'Jonas Salk', 'Polio']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 249.233333,
+        "identity_score": 13.0,
+        "archival_signal": 0
+      },
+      "start": 41.19,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The video segment contains archival footage of Jonas Salk in his laboratory along with an interview of his son, Dr. Peter Salk, discussing his father's work on the polio vaccine. Jonas Salk is clearly visible in the early frames, making this valid biographical illustration footage.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "6d3a804744830fa4837c77a5ede12030188d0dfbe8d3be7cd3996f4932ee37a1",
+      "reviewed_at": 1798374229.4773715
+    },
+    {
+      "person": "Jonas Salk",
+      "source": {
+        "id": "archive:jonas-edward-salk",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/jonas-edward-salk/JONAS%20EDWARD%20SALK.mp4",
+        "source_url": "https://archive.org/details/jonas-edward-salk",
+        "title": "JONAS EDWARD SALK",
+        "description": "INVENTOR OF THE POLIO VACCINE JONAS SALK",
+        "creator": "",
+        "license": "",
+        "subject": "JONAS SALK",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 79.16,
+        "identity_score": 13.0,
+        "archival_signal": 0
+      },
+      "start": 32.93,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The footage clearly shows Jonas Salk in a laboratory setting working with scientific equipment, perfectly illustrating his biographical segment.",
+        "usage": "direct_event"
+      },
+      "review_key": "6eeea22c2b864846231ac894b966fd5eb13a7c1f18720ae744e44e5883793596",
+      "reviewed_at": 1798374242.5551217
+    },
+    {
+      "person": "Tenzing Norgay",
+      "source": {
+        "id": "archive:44754ManAgainstMountEverest",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/44754ManAgainstMountEverest/44754%20Man%20Against%20Mount%20Everest.mp4",
+        "source_url": "https://archive.org/details/44754ManAgainstMountEverest",
+        "title": "\"MAN AGAINST EVEREST\" 1952 SWISS MOUNT EVEREST EXPEDITION TENZING NORGAY EDOUARD WYSS DUNANT 44754",
+        "description": "Directed by Dr. Futer, \"Man Against Everest\" shows the 1952 Swiss Mount Everest expedition led by Edouard Wyss-Dunant. His team including Raymond Lambert and Sherpa Tenzing Norgay reached a height of about 8,595 metres (28,199 ft) on the southeast ridge, setting a new climbing altitude record, opening up a new route to Mount Everest and paving the way for further successes by other expeditions. In 1952, a Swiss expedition set out from Kathmandu, Nepal, to attempt the first ascent of Mount Everest from the south, carrying five tons of equipment. After a grueling 175-mile trek through rugged terrain, the climbers established a base camp 2.5 miles below the summit. With only 22 Sherpas continuing alongside them, they navigated the treacherous Icefall and ascended the 4,000-foot Lhotse face to reach the South Col ridge. As monsoon winds and freezing conditions closed in, the team made a final push toward the summit, battling exhaustion, brutal cold, and high-altitude challenges. Despite reaching over 28,000 feet—the highest point any human had reached—they were forced to turn back just 900 feet from the top due to a lack of oxygen and strength. Though the expedition failed to summit, it paved the way for future success, laying the groundwork for Tenzing Norgay and Edmund Hillary’s historic climb the following year. 0:00 – The expedition begins in Kathmandu, Nepal, a city rarely visited by Westerners, where five tons of climbing equipment has arrived for an attempt to scale Mount Everest. 0:55 – From Kathmandu, the team embarks on a 175-mile uphill trek on foot to reach the Ever ['Stock Footage', 'High Definition']",
+        "creator": "",
+        "license": "",
+        "subject": "['Stock Footage', 'High Definition']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 538.657214,
+        "identity_score": 13.0,
+        "archival_signal": 0
+      },
+      "start": 287.51,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The archival footage clearly shows Tenzing Norgay participating in the 1952 Swiss Mount Everest expedition, directly illustrating his mountaineering career and historical context.",
+        "usage": "direct_event"
+      },
+      "review_key": "cc735e0def65c078b2117ec1494ce31ffc36cb715d6869f2d9ae761972e1dd14",
+      "reviewed_at": 1798374430.4359572
+    },
+    {
+      "person": "Tenzing Norgay",
+      "source": {
+        "id": "archive:44754ManAgainstMountEverest",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/44754ManAgainstMountEverest/44754%20Man%20Against%20Mount%20Everest.mp4",
+        "source_url": "https://archive.org/details/44754ManAgainstMountEverest",
+        "title": "\"MAN AGAINST EVEREST\" 1952 SWISS MOUNT EVEREST EXPEDITION TENZING NORGAY EDOUARD WYSS DUNANT 44754",
+        "description": "Directed by Dr. Futer, \"Man Against Everest\" shows the 1952 Swiss Mount Everest expedition led by Edouard Wyss-Dunant. His team including Raymond Lambert and Sherpa Tenzing Norgay reached a height of about 8,595 metres (28,199 ft) on the southeast ridge, setting a new climbing altitude record, opening up a new route to Mount Everest and paving the way for further successes by other expeditions. In 1952, a Swiss expedition set out from Kathmandu, Nepal, to attempt the first ascent of Mount Everest from the south, carrying five tons of equipment. After a grueling 175-mile trek through rugged terrain, the climbers established a base camp 2.5 miles below the summit. With only 22 Sherpas continuing alongside them, they navigated the treacherous Icefall and ascended the 4,000-foot Lhotse face to reach the South Col ridge. As monsoon winds and freezing conditions closed in, the team made a final push toward the summit, battling exhaustion, brutal cold, and high-altitude challenges. Despite reaching over 28,000 feet—the highest point any human had reached—they were forced to turn back just 900 feet from the top due to a lack of oxygen and strength. Though the expedition failed to summit, it paved the way for future success, laying the groundwork for Tenzing Norgay and Edmund Hillary’s historic climb the following year. 0:00 – The expedition begins in Kathmandu, Nepal, a city rarely visited by Westerners, where five tons of climbing equipment has arrived for an attempt to scale Mount Everest. 0:55 – From Kathmandu, the team embarks on a 175-mile uphill trek on foot to reach the Ever ['Stock Footage', 'High Definition']",
+        "creator": "",
+        "license": "",
+        "subject": "['Stock Footage', 'High Definition']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 538.657214,
+        "identity_score": 13.0,
+        "archival_signal": 0
+      },
+      "start": 247.15,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The archival footage clearly shows Tenzing Norgay participating in the 1952 Swiss Mount Everest expedition, capturing him on the mountain alongside other team members, directly relevant to his biography.",
+        "usage": "direct_event"
+      },
+      "review_key": "461e20eceffd495f7d07502bcd34b8c2a0a81db77857f8e8400d8e767045894d",
+      "reviewed_at": 1798374465.368225
+    },
+    {
+      "person": "Tenzing Norgay",
+      "source": {
+        "id": "archive:44754ManAgainstMountEverest",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/44754ManAgainstMountEverest/44754%20Man%20Against%20Mount%20Everest.mp4",
+        "source_url": "https://archive.org/details/44754ManAgainstMountEverest",
+        "title": "\"MAN AGAINST EVEREST\" 1952 SWISS MOUNT EVEREST EXPEDITION TENZING NORGAY EDOUARD WYSS DUNANT 44754",
+        "description": "Directed by Dr. Futer, \"Man Against Everest\" shows the 1952 Swiss Mount Everest expedition led by Edouard Wyss-Dunant. His team including Raymond Lambert and Sherpa Tenzing Norgay reached a height of about 8,595 metres (28,199 ft) on the southeast ridge, setting a new climbing altitude record, opening up a new route to Mount Everest and paving the way for further successes by other expeditions. In 1952, a Swiss expedition set out from Kathmandu, Nepal, to attempt the first ascent of Mount Everest from the south, carrying five tons of equipment. After a grueling 175-mile trek through rugged terrain, the climbers established a base camp 2.5 miles below the summit. With only 22 Sherpas continuing alongside them, they navigated the treacherous Icefall and ascended the 4,000-foot Lhotse face to reach the South Col ridge. As monsoon winds and freezing conditions closed in, the team made a final push toward the summit, battling exhaustion, brutal cold, and high-altitude challenges. Despite reaching over 28,000 feet—the highest point any human had reached—they were forced to turn back just 900 feet from the top due to a lack of oxygen and strength. Though the expedition failed to summit, it paved the way for future success, laying the groundwork for Tenzing Norgay and Edmund Hillary’s historic climb the following year. 0:00 – The expedition begins in Kathmandu, Nepal, a city rarely visited by Westerners, where five tons of climbing equipment has arrived for an attempt to scale Mount Everest. 0:55 – From Kathmandu, the team embarks on a 175-mile uphill trek on foot to reach the Ever ['Stock Footage', 'High Definition']",
+        "creator": "",
+        "license": "",
+        "subject": "['Stock Footage', 'High Definition']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 538.657214,
+        "identity_score": 13.0,
+        "archival_signal": 0
+      },
+      "start": 327.87,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The segment features authentic 1952 archival documentary footage of the Swiss Mount Everest expedition, showing base camp scenery and clear shots of Tenzing Norgay looking through a telescope/equipment, directly illustrating his mountaineering career.",
+        "usage": "direct_event"
+      },
+      "review_key": "bc249e48305e8f6745ec6c5ea9a8918ef96d89cded0a36c9365f1b0305c0bb7f",
+      "reviewed_at": 1798374471.8489063
+    },
+    {
+      "person": "Yuri Gagarin",
+      "source": {
+        "id": "archive:twitter-1249255658702147584",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/twitter-1249255658702147584/1249255658702147584.mp4",
+        "source_url": "https://archive.org/details/twitter-1249255658702147584",
+        "title": "Russia 🇷🇺 - 📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️",
+        "description": "📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️ https://t.co/qFcrJyqNgN https://t.co/DJOYqk4RGu Source: https://twitter.com/Russia/status/1249255658702147584 Uploader: Russia 🇷🇺 ['Twitter', 'video', 'Gagarin']",
+        "creator": "Russia 🇷🇺",
+        "license": "",
+        "subject": "['Twitter', 'video', 'Gagarin']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 418.36,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 222.73,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10.0,
+        "reason": "The video segment contains authentic archival BBC interview footage of Yuri Gagarin (visible in the final frame, alongside interviewers/translators in earlier frames), perfectly matching the biographical context.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "61b8bd7b29440ccccfa2b2274b2f61f8ddfd6f8bb3f22213af7a312060047a06",
+      "reviewed_at": 1798374578.163607
+    },
+    {
+      "person": "Yuri Gagarin",
+      "source": {
+        "id": "archive:twitter-1249255658702147584",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/twitter-1249255658702147584/1249255658702147584.mp4",
+        "source_url": "https://archive.org/details/twitter-1249255658702147584",
+        "title": "Russia 🇷🇺 - 📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️",
+        "description": "📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️ https://t.co/qFcrJyqNgN https://t.co/DJOYqk4RGu Source: https://twitter.com/Russia/status/1249255658702147584 Uploader: Russia 🇷🇺 ['Twitter', 'video', 'Gagarin']",
+        "creator": "Russia 🇷🇺",
+        "license": "",
+        "subject": "['Twitter', 'video', 'Gagarin']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 418.36,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 5.0,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The video segment shows real archival footage of Yuri Gagarin being interviewed in the UK in 1961, with the subject clearly identifiable in frames 4 and 5.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "d978e32f9be54f3e4a3b457433ea6dd0aefbe5a8b99d8084f293e9d073dfe61c",
+      "reviewed_at": 1798374607.8995132
+    },
+    {
+      "person": "Yuri Gagarin",
+      "source": {
+        "id": "archive:twitter-1249255658702147584",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/twitter-1249255658702147584/1249255658702147584.mp4",
+        "source_url": "https://archive.org/details/twitter-1249255658702147584",
+        "title": "Russia 🇷🇺 - 📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️",
+        "description": "📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️ https://t.co/qFcrJyqNgN https://t.co/DJOYqk4RGu Source: https://twitter.com/Russia/status/1249255658702147584 Uploader: Russia 🇷🇺 ['Twitter', 'video', 'Gagarin']",
+        "creator": "Russia 🇷🇺",
+        "license": "",
+        "subject": "['Twitter', 'video', 'Gagarin']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 418.36,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 67.21,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The sampled frames clearly show archival footage of Yuri Gagarin being interviewed by the BBC in 1961, making it highly relevant and authentic biographical footage.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "aa16ac941c6813967b4594f58e2c1d5acc84f997447b2ac8932f945be5db7564",
+      "reviewed_at": 1798374614.0756297
+    },
+    {
+      "person": "Yuri Gagarin",
+      "source": {
+        "id": "archive:twitter-1249255658702147584",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/twitter-1249255658702147584/1249255658702147584.mp4",
+        "source_url": "https://archive.org/details/twitter-1249255658702147584",
+        "title": "Russia 🇷🇺 - 📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️",
+        "description": "📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️ https://t.co/qFcrJyqNgN https://t.co/DJOYqk4RGu Source: https://twitter.com/Russia/status/1249255658702147584 Uploader: Russia 🇷🇺 ['Twitter', 'video', 'Gagarin']",
+        "creator": "Russia 🇷🇺",
+        "license": "",
+        "subject": "['Twitter', 'video', 'Gagarin']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 418.36,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 98.31,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The video shows genuine archival footage of Yuri Gagarin during a 1961 interview with the BBC, clearly identifiable throughout the sampled frames and directly illustrating his life and historical significance.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "92b604f823323e97af9611435bf0a151a2208602d82ee0cebc6a323fb236ae6e",
+      "reviewed_at": 1798374623.4965947
+    },
+    {
+      "person": "Yuri Gagarin",
+      "source": {
+        "id": "archive:twitter-1249255658702147584",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/twitter-1249255658702147584/1249255658702147584.mp4",
+        "source_url": "https://archive.org/details/twitter-1249255658702147584",
+        "title": "Russia 🇷🇺 - 📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️",
+        "description": "📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️ https://t.co/qFcrJyqNgN https://t.co/DJOYqk4RGu Source: https://twitter.com/Russia/status/1249255658702147584 Uploader: Russia 🇷🇺 ['Twitter', 'video', 'Gagarin']",
+        "creator": "Russia 🇷🇺",
+        "license": "",
+        "subject": "['Twitter', 'video', 'Gagarin']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 418.36,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 129.42,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The video shows genuine archival footage of Yuri Gagarin during a 1961 interview, clearly depicting him throughout the sampled frames.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "3096e36adb69ac60970acbbcb185ae0ca72f474f36f198a136a50d130b3eeb18",
+      "reviewed_at": 1798374629.532586
+    },
+    {
+      "person": "Yuri Gagarin",
+      "source": {
+        "id": "archive:twitter-1249255658702147584",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/twitter-1249255658702147584/1249255658702147584.mp4",
+        "source_url": "https://archive.org/details/twitter-1249255658702147584",
+        "title": "Russia 🇷🇺 - 📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️",
+        "description": "📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️ https://t.co/qFcrJyqNgN https://t.co/DJOYqk4RGu Source: https://twitter.com/Russia/status/1249255658702147584 Uploader: Russia 🇷🇺 ['Twitter', 'video', 'Gagarin']",
+        "creator": "Russia 🇷🇺",
+        "license": "",
+        "subject": "['Twitter', 'video', 'Gagarin']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 418.36,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 160.52,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The video segment shows genuine archival footage of Yuri Gagarin being interviewed in the UK in 1961. Yuri Gagarin is clearly visible in the final frame, and the segment meets all criteria for biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "62b0bb83739fff46960f8d7d31f4eef6e90e5f7d86256f897d341069cbb733d9",
+      "reviewed_at": 1798374634.6457465
+    },
+    {
+      "person": "Yuri Gagarin",
+      "source": {
+        "id": "archive:twitter-1249255658702147584",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/twitter-1249255658702147584/1249255658702147584.mp4",
+        "source_url": "https://archive.org/details/twitter-1249255658702147584",
+        "title": "Russia 🇷🇺 - 📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️",
+        "description": "📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️ https://t.co/qFcrJyqNgN https://t.co/DJOYqk4RGu Source: https://twitter.com/Russia/status/1249255658702147584 Uploader: Russia 🇷🇺 ['Twitter', 'video', 'Gagarin']",
+        "creator": "Russia 🇷🇺",
+        "license": "",
+        "subject": "['Twitter', 'video', 'Gagarin']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 418.36,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 191.63,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The footage shows authentic archival interview footage of Yuri Gagarin during his UK visit in 1961, making it highly relevant and usable as biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "c817ee11e4d9740faf92f92183876764b6db67e526e24061fe9acca5103f57a7",
+      "reviewed_at": 1798374639.6249502
+    },
+    {
+      "person": "Yuri Gagarin",
+      "source": {
+        "id": "archive:twitter-1249255658702147584",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/twitter-1249255658702147584/1249255658702147584.mp4",
+        "source_url": "https://archive.org/details/twitter-1249255658702147584",
+        "title": "Russia 🇷🇺 - 📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️",
+        "description": "📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️ https://t.co/qFcrJyqNgN https://t.co/DJOYqk4RGu Source: https://twitter.com/Russia/status/1249255658702147584 Uploader: Russia 🇷🇺 ['Twitter', 'video', 'Gagarin']",
+        "creator": "Russia 🇷🇺",
+        "license": "",
+        "subject": "['Twitter', 'video', 'Gagarin']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 418.36,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 253.84,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The video features genuine archival footage of Yuri Gagarin speaking in an interview, clearly identifiable across the sampled frames.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "c6a61826f93516f1b8d814f81fe145272612ba7890d18fb1c3d0517f57cee17c",
+      "reviewed_at": 1798374647.7690086
+    },
+    {
+      "person": "Yuri Gagarin",
+      "source": {
+        "id": "archive:twitter-1249255658702147584",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/twitter-1249255658702147584/1249255658702147584.mp4",
+        "source_url": "https://archive.org/details/twitter-1249255658702147584",
+        "title": "Russia 🇷🇺 - 📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️",
+        "description": "📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️ https://t.co/qFcrJyqNgN https://t.co/DJOYqk4RGu Source: https://twitter.com/Russia/status/1249255658702147584 Uploader: Russia 🇷🇺 ['Twitter', 'video', 'Gagarin']",
+        "creator": "Russia 🇷🇺",
+        "license": "",
+        "subject": "['Twitter', 'video', 'Gagarin']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 418.36,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 284.94,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The video segment shows genuine archival interview footage of Yuri Gagarin (visible in the first three frames), which directly illustrates his life and post-flight appearances, with an interviewer appearing in the later frames.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "4bf0e0edb4a492f10c5d7e36c5c50465bbe77af3c18c6ae6abf00f0da68bd168",
+      "reviewed_at": 1798374654.9315863
+    },
+    {
+      "person": "Yuri Gagarin",
+      "source": {
+        "id": "archive:twitter-1249255658702147584",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/twitter-1249255658702147584/1249255658702147584.mp4",
+        "source_url": "https://archive.org/details/twitter-1249255658702147584",
+        "title": "Russia 🇷🇺 - 📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️",
+        "description": "📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️ https://t.co/qFcrJyqNgN https://t.co/DJOYqk4RGu Source: https://twitter.com/Russia/status/1249255658702147584 Uploader: Russia 🇷🇺 ['Twitter', 'video', 'Gagarin']",
+        "creator": "Russia 🇷🇺",
+        "license": "",
+        "subject": "['Twitter', 'video', 'Gagarin']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 418.36,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 316.05,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The footage shows archival video of Yuri Gagarin participating in an interview during his 1961 visit to the UK, making it highly relevant and authentic biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "76119b1bbe8f98f3aa5f97aac46f6f4453b8f3304c77a055518db33fba092cff",
+      "reviewed_at": 1798374661.2130086
+    },
+    {
+      "person": "Yuri Gagarin",
+      "source": {
+        "id": "archive:twitter-1249255658702147584",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/twitter-1249255658702147584/1249255658702147584.mp4",
+        "source_url": "https://archive.org/details/twitter-1249255658702147584",
+        "title": "Russia 🇷🇺 - 📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️",
+        "description": "📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️ https://t.co/qFcrJyqNgN https://t.co/DJOYqk4RGu Source: https://twitter.com/Russia/status/1249255658702147584 Uploader: Russia 🇷🇺 ['Twitter', 'video', 'Gagarin']",
+        "creator": "Russia 🇷🇺",
+        "license": "",
+        "subject": "['Twitter', 'video', 'Gagarin']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 418.36,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 347.15,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The sampled frames clearly show archival footage of Yuri Gagarin being interviewed, making it directly relevant and usable as biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "7239afca9feb97f31f5159c07a00b5462df114a59124085727cdd70f6f002f82",
+      "reviewed_at": 1798374670.0852265
+    },
+    {
+      "person": "Yuri Gagarin",
+      "source": {
+        "id": "archive:twitter-1249255658702147584",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/twitter-1249255658702147584/1249255658702147584.mp4",
+        "source_url": "https://archive.org/details/twitter-1249255658702147584",
+        "title": "Russia 🇷🇺 - 📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️",
+        "description": "📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️ https://t.co/qFcrJyqNgN https://t.co/DJOYqk4RGu Source: https://twitter.com/Russia/status/1249255658702147584 Uploader: Russia 🇷🇺 ['Twitter', 'video', 'Gagarin']",
+        "creator": "Russia 🇷🇺",
+        "license": "",
+        "subject": "['Twitter', 'video', 'Gagarin']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 418.36,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 378.26,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The video features authentic archival footage of Yuri Gagarin during an interview or press appearance, where he is clearly visible and identifiable in multiple frames.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "6027268c5dff3fe6cc70a100e64448324b9a9363bd542735fe21254afc95f412",
+      "reviewed_at": 1798374677.7131436
+    },
+    {
+      "person": "Yuri Gagarin",
+      "source": {
+        "id": "archive:twitter-1249255658702147584",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/twitter-1249255658702147584/1249255658702147584.mp4",
+        "source_url": "https://archive.org/details/twitter-1249255658702147584",
+        "title": "Russia 🇷🇺 - 📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️",
+        "description": "📺 Witness Yuri #Gagarin sharing first-hand impressions on the historic spaceflight of 12 April 1961 in an interview to @BBC in July 1961 during his visit to the 🇬🇧 UK. - «No butterflies in the tummy» - «Vostok capsule far roomier than cabin of a jet» ▶️ https://t.co/qFcrJyqNgN https://t.co/DJOYqk4RGu Source: https://twitter.com/Russia/status/1249255658702147584 Uploader: Russia 🇷🇺 ['Twitter', 'video', 'Gagarin']",
+        "creator": "Russia 🇷🇺",
+        "license": "",
+        "subject": "['Twitter', 'video', 'Gagarin']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 418.36,
+        "identity_score": 13.0,
+        "archival_signal": 1
+      },
+      "start": 409.36,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The sampled frames clearly show archival footage of Yuri Gagarin during a 1961 BBC interview, making it authentic and directly usable historical identity footage for a biography short.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "509ada1505a742388333fc036e877f2d96964f06b8dfc30515e509ae2c1e6f2c",
+      "reviewed_at": 1798374685.4261572
     }
   ]
 }

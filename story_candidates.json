@@ -1,20 +1,6 @@
 [
   {
     "format": "one_decision",
-    "person": "Homi J. Bhabha",
-    "premise": "While vacationing in India in 1939, a brilliant Cambridge physicist chose not to return to Europe, redirecting India's scientific trajectory.",
-    "hook": "A brief holiday in 1939 trapped him in India when World War II broke out—and he chose to stay and build a nation's scientific future.",
-    "key_facts": [
-      "Conducted pioneering cosmic ray research alongside Niels Bohr and Wolfgang Pauli in Europe during the 1930s.",
-      "Was visiting India on holiday when World War II began in September 1939.",
-      "Decided to accept a newly created readership position at the Indian Institute of Science in Bangalore instead of returning to Cambridge.",
-      "Persuaded the Sir Dorabji Tata Trust to help establish the Tata Institute of Fundamental Research (TIFR) in 1945.",
-      "Established the Atomic Energy Commission of India in 1948 and spearheaded the Trombay nuclear center."
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "one_decision",
     "person": "Garry Kasparov",
     "premise": "The reigning world chess champion agreed to a 1997 rematch against an upgraded supercomputer, marking a pivotal moment in human-machine rivalry.",
     "hook": "Game two of their rematch featured a subtle positional move so uncharacteristic of computers that the champion suspected human intervention.",
@@ -41,19 +27,6 @@
     "source": "gemini_original"
   },
   {
-    "format": "strange_turning_point",
-    "person": "Jacques Cousteau",
-    "premise": "A catastrophic automobile accident ended a young French naval aviator's flying dreams and pushed him to rehabilitate in the Mediterranean waters.",
-    "hook": "A car crash broke both of his arms and crushed his aviation career, leading him directly into the uncharted depths of the ocean.",
-    "key_facts": [
-      "Suffered severe fractures and lung damage in a 1935 car crash, ending his naval flight career",
-      "Swam daily in the Mediterranean to rebuild strength in his paralyzed arms",
-      "Co-invented the 'Aqua-Lung' open-circuit underwater breathing apparatus with Émile Gagnan in 1943",
-      "Pioneered underwater color cinematography aboard his research vessel 'Calypso'"
-    ],
-    "source": "gemini_original"
-  },
-  {
     "format": "impossible_odds",
     "person": "Wilma Rudolph",
     "premise": "Stricken by infantile paralysis and told she would never walk again, a young girl discarded her leg braces and became the fastest woman in the world.",
@@ -66,38 +39,150 @@
     "source": "gemini_original"
   },
   {
-    "format": "strange_turning_point",
-    "person": "Vikram Sarabhai",
-    "premise": "A visionary physicist persuaded a local bishop to hand over a Catholic church in a sleepy coastal fishing village to establish India's very first rocket-launching station.",
-    "hook": "India's space programme did not begin in a high-tech lab—it was launched from the altar of a small seaside church.",
+    "format": "impossible_odds",
+    "person": "Jesse Owens",
+    "premise": "Competing in the 1936 Berlin Olympics under intense international scrutiny and state-sponsored hostility, Jesse Owens won four gold medals and dismantled propaganda on the track.",
+    "hook": "In front of over 100,000 spectators gathered to celebrate host-nation superiority, a 22-year-old from Alabama shattered world records across four events.",
     "key_facts": [
-      "Acquired the St. Mary Magdalene Church in Thumba, Kerala, converting the bishop's house into an office and the prayer hall into a workshop.",
-      "Transported rocket components and payloads by bicycle and bullock cart during early tests.",
-      "Successfully launched India's first sounding rocket (Nike-Apache) from Thumba on November 21, 1963."
+      "Set three world records and tied a fourth within 45 minutes at the 1935 Big Ten meet.",
+      "Won gold medals in the 100m, 200m, 4x100m relay, and long jump at the 1936 Berlin Games.",
+      "Defeated German rival Luz Long in the long jump, who was the first to congratulate him on the track.",
+      "Returned to the United States and had to work exhibition races to earn a living due to segregation."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "impossible_odds",
+    "person": "Major Dhyan Chand",
+    "premise": "A humble Indian Army sepoy took the field at the 1936 Berlin Olympics as captain, leading his team to Olympic gold while playing the final with barefoot control.",
+    "hook": "On wet grass in Berlin, facing the host nation in an Olympic final, India's field hockey captain took off his shoes to secure victory.",
+    "key_facts": [
+      "Enlisted in the British Indian Army at age 16 and learned field hockey under Major Bhole Tiwari.",
+      "Led India's forward line to three consecutive Olympic gold medals in 1928, 1932, and 1936.",
+      "Scored three goals in the 1936 Berlin Olympic final, defeating Germany 8–1 on a saturated field.",
+      "Scored over 500 international goals across his career, earning the moniker 'The Wizard of Hockey.'"
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "before_they_were_famous",
+    "person": "Lata Mangeshkar",
+    "premise": "Following her father's sudden death in 1942, a thirteen-year-old girl took small acting roles and faced industry rejections to support her four younger siblings.",
+    "hook": "One of cinema's most prolific voices was once rejected by a top producer who claimed her singing tone was 'too thin.'",
+    "key_facts": [
+      "Started acting in Marathi films in 1942 after her classical singer father Pandit Deenanath passed away.",
+      "Rejected by producer Sashadhar Mukherjee in 1948 while auditioning for the film Shaheed.",
+      "Mentored by composer Ghulam Haider, who predicted directors would soon beg her to sing for them.",
+      "Achieved national stardom with the track 'Aayega Aanewala' from the 1949 film Mahal."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "impossible_odds",
+    "person": "Kapil Dev",
+    "premise": "Facing elimination in the 1983 Cricket World Cup with India stranded at 17 runs for 5 wickets against Zimbabwe, team captain Kapil Dev staged an unprecedented counterattack.",
+    "hook": "India was five wickets down for 17 runs in a must-win match when the captain walked to the crease and rewrote World Cup history.",
+    "key_facts": [
+      "Walked in during the group stage match at Tunbridge Wells on June 18, 1983, with top batsmen back in the pavilion.",
+      "Hit 175 runs not out off 138 deliveries, including 16 boundaries and 6 sixes.",
+      "Set the highest individual score in One Day International cricket at the time.",
+      "Led India to defend 266 runs in that match, advancing to defeat the West Indies in the World Cup final at Lord's."
     ],
     "source": "gemini_original"
   },
   {
     "format": "one_decision",
     "person": "Jonas Salk",
-    "premise": "After years of relentless laboratory trials produced the first safe and effective polio vaccine, a scientist chose not to patent it, foregoing a massive personal fortune to ensure universal access.",
-    "hook": "Asked on live national television who owned the patent to the world's most anticipated medical breakthrough, he replied: 'The people, I would say.'",
+    "premise": "Upon successfully developing the world's first effective polio vaccine, Jonas Salk chose not to patent the formulation, giving up immense personal wealth to ensure rapid global immunization.",
+    "hook": "When asked who owned the patent to the polio vaccine, Jonas Salk gave an answer that shocked Wall Street.",
     "key_facts": [
-      "Developed the formal inactivated polio vaccine at the University of Pittsburgh.",
-      "Announced the vaccine as safe and effective following nationwide trials on April 12, 1955.",
-      "Refused to patent the formulation, allowing rapid, inexpensive global mass production."
+      "Announced the success of his inactivated polio vaccine on April 12, 1955, following nationwide field trials.",
+      "Chose not to patent the vaccine, citing the public interest.",
+      "Estimated to have forgone billions of dollars in royalties to allow cheap mass production."
     ],
     "source": "gemini_original"
   },
   {
-    "format": "strange_turning_point",
-    "person": "C. V. Raman",
-    "premise": "A full-time government civil servant spent his morning and evening hours conducting optical research in a small spare room, discovering the molecular scattering of light.",
-    "hook": "He spent his daylight hours crunching ledgers as a government accountant—and his nights proving why the ocean is blue.",
+    "format": "one_decision",
+    "person": "Vikram Sarabhai",
+    "premise": "Rather than attempting to compete directly with military missile programs, Vikram Sarabhai convinced a newly independent nation that space exploration should focus strictly on developmental and telecommunication needs.",
+    "hook": "While the world used the Space Race for military dominance, one scientist convinced India to use rockets for agriculture and literacy.",
     "key_facts": [
-      "Passed the Indian Financial Civil Service examination and served as Assistant Accountant General in Calcutta starting in 1907.",
-      "Carried out independent physical research before and after office hours at the Indian Association for the Cultivation of Science.",
-      "Discovered the inelastic scattering of photons (the Raman Effect) in 1928, winning the Nobel Prize in Physics in 1930."
+      "Established the Indian National Committee for Space Research (INCOSPAR) in 1962, which later became ISRO.",
+      "Selected the coastal fishing village of Thumba, Kerala, as the launch site for sounding rockets.",
+      "Initiated the Satellite Instructional Television Experiment (SITE) to broadcast educational programming directly to rural villages."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "impossible_odds",
+    "person": "Chuck Yeager",
+    "premise": "Suffering from two broken ribs sustained in a horseback riding accident days earlier, Chuck Yeager taped a broom handle to the door handle so he could lock the cockpit and fly faster than sound.",
+    "hook": "He broke two ribs two nights before the flight, but he used a sawn-off broomstick to seal the cockpit and break the sound barrier.",
+    "key_facts": [
+      "Flew the rocket-powered Bell X-1 on October 14, 1947, over Muroc Dry Lake, California.",
+      "Concealed cracked ribs from flight surgeons with the help of a civilian doctor and fellow pilot Jack Ridley.",
+      "Achieved Mach 1.05 at 43,000 feet, becoming the first human documented to exceed the speed of sound in level flight."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "rise_from_nothing",
+    "person": "K.D. Jadhav",
+    "premise": "Hailing from a village in Maharashtra, wrestler K.D. Jadhav crowd-funded his journey through a college principal who mortgaged his home, resulting in India's first individual Olympic medal.",
+    "hook": "His college principal mortgaged his own home so this wrestler could buy a ticket to the 1952 Olympics.",
+    "key_facts": [
+      "Principal Khardikar of Rajaram College mortgaged his house for 7,000 rupees to fund Jadhav's travel to Helsinki.",
+      "Competed in the bantamweight freestyle wrestling category at the 1952 Helsinki Games.",
+      "Secured the bronze medal, becoming independent India's first individual Olympic medalist."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "impossible_odds",
+    "person": "Charles Lindbergh",
+    "premise": "Navigating entirely without a radio, parachute, or forward windshield view to save weight, Charles Lindbergh flew solo across the Atlantic through fog and icing conditions.",
+    "hook": "He removed his plane's front windshield, radio, and parachute just to carry extra gasoline across the ocean.",
+    "key_facts": [
+      "Departed Roosevelt Field, New York, on May 20, 1927, in the custom-built 'Spirit of St. Louis'.",
+      "Stayed awake for over 33.5 continuous hours during the 3,600-mile nonstop solo flight.",
+      "Landed safely at Le Bourget Field near Paris, winning the $25,000 Orteig Prize."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "rise_from_nothing",
+    "person": "Louis Armstrong",
+    "premise": "Arrested as an impoverished child in New Orleans for firing a blank pistol on New Year's Eve, Louis Armstrong was sent to a reform home where he picked up a cornet for the first time.",
+    "hook": "A New Year's Eve prank sent an eleven-year-old boy to a reform home—and placed a brass horn in his hands.",
+    "key_facts": [
+      "Sent to the Colored Waifs' Home for Boys in New Orleans in 1912, where band director Peter Davis taught him the bugle and cornet.",
+      "Pioneered jazz solo improvisation with his Hot Five and Hot Seven recordings in the 1920s.",
+      "Toured internationally as an American cultural ambassador for over four decades."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "one_decision",
+    "person": "Homi Bhabha",
+    "premise": "Stranded in India when World War II erupted in Europe, Cambridge-educated physicist Homi Bhabha abandoned an established career in Britain to build India's scientific infrastructure from scratch.",
+    "hook": "A holiday visit home in 1939 was interrupted by war, forcing an elite Cambridge physicist to make a fateful choice.",
+    "key_facts": [
+      "Conducted groundbreaking research on cosmic rays and electron-positron scattering (Bhabha scattering) in Cambridge.",
+      "Chose to stay in India in 1939 and convinced the Sir Dorabji Tata Trust to fund the Tata Institute of Fundamental Research (TIFR) in 1945.",
+      "Founded the Atomic Energy Establishment at Trombay (now BARC) to direct India's nuclear energy program."
+    ],
+    "source": "gemini_original"
+  },
+  {
+    "format": "one_decision",
+    "person": "Amelia Earhart",
+    "premise": "Tired of being labeled a mere passenger after her first Atlantic flight in 1928, Amelia Earhart decided to attempt a solo crossing under hazardous conditions to prove her piloting credentials.",
+    "hook": "She was celebrated across the world as a transatlantic hero in 1928, but called herself 'just baggage' until she flew it alone.",
+    "key_facts": [
+      "Flew as a passenger on the 1928 'Friendship' flight, becoming the first woman to cross the Atlantic by air.",
+      "Took off solo from Grace Harbor, Newfoundland, on May 20, 1932, flying a modified Lockheed Vega 5B.",
+      "Landed in a pasture near Derry, Northern Ireland, becoming the first woman to fly solo nonstop across the Atlantic Ocean."
     ],
     "source": "gemini_original"
   }

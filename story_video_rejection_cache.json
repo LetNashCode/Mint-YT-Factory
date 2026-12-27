@@ -3169,8 +3169,8 @@
       "source_url": "https://archive.org/details/jonas-edward-salk",
       "person": "Jonas Salk",
       "start": 5.0,
-      "reason": "The video segment features AI-generated or reenacted dramatized imagery rather than genuine historical footage of Jonas Salk. The actor depicting Salk does not authentically resemble him, and the visuals are synthetic recreations.",
-      "reviewed_at": 1794658132.076901
+      "reason": "The video segment consists of AI-generated or simulated dramatic reenactments (deepfakes/synthetic video) rather than genuine historical archival footage, portraying Jonas Salk and a vaccination scene with artificial clarity and styling.",
+      "reviewed_at": 1798374279.4864693
     },
     "43683c23261b794c89a81e2d": {
       "kind": "segment_rejection",
@@ -3178,8 +3178,8 @@
       "source_url": "https://archive.org/details/jonas-edward-salk",
       "person": "Jonas Salk",
       "start": 14.31,
-      "reason": "The video segment contains AI-generated or simulated imagery (reenactment/synthetic video) rather than actual archival footage or real filmed footage of Jonas Salk, making it unusable for a biographical short.",
-      "reviewed_at": 1794658146.358507
+      "reason": "The video features AI-generated imagery and dramatized re-enactments (deepfakes/synthetic video) rather than genuine archival footage or real footage of Jonas Salk.",
+      "reviewed_at": 1798374293.4826825
     },
     "e11cf91f479717140a31de6b": {
       "kind": "segment_rejection",
@@ -3187,8 +3187,8 @@
       "source_url": "https://archive.org/details/israel-wohltater-der-menschheit",
       "person": "Jonas Salk",
       "start": 5.0,
-      "reason": "The video features archival footage and an interview with Dr. Peter Salk (son of Jonas Salk) discussing the polio vaccine and historical context related to Jonas Salk's work. Jonas Salk himself is not visibly present in the frames, but the content provides genuine historical context and documentary footage related to the subject.",
-      "reviewed_at": 1794658101.305907
+      "reason": "The clip features archival footage related to the polio vaccine and an interview with Dr. Jonas Salk's son, providing historical context regarding Jonas Salk's work, although Jonas Salk himself is not visibly present in the frames (his son Peter Salk is shown).",
+      "reviewed_at": 1798374259.7310371
     },
     "64fc26632763467ed36dc720": {
       "kind": "segment_rejection",
@@ -3196,8 +3196,8 @@
       "source_url": "https://archive.org/details/israel-wohltater-der-menschheit",
       "person": "Jonas Salk",
       "start": 23.09,
-      "reason": "The video segment shows archival footage and an interview with Dr. Peter Salk (Jonas Salk's son), along with website UI framing and text overlays, but Jonas Salk himself is not visibly present in the sampled frames.",
-      "reviewed_at": 1794658109.0303602
+      "reason": "The video shows archival footage and an interview with Peter Salk (Jonas Salk's son), but Jonas Salk himself is not visibly present in the frames, and the footage is embedded within a screen recording of a website article with heavy UI overlays, making it unsuitable for a clean biography Short.",
+      "reviewed_at": 1798374266.1025803
     },
     "6c8aa8a433976b0990431371": {
       "kind": "segment_rejection",
@@ -3313,8 +3313,8 @@
       "source_url": "https://archive.org/details/GalahadOfEverest",
       "person": "Tenzing Norgay",
       "start": 621.67,
-      "reason": "The footage shows Brian Blessed reenacting a climb and shots of a mountain peak from a 1991 documentary, not Tenzing Norgay. Tenzing Norgay is neither visible nor is this actual historical footage of him.",
-      "reviewed_at": 1794658321.5153282
+      "reason": "The footage features Brian Blessed recreating a climb on Mount Everest in a 1991 documentary, not Tenzing Norgay. Tenzing Norgay is not visible in any frame, making this unusable as direct identity footage or specific historical context for him.",
+      "reviewed_at": 1798374443.9678369
     },
     "fd4b5dd55141a3b87cfa2a88": {
       "kind": "segment_rejection",
@@ -3322,8 +3322,8 @@
       "source_url": "https://archive.org/details/GalahadOfEverest",
       "person": "Tenzing Norgay",
       "start": 885.95,
-      "reason": "The footage is from a 1991 documentary about Brian Blessed's recreation of George Mallory's 1924 climb, not actual historical footage of Tenzing Norgay. Tenzing Norgay is not visible in any of the frames.",
-      "reviewed_at": 1794658327.6534996
+      "reason": "The footage is from a 1991 documentary about Brian Blessed's recreation of George Mallory's 1924 climb, not actual historical footage of Tenzing Norgay.",
+      "reviewed_at": 1798374452.994046
     },
     "159c8cf13c6ed726249306c3": {
       "kind": "segment_rejection",
@@ -3592,8 +3592,8 @@
       "source_url": "https://archive.org/details/44754ManAgainstMountEverest",
       "person": "Tenzing Norgay",
       "start": 166.43,
-      "reason": "The clip features archival footage from the 1952 Swiss Mount Everest expedition, showing landscape shots of the mountain and terrain, but Tenzing Norgay is not clearly identifiable in the sampled frames.",
-      "reviewed_at": 1792008461.1940446
+      "reason": "The footage shows archival scenes from the 1952 Swiss Mount Everest expedition in which Tenzing Norgay participated as part of the climbing team. Although Tenzing Norgay is not clearly identifiable in the specific sampled frames, the segment depicts genuine historical context related to his mountaineering career, making it useful as biographical illustration.",
+      "reviewed_at": 1798374483.3716118
     },
     "516a08cbf2238e9928ba1041": {
       "kind": "segment_rejection",
@@ -3601,8 +3601,8 @@
       "source_url": "https://archive.org/details/44754ManAgainstMountEverest",
       "person": "Tenzing Norgay",
       "start": 408.58,
-      "reason": "The footage is from the authentic 1952 Swiss Mount Everest expedition in which Tenzing Norgay participated as a climber, providing valuable historical context. However, Tenzing Norgay's face is not clearly identifiable in the sampled frames, so person_visible is false and usage is biographical_illustration.",
-      "reviewed_at": 1792008509.2427838
+      "reason": "The footage shows authentic archival black-and-white moving pictures of mountaineering on Mount Everest from the 1952 Swiss expedition. While Tenzing Norgay's face is not clearly identifiable in the sampled frames (as climbers are bundled up in heavy gear and shot from behind/side), the footage directly illustrates the historical context of the expedition he participated in before his iconic 1953 summit.",
+      "reviewed_at": 1798374491.8761458
     },
     "e504913a5c313d0b5d6a39e5": {
       "kind": "segment_rejection",
@@ -4956,8 +4956,8 @@
       "source_url": "https://archive.org/details/lAuHWL4U8jv7b6h7wprCTfYWIoCQnH",
       "person": "Amelia Earhart",
       "start": 311.98,
-      "reason": "The frames consist entirely of a static title card (\"London to New York in 24 Hours\") rather than moving archival footage of Amelia Earhart or her actual historical context.",
-      "reviewed_at": 1792140972.6704926
+      "reason": "The sampled frames consist entirely of a static title card (\"London to New York in 24 Hours\"), which is explicitly rejected under the rules (title cards, no actual filmed footage of Amelia Earhart).",
+      "reviewed_at": 1798374010.1782367
     },
     "8dd74011ffa644a73f8c6df9": {
       "kind": "segment_rejection",
@@ -4974,8 +4974,8 @@
       "source_url": "https://archive.org/details/42424-europes-powder-keg-vwr",
       "person": "Amelia Earhart",
       "start": 311.98,
-      "reason": "The sampled frames consist entirely of a static title card (\"London to New York in 24 Hours\") rather than actual filmed footage of Amelia Earhart or genuine historical context showing her or her aircraft, making it unusable.",
-      "reviewed_at": 1792141001.8025882
+      "reason": "The sampled frames consist entirely of a static title card (\"LONDON TO NEW YORK IN 24 HOURS\") from a newsreel, with no actual filmed footage of Amelia Earhart or historical events.",
+      "reviewed_at": 1798374022.9842317
     },
     "626e9fed98f079e9b56063ec": {
       "kind": "segment_rejection",
@@ -5595,8 +5595,8 @@
       "source_url": "https://archive.org/details/cg_0740-Amelia_Earhart_Day_2026",
       "person": "Amelia Earhart",
       "start": 19.6,
-      "reason": "The video footage shows modern-day scenes from Amelia Earhart Park in Miami (pedal boats, bridges, ducks, and a windmill), which has no historical connection to the life, aviation career, or events associated with Amelia Earhart herself. Furthermore, Amelia Earhart is not visible in any frame.",
-      "reviewed_at": 1792143851.6731267
+      "reason": "The footage shows modern park amenities, paddleboats, and a windmill at Amelia Earhart Park, which is named after the historical figure but has no concrete historical connection to her life, aviation career, or the narrated context.",
+      "reviewed_at": 1798374050.7656677
     },
     "4f43cc9b95e71de07032f8c9": {
       "kind": "segment_rejection",
@@ -5604,8 +5604,8 @@
       "source_url": "https://archive.org/details/cg_0740-Amelia_Earhart_Day_2026",
       "person": "Amelia Earhart",
       "start": 2.06,
-      "reason": "The footage shows modern recreational activities, park signage, and animals at Amelia Earhart Park, which is named after Amelia Earhart but has no direct connection to her life, historical events, or biographical narrative.",
-      "reviewed_at": 1792143858.7574842
+      "reason": "The video footage shows modern recreational activities, park signage, and animals at Amelia Earhart Park in Miami, with no relation to archival footage of Amelia Earhart herself.",
+      "reviewed_at": 1798374057.9850345
     },
     "c2627187195cc6d361b6a5af": {
       "kind": "segment_rejection",
@@ -9687,8 +9687,8 @@
       "source_url": "https://archive.org/details/lAuHWL4U8jv7b6h7wprCTfYWIoCQnH",
       "person": "Amelia Earhart",
       "start": 355.84,
-      "reason": "The footage shows Soviet flyers and newsreel title cards regarding aviation achievements in 1937, but Amelia Earhart is not visible in any frame, making this clip irrelevant and unusable for a biography about Amelia Earhart.",
-      "reviewed_at": 1793129318.4631236
+      "reason": "The footage and title cards show Soviet flyers and newsreel segments unrelated to Amelia Earhart, so the subject is not visible and the content has no relevance to her biography.",
+      "reviewed_at": 1798374016.7573447
     },
     "ff6bd4e50b9e92d082a5ed9d": {
       "kind": "segment_rejection",
@@ -9705,8 +9705,8 @@
       "source_url": "https://archive.org/details/42424-europes-powder-keg-vwr",
       "person": "Amelia Earhart",
       "start": 355.84,
-      "reason": "The video segment features archival newsreel footage about Soviet flyers, completely unrelated to Amelia Earhart, and the subject is not visible in any frame.",
-      "reviewed_at": 1793129329.596969
+      "reason": "The segment features archival footage about Soviet aviators and a newsreel title about a completely different event (Soviet flyers breaking a distance record), unrelated to Amelia Earhart's biography.",
+      "reviewed_at": 1798374030.507475
     },
     "544365b91523a2b53a2ab4eb": {
       "kind": "segment_rejection",
@@ -11893,8 +11893,8 @@
       "source_url": "https://archive.org/details/twitter-984408293518008321",
       "person": "Yuri Gagarin",
       "start": 60.34,
-      "reason": "The footage shows Air Commodore Stewart being interviewed about Yuri Gagarin's flight, but Yuri Gagarin himself is not visible in any of the sampled frames.",
-      "reviewed_at": 1793710441.0729976
+      "reason": "The video features archival footage of Air Commodore Stewart being interviewed about Yuri Gagarin's historic space flight. While it is genuine historical footage related to the context of Gagarin's achievement, the subject (Yuri Gagarin) is not visible in the clip, making it useful only as biographical illustration of contemporary reactions.",
+      "reviewed_at": 1798374586.2928123
     },
     "9e21e96b329705b602767c23": {
       "kind": "segment_rejection",
@@ -11902,8 +11902,8 @@
       "source_url": "https://archive.org/details/twitter-984408293518008321",
       "person": "Yuri Gagarin",
       "start": 88.01,
-      "reason": "The video shows archival news footage interviewing Air Commodore Stewart about Yuri Gagarin, but Yuri Gagarin is never visible in any of the frames.",
-      "reviewed_at": 1793710456.2570014
+      "reason": "The footage shows an interviewer and Air Commodore Stewart discussing Yuri Gagarin's flight, but Yuri Gagarin himself is not visible in any of the sampled frames.",
+      "reviewed_at": 1798374592.3177557
     },
     "10039d283e9d62ca735e59f2": {
       "kind": "segment_rejection",
@@ -11911,8 +11911,8 @@
       "source_url": "https://archive.org/details/twitter-1116744033815154689",
       "person": "Yuri Gagarin",
       "start": 60.34,
-      "reason": "The video features Air Commodore Stewart being interviewed about Yuri Gagarin, but Yuri Gagarin himself is not visible in any of the sampled frames.",
-      "reviewed_at": 1793710477.3188589
+      "reason": "The footage shows Air Commodore Stewart being interviewed about Yuri Gagarin's historic spaceflight. While it is real archival footage providing historical context and reactions from 1961, Yuri Gagarin himself is not visible in the segment, making it useful only as biographical illustration regarding the public reaction to his flight.",
+      "reviewed_at": 1798374600.2644384
     },
     "72a8b14f6e79db9b9cf4cde7": {
       "kind": "segment_rejection",
@@ -11929,8 +11929,8 @@
       "source_url": "https://archive.org/details/twitter-1249255658702147584",
       "person": "Yuri Gagarin",
       "start": 36.1,
-      "reason": "The sampled frames show Tom Margerison interviewing someone, but Yuri Gagarin is not visible in any of the frames.",
-      "reviewed_at": 1793710503.274099
+      "reason": "The frames show Tom Margerison interviewing, not Yuri Gagarin. Therefore, the target person is not visible and the footage does not depict the subject.",
+      "reviewed_at": 1798374693.233661
     },
     "b38ca52f54f19cc570da62b6": {
       "kind": "segment_rejection",
@@ -12433,8 +12433,8 @@
       "source_url": "https://archive.org/details/Louis_Armstrong_International_Airport_Expansion_Announcement",
       "person": "Louis Armstrong",
       "start": 545.83,
-      "reason": "The footage shows a press conference for the Louis Armstrong International Airport expansion featuring modern officials like Iftikhar Ahmad. Louis Armstrong (who died in 1971) is not visible in the footage, and the video is from 2013, making it completely irrelevant as historical or biographical footage of Armstrong himself.",
-      "reviewed_at": 1793798579.3726246
+      "reason": "The video segment shows a press conference about the Louis Armstrong International Airport expansion featuring public officials like Iftikhar Ahmad, but Louis Armstrong himself is not visible (as he passed away in 1971).",
+      "reviewed_at": 1798373536.7671056
     },
     "56ee68ab39b3d9f0d815f20a": {
       "kind": "segment_rejection",
@@ -12442,8 +12442,8 @@
       "source_url": "https://archive.org/details/Louis_Armstrong_International_Airport_Expansion_Announcement",
       "person": "Louis Armstrong",
       "start": 681.04,
-      "reason": "The footage shows a press conference about the Louis Armstrong International Airport expansion featuring local officials like Mayor Mike Yenni. Louis Armstrong is neither visible nor is this archival footage of his life.",
-      "reviewed_at": 1793798588.7510564
+      "reason": "The video shows a press conference about the Louis Armstrong International Airport expansion featuring local officials like Mayor Mike Yenni. Louis Armstrong himself is not visible in any frame, and the footage is modern news coverage from 2013 rather than archival footage of Armstrong's life.",
+      "reviewed_at": 1798373542.844629
     },
     "b4b6829a6a1b66fb43537b14": {
       "kind": "segment_rejection",
@@ -12830,8 +12830,8 @@
       "source_url": "https://archive.org/details/twitter-1116744033815154689",
       "person": "Yuri Gagarin",
       "start": 88.01,
-      "reason": "The footage shows BBC News interviewing Air Commodore Stewart about Yuri Gagarin, but Yuri Gagarin himself is not visible in any of the frames.",
-      "reviewed_at": 1794336818.3072267
+      "reason": "The video shows archival interview footage of Air Commodore Stewart discussing Yuri Gagarin's space flight. While it features real historical context and commentary related to Gagarin's achievement, Yuri Gagarin himself is not visible in the frames.",
+      "reviewed_at": 1798374605.5073028
     },
     "21dd15ba0548c26347363fa7": {
       "kind": "segment_rejection",
@@ -13451,8 +13451,8 @@
       "source_url": "https://archive.org/details/Mayor_Michael_S._Yenni_welcomes_WWII_veterans_at_the_Louis_Armstrong_International_Airport",
       "person": "Louis Armstrong",
       "start": 166.68,
-      "reason": "The video shows modern archival footage from 2015 of a political event at the Louis Armstrong International Airport. Louis Armstrong, who died in 1971, is not present and the footage only relates to him through the airport's naming.",
-      "reviewed_at": 1794658676.4117012
+      "reason": "The video shows modern archival footage from 2015 of a mayor welcoming WWII veterans at the Louis Armstrong International Airport, which has no connection to Louis Armstrong's life or biography.",
+      "reviewed_at": 1798373550.2730393
     },
     "2acedfeaab4557fd5bcaefed": {
       "kind": "segment_rejection",
@@ -13460,8 +13460,8 @@
       "source_url": "https://archive.org/details/Mayor_Michael_S._Yenni_welcomes_WWII_veterans_at_the_Louis_Armstrong_International_Airport",
       "person": "Louis Armstrong",
       "start": 180.16,
-      "reason": "The sampled frames show only a local television network title card (Kenner KTV) and blank/black frames, with Louis Armstrong neither visible nor any relevant historical context depicted.",
-      "reviewed_at": 1794658680.8690894
+      "reason": "The frames only show a local television station title card/logo (Kenner TV) and black screens, with no footage of Louis Armstrong or usable historical context.",
+      "reviewed_at": 1798373554.9198
     },
     "f0b7f2a33f09f336fa3e64b5": {
       "kind": "segment_rejection",
@@ -14613,8 +14613,8 @@
       "source_url": "https://archive.org/details/40844c-chuck-yeager-sound-barrier-flight-vwr",
       "person": "Chuck Yeager",
       "start": 5.0,
-      "reason": "The sampled frames consist of distributor title cards, stock footage text overlays, and a nearly black frame, failing to show Chuck Yeager or usable historical footage of the subject.",
-      "reviewed_at": 1795705004.7210982
+      "reason": "The sampled frames consist entirely of stock footage title cards, licensing text, and a generic rocket launch that does not clearly depict Chuck Yeager or the Bell X-1 flight, featuring heavy watermarks and poor historical utility for a biography short.",
+      "reviewed_at": 1798372426.5960696
     },
     "1c89af3d12112935cc48fa80": {
       "kind": "segment_rejection",
@@ -14622,8 +14622,8 @@
       "source_url": "https://archive.org/details/40844c-chuck-yeager-sound-barrier-flight-vwr",
       "person": "Chuck Yeager",
       "start": 66.9,
-      "reason": "The sampled frames consist entirely of blank dark screens and distributor copyright title cards with no usable historical footage or subject visibility.",
-      "reviewed_at": 1795705038.9718826
+      "reason": "The sampled frames show only blank/dark leader and commercial stock footage copyright title cards from Periscope Film with prominent watermarks and text, rather than actual archival footage of Chuck Yeager or the Bell X-1.",
+      "reviewed_at": 1798372432.765647
     },
     "6564490bb68e93367464cf45": {
       "kind": "segment_rejection",
@@ -14631,8 +14631,8 @@
       "source_url": "https://archive.org/details/the-right-stuff-credents-justitiam-amv",
       "person": "Chuck Yeager",
       "start": 117.0,
-      "reason": "The footage consists of dramatized/archival clips from the film 'The Right Stuff' depicting cockpit gauges and an actor portraying a pilot in flight gear, representing Chuck Yeager's historical flight. Since the real Chuck Yeager is not visibly identifiable in the frames, person_visible is false, but the footage serves as usable historical context and biographical illustration.",
-      "reviewed_at": 1795705050.1624954
+      "reason": "The footage is from a dramatized film ('The Right Stuff') rather than genuine historical footage of Chuck Yeager, and consists of dramatized re-enactments and scenes from the movie rather than actual archival documentary footage.",
+      "reviewed_at": 1798372449.1856687
     },
     "761f51989736137f1fa592b5": {
       "kind": "segment_rejection",
@@ -14640,8 +14640,8 @@
       "source_url": "https://archive.org/details/the-right-stuff-credents-justitiam-amv",
       "person": "Chuck Yeager",
       "start": 165.0,
-      "reason": "The clip consists of fictional film dramatization (from The Right Stuff) rather than actual historical footage of Chuck Yeager, making it unusable for a biographical short.",
-      "reviewed_at": 1795705058.4637632
+      "reason": "The footage is a dramatization/clip from a feature film ('The Right Stuff') rather than genuine historical archival footage of Chuck Yeager, and features an actor wearing a flight helmet and oxygen mask rather than the real subject.",
+      "reviewed_at": 1798372467.9022217
     },
     "a403a5ec54f9946159d2cb54": {
       "kind": "segment_rejection",
@@ -14820,8 +14820,8 @@
       "source_url": "https://archive.org/details/61824LandscapesOfSilence8mmMos",
       "person": "Jacques Cousteau",
       "start": 5.0,
-      "reason": "The sampled frames consist entirely of title cards ('Film-Office' and 'Paysages du Silence') without showing Jacques Cousteau or any actual filmed historical action/context, making it unsuitable as direct video footage.",
-      "reviewed_at": 1795705508.309399
+      "reason": "The sampled frames consist entirely of title cards and opening credits (Film-Office and 'Paysages du Silence' by Jacques-Yves Cousteau) with no actual filmed footage of the subject or historical context.",
+      "reviewed_at": 1798372928.5376391
     },
     "d66bd2d387104d0bc31064ee": {
       "kind": "segment_rejection",
@@ -14829,8 +14829,8 @@
       "source_url": "https://archive.org/details/Jacques_Cousteau-The_Undersea_World-Octopus_Octopus",
       "person": "Jacques Cousteau",
       "start": 5.0,
-      "reason": "The footage shows archival underwater documentary footage featuring a diver and an octopus from Jacques Cousteau's production, but the specific identity of Jacques Cousteau is not clearly discernible from the masked diver in the frames.",
-      "reviewed_at": 1795705521.1039042
+      "reason": "The footage shows archival underwater documentary footage of a diver interacting with an octopus from Jacques Cousteau's series, but the specific person visible is a scuba diver in a wetsuit and mask whose facial features are not clearly identifiable as Jacques Cousteau. It provides good historical biographical illustration for his underwater documentaries.",
+      "reviewed_at": 1798372978.6597176
     },
     "9c9eb65c531f147ac6e68b24": {
       "kind": "segment_rejection",
@@ -14856,8 +14856,8 @@
       "source_url": "https://archive.org/details/Jacques_Cousteau-The_Undersea_World-Octopus_Octopus",
       "person": "Jacques Cousteau",
       "start": 1759.34,
-      "reason": "The footage shows archival documentary material of a diver interacting with an octopus from 'The Undersea World of Jacques Cousteau', serving as excellent biographical illustration of his work, although Jacques Cousteau himself is not clearly identifiable in these specific frames.",
-      "reviewed_at": 1795705560.3352835
+      "reason": "The footage shows archival underwater documentary material featuring a diver and an octopus from 'The Undersea World of Jacques Cousteau', serving as valid biographical illustration of his work, although Jacques Cousteau himself is not clearly identifiable in the frames.",
+      "reviewed_at": 1798372987.4025278
     },
     "d03c949c4cedb7999dd1b00a": {
       "kind": "segment_rejection",
@@ -14883,8 +14883,8 @@
       "source_url": "https://archive.org/details/whales_201705",
       "person": "Jacques Cousteau",
       "start": 5.0,
-      "reason": "The footage shows authentic underwater expedition scenes from Jacques Cousteau's documentary series (The Undersea World of Jacques Cousteau), featuring underwater equipment and marine life, serving as valid biographical illustration of his work.",
-      "reviewed_at": 1795705599.9971035
+      "reason": "The footage shows authentic archival underwater scenes from Jacques Cousteau's documentaries (The Undersea World of Jacques Cousteau), which serves as excellent biographical illustration of his work and expeditions, even though Cousteau himself is not clearly visible in the sampled frames.",
+      "reviewed_at": 1798373036.7595048
     },
     "6e4f8f8a0ca115e8d8d34567": {
       "kind": "segment_rejection",
@@ -14892,8 +14892,8 @@
       "source_url": "https://archive.org/details/whales_201705",
       "person": "Jacques Cousteau",
       "start": 477.54,
-      "reason": "The footage shows authentic archival material from Jacques Cousteau's documentary work on the Calypso, illustrating his expeditions, but Cousteau himself is not clearly identifiable in the frames.",
-      "reviewed_at": 1795705616.2459269
+      "reason": "The footage shows archival scenes of divers and a ship at sea consistent with Jacques Cousteau's documentary work, but Cousteau himself is not clearly identifiable in the frames, making it suitable as biographical illustration rather than direct identity footage.",
+      "reviewed_at": 1798373046.0725548
     },
     "29bbdb0784d89123421d0efb": {
       "kind": "segment_rejection",
@@ -15135,8 +15135,8 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:En.Wikipedia-VideoWiki-Homi_J._Bhabha.webm",
       "person": "Homi J. Bhabha",
       "start": 143.71,
-      "reason": "The sampled frames consist of static photographs, collages of historical war imagery, and architectural stills, rather than actual moving archival footage depicting Homi J. Bhabha.",
-      "reviewed_at": 1795706174.7049885
+      "reason": "The frames show static archival montages and photographs followed by a static photograph of a building (Indian Institute of Science), with no moving video footage or clear depiction of Homi J. Bhabha.",
+      "reviewed_at": 1798374074.3190625
     },
     "afd3a65d6ba94607ce1c57f5": {
       "kind": "segment_rejection",
@@ -15144,8 +15144,8 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:En.Wikipedia-VideoWiki-Homi_J._Bhabha.webm",
       "person": "Homi J. Bhabha",
       "start": 203.16,
-      "reason": "The video segment consists entirely of static photographs and satellite imagery, lacking real moving footage or any appearance of Homi J. Bhabha.",
-      "reviewed_at": 1795706186.8239043
+      "reason": "The sampled frames consist entirely of static photographs and satellite imagery with a centered graphic overlay/slideshow format, which is explicitly rejected. The subject Homi J. Bhabha is never visible.",
+      "reviewed_at": 1798374079.8787754
     },
     "1030d820565e1b782329c666": {
       "kind": "segment_rejection",
@@ -15153,8 +15153,8 @@
       "source_url": "https://archive.org/details/dli.MoI.films.007991",
       "person": "Vikram Sarabhai",
       "start": 5.0,
-      "reason": "The sampled frames consist entirely of title cards and text intros ('films division presents' and biographical quotes), with no actual footage of Vikram Sarabhai or concrete historical context.",
-      "reviewed_at": 1795706211.7673833
+      "reason": "The sampled frames consist entirely of title cards and text overlays with no actual filmed footage or visible depiction of Vikram Sarabhai.",
+      "reviewed_at": 1798372744.6460528
     },
     "8c28b63370a2933f017635f2": {
       "kind": "segment_rejection",
@@ -15162,8 +15162,8 @@
       "source_url": "https://archive.org/details/dli.MoI.films.007991",
       "person": "Vikram Sarabhai",
       "start": 200.03,
-      "reason": "The footage is from a biographical documentary about Vikram Sarabhai, but the person seated at the table and the children approaching are actors in a dramatic recreation/illustration rather than documentary footage of Vikram Sarabhai himself. It serves as biographical illustration.",
-      "reviewed_at": 1795706221.3298159
+      "reason": "The footage shows archival biographical scenes related to Vikram Sarabhai's life and work, but the subject himself is not clearly identifiable in the frames, making it suitable for biographical illustration.",
+      "reviewed_at": 1798372763.4856243
     },
     "feb063661633f649167b28f0": {
       "kind": "segment_rejection",
@@ -15189,8 +15189,8 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:En.Wikipedia-VideoWiki-Vikram_Sarabhai.webm",
       "person": "Vikram Sarabhai",
       "start": 32.58,
-      "reason": "The video segment consists of unrelated software/data plot demonstrations and a static exterior photo of a building, with no actual footage or images of Vikram Sarabhai.",
-      "reviewed_at": 1795706260.6528952
+      "reason": "The video segment contains irrelevant math/data plots and a static image of a building exterior (Physical Research Laboratory), with no footage of Vikram Sarabhai himself or direct historical depiction of his life events.",
+      "reviewed_at": 1798372774.4835992
     },
     "20c6ac751f36063a05ae651b": {
       "kind": "segment_rejection",
@@ -15198,8 +15198,8 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:En.Wikipedia-VideoWiki-Vikram_Sarabhai.webm",
       "person": "Vikram Sarabhai",
       "start": 46.37,
-      "reason": "The footage shows static exterior shots of a research laboratory building associated with Vikram Sarabhai, followed by dark/blurry motion footage, serving as biographical illustration of his scientific setting without depicting the person directly.",
-      "reviewed_at": 1795706268.0978398
+      "reason": "The sampled frames consist entirely of static photos of a building and abstract, low-quality footage that does not clearly depict Vikram Sarabhai or provide meaningful historical context for a biography.",
+      "reviewed_at": 1798372779.3705626
     },
     "153a06ade95ef359eb200e9f": {
       "kind": "segment_rejection",
@@ -15207,8 +15207,8 @@
       "source_url": "https://archive.org/details/milkha-singh-lifes-distraction-to-ultimate-success",
       "person": "Milkha Singh",
       "start": 32.3,
-      "reason": "The frames depict a dramatization or fictionalized biopic scene (an actor portraying Milkha Singh) rather than genuine archival footage of the real Milkha Singh, and the sequence includes black and blank frames.",
-      "reviewed_at": 1795706337.2672164
+      "reason": "The sampled frames show dramatized or low-quality fictional depiction (likely from a biopic film rather than archival footage of Milkha Singh), and subsequent frames are dark, blurry, or blank, making it unusable for a biographical Short.",
+      "reviewed_at": 1798373778.0200093
     },
     "bad263345c11caa6abcf9b04": {
       "kind": "segment_rejection",
@@ -15225,8 +15225,8 @@
       "source_url": "https://archive.org/details/dli.MoI.films.136",
       "person": "Milkha Singh",
       "start": 5.0,
-      "reason": "The sampled frames only show title cards and the Films Division logo, lacking any actual filmed footage of Milkha Singh or usable historical context.",
-      "reviewed_at": 1795706356.0072832
+      "reason": "The sampled frames consist entirely of title cards and opening credits (Films Division logo and title text in Hindi), which do not show Milkha Singh or provide usable historical context.",
+      "reviewed_at": 1798373880.1132066
     },
     "92cc9edabbd6c66eb703a2bd": {
       "kind": "segment_rejection",
@@ -15234,8 +15234,8 @@
       "source_url": "https://archive.org/details/dli.MoI.films.136",
       "person": "Milkha Singh",
       "start": 132.09,
-      "reason": "The footage shows archival scenes of rural life in Punjab, India, which serves as biographical illustration for Milkha Singh's background, although Milkha Singh himself is not clearly identifiable in the sampled frames.",
-      "reviewed_at": 1795706376.9737668
+      "reason": "The footage shows archival scenes of rural life and villagers interacting, but Milkha Singh is not clearly identifiable in the frames, and the context provided does not sufficiently establish his presence in this specific sequence.",
+      "reviewed_at": 1798373898.2145972
     },
     "9f125e99ef75b934a8f55f17": {
       "kind": "segment_rejection",
@@ -19265,6 +19265,393 @@
       "start": 1187.37,
       "reason": "The video shows extremely dark and obscure footage from a classic film where the subject, Dev Anand, is not clearly identifiable in any of the sampled frames due to poor lighting and silhouette effect.",
       "reviewed_at": 1798285241.9262347
+    },
+    "cbdb3ae7e1f24e62ec3b3752": {
+      "kind": "segment_rejection",
+      "source_id": "commons:82908552",
+      "source_url": "https://commons.wikimedia.org/wiki/File:En.Video-C._V._Raman.webm",
+      "person": "C. V. Raman",
+      "start": 84.54,
+      "reason": "The video shows physics lab equipment demonstrating light scattering (relevant to Raman scattering) and shots of a building, but C. V. Raman himself is never visible in any of the frames.",
+      "reviewed_at": 1798372491.0750847
+    },
+    "b6f3d78e855ccd44717ac969": {
+      "kind": "segment_rejection",
+      "source_id": "commons:82908552",
+      "source_url": "https://commons.wikimedia.org/wiki/File:En.Video-C._V._Raman.webm",
+      "person": "C. V. Raman",
+      "start": 111.05,
+      "reason": "The video shows architectural and scientific diagrams illustrating the context of C. V. Raman's life and work, but the subject himself is not visible in any frame.",
+      "reviewed_at": 1798372496.4637902
+    },
+    "8932c0888da913b912a698a3": {
+      "kind": "segment_rejection",
+      "source_id": "archive:dli.MoI.CVRamanEng",
+      "source_url": "https://archive.org/details/dli.MoI.CVRamanEng",
+      "person": "C. V. Raman",
+      "start": 641.92,
+      "reason": "The footage shows archival display of medals and awards received by C.V. Raman, serving as valid biographical illustration of his accolades, though the subject himself is not visible.",
+      "reviewed_at": 1798372520.823401
+    },
+    "4533caeb97da08ee6bd3a99d": {
+      "kind": "segment_rejection",
+      "source_id": "archive:dli.MoI.CVRamanEng",
+      "source_url": "https://archive.org/details/dli.MoI.CVRamanEng",
+      "person": "C. V. Raman",
+      "start": 880.77,
+      "reason": "The footage shows mineral samples under ultraviolet lighting, illustrating C.V. Raman's scientific research into light scattering and crystals, though C.V. Raman himself is not visible.",
+      "reviewed_at": 1798372542.894095
+    },
+    "119d101ba7c99505abcdc8fd": {
+      "kind": "segment_rejection",
+      "source_id": "archive:dli.MoI.CVRamanEng",
+      "source_url": "https://archive.org/details/dli.MoI.CVRamanEng",
+      "person": "C. V. Raman",
+      "start": 1040.0,
+      "reason": "The sampled frames consist entirely of ending credits and title cards with text, showing no actual filmed footage or moving images of the subject C. V. Raman.",
+      "reviewed_at": 1798372562.7432745
+    },
+    "b04620056d7a6bfc127a6d30": {
+      "kind": "segment_rejection",
+      "source_id": "archive:full-size-render_20220702_1843",
+      "source_url": "https://archive.org/details/full-size-render_20220702_1843",
+      "person": "Sir Donald Bradman",
+      "start": 41.66,
+      "reason": "The frames show a static illustration/drawing with title text and credits, ending in a blank black frame, with no actual filmed footage of Sir Donald Bradman.",
+      "reviewed_at": 1798372596.5412333
+    },
+    "72d5e21ea3cb3eb94c305635": {
+      "kind": "segment_rejection",
+      "source_id": "archive:full-size-render_20220702_1843",
+      "source_url": "https://archive.org/details/full-size-render_20220702_1843",
+      "person": "Sir Donald Bradman",
+      "start": 59.99,
+      "reason": "The video segment consists entirely of copyright title cards and BBC logo screens with copyright warnings, containing no actual footage or depiction of Sir Donald Bradman.",
+      "reviewed_at": 1798372603.0081131
+    },
+    "8bbb334ad6064daca60a5664": {
+      "kind": "segment_rejection",
+      "source_id": "archive:vid-20220406-172754",
+      "source_url": "https://archive.org/details/vid-20220406-172754",
+      "person": "Sir Donald Bradman",
+      "start": 5.0,
+      "reason": "blank/near-blank frames",
+      "reviewed_at": 1798372673.7126234
+    },
+    "dcc437fca95b586b0aff8161": {
+      "kind": "segment_rejection",
+      "source_id": "archive:vid-20220406-172754",
+      "source_url": "https://archive.org/details/vid-20220406-172754",
+      "person": "Sir Donald Bradman",
+      "start": 401.98,
+      "reason": "The sampled frames feature a historical document and an interview with Bert Oldfield, but Sir Donald Bradman is not clearly visible in any of the frames.",
+      "reviewed_at": 1798372697.3547578
+    },
+    "575633c049b0002dec4766cb": {
+      "kind": "segment_rejection",
+      "source_id": "archive:vid-20220406-172754",
+      "source_url": "https://archive.org/details/vid-20220406-172754",
+      "person": "Sir Donald Bradman",
+      "start": 798.97,
+      "reason": "The archival footage shows generic black-and-white cricket players on a field, but the video quality is extremely low and blurry, making it impossible to clearly identify Sir Donald Bradman.",
+      "reviewed_at": 1798372722.3298297
+    },
+    "3520cc46dedb39df902806a8": {
+      "kind": "segment_rejection",
+      "source_id": "archive:61824LandscapesOfSilence8mmMos",
+      "source_url": "https://archive.org/details/61824LandscapesOfSilence8mmMos",
+      "person": "Jacques Cousteau",
+      "start": 54.51,
+      "reason": "The archival footage shows divers preparing and walking into the water with early aqua-lung equipment during the filming of Jacques Cousteau's 1947 documentary 'Silent Landscapes'. While Cousteau is not clearly identifiable in the low-resolution frames, the footage directly illustrates his pioneering underwater work and early films.",
+      "reviewed_at": 1798372923.7991972
+    },
+    "8887be5e4b3de2696938dc0c": {
+      "kind": "segment_rejection",
+      "source_id": "archive:16834nasaoceansearchvwr",
+      "source_url": "https://archive.org/details/16834nasaoceansearchvwr",
+      "person": "Jacques Cousteau",
+      "start": 5.0,
+      "reason": "The sampled frames show archival footage of a NASA rocket launch and astronauts, but Jacques Cousteau is not visible in any of the frames, making this segment unusable for his biography.",
+      "reviewed_at": 1798373003.710836
+    },
+    "fd9763c524a9cf2987f24807": {
+      "kind": "segment_rejection",
+      "source_id": "archive:16834nasaoceansearchvwr",
+      "source_url": "https://archive.org/details/16834nasaoceansearchvwr",
+      "person": "Jacques Cousteau",
+      "start": 26.18,
+      "reason": "The frames show title cards and initial footage of a ship (the Calypso) related to Jacques Cousteau's deep-sea research, but Cousteau himself is not visible in these specific frames, making it usable as biographical illustration rather than direct event footage featuring him.",
+      "reviewed_at": 1798373010.4154348
+    },
+    "1f02897338f247da5934fb7f": {
+      "kind": "segment_rejection",
+      "source_id": "archive:mctvafmd-Jacques_Cousteau_portrayed_by_Doug_Mishler",
+      "source_url": "https://archive.org/details/mctvafmd-Jacques_Cousteau_portrayed_by_Doug_Mishler",
+      "person": "Jacques Cousteau",
+      "start": 5.0,
+      "reason": "The video segment consists solely of static title cards and cartoon graphics introducing a performance by Doug Mishler portraying Jacques Cousteau. It contains no actual filmed footage or historical context of the real Jacques Cousteau.",
+      "reviewed_at": 1798373073.2807221
+    },
+    "86ea6c9f1227ac7891ccdb8f": {
+      "kind": "segment_rejection",
+      "source_id": "archive:mctvafmd-Jacques_Cousteau_portrayed_by_Doug_Mishler",
+      "source_url": "https://archive.org/details/mctvafmd-Jacques_Cousteau_portrayed_by_Doug_Mishler",
+      "person": "Jacques Cousteau",
+      "start": 259.3,
+      "reason": "The footage features a historical reenactor/scholar portraying Jacques Cousteau, not the actual Jacques Cousteau. Per instructions, lookalikes and portrayals are rejected.",
+      "reviewed_at": 1798373078.4714258
+    },
+    "709956cbfef37127224807e2": {
+      "kind": "segment_rejection",
+      "source_id": "archive:the-three-worlds-jacques-cousteau",
+      "source_url": "https://archive.org/details/the-three-worlds-jacques-cousteau",
+      "person": "Jacques Cousteau",
+      "start": 1785.31,
+      "reason": "The footage shows archival nature documentary footage of penguins and skuas in Antarctica from Jacques Cousteau's films, serving as valid biographical illustration of his work, though Cousteau himself is not visible in these frames.",
+      "reviewed_at": 1798373216.055177
+    },
+    "038e0b4d815a56661b012bda": {
+      "kind": "segment_rejection",
+      "source_id": "archive:the-three-worlds-jacques-cousteau",
+      "source_url": "https://archive.org/details/the-three-worlds-jacques-cousteau",
+      "person": "Jacques Cousteau",
+      "start": 2230.38,
+      "reason": "The archival footage shows expedition members in red gear on a ship in a cold environment, fitting the context of Jacques Cousteau's documentaries, but Cousteau himself is not clearly identifiable in the sampled frames.",
+      "reviewed_at": 1798373249.9825754
+    },
+    "1a95aa9ffe6b9ba74c46a685": {
+      "kind": "segment_rejection",
+      "source_id": "archive:brc13pa-BRC_News_13_-_Jim_Thorpe_School_District_Addresses_Racism_Concerns",
+      "source_url": "https://archive.org/details/brc13pa-BRC_News_13_-_Jim_Thorpe_School_District_Addresses_Racism_Concerns",
+      "person": "Jim Thorpe",
+      "start": 5.0,
+      "reason": "The footage shows modern local news coverage regarding a school district controversy in 2026, which is unrelated to the historical biography of Jim Thorpe.",
+      "reviewed_at": 1798373332.8760908
+    },
+    "6b915448d7681ed60f0e3d0b": {
+      "kind": "segment_rejection",
+      "source_id": "archive:brc13pa-BRC_News_13_-_Jim_Thorpe_School_District_Addresses_Racism_Concerns",
+      "source_url": "https://archive.org/details/brc13pa-BRC_News_13_-_Jim_Thorpe_School_District_Addresses_Racism_Concerns",
+      "person": "Jim Thorpe",
+      "start": 18.07,
+      "reason": "The footage shows a modern news broadcast segment discussing a school district addressing racism concerns, with no archival footage or visual representation of Jim Thorpe himself.",
+      "reviewed_at": 1798373340.6411083
+    },
+    "213abeb853ddf97173032270": {
+      "kind": "segment_rejection",
+      "source_id": "archive:sports-century-jim-thorpe",
+      "source_url": "https://archive.org/details/sports-century-jim-thorpe",
+      "person": "Jim Thorpe",
+      "start": 5.0,
+      "reason": "The segment consists entirely of channel branding, title cards, and graphic animations (ESPN Classic logo), with no footage of Jim Thorpe or relevant historical context.",
+      "reviewed_at": 1798373347.4038687
+    },
+    "34b254f913ddab9874bdb9bd": {
+      "kind": "segment_rejection",
+      "source_id": "archive:sports-century-jim-thorpe",
+      "source_url": "https://archive.org/details/sports-century-jim-thorpe",
+      "person": "Jim Thorpe",
+      "start": 259.25,
+      "reason": "The footage shows a dramatized or archival recreation of a figure walking down railroad tracks, which serves as biographical illustration for Jim Thorpe's early life, but Jim Thorpe's face is not clearly identifiable.",
+      "reviewed_at": 1798373353.7546718
+    },
+    "a10444c83f4ca0ddf5b8d4fc": {
+      "kind": "segment_rejection",
+      "source_id": "archive:colbca-Native_American_Heritage_Month_Spotlight_-_Jim_Thorpe",
+      "source_url": "https://archive.org/details/colbca-Native_American_Heritage_Month_Spotlight_-_Jim_Thorpe",
+      "person": "Jim Thorpe",
+      "start": 2.31,
+      "reason": "The video segment consists entirely of title cards, graphic motion templates, and static photographs with text boxes, lacking genuine archival moving footage or usable video content.",
+      "reviewed_at": 1798373360.6266053
+    },
+    "e23bf780d5d06d193eb490ea": {
+      "kind": "segment_rejection",
+      "source_id": "archive:brc13pa-BRC_News_13_-_Toddler_of_the_Year_in_Jim_Thorpe",
+      "source_url": "https://archive.org/details/brc13pa-BRC_News_13_-_Toddler_of_the_Year_in_Jim_Thorpe",
+      "person": "Jim Thorpe",
+      "start": 5.0,
+      "reason": "The video footage is about a modern local news report regarding a toddler contest in the town of Jim Thorpe, Pennsylvania, and has no connection to the historical athlete Jim Thorpe.",
+      "reviewed_at": 1798373367.7731144
+    },
+    "5c30296e51567c41211cabb5": {
+      "kind": "segment_rejection",
+      "source_id": "archive:brc13pa-BRC_News_13_-_Toddler_of_the_Year_in_Jim_Thorpe",
+      "source_url": "https://archive.org/details/brc13pa-BRC_News_13_-_Toddler_of_the_Year_in_Jim_Thorpe",
+      "person": "Jim Thorpe",
+      "start": 14.27,
+      "reason": "The video footage is from a contemporary local news report about a toddler living in the town of Jim Thorpe, Pennsylvania, and has no connection to the historical athlete Jim Thorpe.",
+      "reviewed_at": 1798373379.9412804
+    },
+    "971e79f04209da8960dfca74": {
+      "kind": "segment_rejection",
+      "source_id": "archive:brc13pa-BRC_News_13_-_Jim_Thorpe_Fishing_Derby",
+      "source_url": "https://archive.org/details/brc13pa-BRC_News_13_-_Jim_Thorpe_Fishing_Derby",
+      "person": "Jim Thorpe",
+      "start": 3.19,
+      "reason": "The video shows modern local news coverage about a fishing derby in Carbon County, Pennsylvania, unrelated to Jim Thorpe's historical life.",
+      "reviewed_at": 1798373394.4443998
+    },
+    "9bab6134909c1939dce4d300": {
+      "kind": "segment_rejection",
+      "source_id": "archive:brc13pa-BRC_News_13_-_Jim_Thorpe_Fishing_Derby",
+      "source_url": "https://archive.org/details/brc13pa-BRC_News_13_-_Jim_Thorpe_Fishing_Derby",
+      "person": "Jim Thorpe",
+      "start": 12.43,
+      "reason": "The footage is from a modern community news report about a local fishing derby in the town of Jim Thorpe, Pennsylvania, and has no relation to the historical athlete Jim Thorpe.",
+      "reviewed_at": 1798373406.030242
+    },
+    "e432747c90dcd15893fb9687": {
+      "kind": "segment_rejection",
+      "source_id": "archive:brc13pa-BRC_News_13_-_Jim_Thorpe_139th_Birthday_Celebration",
+      "source_url": "https://archive.org/details/brc13pa-BRC_News_13_-_Jim_Thorpe_139th_Birthday_Celebration",
+      "person": "Jim Thorpe",
+      "start": 4.73,
+      "reason": "The segment features news broadcast footage related to a town's celebration of Jim Thorpe's birthday, including B-roll of a memorial site, but the subject himself is only shown as a graphic or statue rather than archival footage of him alive. Suitable as biographical illustration for his legacy and memorials.",
+      "reviewed_at": 1798373411.2463357
+    },
+    "a469add3195b27c0eea9ae77": {
+      "kind": "segment_rejection",
+      "source_id": "archive:brc13pa-BRC_News_13_-_Jim_Thorpe_139th_Birthday_Celebration",
+      "source_url": "https://archive.org/details/brc13pa-BRC_News_13_-_Jim_Thorpe_139th_Birthday_Celebration",
+      "person": "Jim Thorpe",
+      "start": 15.11,
+      "reason": "The footage shows modern BRC News 13 coverage of a 139th birthday celebration in the town of Jim Thorpe in 2026. Since Jim Thorpe died in 1953, he cannot appear in this contemporary news segment, making the footage completely irrelevant as historical identity or direct event footage of Jim Thorpe himself.",
+      "reviewed_at": 1798373416.5983045
+    },
+    "b83299a529a04524e674742c": {
+      "kind": "segment_rejection",
+      "source_id": "archive:amelia.-earhart.-docu.-final",
+      "source_url": "https://archive.org/details/amelia.-earhart.-docu.-final",
+      "person": "Amelia Earhart",
+      "start": 112.18,
+      "reason": "The video segment shows a modern student being interviewed for a documentary about Amelia Earhart, but it does not depict Amelia Earhart herself, nor does it provide usable historical context related to her life or disappearance.",
+      "reviewed_at": 1798373975.4355564
+    },
+    "0aa0ebcf1d4ca54c404ab163": {
+      "kind": "segment_rejection",
+      "source_id": "archive:amelia.-earhart.-docu.-final",
+      "source_url": "https://archive.org/details/amelia.-earhart.-docu.-final",
+      "person": "Amelia Earhart",
+      "start": 138.97,
+      "reason": "The video shows a modern-day student/creator being interviewed rather than archival footage of Amelia Earhart, making it unusable for the biography short.",
+      "reviewed_at": 1798373989.6966953
+    },
+    "af021f0df19c58d5b8f567ad": {
+      "kind": "segment_rejection",
+      "source_id": "archive:44754ManAgainstMountEverest",
+      "source_url": "https://archive.org/details/44754ManAgainstMountEverest",
+      "person": "Tenzing Norgay",
+      "start": 126.07,
+      "reason": "The video segment is genuine archival footage from the 1952 Swiss Mount Everest expedition, which is part of the historical context of Tenzing Norgay's career and his preparation for the 1953 summit. Although Tenzing Norgay is not clearly visible in the sampled frames (showing other expedition members and camp activities), the footage provides valid biographical context depicting the expedition he participated in.",
+      "reviewed_at": 1798374461.9727478
+    },
+    "12335b0514f054056ce3b8bb": {
+      "kind": "segment_rejection",
+      "source_id": "archive:pgcpsmd-PGCPS_UPDATE_-_Robert_Goddard_French_Immersion_IB_Diplomas_BOE_Awards",
+      "source_url": "https://archive.org/details/pgcpsmd-PGCPS_UPDATE_-_Robert_Goddard_French_Immersion_IB_Diplomas_BOE_Awards",
+      "person": "Robert Goddard",
+      "start": 298.46,
+      "reason": "The video segment shows a modern educational access recording featuring a student named Sharita Ray speaking at a podium. It does not contain footage of Robert Goddard, the subject of the biography.",
+      "reviewed_at": 1798374773.338973
+    },
+    "8ba045a7751307c3b4a8a0dd": {
+      "kind": "segment_rejection",
+      "source_id": "archive:pgcpsmd-PGCPS_UPDATE_-_Robert_Goddard_French_Immersion_IB_Diplomas_BOE_Awards",
+      "source_url": "https://archive.org/details/pgcpsmd-PGCPS_UPDATE_-_Robert_Goddard_French_Immersion_IB_Diplomas_BOE_Awards",
+      "person": "Robert Goddard",
+      "start": 424.22,
+      "reason": "The footage shows an unidentified speaker at a modern podium, which has no connection to the historical figure Robert Goddard (who lived from 1882 to 1945).",
+      "reviewed_at": 1798374781.1867554
+    },
+    "a90d3f4a38669d0a1920f5a0": {
+      "kind": "segment_rejection",
+      "source_id": "archive:pgcpsmd-2023-24_Science_Bowl_Middle_School_Championship_MS_Greenbelt_v_Robert_Goddard",
+      "source_url": "https://archive.org/details/pgcpsmd-2023-24_Science_Bowl_Middle_School_Championship_MS_Greenbelt_v_Robert_Goddard",
+      "person": "Robert Goddard",
+      "start": 742.68,
+      "reason": "The video shows a modern middle school quiz bowl competition (\"MS Greenbelt v Robert Goddard\"), which features students and a host, but does not depict the historical figure Robert Goddard.",
+      "reviewed_at": 1798374795.2018547
+    },
+    "8b7b72f19442553ad3df17f9": {
+      "kind": "segment_rejection",
+      "source_id": "archive:pgcpsmd-2023-24_Science_Bowl_Middle_School_Championship_MS_Greenbelt_v_Robert_Goddard",
+      "source_url": "https://archive.org/details/pgcpsmd-2023-24_Science_Bowl_Middle_School_Championship_MS_Greenbelt_v_Robert_Goddard",
+      "person": "Robert Goddard",
+      "start": 1058.83,
+      "reason": "The video shows a modern academic quiz bowl competition and a quiz show host, not archival or biographical footage of the historical scientist Robert Goddard.",
+      "reviewed_at": 1798374802.7643902
+    },
+    "870299aed6d6af9239498f4a": {
+      "kind": "segment_rejection",
+      "source_id": "archive:pgcpsmd-10-11_Science_Bowl_Robert_Goddard_v_Thomas_Pullen",
+      "source_url": "https://archive.org/details/pgcpsmd-10-11_Science_Bowl_Robert_Goddard_v_Thomas_Pullen",
+      "person": "Robert Goddard",
+      "start": 756.64,
+      "reason": "The video shows modern educational footage from a science bowl competition (named after Robert Goddard, but depicting contemporary students and participants), not archival or historical footage of Robert Goddard himself.",
+      "reviewed_at": 1798374812.4667287
+    },
+    "fb32ba73cc4c70ec96be1066": {
+      "kind": "segment_rejection",
+      "source_id": "archive:pgcpsmd-10-11_Science_Bowl_Robert_Goddard_v_Thomas_Pullen",
+      "source_url": "https://archive.org/details/pgcpsmd-10-11_Science_Bowl_Robert_Goddard_v_Thomas_Pullen",
+      "person": "Robert Goddard",
+      "start": 1078.78,
+      "reason": "The video shows a modern academic quiz bowl competition from 2010 unrelated to Robert Goddard's life or history.",
+      "reviewed_at": 1798374817.3150778
+    },
+    "c75edb9104c932c5755c1a74": {
+      "kind": "segment_rejection",
+      "source_id": "archive:pgcpsmd-2022_23_SB_Middle_School_Edition_Finals_Kenmoor_v_Robert_Goddard",
+      "source_url": "https://archive.org/details/pgcpsmd-2022_23_SB_Middle_School_Edition_Finals_Kenmoor_v_Robert_Goddard",
+      "person": "Robert Goddard",
+      "start": 765.48,
+      "reason": "The video footage is from a modern middle school academic competition (Science Bowl) and features students and a quiz show host, but does not depict the historical figure Robert Goddard, only sharing a school/team name.",
+      "reviewed_at": 1798374825.6544986
+    },
+    "8550a1502bdabf631b556af6": {
+      "kind": "segment_rejection",
+      "source_id": "archive:pgcpsmd-2022_23_SB_Middle_School_Edition_Finals_Kenmoor_v_Robert_Goddard",
+      "source_url": "https://archive.org/details/pgcpsmd-2022_23_SB_Middle_School_Edition_Finals_Kenmoor_v_Robert_Goddard",
+      "person": "Robert Goddard",
+      "start": 1091.4,
+      "reason": "The video footage shows a middle school academic quiz bowl competition featuring students and a host named Robert Goddard (representing Robert Goddard Middle School), not the historical scientist Robert Goddard. Therefore, the footage is irrelevant to the biography of the scientist.",
+      "reviewed_at": 1798374833.0333905
+    },
+    "f3541f43da23c6bdebec844b": {
+      "kind": "segment_rejection",
+      "source_id": "archive:pgcpsmd-2022_23_Science_Bowl_Middle_School_Edition_Robert_Goddard_v_Walker_Mill",
+      "source_url": "https://archive.org/details/pgcpsmd-2022_23_Science_Bowl_Middle_School_Edition_Robert_Goddard_v_Walker_Mill",
+      "person": "Robert Goddard",
+      "start": 822.64,
+      "reason": "The video shows middle school students participating in a Science Bowl competition named after Robert Goddard, but the historical subject Robert Goddard (the rocket scientist) is not present or depicted in the footage.",
+      "reviewed_at": 1798374849.1391263
+    },
+    "21c3f544583cc2925615d0cc": {
+      "kind": "segment_rejection",
+      "source_id": "archive:pgcpsmd-2022_23_Science_Bowl_Middle_School_Edition_Robert_Goddard_v_Walker_Mill",
+      "source_url": "https://archive.org/details/pgcpsmd-2022_23_Science_Bowl_Middle_School_Edition_Robert_Goddard_v_Walker_Mill",
+      "person": "Robert Goddard",
+      "start": 1173.05,
+      "reason": "The video shows a modern middle school science bowl competition named after Robert Goddard, but the historical subject Robert Goddard is not visible and the footage is not usable historical context for a biography.",
+      "reviewed_at": 1798374856.0727649
+    },
+    "441390ccaa201aa06eac6f5b": {
+      "kind": "segment_rejection",
+      "source_id": "archive:pgcpsmd-2022-23_Science_Bowl_Middle_School_Edition_Charles_Carroll_v_Robert_Goddard",
+      "source_url": "https://archive.org/details/pgcpsmd-2022-23_Science_Bowl_Middle_School_Edition_Charles_Carroll_v_Robert_Goddard",
+      "person": "Robert Goddard",
+      "start": 833.88,
+      "reason": "The video shows modern footage of a middle school student participating in a Science Bowl competition named after Robert Goddard, not Robert Goddard himself.",
+      "reviewed_at": 1798374869.1100266
+    },
+    "3c1d9bd1ab0d70e1ae73db39": {
+      "kind": "segment_rejection",
+      "source_id": "archive:pgcpsmd-2022-23_Science_Bowl_Middle_School_Edition_Charles_Carroll_v_Robert_Goddard",
+      "source_url": "https://archive.org/details/pgcpsmd-2022-23_Science_Bowl_Middle_School_Edition_Charles_Carroll_v_Robert_Goddard",
+      "person": "Robert Goddard",
+      "start": 1189.12,
+      "reason": "The video shows a modern middle school science bowl academic competition, not historical or biographical footage of Robert Goddard, despite a competing team being named after him.",
+      "reviewed_at": 1798374878.2783363
     }
   }
 }

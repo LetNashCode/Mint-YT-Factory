@@ -1,11 +1,5 @@
 [
   {
-    "workdir": "output/1793015189",
-    "video_id": "3-MOtjG9g70",
-    "topic": "Why do shoe laces knot",
-    "completed_at": 1793016668
-  },
-  {
     "workdir": "output/1793051548",
     "video_id": "omDs1XgCn7s",
     "topic": "Why do metal zippers feel cold",
@@ -598,5 +592,11 @@
     "video_id": "Dl6dw8hUX4Q",
     "topic": "Why do hair brushes collect fuzz",
     "completed_at": 1798346568
+  },
+  {
+    "workdir": "output/1798382909",
+    "video_id": "f7KdOQnVEq0",
+    "topic": "Why do denim jeans fade at knees",
+    "completed_at": 1798384233
   }
 ]

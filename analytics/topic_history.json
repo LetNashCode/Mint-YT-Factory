@@ -3480,30 +3480,6 @@
     "published_at": 1791413984
   },
   {
-    "topic": "Why do metal paperclips bend flat",
-    "normalized": "why do metal paperclips bend flat",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1798259350,
-    "recorded_at": 1798259350,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
-    "topic": "Why do garlic bulbs smell strong",
-    "normalized": "why do garlic bulbs smell strong",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1798295114,
-    "recorded_at": 1798295114,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
     "topic": "Why do cotton shirts shrink",
     "normalized": "why do cotton shirts shrink",
     "workflow": "publish",
@@ -3522,6 +3498,18 @@
     "status": "reserved",
     "reserved_at": 1798344540,
     "recorded_at": 1798344540,
+    "metadata": {
+      "source": "publish_topic_selector",
+      "attempt": 1
+    }
+  },
+  {
+    "topic": "Why do denim jeans fade at knees",
+    "normalized": "why do denim jeans fade at knees",
+    "workflow": "publish",
+    "status": "reserved",
+    "reserved_at": 1798382845,
+    "recorded_at": 1798382845,
     "metadata": {
       "source": "publish_topic_selector",
       "attempt": 1

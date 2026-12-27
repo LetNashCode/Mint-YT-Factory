@@ -127,18 +127,6 @@
     "source": "gemini_original"
   },
   {
-    "format": "rise_from_nothing",
-    "person": "K.D. Jadhav",
-    "premise": "Hailing from a village in Maharashtra, wrestler K.D. Jadhav crowd-funded his journey through a college principal who mortgaged his home, resulting in India's first individual Olympic medal.",
-    "hook": "His college principal mortgaged his own home so this wrestler could buy a ticket to the 1952 Olympics.",
-    "key_facts": [
-      "Principal Khardikar of Rajaram College mortgaged his house for 7,000 rupees to fund Jadhav's travel to Helsinki.",
-      "Competed in the bantamweight freestyle wrestling category at the 1952 Helsinki Games.",
-      "Secured the bronze medal, becoming independent India's first individual Olympic medalist."
-    ],
-    "source": "gemini_original"
-  },
-  {
     "format": "impossible_odds",
     "person": "Charles Lindbergh",
     "premise": "Navigating entirely without a radio, parachute, or forward windshield view to save weight, Charles Lindbergh flew solo across the Atlantic through fog and icing conditions.",
@@ -147,42 +135,6 @@
       "Departed Roosevelt Field, New York, on May 20, 1927, in the custom-built 'Spirit of St. Louis'.",
       "Stayed awake for over 33.5 continuous hours during the 3,600-mile nonstop solo flight.",
       "Landed safely at Le Bourget Field near Paris, winning the $25,000 Orteig Prize."
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "rise_from_nothing",
-    "person": "Louis Armstrong",
-    "premise": "Arrested as an impoverished child in New Orleans for firing a blank pistol on New Year's Eve, Louis Armstrong was sent to a reform home where he picked up a cornet for the first time.",
-    "hook": "A New Year's Eve prank sent an eleven-year-old boy to a reform home—and placed a brass horn in his hands.",
-    "key_facts": [
-      "Sent to the Colored Waifs' Home for Boys in New Orleans in 1912, where band director Peter Davis taught him the bugle and cornet.",
-      "Pioneered jazz solo improvisation with his Hot Five and Hot Seven recordings in the 1920s.",
-      "Toured internationally as an American cultural ambassador for over four decades."
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "one_decision",
-    "person": "Homi Bhabha",
-    "premise": "Stranded in India when World War II erupted in Europe, Cambridge-educated physicist Homi Bhabha abandoned an established career in Britain to build India's scientific infrastructure from scratch.",
-    "hook": "A holiday visit home in 1939 was interrupted by war, forcing an elite Cambridge physicist to make a fateful choice.",
-    "key_facts": [
-      "Conducted groundbreaking research on cosmic rays and electron-positron scattering (Bhabha scattering) in Cambridge.",
-      "Chose to stay in India in 1939 and convinced the Sir Dorabji Tata Trust to fund the Tata Institute of Fundamental Research (TIFR) in 1945.",
-      "Founded the Atomic Energy Establishment at Trombay (now BARC) to direct India's nuclear energy program."
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "one_decision",
-    "person": "Amelia Earhart",
-    "premise": "Tired of being labeled a mere passenger after her first Atlantic flight in 1928, Amelia Earhart decided to attempt a solo crossing under hazardous conditions to prove her piloting credentials.",
-    "hook": "She was celebrated across the world as a transatlantic hero in 1928, but called herself 'just baggage' until she flew it alone.",
-    "key_facts": [
-      "Flew as a passenger on the 1928 'Friendship' flight, becoming the first woman to cross the Atlantic by air.",
-      "Took off solo from Grace Harbor, Newfoundland, on May 20, 1932, flying a modified Lockheed Vega 5B.",
-      "Landed in a pasture near Derry, Northern Ireland, becoming the first woman to fly solo nonstop across the Atlantic Ocean."
     ],
     "source": "gemini_original"
   }

@@ -4965,8 +4965,8 @@
       "source_url": "https://archive.org/details/lAuHWL4U8jv7b6h7wprCTfYWIoCQnH",
       "person": "Amelia Earhart",
       "start": 443.55,
-      "reason": "The frames show a title card for Mussolini visiting Hitler in Germany, which has no connection to Amelia Earhart and consists entirely of text rather than actual filmed footage of the subject or relevant historical context.",
-      "reviewed_at": 1792140988.0546362
+      "reason": "The sampled frames consist entirely of a title card about Mussolini and Hitler in Germany, completely unrelated to Amelia Earhart.",
+      "reviewed_at": 1798392450.410052
     },
     "3da3c870ed08d1bbe34a3d7b": {
       "kind": "segment_rejection",
@@ -4983,8 +4983,8 @@
       "source_url": "https://archive.org/details/42424-europes-powder-keg-vwr",
       "person": "Amelia Earhart",
       "start": 443.55,
-      "reason": "The sampled frames consist entirely of a title card about Mussolini visiting Hitler, with no connection to Amelia Earhart or her life.",
-      "reviewed_at": 1792141032.9467638
+      "reason": "The sampled frames show a title card for Mussolini and Hitler, which has no connection to Amelia Earhart.",
+      "reviewed_at": 1798392463.6004705
     },
     "bba7c9016918f06c47114038": {
       "kind": "segment_rejection",
@@ -7553,8 +7553,8 @@
       "source_url": "https://archive.org/details/Jon_Batiste_explains_Louis_Armstrong",
       "person": "Louis Armstrong",
       "start": 412.33,
-      "reason": "The video features Jon Batiste and Walter Isaacson discussing music at the Aspen Ideas Festival, but Louis Armstrong is the subject of the biography. Louis Armstrong is not visible in any of the frames, making this footage unusable for depicting him directly.",
-      "reviewed_at": 1795791448.5200243
+      "reason": "The video segment features Jon Batiste and Walter Isaacson discussing music at the Aspen Ideas Festival, which has no direct visual or biographical connection to Louis Armstrong.",
+      "reviewed_at": 1798392181.6882713
     },
     "aafabada53894c0276b756f2": {
       "kind": "segment_rejection",
@@ -7562,8 +7562,8 @@
       "source_url": "https://archive.org/details/Jon_Batiste_explains_Louis_Armstrong",
       "person": "Louis Armstrong",
       "start": 586.9,
-      "reason": "The video features Jon Batiste and Walter Isaacson discussing music at the Aspen Ideas Festival in 2014. The subject of the biography is Louis Armstrong, who is not present in the footage; the speakers are discussing Armstrong and jazz history, but modern interview footage of contemporary figures discussing the subject does not provide valid archival identity or direct historical context footage for Louis Armstrong himself.",
-      "reviewed_at": 1795791454.143783
+      "reason": "The video features Jon Batiste and Walter Isaacson discussing music at the Aspen Ideas Festival. Louis Armstrong is neither visible in the sampled frames nor is this archival footage of him; it is a contemporary discussion panel.",
+      "reviewed_at": 1798392190.8591015
     },
     "f1ffa1cca6f54fe22ab51bbb": {
       "kind": "segment_rejection",
@@ -7571,8 +7571,8 @@
       "source_url": "https://archive.org/details/Louis_Armstrong_International_Airport_Expansion_Announcement",
       "person": "Louis Armstrong",
       "start": 951.46,
-      "reason": "The footage shows a press conference about the Louis Armstrong International Airport expansion featuring city officials like Cynthia Hedge-Morrell, but Louis Armstrong (who passed away in 1971) is not visible in the frames.",
-      "reviewed_at": 1795791485.3554978
+      "reason": "The video shows a press conference about the Louis Armstrong International Airport expansion featuring local government officials like Cynthia Hedge-Morrell. Louis Armstrong is not visible in any frame, and the footage has no direct biographical connection to his life.",
+      "reviewed_at": 1798392199.0515249
     },
     "0a90a23f3ad3a23ed838b4c8": {
       "kind": "segment_rejection",
@@ -7580,8 +7580,8 @@
       "source_url": "https://archive.org/details/Louis_Armstrong_International_Airport_Expansion_Announcement",
       "person": "Louis Armstrong",
       "start": 1357.08,
-      "reason": "The footage features an interview with Nolan Rollins, Chairman of the New Orleans Aviation Board, discussing the Louis Armstrong International Airport expansion in 2013. Louis Armstrong is not visible, and the video has no direct historical or biographical relevance to Louis Armstrong's life.",
-      "reviewed_at": 1795791491.0695467
+      "reason": "The video features a modern news interview about the Louis Armstrong International Airport expansion in 2013, featuring Nolan Rollins. It does not contain footage of the musician Louis Armstrong, making it unusable for a biography about him.",
+      "reviewed_at": 1798392208.1767416
     },
     "62e5ad6ddacffb3190841951": {
       "kind": "segment_rejection",
@@ -9696,8 +9696,8 @@
       "source_url": "https://archive.org/details/lAuHWL4U8jv7b6h7wprCTfYWIoCQnH",
       "person": "Amelia Earhart",
       "start": 399.69,
-      "reason": "The sampled frames show unrelated newsreel title cards and historical footage about Hugo Black and the US Supreme Court from 1937, with no connection to Amelia Earhart.",
-      "reviewed_at": 1793129324.7275367
+      "reason": "The sampled frames show unrelated archival newsreel footage covering world events and politics in 1937 (such as the Spanish Civil War and Supreme Court appointments), with no appearance of Amelia Earhart or any relevant connection to her biography.",
+      "reviewed_at": 1798392444.1080992
     },
     "621bbacb8eec7220fae1a24a": {
       "kind": "segment_rejection",
@@ -9714,8 +9714,8 @@
       "source_url": "https://archive.org/details/42424-europes-powder-keg-vwr",
       "person": "Amelia Earhart",
       "start": 399.69,
-      "reason": "The video segment shows unrelated historical newsreel content (Spanish Civil War, floods, and U.S. Supreme Court appointments) and contains no footage of Amelia Earhart or any material connection to her biography.",
-      "reviewed_at": 1793129334.802498
+      "reason": "The video segment shows unrelated newsreel footage about domestic politics and Supreme Court appointments (Hugo Black) from 1937, with no connection to Amelia Earhart.",
+      "reviewed_at": 1798392457.2255812
     },
     "894306b0ce700196631758fb": {
       "kind": "segment_rejection",
@@ -19652,6 +19652,114 @@
       "start": 1189.12,
       "reason": "The video shows a modern middle school science bowl academic competition, not historical or biographical footage of Robert Goddard, despite a competing team being named after him.",
       "reviewed_at": 1798374878.2783363
+    },
+    "9320b5289c8745fb2f24900c": {
+      "kind": "segment_rejection",
+      "source_id": "archive:amelia.-earhart.-docu.-final",
+      "source_url": "https://archive.org/details/amelia.-earhart.-docu.-final",
+      "person": "Amelia Earhart",
+      "start": 165.77,
+      "reason": "The footage shows a modern-day student/speaker in a studio setting, completely unrelated to Amelia Earhart, making it unusable for a biography about her.",
+      "reviewed_at": 1798392416.773914
+    },
+    "07e1be6b73313b4dfa41045c": {
+      "kind": "segment_rejection",
+      "source_id": "archive:amelia.-earhart.-docu.-final",
+      "source_url": "https://archive.org/details/amelia.-earhart.-docu.-final",
+      "person": "Amelia Earhart",
+      "start": 219.36,
+      "reason": "The video shows a modern youth podcast studio discussion with students, not Amelia Earhart or historical footage depicting her life or events.",
+      "reviewed_at": 1798392426.3544135
+    },
+    "f55adc779181296e434e7db9": {
+      "kind": "segment_rejection",
+      "source_id": "archive:aapb-cpb-aacip-15-sq8qb9vd2h",
+      "source_url": "https://archive.org/details/aapb-cpb-aacip-15-sq8qb9vd2h",
+      "person": "Homi Bhabha",
+      "start": 127.21,
+      "reason": "static frames/no detectable motion",
+      "reviewed_at": 1798392559.8667653
+    },
+    "0bb74800379070b025b49ae0": {
+      "kind": "segment_rejection",
+      "source_id": "archive:aapb-cpb-aacip-15-sq8qb9vd2h",
+      "source_url": "https://archive.org/details/aapb-cpb-aacip-15-sq8qb9vd2h",
+      "person": "Homi Bhabha",
+      "start": 249.42,
+      "reason": "static frames/no detectable motion",
+      "reviewed_at": 1798392563.6455874
+    },
+    "3236f90b138f1d1f693a29ca": {
+      "kind": "segment_rejection",
+      "source_id": "archive:aapb-cpb-aacip-15-sq8qb9vd2h",
+      "source_url": "https://archive.org/details/aapb-cpb-aacip-15-sq8qb9vd2h",
+      "person": "Homi Bhabha",
+      "start": 371.62,
+      "reason": "static frames/no detectable motion",
+      "reviewed_at": 1798392568.1448305
+    },
+    "b9458dadb6c6f761c3db83ef": {
+      "kind": "segment_rejection",
+      "source_id": "archive:aapb-cpb-aacip-15-sq8qb9vd2h",
+      "source_url": "https://archive.org/details/aapb-cpb-aacip-15-sq8qb9vd2h",
+      "person": "Homi Bhabha",
+      "start": 493.83,
+      "reason": "static frames/no detectable motion",
+      "reviewed_at": 1798392570.3353107
+    },
+    "1722f14ab7f62d274394437b": {
+      "kind": "segment_rejection",
+      "source_id": "archive:aapb-cpb-aacip-15-sq8qb9vd2h",
+      "source_url": "https://archive.org/details/aapb-cpb-aacip-15-sq8qb9vd2h",
+      "person": "Homi Bhabha",
+      "start": 616.04,
+      "reason": "static frames/no detectable motion",
+      "reviewed_at": 1798392574.633433
+    },
+    "954643fb09cd89ba3b7dffdb": {
+      "kind": "segment_rejection",
+      "source_id": "archive:aapb-cpb-aacip-15-sq8qb9vd2h",
+      "source_url": "https://archive.org/details/aapb-cpb-aacip-15-sq8qb9vd2h",
+      "person": "Homi Bhabha",
+      "start": 738.25,
+      "reason": "The sampled frames depict Abdus Salam being interviewed, not Homi Bhabha. Therefore, the target person is not visible and the footage cannot be used as identity footage for Homi Bhabha.",
+      "reviewed_at": 1798392582.2236197
+    },
+    "3049213ade2aed9db5232808": {
+      "kind": "segment_rejection",
+      "source_id": "archive:aapb-cpb-aacip-15-sq8qb9vd2h",
+      "source_url": "https://archive.org/details/aapb-cpb-aacip-15-sq8qb9vd2h",
+      "person": "Homi Bhabha",
+      "start": 982.66,
+      "reason": "The sampled frames depict Abdus Salam being interviewed, not Homi Bhabha. Therefore, the person is not visible and the clip cannot be used for Homi Bhabha.",
+      "reviewed_at": 1798392588.0860271
+    },
+    "78c2de87670a46cf1b4e0598": {
+      "kind": "segment_rejection",
+      "source_id": "archive:aapb-cpb-aacip-15-3b5w669619",
+      "source_url": "https://archive.org/details/aapb-cpb-aacip-15-3b5w669619",
+      "person": "Homi Bhabha",
+      "start": 5.0,
+      "reason": "The video segment features an interview with Homi Sethna, not Homi Bhabha. Therefore, the person visible is incorrect for a biography of Homi Bhabha.",
+      "reviewed_at": 1798392606.2809427
+    },
+    "98c351a5806bbcc0048a6ae1": {
+      "kind": "segment_rejection",
+      "source_id": "archive:aapb-cpb-aacip-15-3b5w669619",
+      "source_url": "https://archive.org/details/aapb-cpb-aacip-15-3b5w669619",
+      "person": "Homi Bhabha",
+      "start": 215.04,
+      "reason": "The video segment features an interview with Homi Sethna, not Homi Bhabha. Although the description mentions sketches of Homi Bhabha, the actual footage shows the wrong subject, making it unusable for a biography of Homi Bhabha.",
+      "reviewed_at": 1798392618.5424473
+    },
+    "bacb5f8ccaceadb92e3922be": {
+      "kind": "segment_rejection",
+      "source_id": "archive:dli.MoI.films.004295",
+      "source_url": "https://archive.org/details/dli.MoI.films.004295",
+      "person": "Homi Bhabha",
+      "start": 198.93,
+      "reason": "The footage shows archival B-roll of an office setting associated with Homi Bhabha, featuring artwork and a desk, but the subject himself is not visible. It serves as biographical illustration for a documentary about him.",
+      "reviewed_at": 1798392632.6802037
     }
   }
 }

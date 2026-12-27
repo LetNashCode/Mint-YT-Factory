@@ -26969,6 +26969,96 @@
       "shot": 2,
       "query": "cotton shirts finally escaping factory prison",
       "recorded_at": 1798309429
+    },
+    {
+      "asset_key": "pexels:video:12033671",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/12033671/12033671-hd_1280_720_30fps.mp4",
+      "scene": 1,
+      "shot": 1,
+      "query": "hair brushes collect you cleaned your hairbrush",
+      "recorded_at": 1798345378
+    },
+    {
+      "asset_key": "pexels:video:7291757",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/7291757/7291757-hd_720_1280_25fps.mp4",
+      "scene": 1,
+      "shot": 2,
+      "query": "hair brushes collect today has somehow spawned",
+      "recorded_at": 1798345384
+    },
+    {
+      "asset_key": "pexels:video:6663332",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/6663332/6663332-hd_720_1248_30fps.mp4",
+      "scene": 2,
+      "shot": 1,
+      "query": "hair brushes collect unless your scalp moonlights",
+      "recorded_at": 1798345387
+    },
+    {
+      "asset_key": "pexels:video:7306718",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/7306718/7306718-hd_1366_720_25fps.mp4",
+      "scene": 3,
+      "shot": 1,
+      "query": "hair brushes collect turns out your bathroom",
+      "recorded_at": 1798345414
+    },
+    {
+      "asset_key": "pexels:video:6958363",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/6958363/6958363-hd_1366_720_25fps.mp4",
+      "scene": 4,
+      "shot": 1,
+      "query": "hair brushes collect every time you leave",
+      "recorded_at": 1798345436
+    },
+    {
+      "asset_key": "pixabay:video:25030",
+      "provider": "Pixabay",
+      "type": "video",
+      "source_url": "https://cdn.pixabay.com/video/2019/07/07/25030-347024116_medium.mp4",
+      "scene": 4,
+      "shot": 2,
+      "query": "hair brushes collect acts like sticky lint",
+      "recorded_at": 1798345440
+    },
+    {
+      "asset_key": "pexels:video:32012082",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/32012082/13644212_1280_720_25fps.mp4",
+      "scene": 5,
+      "shot": 1,
+      "query": "hair brushes collect you assume mess comes",
+      "recorded_at": 1798345443
+    },
+    {
+      "asset_key": "pexels:video:8048280",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/8048280/8048280-hd_1280_720_25fps.mp4",
+      "scene": 5,
+      "shot": 2,
+      "query": "hair brushes collect but your innocent",
+      "recorded_at": 1798345446
+    },
+    {
+      "asset_key": "pixabay:video:960",
+      "provider": "Pixabay",
+      "type": "video",
+      "source_url": "https://cdn.pixabay.com/video/2015/10/12/960-142611994_medium.mp4",
+      "scene": 6,
+      "shot": 1,
+      "query": "hair brushes collect your brush isn shedding",
+      "recorded_at": 1798345448
     }
   ]
 }

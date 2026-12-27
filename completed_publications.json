@@ -1,11 +1,5 @@
 [
   {
-    "workdir": "output/1792711381",
-    "video_id": "hDNI79r2n-I",
-    "topic": "Why do rubber erasers smudge graphite",
-    "completed_at": 1792712860
-  },
-  {
     "workdir": "output/1793015189",
     "video_id": "3-MOtjG9g70",
     "topic": "Why do shoe laces knot",
@@ -598,5 +592,11 @@
     "video_id": "St6lBt-jUwg",
     "topic": "Why do cotton shirts shrink",
     "completed_at": 1798311462
+  },
+  {
+    "workdir": "output/1798345328",
+    "video_id": "Dl6dw8hUX4Q",
+    "topic": "Why do hair brushes collect fuzz",
+    "completed_at": 1798346568
   }
 ]

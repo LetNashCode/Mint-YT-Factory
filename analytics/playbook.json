@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-26T18:57:47.361413+00:00",
-  "video_count": 264,
-  "learning_sample_size": 228,
+  "generated_at": "2026-12-27T04:42:51.868907+00:00",
+  "video_count": 265,
+  "learning_sample_size": 231,
   "learning_ready": true,
   "metrics_available": true,
   "comparative_learning_ready": true,
-  "advanced_metrics_videos": 228,
+  "advanced_metrics_videos": 231,
   "creative_learning_version": "v6",
   "objective": "maximize viral growth signals — retention, sustainable views, shares and subscriber growth — while preserving originality",
   "strategy": {
@@ -48,7 +48,7 @@
     "Why do apples squeak when polished",
     "belonging: Hearing the exact unique creak of the screen door at your grandparents' back porch that signals someone walking in with groceries after a long drive."
   ],
-  "used_topic_count": 264,
+  "used_topic_count": 265,
   "rules": [
     "Learn combinations, not templates; never copy winning topics literally.",
     "Only repeated creative evidence with n>=2 is considered a proven pattern.",

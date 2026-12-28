@@ -1,11 +1,5 @@
 [
   {
-    "workdir": "output/1793141719",
-    "video_id": "codSnL651PI",
-    "topic": "Why does dry pasta always snap",
-    "completed_at": 1793143271
-  },
-  {
     "workdir": "output/1793206142",
     "video_id": "o9rLjAWXd4g",
     "topic": "Why do cardboard coffee sleeves bend",
@@ -598,5 +592,11 @@
     "video_id": "bzcPA2c8vpA",
     "topic": "Why do desk chairs squeak softly",
     "completed_at": 1798433687
+  },
+  {
+    "workdir": "output/1798481261",
+    "video_id": "QyC8ECNncmw",
+    "topic": "Why do desk drawers stick crooked",
+    "completed_at": 1798482837
   }
 ]

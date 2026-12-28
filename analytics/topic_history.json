@@ -3480,18 +3480,6 @@
     "published_at": 1791413984
   },
   {
-    "topic": "Why do denim jeans fade at knees",
-    "normalized": "why do denim jeans fade at knees",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1798382845,
-    "recorded_at": 1798382845,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
     "topic": "Why do garlic cloves peel so easily",
     "normalized": "why do garlic cloves peel so easily",
     "workflow": "publish",
@@ -3510,6 +3498,18 @@
     "status": "reserved",
     "reserved_at": 1798432672,
     "recorded_at": 1798432672,
+    "metadata": {
+      "source": "publish_topic_selector",
+      "attempt": 1
+    }
+  },
+  {
+    "topic": "Why do desk drawers stick crooked",
+    "normalized": "why do desk drawers stick crooked",
+    "workflow": "publish",
+    "status": "reserved",
+    "reserved_at": 1798481039,
+    "recorded_at": 1798481039,
     "metadata": {
       "source": "publish_topic_selector",
       "attempt": 1

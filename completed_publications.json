@@ -1,11 +1,5 @@
 [
   {
-    "workdir": "output/1793206142",
-    "video_id": "o9rLjAWXd4g",
-    "topic": "Why do cardboard coffee sleeves bend",
-    "completed_at": 1793208179
-  },
-  {
     "workdir": "output/1793214295",
     "video_id": "X1JWZ4LpMDs",
     "topic": "Why soda cans have indented bottoms",
@@ -598,5 +592,11 @@
     "video_id": "QyC8ECNncmw",
     "topic": "Why do desk drawers stick crooked",
     "completed_at": 1798482837
+  },
+  {
+    "workdir": "output/1798500697",
+    "video_id": "CJzC9-bX9lQ",
+    "topic": "Why do shoes leave squeaky footprints",
+    "completed_at": 1798502236
   }
 ]

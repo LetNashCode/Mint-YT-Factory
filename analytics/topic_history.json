@@ -3480,18 +3480,6 @@
     "published_at": 1791413984
   },
   {
-    "topic": "Why do hair brushes collect fuzz",
-    "normalized": "why do hair brushes collect fuzz",
-    "workflow": "publish",
-    "status": "reserved",
-    "reserved_at": 1798344540,
-    "recorded_at": 1798344540,
-    "metadata": {
-      "source": "publish_topic_selector",
-      "attempt": 1
-    }
-  },
-  {
     "topic": "Why do denim jeans fade at knees",
     "normalized": "why do denim jeans fade at knees",
     "workflow": "publish",
@@ -3510,6 +3498,18 @@
     "status": "reserved",
     "reserved_at": 1798396578,
     "recorded_at": 1798396578,
+    "metadata": {
+      "source": "publish_topic_selector",
+      "attempt": 1
+    }
+  },
+  {
+    "topic": "Why do desk chairs squeak softly",
+    "normalized": "why do desk chairs squeak softly",
+    "workflow": "publish",
+    "status": "reserved",
+    "reserved_at": 1798432672,
+    "recorded_at": 1798432672,
     "metadata": {
       "source": "publish_topic_selector",
       "attempt": 1

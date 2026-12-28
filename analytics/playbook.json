@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-27T19:10:29.095059+00:00",
-  "video_count": 267,
-  "learning_sample_size": 231,
+  "generated_at": "2026-12-28T04:54:51.916132+00:00",
+  "video_count": 268,
+  "learning_sample_size": 234,
   "learning_ready": true,
   "metrics_available": true,
   "comparative_learning_ready": true,
-  "advanced_metrics_videos": 231,
+  "advanced_metrics_videos": 234,
   "creative_learning_version": "v6",
   "objective": "maximize viral growth signals — retention, sustainable views, shares and subscriber growth — while preserving originality",
   "strategy": {
@@ -17,7 +17,7 @@
   "weak_patterns": [
     {
       "pattern": "hook_type:curiosity_claim_hook + story_format:seven_scene_story + payoff_position:mid + explanation_position:mid + script_length:short + narration_pace:natural",
-      "score": 14.61,
+      "score": 14.543,
       "sample_size": 10
     }
   ],
@@ -29,26 +29,26 @@
     "Why do clothes shrink in dryers",
     "Why do desk drawers stick when pulled",
     "Why do metal faucets drip slowly",
+    "Why do car windows fog outside",
     "Why do coffee stirs float upright",
     "Steve Jobs: A college dropout builds a computer in his parents' garage with his friend during the 1970s tech boom.",
     "Why do leather shoes squeak softly",
     "Why do earbuds tangle in pockets",
-    "Why paperclips float on water",
-    "Stephen King: The discouraging rejection phase before a manuscript fished out of the trash became a publishing phenomenon."
+    "Why paperclips float on water"
   ],
   "avoid_topics": [
-    "Why do rubber boots leave scuff marks",
     "Why do buttons pop off coats",
     "Why soda cans have indented bottoms",
     "Why do pill bottles pop open",
     "Why do envelopes taste sweet",
+    "Why do plastic coat hangers snap",
     "Why do wooden spoons stain dark",
     "Why do canned beans hiss when opened",
     "Why do shower curtains cling inward",
     "Why do apples squeak when polished",
     "belonging: Hearing the exact unique creak of the screen door at your grandparents' back porch that signals someone walking in with groceries after a long drive."
   ],
-  "used_topic_count": 267,
+  "used_topic_count": 268,
   "rules": [
     "Learn combinations, not templates; never copy winning topics literally.",
     "Only repeated creative evidence with n>=2 is considered a proven pattern.",

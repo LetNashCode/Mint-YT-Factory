@@ -1,11 +1,5 @@
 [
   {
-    "workdir": "output/1793119045",
-    "video_id": "VA6VAstmCmM",
-    "topic": "How do wooden stairs always squeak",
-    "completed_at": 1793120805
-  },
-  {
     "workdir": "output/1793141719",
     "video_id": "codSnL651PI",
     "topic": "Why does dry pasta always snap",
@@ -598,5 +592,11 @@
     "video_id": "jsU8rZCBhE4",
     "topic": "Why do garlic cloves peel so easily",
     "completed_at": 1798398624
+  },
+  {
+    "workdir": "output/1798432732",
+    "video_id": "bzcPA2c8vpA",
+    "topic": "Why do desk chairs squeak softly",
+    "completed_at": 1798433687
   }
 ]

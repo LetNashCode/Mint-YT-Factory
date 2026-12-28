@@ -2,595 +2,6 @@
   "schema_version": 1,
   "segments": [
     {
-      "person": "Tom Hanks",
-      "source": {
-        "id": "archive:ts-5-bts",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/ts-5-bts/TS5%20BTS.mp4",
-        "source_url": "https://archive.org/details/ts-5-bts",
-        "title": "\"It's So Cool to Be Part of an Artist Community\" Tom Hanks, Tim Allen & Joan Cusack on 'Toy Story 5'",
-        "description": " ['YouTube', 'Toy Story 5', 'Pixar', 'Disney', 'Interview', 'Tom Hanks', 'Tim Allen', 'Joan Cusack', 'Greta Lee']",
-        "creator": "Fandango",
-        "license": "",
-        "subject": "['YouTube', 'Toy Story 5', 'Pixar', 'Disney', 'Interview', 'Tom Hanks', 'Tim Allen', 'Joan Cusack', 'Greta Lee']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 1218.926042,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 839.18,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6,
-        "reason": "The sampled frames clearly feature Tom Hanks sitting in an interview panel with Tim Allen and Joan Cusack, qualifying as valid biographical illustration footage for a Short.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "2f109acefecf42a2f664f56619e5603b098ee7314482dd441ca0697c52a27b4f",
-      "reviewed_at": 1793711390.6036267
-    },
-    {
-      "person": "Tom Hanks",
-      "source": {
-        "id": "archive:ts-5-bts",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/ts-5-bts/TS5%20BTS.mp4",
-        "source_url": "https://archive.org/details/ts-5-bts",
-        "title": "\"It's So Cool to Be Part of an Artist Community\" Tom Hanks, Tim Allen & Joan Cusack on 'Toy Story 5'",
-        "description": " ['YouTube', 'Toy Story 5', 'Pixar', 'Disney', 'Interview', 'Tom Hanks', 'Tim Allen', 'Joan Cusack', 'Greta Lee']",
-        "creator": "Fandango",
-        "license": "",
-        "subject": "['YouTube', 'Toy Story 5', 'Pixar', 'Disney', 'Interview', 'Tom Hanks', 'Tim Allen', 'Joan Cusack', 'Greta Lee']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 1218.926042,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 931.87,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6,
-        "reason": "The video features Tom Hanks participating in an interview panel about Toy Story 5, providing valid biographical footage of the subject.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "de2970e56658794ad09dae95e58e51dbff30b023565b330aba62f7a91c634bd4",
-      "reviewed_at": 1793711401.6960557
-    },
-    {
-      "person": "Tom Hanks",
-      "source": {
-        "id": "archive:ts-5-bts",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/ts-5-bts/TS5%20BTS.mp4",
-        "source_url": "https://archive.org/details/ts-5-bts",
-        "title": "\"It's So Cool to Be Part of an Artist Community\" Tom Hanks, Tim Allen & Joan Cusack on 'Toy Story 5'",
-        "description": " ['YouTube', 'Toy Story 5', 'Pixar', 'Disney', 'Interview', 'Tom Hanks', 'Tim Allen', 'Joan Cusack', 'Greta Lee']",
-        "creator": "Fandango",
-        "license": "",
-        "subject": "['YouTube', 'Toy Story 5', 'Pixar', 'Disney', 'Interview', 'Tom Hanks', 'Tim Allen', 'Joan Cusack', 'Greta Lee']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 1218.926042,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 1024.55,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6,
-        "reason": "Tom Hanks is clearly visible in the first two interview frames, and the subsequent frames show Toy Story animation footage representing his famous voice acting role, making it suitable as biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "c43d6b4fbd45cc5311b6a7a777cd892baafda3df220aff65bd4fc3d2d6356148",
-      "reviewed_at": 1793711458.5986545
-    },
-    {
-      "person": "Kalpana Chawla",
-      "source": {
-        "id": "archive:ictvil-Remembering_the_Crew_of_Columbia_20_Years_Later",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/ictvil-Remembering_the_Crew_of_Columbia_20_Years_Later/Remembering_the_Crew_of_Columbia_20_Years_Later.mp4",
-        "source_url": "https://archive.org/details/ictvil-Remembering_the_Crew_of_Columbia_20_Years_Later",
-        "title": "Remembering the Crew of Columbia 20 Years Later",
-        "description": "Sen John Cornyn of Texas remembers the lost crew of the Space Shuttle, Columbia, who were lost when the Space Shuttle broke apart upon reentry, scattering debris over a large portion of Texas. The shuttle's left wing had been damaged upon takeoff when a large chunk of ice came off the main fuel tank and created a hole in the left wing about the size of basketball. Upon entering earth's atmosphere, the hot gasses entered the hole and the Columbia shuttle broke apart, just minutes before they were to have landed in Florida at the Kennedy Space Center. February 1, 2023 marks the 20th anniversary of the disaster, when the Space Shuttle Columbia disintegrated as it returned to Earth, killing all seven astronauts on board: commander Rick Husband, pilot Willie McCool, mission specialists Kalpana Chawla, Laurel Clark, Michael Anderson, David Brown and payload specialist Ilan Ramon of Israel. #Columbia #space #SpaceShuttleColumbia #ColumbiaCrew #IllinoisChannel #SenCornyn Politics, Personalities, Policies and business developments! Stay in touch with one of the most politically active, and important states in the USA!\\r \\r Follow us on Twitter: @IllinoisChannel\\r \\r \\r DONATE to help fund our Independent Coverage: https://illinoischannel.givingfuel.com/donatenow ['Springfield', 'Illinois', 'Illinois Channel TV', 'ICTV', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'IllinoisChannelTV', 'Illinois Channel', 'Remembering the Crew of Columbia', 'columbia space shuttle disaster', 'Rick Husband', 'pilot Willie McCool', 'mission specialists Kalpana Chawla', 'Laurel Clark', 'Michael Anderson', 'David Brown', 'payload specialist Ilan Ramon of Israel', '2023']",
-        "creator": "ICTV",
-        "license": "",
-        "subject": "['Springfield', 'Illinois', 'Illinois Channel TV', 'ICTV', 'Government Access TV', 'Community Media', 'PEG', 'Youtube', 'IllinoisChannelTV', 'Illinois Channel', 'Remembering the Crew of Columbia', 'columbia space shuttle disaster', 'Rick Husband', 'pilot Willie McCool', 'mission specialists Kalpana Chawla', 'Laurel Clark', 'Michael Anderson', 'David Brown', 'payload specialist Ilan Ramon of Israel', '2023']",
-        "runtime": "00:06:55",
-        "direct_subject": true,
-        "duration_hint": 415.30442,
-        "identity_score": 10.0,
-        "archival_signal": 0
-      },
-      "start": 344.57,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video features archival footage including a clear view of Kalpana Chawla among the Columbia crew members during a congressional tribute, which directly supports the biographical context.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "a4ea7e712a80428a74f4f149bd55e9dc77699bcdc9b5cb081ff79f4d04c9f675",
-      "reviewed_at": 1793730302.218665
-    },
-    {
-      "person": "Shah Rukh Khan",
-      "source": {
-        "id": "archive:old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent/Old%20video%20of%20Shah%20Rukh%20Khan%20talking%20about%20social%20boycott%20viral%20as%20recent.mp4",
-        "source_url": "https://archive.org/details/old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent",
-        "title": "Old Video Of Shah Rukh Khan Talking About Social Boycott Viral As Recent",
-        "description": "Old video of Shah Rukh Khan talking about social boycott viral as recent ['Shah Rukh Khan', 'Social boycott']",
-        "creator": "",
-        "license": "",
-        "subject": "['Shah Rukh Khan', 'Social boycott']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 39.666667,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 21.5,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The video shows actual interview footage of Shah Rukh Khan talking on a show, making it usable and relevant as biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "e7f0fe3b23ff886756975b4b16b88ffdd786ae1014a961427727c191dcb0f141",
-      "reviewed_at": 1793730421.5309017
-    },
-    {
-      "person": "Shah Rukh Khan",
-      "source": {
-        "id": "archive:old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent-1",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent-1/Old%20video%20of%20Shah%20Rukh%20Khan%20talking%20about%20social%20boycott%20viral%20as%20recent1.mp4",
-        "source_url": "https://archive.org/details/old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent-1",
-        "title": "Old Video Of Shah Rukh Khan Talking About Social Boycott Viral As Recent 1",
-        "description": "Old video of Shah Rukh Khan talking about social boycott viral as recent ['Shah Rukh Khan', 'social boycott']",
-        "creator": "",
-        "license": "",
-        "subject": "['Shah Rukh Khan', 'social boycott']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 117.216667,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 89.45,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The video shows actual filmed footage of Shah Rukh Khan in an interview setting with Komal Nahta, making it suitable as biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "fd5e6ffb9bc2c2c7996d98924a481c75a44a3d58f9cebc67e1b122600e6c3188",
-      "reviewed_at": 1793730431.7096868
-    },
-    {
-      "person": "Shah Rukh Khan",
-      "source": {
-        "id": "archive:old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent/Old%20video%20of%20Shah%20Rukh%20Khan%20talking%20about%20social%20boycott%20viral%20as%20recent.mp4",
-        "source_url": "https://archive.org/details/old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent",
-        "title": "Old Video Of Shah Rukh Khan Talking About Social Boycott Viral As Recent",
-        "description": "Old video of Shah Rukh Khan talking about social boycott viral as recent ['Shah Rukh Khan', 'Social boycott']",
-        "creator": "",
-        "license": "",
-        "subject": "['Shah Rukh Khan', 'Social boycott']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 39.666667,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 3.17,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The video shows real interview footage featuring Shah Rukh Khan clearly identifiable in the initial frames, discussing social boycotts, which matches the biographical context.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "b1de7559114771512469a3c662c44e06c3d0291b7aaed72263778b7f44be5ca7",
-      "reviewed_at": 1793730442.3345559
-    },
-    {
-      "person": "Shah Rukh Khan",
-      "source": {
-        "id": "archive:old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent-1",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent-1/Old%20video%20of%20Shah%20Rukh%20Khan%20talking%20about%20social%20boycott%20viral%20as%20recent1.mp4",
-        "source_url": "https://archive.org/details/old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent-1",
-        "title": "Old Video Of Shah Rukh Khan Talking About Social Boycott Viral As Recent 1",
-        "description": "Old video of Shah Rukh Khan talking about social boycott viral as recent ['Shah Rukh Khan', 'social boycott']",
-        "creator": "",
-        "license": "",
-        "subject": "['Shah Rukh Khan', 'social boycott']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 117.216667,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 5.0,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The video features real archival footage of Shah Rukh Khan in an interview setting, making it suitable for biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "94f8b9a797bc757c9c07bd15ceb97fc152956f6889baecc046a0f9ebe9f21ae7",
-      "reviewed_at": 1793730446.8138812
-    },
-    {
-      "person": "Shah Rukh Khan",
-      "source": {
-        "id": "archive:old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent-1",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent-1/Old%20video%20of%20Shah%20Rukh%20Khan%20talking%20about%20social%20boycott%20viral%20as%20recent1.mp4",
-        "source_url": "https://archive.org/details/old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent-1",
-        "title": "Old Video Of Shah Rukh Khan Talking About Social Boycott Viral As Recent 1",
-        "description": "Old video of Shah Rukh Khan talking about social boycott viral as recent ['Shah Rukh Khan', 'social boycott']",
-        "creator": "",
-        "license": "",
-        "subject": "['Shah Rukh Khan', 'social boycott']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 117.216667,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 14.38,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The sampled frames clearly show Shah Rukh Khan in an interview setting, matching the biographical subject and providing valid archival illustration footage.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "c5f9e7620718aa7185b4ba9629bad62d20040b26c337c35e28729b5a32faad76",
-      "reviewed_at": 1793730501.2768986
-    },
-    {
-      "person": "Shah Rukh Khan",
-      "source": {
-        "id": "archive:old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent-1",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent-1/Old%20video%20of%20Shah%20Rukh%20Khan%20talking%20about%20social%20boycott%20viral%20as%20recent1.mp4",
-        "source_url": "https://archive.org/details/old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent-1",
-        "title": "Old Video Of Shah Rukh Khan Talking About Social Boycott Viral As Recent 1",
-        "description": "Old video of Shah Rukh Khan talking about social boycott viral as recent ['Shah Rukh Khan', 'social boycott']",
-        "creator": "",
-        "license": "",
-        "subject": "['Shah Rukh Khan', 'social boycott']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 117.216667,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 23.77,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 7,
-        "reason": "The video features real archival footage of Shah Rukh Khan during an interview, making it suitable for biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "f36e7c38105e7f07de96598da3ab146573f2c86f896b7b9954a1c2d836f7ebea",
-      "reviewed_at": 1793730526.3161507
-    },
-    {
-      "person": "Shah Rukh Khan",
-      "source": {
-        "id": "archive:old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent-1",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent-1/Old%20video%20of%20Shah%20Rukh%20Khan%20talking%20about%20social%20boycott%20viral%20as%20recent1.mp4",
-        "source_url": "https://archive.org/details/old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent-1",
-        "title": "Old Video Of Shah Rukh Khan Talking About Social Boycott Viral As Recent 1",
-        "description": "Old video of Shah Rukh Khan talking about social boycott viral as recent ['Shah Rukh Khan', 'social boycott']",
-        "creator": "",
-        "license": "",
-        "subject": "['Shah Rukh Khan', 'social boycott']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 117.216667,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 33.15,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The video segment shows genuine interview footage featuring Shah Rukh Khan alongside the interviewer, making it valid biographical illustration material.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "3f89ea07188004c3929824ee9a29b3debf5b50edc186dcfb388039edce4793e3",
-      "reviewed_at": 1793730531.0706367
-    },
-    {
-      "person": "Shah Rukh Khan",
-      "source": {
-        "id": "archive:old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent-1",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent-1/Old%20video%20of%20Shah%20Rukh%20Khan%20talking%20about%20social%20boycott%20viral%20as%20recent1.mp4",
-        "source_url": "https://archive.org/details/old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent-1",
-        "title": "Old Video Of Shah Rukh Khan Talking About Social Boycott Viral As Recent 1",
-        "description": "Old video of Shah Rukh Khan talking about social boycott viral as recent ['Shah Rukh Khan', 'social boycott']",
-        "creator": "",
-        "license": "",
-        "subject": "['Shah Rukh Khan', 'social boycott']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 117.216667,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 42.53,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The video shows real interview footage featuring Shah Rukh Khan alongside the interviewer, making it valid biographical illustration footage.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "e6dc11700a4363354e1d630e16e6f3e578de3cedb8558c4d2a63d74378603a88",
-      "reviewed_at": 1793730535.5086243
-    },
-    {
-      "person": "Shah Rukh Khan",
-      "source": {
-        "id": "archive:old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent-1_202212",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent-1_202212/Old%20video%20of%20Shah%20Rukh%20Khan%20talking%20about%20social%20boycott%20viral%20as%20recent1.mp4",
-        "source_url": "https://archive.org/details/old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent-1_202212",
-        "title": "Old Video Of Shah Rukh Khan Talking About Social Boycott Viral As Recent 1",
-        "description": "Old video of Shah Rukh Khan talking about social boycott viral as recent ['Shah Rukh Khan', 'social boycott']",
-        "creator": "",
-        "license": "",
-        "subject": "['Shah Rukh Khan', 'social boycott']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 131.0,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 68.0,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The sampled frames clearly feature Shah Rukh Khan in an interview setting, providing valid biographical illustration footage.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "fa56a40be37fdfd19de4c910ac3dafb2f14829b30b6392a3a441350c4e9a3340",
-      "reviewed_at": 1793730560.369303
-    },
-    {
-      "person": "Shah Rukh Khan",
-      "source": {
-        "id": "archive:old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent-1_202212",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent-1_202212/Old%20video%20of%20Shah%20Rukh%20Khan%20talking%20about%20social%20boycott%20viral%20as%20recent1.mp4",
-        "source_url": "https://archive.org/details/old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent-1_202212",
-        "title": "Old Video Of Shah Rukh Khan Talking About Social Boycott Viral As Recent 1",
-        "description": "Old video of Shah Rukh Khan talking about social boycott viral as recent ['Shah Rukh Khan', 'social boycott']",
-        "creator": "",
-        "license": "",
-        "subject": "['Shah Rukh Khan', 'social boycott']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 131.0,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 5.0,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 7,
-        "reason": "The video shows real archival interview footage of Shah Rukh Khan, making it suitable as biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "34a47d0b3dbff847c4635db4221217fec55bf365d31405ef0497d641d2acb52d",
-      "reviewed_at": 1793730565.2586708
-    },
-    {
-      "person": "Shah Rukh Khan",
-      "source": {
-        "id": "archive:old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent-1_202212",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent-1_202212/Old%20video%20of%20Shah%20Rukh%20Khan%20talking%20about%20social%20boycott%20viral%20as%20recent1.mp4",
-        "source_url": "https://archive.org/details/old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent-1_202212",
-        "title": "Old Video Of Shah Rukh Khan Talking About Social Boycott Viral As Recent 1",
-        "description": "Old video of Shah Rukh Khan talking about social boycott viral as recent ['Shah Rukh Khan', 'social boycott']",
-        "creator": "",
-        "license": "",
-        "subject": "['Shah Rukh Khan', 'social boycott']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 131.0,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 23.0,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The video shows actual interview footage of Shah Rukh Khan talking on Z-etc Bollywood, which serves as valid biographical illustration material, though framed within a Dailymotion webpage interface.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "ce7468d77f4e71dd9d6f8c528164b6687ec357bf8c2e39d27a17759caf9793b2",
-      "reviewed_at": 1793730582.5493975
-    },
-    {
-      "person": "Shah Rukh Khan",
-      "source": {
-        "id": "archive:old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent-1_202212",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent-1_202212/Old%20video%20of%20Shah%20Rukh%20Khan%20talking%20about%20social%20boycott%20viral%20as%20recent1.mp4",
-        "source_url": "https://archive.org/details/old-video-of-shah-rukh-khan-talking-about-social-boycott-viral-as-recent-1_202212",
-        "title": "Old Video Of Shah Rukh Khan Talking About Social Boycott Viral As Recent 1",
-        "description": "Old video of Shah Rukh Khan talking about social boycott viral as recent ['Shah Rukh Khan', 'social boycott']",
-        "creator": "",
-        "license": "",
-        "subject": "['Shah Rukh Khan', 'social boycott']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 131.0,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 32.0,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The video shows real archival interview footage of Shah Rukh Khan speaking, clearly identifiable in multiple frames, making it suitable for biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "643d74b5102b609de55cda349dfa1a7ec939509d6b8145ac929c22334786d139",
-      "reviewed_at": 1793730588.1845515
-    },
-    {
-      "person": "George Lucas",
-      "source": {
-        "id": "archive:lucas_nolan",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/lucas_nolan/lucas_nolan.mp4",
-        "source_url": "https://archive.org/details/lucas_nolan",
-        "title": "George Lucas on the Impact of Star Wars",
-        "description": "Christopher Nolan interviews George Lucas george luca, christopher nolan, interviews, star wars, directors",
-        "creator": "George Lucas, Christopher Nolan",
-        "license": "",
-        "subject": "george luca, christopher nolan, interviews, star wars, directors",
-        "runtime": "57:57",
-        "direct_subject": true,
-        "duration_hint": 3477.106967,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 271.39,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The video features genuine archival interview footage of George Lucas speaking, making it suitable as biographical illustration for a biography Short.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "10e6652e6b4f247e292de47f3ac8aa2ffa42e6864f7acd0edec5bdb6427affc8",
-      "reviewed_at": 1793731240.6601982
-    },
-    {
-      "person": "George Lucas",
-      "source": {
-        "id": "archive:lucas_nolan",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/lucas_nolan/lucas_nolan.mp4",
-        "source_url": "https://archive.org/details/lucas_nolan",
-        "title": "George Lucas on the Impact of Star Wars",
-        "description": "Christopher Nolan interviews George Lucas george luca, christopher nolan, interviews, star wars, directors",
-        "creator": "George Lucas, Christopher Nolan",
-        "license": "",
-        "subject": "george luca, christopher nolan, interviews, star wars, directors",
-        "runtime": "57:57",
-        "direct_subject": true,
-        "duration_hint": 3477.106967,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 537.79,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The video shows George Lucas being interviewed, clearly identifiable in the first three frames, making it valid biographical footage for a documentary style short.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "226dff21ed7f2b9fcb24a25765597c9aa2ea6ed4f931af76a469190d7a7ecf1b",
-      "reviewed_at": 1793731265.195533
-    },
-    {
-      "person": "George Lucas",
-      "source": {
-        "id": "archive:lucas_nolan",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/lucas_nolan/lucas_nolan.mp4",
-        "source_url": "https://archive.org/details/lucas_nolan",
-        "title": "George Lucas on the Impact of Star Wars",
-        "description": "Christopher Nolan interviews George Lucas george luca, christopher nolan, interviews, star wars, directors",
-        "creator": "George Lucas, Christopher Nolan",
-        "license": "",
-        "subject": "george luca, christopher nolan, interviews, star wars, directors",
-        "runtime": "57:57",
-        "direct_subject": true,
-        "duration_hint": 3477.106967,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 804.18,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The sampled frames clearly feature George Lucas being interviewed, making it excellent archival/interview footage suitable for biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "211c7354dcd1f189bcadfa05e15728bb996538fd3314c8ebb55831fb1d4a1fda",
-      "reviewed_at": 1793731283.6797256
-    },
-    {
       "person": "George Lucas",
       "source": {
         "id": "archive:lucas_nolan",
@@ -19502,6 +18913,632 @@
       },
       "review_key": "3e2860282166dd2571bbdc61884e4165de36b2a939bce80587360887b0015edd",
       "reviewed_at": 1798467790.7321837
+    },
+    {
+      "person": "Homi Bhabha",
+      "source": {
+        "id": "archive:dli.MoI.films.004295",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/dli.MoI.films.004295/Homi%20Bhabha%20A%20Scientific%20In%20Action.ia.mp4",
+        "source_url": "https://archive.org/details/dli.MoI.films.004295",
+        "title": "Homi Bhabha “A Scientist in Action”",
+        "description": "['Synopsis: Film on one of the greatest nuclear scientists of India - Homi Bhabha, who was an institution in himself. This film shows the violin-maestro Yehudi Menuhin, scientists Prof. MGK Menon, Prof. Udgaonkar, Mr. Sethna, Dr. Ramanna, Mr. Shiva, Dr. Gopal, Mr. Vasudevachar, Mr. JJ Bhabha, Ms. Indira Gandi and Ms. Bety Bhabha talking about Homi Bhabha. According to Menuhin, Bhabha thought a philosophy of Truth in life and he thought as an artist in action.“Bhabhaʼ laid the nuclear and atomic foundation of modern India. When the UN decided to convene a conference on the peaceful uses of atomic energy at Geneva in 1955, Homi Bhabha was unanimously elected as the Chairman of the Conference. His Presidential address was notable for long-range predictions.', 'Director: K. Vishwanath', 'From the Government of India, Ministry of Information, Films Division'] GoI Films",
+        "creator": "Ministry of Information, Films Division",
+        "license": "",
+        "subject": "GoI Films",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1274.56,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/dli.MoI.films.004295/Homi%20Bhabha%20A%20Scientific%20In%20Action.mp4"
+        ]
+      },
+      "start": 877.7,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 6,
+        "reason": "The sampled segment features archival documentary footage including a shot of a colleague or interviewee speaking about Homi Bhabha, serving as valid biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "8a019d17f56a5cf35ae9174ed8700bb225b089f5a9826bbc8e5884a8fc86236c",
+      "reviewed_at": 1798493415.258799
+    },
+    {
+      "person": "Homi Bhabha",
+      "source": {
+        "id": "archive:dli.MoI.films.004295",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/dli.MoI.films.004295/Homi%20Bhabha%20A%20Scientific%20In%20Action.ia.mp4",
+        "source_url": "https://archive.org/details/dli.MoI.films.004295",
+        "title": "Homi Bhabha “A Scientist in Action”",
+        "description": "['Synopsis: Film on one of the greatest nuclear scientists of India - Homi Bhabha, who was an institution in himself. This film shows the violin-maestro Yehudi Menuhin, scientists Prof. MGK Menon, Prof. Udgaonkar, Mr. Sethna, Dr. Ramanna, Mr. Shiva, Dr. Gopal, Mr. Vasudevachar, Mr. JJ Bhabha, Ms. Indira Gandi and Ms. Bety Bhabha talking about Homi Bhabha. According to Menuhin, Bhabha thought a philosophy of Truth in life and he thought as an artist in action.“Bhabhaʼ laid the nuclear and atomic foundation of modern India. When the UN decided to convene a conference on the peaceful uses of atomic energy at Geneva in 1955, Homi Bhabha was unanimously elected as the Chairman of the Conference. His Presidential address was notable for long-range predictions.', 'Director: K. Vishwanath', 'From the Government of India, Ministry of Information, Films Division'] GoI Films",
+        "creator": "Ministry of Information, Films Division",
+        "license": "",
+        "subject": "GoI Films",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1274.56,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/dli.MoI.films.004295/Homi%20Bhabha%20A%20Scientific%20In%20Action.mp4"
+        ]
+      },
+      "start": 974.66,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The frames show archival documentary footage featuring Homi Bhabha speaking, which provides authentic biographical illustration for a video about his life.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "9f5c477e41e8556e8fcff219d1ea1fb556896aa61c94acf359cf4f2a257d6e32",
+      "reviewed_at": 1798493426.7920172
+    },
+    {
+      "person": "Homi Bhabha",
+      "source": {
+        "id": "archive:dli.MoI.films.004295",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/dli.MoI.films.004295/Homi%20Bhabha%20A%20Scientific%20In%20Action.ia.mp4",
+        "source_url": "https://archive.org/details/dli.MoI.films.004295",
+        "title": "Homi Bhabha “A Scientist in Action”",
+        "description": "['Synopsis: Film on one of the greatest nuclear scientists of India - Homi Bhabha, who was an institution in himself. This film shows the violin-maestro Yehudi Menuhin, scientists Prof. MGK Menon, Prof. Udgaonkar, Mr. Sethna, Dr. Ramanna, Mr. Shiva, Dr. Gopal, Mr. Vasudevachar, Mr. JJ Bhabha, Ms. Indira Gandi and Ms. Bety Bhabha talking about Homi Bhabha. According to Menuhin, Bhabha thought a philosophy of Truth in life and he thought as an artist in action.“Bhabhaʼ laid the nuclear and atomic foundation of modern India. When the UN decided to convene a conference on the peaceful uses of atomic energy at Geneva in 1955, Homi Bhabha was unanimously elected as the Chairman of the Conference. His Presidential address was notable for long-range predictions.', 'Director: K. Vishwanath', 'From the Government of India, Ministry of Information, Films Division'] GoI Films",
+        "creator": "Ministry of Information, Films Division",
+        "license": "",
+        "subject": "GoI Films",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1274.56,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/dli.MoI.films.004295/Homi%20Bhabha%20A%20Scientific%20In%20Action.mp4"
+        ]
+      },
+      "start": 1071.63,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The sampled archival video segment features genuine historical footage of Homi Bhabha (clearly identifiable in multiple frames, such as frames 2 and 4) alongside archival footage related to his scientific work and projects, making it highly relevant and usable as biographical illustration for a Short.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "4c2773c944ccde879f049f921fd613da19260c298c02593a6f041800b932877e",
+      "reviewed_at": 1798493434.631497
+    },
+    {
+      "person": "Jonas Salk",
+      "source": {
+        "id": "archive:jonas-edward-salk",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/jonas-edward-salk/JONAS%20EDWARD%20SALK.mp4",
+        "source_url": "https://archive.org/details/jonas-edward-salk",
+        "title": "JONAS EDWARD SALK",
+        "description": "INVENTOR OF THE POLIO VACCINE JONAS SALK",
+        "creator": "",
+        "license": "",
+        "subject": "JONAS SALK",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 79.16,
+        "identity_score": 13.0,
+        "archival_signal": 0
+      },
+      "start": 51.54,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9,
+        "reason": "The sampled frames depict archival footage showing Jonas Salk administering a vaccine to a young child, directly illustrating his life and work related to the polio vaccine.",
+        "usage": "direct_event"
+      },
+      "review_key": "cd5abfc3bdd9f742045ebe4e276fcaaa27a069f46741e315017fa0bc86a43456",
+      "reviewed_at": 1798493571.0586734
+    },
+    {
+      "person": "Jonas Salk",
+      "source": {
+        "id": "archive:jonas-edward-salk",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/jonas-edward-salk/JONAS%20EDWARD%20SALK.mp4",
+        "source_url": "https://archive.org/details/jonas-edward-salk",
+        "title": "JONAS EDWARD SALK",
+        "description": "INVENTOR OF THE POLIO VACCINE JONAS SALK",
+        "creator": "",
+        "license": "",
+        "subject": "JONAS SALK",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 79.16,
+        "identity_score": 13.0,
+        "archival_signal": 0
+      },
+      "start": 60.85,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 9.0,
+        "reason": "The video segment features archival and biographical reenactment/illustrative footage clearly showing Jonas Salk in laboratory and family settings, directly supporting the narration about his life and work.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "20bfd74cbb739f21c402927a5b497568d8d4a8e41c4f8aa418ece3134ed5b5f2",
+      "reviewed_at": 1798493580.258628
+    },
+    {
+      "person": "Garry Kasparov",
+      "source": {
+        "id": "archive:GarryKasparov_2017",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.mp4",
+        "source_url": "https://archive.org/details/GarryKasparov_2017",
+        "title": "Garry Kasparov: Don't fear intelligent machines. Work with them",
+        "description": "We must face our fears if we want to get the most out of technology — and we must conquer those fears if we want to get the best out of humanity, says Garry Kasparov. One of the greatest chess players in history, Kasparov lost a memorable match to IBM supercomputer Deep Blue in 1997. Now he shares his vision for a future where intelligent machines help us turn our grandest dreams into reality. ['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
+        "creator": "TED.com",
+        "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+        "subject": "['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
+        "runtime": "00:15:20",
+        "direct_subject": true,
+        "duration_hint": 924.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.ogv"
+        ]
+      },
+      "start": 495.45,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 6,
+        "reason": "The sampled frames clearly feature Garry Kasparov speaking on a stage, providing valid biographical footage of the subject, though it is from a TED talk rather than direct historical footage of the specific 1997 Deep Blue match.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "3888b0fcf4ec284c28ed2272f4a693afb8723a9975560850dcc6c2ea4d2fb580",
+      "reviewed_at": 1798493711.3625486
+    },
+    {
+      "person": "Garry Kasparov",
+      "source": {
+        "id": "archive:the-last-war-of-the-russian-empire.-exclusive-interview-with-garry-kasparov-world-today",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/the-last-war-of-the-russian-empire.-exclusive-interview-with-garry-kasparov-world-today/%E2%80%9CThe%20Last%20War%20of%20the%20Russian%20Empire.%E2%80%9D%20Exclusive%20interview%20with%20Garry%20Kasparov%20_%20World%20Today%20_.mp4",
+        "source_url": "https://archive.org/details/the-last-war-of-the-russian-empire.-exclusive-interview-with-garry-kasparov-world-today",
+        "title": "“ The Last War Of The Russian Empire.” Exclusive Interview With Garry Kasparov World Today",
+        "description": "Experts from Poland, Ukraine, and Lithuania joined Russian opposition activists to discuss the impact of the war in Ukraine on Central Europe. Our host Jan Darasz was on the ground and had the unique opportunity to talk to a person who knows a thing or two about strategy: Garry Kasparov, Chess Grandmaster and Chairman of the Renew Democracy Initiative. #TVPWorld #russia #ukraine #ukrainewar #russiaukrainewar #offensive #kasparov #garrykasparov #europe #centraleurope Bringing you all the latest daily news and updates, TVP World is Poland's first English-language channel where you can find world news as seen from the Polish perspective and the latest news from the CEE region. Follow us on Twitter, Facebook, Instagram. https://tvpworld.com/ https://www.facebook.com/tvpworldcom https://twitter.com/TVPWorld_com https://www.instagram.com/tvp_world/ ['tv', 'tvp', 'telewizja']",
+        "creator": "TVP WORLD",
+        "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "subject": "['tv', 'tvp', 'telewizja']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1351.96,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": []
+      },
+      "start": 725.44,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The sampled frames clearly feature Garry Kasparov speaking in an interview setting, providing valid biographical illustration footage for a video about him.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "839a629bc19d9210ee525754af98d1d4f0d27bd02c17f6a7d58e7594bbf58398",
+      "reviewed_at": 1798493720.1235464
+    },
+    {
+      "person": "Garry Kasparov",
+      "source": {
+        "id": "archive:GarryKasparov_2017",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.mp4",
+        "source_url": "https://archive.org/details/GarryKasparov_2017",
+        "title": "Garry Kasparov: Don't fear intelligent machines. Work with them",
+        "description": "We must face our fears if we want to get the most out of technology — and we must conquer those fears if we want to get the best out of humanity, says Garry Kasparov. One of the greatest chess players in history, Kasparov lost a memorable match to IBM supercomputer Deep Blue in 1997. Now he shares his vision for a future where intelligent machines help us turn our grandest dreams into reality. ['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
+        "creator": "TED.com",
+        "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+        "subject": "['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
+        "runtime": "00:15:20",
+        "direct_subject": true,
+        "duration_hint": 924.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.ogv"
+        ]
+      },
+      "start": 5.0,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 6,
+        "reason": "The video segment shows the TED intro title cards followed by Garry Kasparov appearing on stage in the final frame. Since Garry Kasparov is visible in the sampled frames, it qualifies as usable biographical illustration of him.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "8334f298df8cd8fce3244b6206775dabd17f804d3a412483341214e6b265d6b5",
+      "reviewed_at": 1798493726.064612
+    },
+    {
+      "person": "Garry Kasparov",
+      "source": {
+        "id": "archive:the-last-war-of-the-russian-empire.-exclusive-interview-with-garry-kasparov-world-today",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/the-last-war-of-the-russian-empire.-exclusive-interview-with-garry-kasparov-world-today/%E2%80%9CThe%20Last%20War%20of%20the%20Russian%20Empire.%E2%80%9D%20Exclusive%20interview%20with%20Garry%20Kasparov%20_%20World%20Today%20_.mp4",
+        "source_url": "https://archive.org/details/the-last-war-of-the-russian-empire.-exclusive-interview-with-garry-kasparov-world-today",
+        "title": "“ The Last War Of The Russian Empire.” Exclusive Interview With Garry Kasparov World Today",
+        "description": "Experts from Poland, Ukraine, and Lithuania joined Russian opposition activists to discuss the impact of the war in Ukraine on Central Europe. Our host Jan Darasz was on the ground and had the unique opportunity to talk to a person who knows a thing or two about strategy: Garry Kasparov, Chess Grandmaster and Chairman of the Renew Democracy Initiative. #TVPWorld #russia #ukraine #ukrainewar #russiaukrainewar #offensive #kasparov #garrykasparov #europe #centraleurope Bringing you all the latest daily news and updates, TVP World is Poland's first English-language channel where you can find world news as seen from the Polish perspective and the latest news from the CEE region. Follow us on Twitter, Facebook, Instagram. https://tvpworld.com/ https://www.facebook.com/tvpworldcom https://twitter.com/TVPWorld_com https://www.instagram.com/tvp_world/ ['tv', 'tvp', 'telewizja']",
+        "creator": "TVP WORLD",
+        "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "subject": "['tv', 'tvp', 'telewizja']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1351.96,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": []
+      },
+      "start": 107.92,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 7,
+        "reason": "The footage features clear, high-quality video of Garry Kasparov speaking in an interview setting, suitable for biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "04959c7b4a404a60264510089d3abca2ba7fa2c23920de4d1c9b7f19799740b9",
+      "reviewed_at": 1798493742.2898707
+    },
+    {
+      "person": "Garry Kasparov",
+      "source": {
+        "id": "archive:GarryKasparov_2017",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.mp4",
+        "source_url": "https://archive.org/details/GarryKasparov_2017",
+        "title": "Garry Kasparov: Don't fear intelligent machines. Work with them",
+        "description": "We must face our fears if we want to get the most out of technology — and we must conquer those fears if we want to get the best out of humanity, says Garry Kasparov. One of the greatest chess players in history, Kasparov lost a memorable match to IBM supercomputer Deep Blue in 1997. Now he shares his vision for a future where intelligent machines help us turn our grandest dreams into reality. ['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
+        "creator": "TED.com",
+        "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+        "subject": "['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
+        "runtime": "00:15:20",
+        "direct_subject": true,
+        "duration_hint": 924.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.ogv"
+        ]
+      },
+      "start": 75.06,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 7,
+        "reason": "The footage shows Garry Kasparov speaking on a TED stage, serving as biographical illustration footage for a video about his life and career.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "a17b4b5f1445eb0f542a7cb5c4a5a8fbde409c64133dfd1de9aa7cd7b5a70dfc",
+      "reviewed_at": 1798493751.1472983
+    },
+    {
+      "person": "Garry Kasparov",
+      "source": {
+        "id": "archive:the-last-war-of-the-russian-empire.-exclusive-interview-with-garry-kasparov-world-today",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/the-last-war-of-the-russian-empire.-exclusive-interview-with-garry-kasparov-world-today/%E2%80%9CThe%20Last%20War%20of%20the%20Russian%20Empire.%E2%80%9D%20Exclusive%20interview%20with%20Garry%20Kasparov%20_%20World%20Today%20_.mp4",
+        "source_url": "https://archive.org/details/the-last-war-of-the-russian-empire.-exclusive-interview-with-garry-kasparov-world-today",
+        "title": "“ The Last War Of The Russian Empire.” Exclusive Interview With Garry Kasparov World Today",
+        "description": "Experts from Poland, Ukraine, and Lithuania joined Russian opposition activists to discuss the impact of the war in Ukraine on Central Europe. Our host Jan Darasz was on the ground and had the unique opportunity to talk to a person who knows a thing or two about strategy: Garry Kasparov, Chess Grandmaster and Chairman of the Renew Democracy Initiative. #TVPWorld #russia #ukraine #ukrainewar #russiaukrainewar #offensive #kasparov #garrykasparov #europe #centraleurope Bringing you all the latest daily news and updates, TVP World is Poland's first English-language channel where you can find world news as seen from the Polish perspective and the latest news from the CEE region. Follow us on Twitter, Facebook, Instagram. https://tvpworld.com/ https://www.facebook.com/tvpworldcom https://twitter.com/TVPWorld_com https://www.instagram.com/tvp_world/ ['tv', 'tvp', 'telewizja']",
+        "creator": "TVP WORLD",
+        "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "subject": "['tv', 'tvp', 'telewizja']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1351.96,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": []
+      },
+      "start": 210.84,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The footage shows a clear, high-quality interview with Garry Kasparov discussing political strategy and current affairs, making it valid biographical illustration material.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "3ec3a6b8813934a7c239bc4cdb2744d5425415208e9294d2101b6a4fd51379a6",
+      "reviewed_at": 1798493759.007451
+    },
+    {
+      "person": "Garry Kasparov",
+      "source": {
+        "id": "archive:GarryKasparov_2017",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.mp4",
+        "source_url": "https://archive.org/details/GarryKasparov_2017",
+        "title": "Garry Kasparov: Don't fear intelligent machines. Work with them",
+        "description": "We must face our fears if we want to get the most out of technology — and we must conquer those fears if we want to get the best out of humanity, says Garry Kasparov. One of the greatest chess players in history, Kasparov lost a memorable match to IBM supercomputer Deep Blue in 1997. Now he shares his vision for a future where intelligent machines help us turn our grandest dreams into reality. ['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
+        "creator": "TED.com",
+        "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+        "subject": "['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
+        "runtime": "00:15:20",
+        "direct_subject": true,
+        "duration_hint": 924.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.ogv"
+        ]
+      },
+      "start": 145.13,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The clip features Garry Kasparov speaking on stage at a TED talk, which provides authentic identity footage suitable for a biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "f6a1527a2850e5d241913f9f892b23b893291d6b2ce1782a551b90b3504f7848",
+      "reviewed_at": 1798493767.5013835
+    },
+    {
+      "person": "Garry Kasparov",
+      "source": {
+        "id": "archive:the-last-war-of-the-russian-empire.-exclusive-interview-with-garry-kasparov-world-today",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/the-last-war-of-the-russian-empire.-exclusive-interview-with-garry-kasparov-world-today/%E2%80%9CThe%20Last%20War%20of%20the%20Russian%20Empire.%E2%80%9D%20Exclusive%20interview%20with%20Garry%20Kasparov%20_%20World%20Today%20_.mp4",
+        "source_url": "https://archive.org/details/the-last-war-of-the-russian-empire.-exclusive-interview-with-garry-kasparov-world-today",
+        "title": "“ The Last War Of The Russian Empire.” Exclusive Interview With Garry Kasparov World Today",
+        "description": "Experts from Poland, Ukraine, and Lithuania joined Russian opposition activists to discuss the impact of the war in Ukraine on Central Europe. Our host Jan Darasz was on the ground and had the unique opportunity to talk to a person who knows a thing or two about strategy: Garry Kasparov, Chess Grandmaster and Chairman of the Renew Democracy Initiative. #TVPWorld #russia #ukraine #ukrainewar #russiaukrainewar #offensive #kasparov #garrykasparov #europe #centraleurope Bringing you all the latest daily news and updates, TVP World is Poland's first English-language channel where you can find world news as seen from the Polish perspective and the latest news from the CEE region. Follow us on Twitter, Facebook, Instagram. https://tvpworld.com/ https://www.facebook.com/tvpworldcom https://twitter.com/TVPWorld_com https://www.instagram.com/tvp_world/ ['tv', 'tvp', 'telewizja']",
+        "creator": "TVP WORLD",
+        "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "subject": "['tv', 'tvp', 'telewizja']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1351.96,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": []
+      },
+      "start": 416.68,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The footage clearly shows Garry Kasparov speaking in an interview setting, providing valid biographical illustration material.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "c66ee15dbdd210bb7375fdf6931e88b949bfe51eccb2964e0d103dad815fb1c3",
+      "reviewed_at": 1798493778.0400493
+    },
+    {
+      "person": "Garry Kasparov",
+      "source": {
+        "id": "archive:GarryKasparov_2017",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.mp4",
+        "source_url": "https://archive.org/details/GarryKasparov_2017",
+        "title": "Garry Kasparov: Don't fear intelligent machines. Work with them",
+        "description": "We must face our fears if we want to get the most out of technology — and we must conquer those fears if we want to get the best out of humanity, says Garry Kasparov. One of the greatest chess players in history, Kasparov lost a memorable match to IBM supercomputer Deep Blue in 1997. Now he shares his vision for a future where intelligent machines help us turn our grandest dreams into reality. ['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
+        "creator": "TED.com",
+        "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+        "subject": "['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
+        "runtime": "00:15:20",
+        "direct_subject": true,
+        "duration_hint": 924.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.ogv"
+        ]
+      },
+      "start": 215.19,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 6,
+        "reason": "The video shows Garry Kasparov speaking on stage at a TED talk, which serves as biographical illustration footage for a short about his life and thoughts.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "bf74c2584cc315e15f6ecb3ae9a20fd99cad35a88211fa55eda1a6a2bf94a109",
+      "reviewed_at": 1798493785.8013713
+    },
+    {
+      "person": "Garry Kasparov",
+      "source": {
+        "id": "archive:the-last-war-of-the-russian-empire.-exclusive-interview-with-garry-kasparov-world-today",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/the-last-war-of-the-russian-empire.-exclusive-interview-with-garry-kasparov-world-today/%E2%80%9CThe%20Last%20War%20of%20the%20Russian%20Empire.%E2%80%9D%20Exclusive%20interview%20with%20Garry%20Kasparov%20_%20World%20Today%20_.mp4",
+        "source_url": "https://archive.org/details/the-last-war-of-the-russian-empire.-exclusive-interview-with-garry-kasparov-world-today",
+        "title": "“ The Last War Of The Russian Empire.” Exclusive Interview With Garry Kasparov World Today",
+        "description": "Experts from Poland, Ukraine, and Lithuania joined Russian opposition activists to discuss the impact of the war in Ukraine on Central Europe. Our host Jan Darasz was on the ground and had the unique opportunity to talk to a person who knows a thing or two about strategy: Garry Kasparov, Chess Grandmaster and Chairman of the Renew Democracy Initiative. #TVPWorld #russia #ukraine #ukrainewar #russiaukrainewar #offensive #kasparov #garrykasparov #europe #centraleurope Bringing you all the latest daily news and updates, TVP World is Poland's first English-language channel where you can find world news as seen from the Polish perspective and the latest news from the CEE region. Follow us on Twitter, Facebook, Instagram. https://tvpworld.com/ https://www.facebook.com/tvpworldcom https://twitter.com/TVPWorld_com https://www.instagram.com/tvp_world/ ['tv', 'tvp', 'telewizja']",
+        "creator": "TVP WORLD",
+        "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "subject": "['tv', 'tvp', 'telewizja']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1351.96,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": []
+      },
+      "start": 622.52,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 7,
+        "reason": "The video features real interview footage of Garry Kasparov speaking, which serves as valid biographical illustration for a biography Short.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "34b392b92a4e8bd6cc71867240df8b2f2261d0fcd99fc63883e77c9587af64b1",
+      "reviewed_at": 1798493796.1038392
+    },
+    {
+      "person": "Garry Kasparov",
+      "source": {
+        "id": "archive:GarryKasparov_2017",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.mp4",
+        "source_url": "https://archive.org/details/GarryKasparov_2017",
+        "title": "Garry Kasparov: Don't fear intelligent machines. Work with them",
+        "description": "We must face our fears if we want to get the most out of technology — and we must conquer those fears if we want to get the best out of humanity, says Garry Kasparov. One of the greatest chess players in history, Kasparov lost a memorable match to IBM supercomputer Deep Blue in 1997. Now he shares his vision for a future where intelligent machines help us turn our grandest dreams into reality. ['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
+        "creator": "TED.com",
+        "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+        "subject": "['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
+        "runtime": "00:15:20",
+        "direct_subject": true,
+        "duration_hint": 924.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.ogv"
+        ]
+      },
+      "start": 285.26,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 7,
+        "reason": "The sampled frames clearly show Garry Kasparov speaking on stage at a TED talk, making it valid biographical footage for a short about his life and career, though it is a later talk rather than archival footage of his 1997 match.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "ab02b979c9507713d8223743d94dc0070cb6b4b12e54961f510f00616a38aabd",
+      "reviewed_at": 1798493805.434217
+    },
+    {
+      "person": "Garry Kasparov",
+      "source": {
+        "id": "archive:the-last-war-of-the-russian-empire.-exclusive-interview-with-garry-kasparov-world-today",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/the-last-war-of-the-russian-empire.-exclusive-interview-with-garry-kasparov-world-today/%E2%80%9CThe%20Last%20War%20of%20the%20Russian%20Empire.%E2%80%9D%20Exclusive%20interview%20with%20Garry%20Kasparov%20_%20World%20Today%20_.mp4",
+        "source_url": "https://archive.org/details/the-last-war-of-the-russian-empire.-exclusive-interview-with-garry-kasparov-world-today",
+        "title": "“ The Last War Of The Russian Empire.” Exclusive Interview With Garry Kasparov World Today",
+        "description": "Experts from Poland, Ukraine, and Lithuania joined Russian opposition activists to discuss the impact of the war in Ukraine on Central Europe. Our host Jan Darasz was on the ground and had the unique opportunity to talk to a person who knows a thing or two about strategy: Garry Kasparov, Chess Grandmaster and Chairman of the Renew Democracy Initiative. #TVPWorld #russia #ukraine #ukrainewar #russiaukrainewar #offensive #kasparov #garrykasparov #europe #centraleurope Bringing you all the latest daily news and updates, TVP World is Poland's first English-language channel where you can find world news as seen from the Polish perspective and the latest news from the CEE region. Follow us on Twitter, Facebook, Instagram. https://tvpworld.com/ https://www.facebook.com/tvpworldcom https://twitter.com/TVPWorld_com https://www.instagram.com/tvp_world/ ['tv', 'tvp', 'telewizja']",
+        "creator": "TVP WORLD",
+        "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "subject": "['tv', 'tvp', 'telewizja']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1351.96,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": []
+      },
+      "start": 828.36,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The video segment features a clear, filmed interview with Garry Kasparov discussing strategy and current events, making it suitable for biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "b2ab17e424e624e83e96fb309bbe9d45933429b83fbd6c9c5ee31e91239b290c",
+      "reviewed_at": 1798493811.5945888
+    },
+    {
+      "person": "Garry Kasparov",
+      "source": {
+        "id": "archive:GarryKasparov_2017",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.mp4",
+        "source_url": "https://archive.org/details/GarryKasparov_2017",
+        "title": "Garry Kasparov: Don't fear intelligent machines. Work with them",
+        "description": "We must face our fears if we want to get the most out of technology — and we must conquer those fears if we want to get the best out of humanity, says Garry Kasparov. One of the greatest chess players in history, Kasparov lost a memorable match to IBM supercomputer Deep Blue in 1997. Now he shares his vision for a future where intelligent machines help us turn our grandest dreams into reality. ['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
+        "creator": "TED.com",
+        "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+        "subject": "['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
+        "runtime": "00:15:20",
+        "direct_subject": true,
+        "duration_hint": 924.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.ogv"
+        ]
+      },
+      "start": 355.32,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 6,
+        "reason": "The footage features Garry Kasparov speaking on a stage, which serves as biographical illustration for a video about his life and career.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "4d9aa45bb55ef799eedd717c1762aa64165178760c464676c609ee0283f5a8ed",
+      "reviewed_at": 1798493821.3686934
+    },
+    {
+      "person": "Garry Kasparov",
+      "source": {
+        "id": "archive:the-last-war-of-the-russian-empire.-exclusive-interview-with-garry-kasparov-world-today",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/the-last-war-of-the-russian-empire.-exclusive-interview-with-garry-kasparov-world-today/%E2%80%9CThe%20Last%20War%20of%20the%20Russian%20Empire.%E2%80%9D%20Exclusive%20interview%20with%20Garry%20Kasparov%20_%20World%20Today%20_.mp4",
+        "source_url": "https://archive.org/details/the-last-war-of-the-russian-empire.-exclusive-interview-with-garry-kasparov-world-today",
+        "title": "“ The Last War Of The Russian Empire.” Exclusive Interview With Garry Kasparov World Today",
+        "description": "Experts from Poland, Ukraine, and Lithuania joined Russian opposition activists to discuss the impact of the war in Ukraine on Central Europe. Our host Jan Darasz was on the ground and had the unique opportunity to talk to a person who knows a thing or two about strategy: Garry Kasparov, Chess Grandmaster and Chairman of the Renew Democracy Initiative. #TVPWorld #russia #ukraine #ukrainewar #russiaukrainewar #offensive #kasparov #garrykasparov #europe #centraleurope Bringing you all the latest daily news and updates, TVP World is Poland's first English-language channel where you can find world news as seen from the Polish perspective and the latest news from the CEE region. Follow us on Twitter, Facebook, Instagram. https://tvpworld.com/ https://www.facebook.com/tvpworldcom https://twitter.com/TVPWorld_com https://www.instagram.com/tvp_world/ ['tv', 'tvp', 'telewizja']",
+        "creator": "TVP WORLD",
+        "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "subject": "['tv', 'tvp', 'telewizja']",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1351.96,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": []
+      },
+      "start": 931.28,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 6,
+        "reason": "The sampled frames clearly feature Garry Kasparov speaking in an interview setting, serving as valid biographical illustration footage.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "48bdabcd11d387226428eb2b9aa2860f712e000591738b048d2b9f695805e6ca",
+      "reviewed_at": 1798493827.6978066
     }
   ]
 }

@@ -1,19 +1,5 @@
 [
   {
-    "format": "one_decision",
-    "person": "Garry Kasparov",
-    "premise": "The reigning world chess champion agreed to a 1997 rematch against an upgraded supercomputer, marking a pivotal moment in human-machine rivalry.",
-    "hook": "Game two of their rematch featured a subtle positional move so uncharacteristic of computers that the champion suspected human intervention.",
-    "key_facts": [
-      "Became the youngest undisputed World Chess Champion in history in 1985 at age 22 by defeating Anatoly Karpov.",
-      "Defeated IBM's Deep Blue in Philadelphia in 1996 with a 4-2 scoreline despite losing the opening game.",
-      "Agreed to a high-stakes, televised six-game rematch in New York City in May 1997 against an upgraded Deep Blue machine.",
-      "Deep Blue calculated up to 200 million chess positions per second using specialized hardware accelerators.",
-      "Lost game six in just 19 moves, resulting in the first match defeat of a reigning world chess champion by a computer."
-    ],
-    "source": "gemini_original"
-  },
-  {
     "format": "before_they_were_famous",
     "person": "Dhyan Chand",
     "premise": "A sepoy in the British Indian Army practiced his hockey stick-work at night under moonlight after finishing long duty shifts.",
@@ -87,30 +73,6 @@
       "Hit 175 runs not out off 138 deliveries, including 16 boundaries and 6 sixes.",
       "Set the highest individual score in One Day International cricket at the time.",
       "Led India to defend 266 runs in that match, advancing to defeat the West Indies in the World Cup final at Lord's."
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "one_decision",
-    "person": "Jonas Salk",
-    "premise": "Upon successfully developing the world's first effective polio vaccine, Jonas Salk chose not to patent the formulation, giving up immense personal wealth to ensure rapid global immunization.",
-    "hook": "When asked who owned the patent to the polio vaccine, Jonas Salk gave an answer that shocked Wall Street.",
-    "key_facts": [
-      "Announced the success of his inactivated polio vaccine on April 12, 1955, following nationwide field trials.",
-      "Chose not to patent the vaccine, citing the public interest.",
-      "Estimated to have forgone billions of dollars in royalties to allow cheap mass production."
-    ],
-    "source": "gemini_original"
-  },
-  {
-    "format": "one_decision",
-    "person": "Vikram Sarabhai",
-    "premise": "Rather than attempting to compete directly with military missile programs, Vikram Sarabhai convinced a newly independent nation that space exploration should focus strictly on developmental and telecommunication needs.",
-    "hook": "While the world used the Space Race for military dominance, one scientist convinced India to use rockets for agriculture and literacy.",
-    "key_facts": [
-      "Established the Indian National Committee for Space Research (INCOSPAR) in 1962, which later became ISRO.",
-      "Selected the coastal fishing village of Thumba, Kerala, as the launch site for sounding rockets.",
-      "Initiated the Satellite Instructional Television Experiment (SITE) to broadcast educational programming directly to rural villages."
     ],
     "source": "gemini_original"
   },

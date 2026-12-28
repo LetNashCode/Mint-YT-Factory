@@ -3700,8 +3700,8 @@
       "source_url": "https://archive.org/details/jonas-edward-salk",
       "person": "Jonas Salk",
       "start": 70.16,
-      "reason": "The frames show AI-generated or synthetic imagery depicting Jonas Salk rather than genuine historical archive footage or photographs, and feature a distracting television graphic overlay (\"VJAY TV\").",
-      "reviewed_at": 1795554972.0456386
+      "reason": "The sampled frames depict AI-generated imagery and a television set playing generated content rather than genuine archival footage of Jonas Salk.",
+      "reviewed_at": 1798493592.3636932
     },
     "b2dcd7e415b30be428c1e197": {
       "kind": "segment_rejection",
@@ -4447,8 +4447,8 @@
       "source_url": "https://archive.org/details/israel-wohltater-der-menschheit",
       "person": "Jonas Salk",
       "start": 59.28,
-      "reason": "The segment includes archival footage of laboratory work and scientific research related to polio and vaccine development, offering relevant historical context for Jonas Salk's work, though Salk himself is not visibly filmed in the archival footage frames (only his son is interviewed in frame 1).",
-      "reviewed_at": 1795554920.9774501
+      "reason": "The footage contains archive clips and an interview with Jonas Salk's son (Dr. Peter Salk), but Jonas Salk himself is not visibly present in the frames and the video is embedded in a website layout with distracting headers and article text.",
+      "reviewed_at": 1798493557.8104925
     },
     "d1b37a5f1383eb713d7ce8e2": {
       "kind": "segment_rejection",
@@ -9300,8 +9300,8 @@
       "source_url": "https://archive.org/details/israel-wohltater-der-menschheit",
       "person": "Jonas Salk",
       "start": 77.38,
-      "reason": "The video segment consists of a screenshot of a BBC webpage containing embedded archival video footage, surrounded by website interface elements, banners, text captions, and large black padding areas. This makes it unsuitable for a clean biographical Short.",
-      "reviewed_at": 1793044431.1080809
+      "reason": "The footage is presented embedded inside a webpage interface with distracting website headers, footers, and articles surrounding the video player, making it unsuitable for a clean vertical 9:16 biographical Short.",
+      "reviewed_at": 1798493562.0821335
     },
     "d18ef80a658c13033c69316b": {
       "kind": "segment_rejection",
@@ -16121,8 +16121,8 @@
       "source_url": "https://archive.org/details/dli.MoI.films.007991",
       "person": "Vikram Sarabhai",
       "start": 395.07,
-      "reason": "The footage shows archival B-roll of hands pulling books off a library shelf (including books on physics/Einstein), which serves as biographical illustration for a physicist's life, though the subject Vikram Sarabhai's face is not visible.",
-      "reviewed_at": 1795891879.9439824
+      "reason": "The footage shows hands browsing library shelves and opening books about Einstein and physics, serving as general biographical illustration for a physicist's life, but the subject Vikram Sarabhai's face is not visible.",
+      "reviewed_at": 1798493616.2686331
     },
     "c80e36e1c0d28adb0e2b3834": {
       "kind": "segment_rejection",
@@ -16130,8 +16130,8 @@
       "source_url": "https://archive.org/details/dli.MoI.films.007991",
       "person": "Vikram Sarabhai",
       "start": 590.1,
-      "reason": "The footage shows laboratory scientific equipment, which is relevant as biographical illustration for a nuclear physicist and scientist like Vikram Sarabhai, but the subject himself is not visible.",
-      "reviewed_at": 1795891886.2488897
+      "reason": "The footage shows scientific equipment/laboratory work relevant to Vikram Sarabhai's career as a nuclear physicist, serving as good biographical illustration, although the subject himself is not visible.",
+      "reviewed_at": 1798493625.586522
     },
     "3e562966b6b3467be8c91e25": {
       "kind": "segment_rejection",
@@ -16139,8 +16139,8 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:En.Wikipedia-VideoWiki-Vikram_Sarabhai.webm",
       "person": "Vikram Sarabhai",
       "start": 5.0,
-      "reason": "The video consists entirely of static photographs and photo collages rather than genuine moving film footage or usable historical context.",
-      "reviewed_at": 1795891892.34761
+      "reason": "The video segment consists of static photographs of Vikram Sarabhai and architectural shots, which are rejected according to the instructions.",
+      "reviewed_at": 1798493631.2038658
     },
     "ddaefb9b5d975449be267b5d": {
       "kind": "segment_rejection",
@@ -16148,8 +16148,8 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:En.Wikipedia-VideoWiki-Vikram_Sarabhai.webm",
       "person": "Vikram Sarabhai",
       "start": 60.16,
-      "reason": "The segment consists of unrelated computer-generated diagrams and architectural photos rather than actual footage or direct depictions of Vikram Sarabhai.",
-      "reviewed_at": 1795891904.274112
+      "reason": "The segment consists of abstract mathematical/physics animations and a static photograph of a building (IIM Ahmedabad), with no footage of Vikram Sarabhai himself. It functions as a generic Wikipedia video slideshow rather than usable historical video footage.",
+      "reviewed_at": 1798493643.060045
     },
     "4e7ffb4c0005c8c047ea22d3": {
       "kind": "segment_rejection",
@@ -19814,6 +19814,78 @@
       "start": 489.83,
       "reason": "The named subject is not clearly identifiable in the sampled frames, which are dominated by an interview shot of another speaker rather than direct historical event footage.",
       "reviewed_at": 1798467647.399581
+    },
+    "052e6ea1b535a1ecdab829cb": {
+      "kind": "segment_rejection",
+      "source_id": "archive:aapb-cpb-aacip-15-sq8qb9vd2h",
+      "source_url": "https://archive.org/details/aapb-cpb-aacip-15-sq8qb9vd2h",
+      "person": "Homi Bhabha",
+      "start": 1593.7,
+      "reason": "The video features Abdus Salam being interviewed, not Homi Bhabha. Although Homi Bhabha is mentioned in the narration and source description, he is not visible in any of the sampled frames.",
+      "reviewed_at": 1798493331.078163
+    },
+    "a839aa378d9469846ff40294": {
+      "kind": "segment_rejection",
+      "source_id": "archive:aapb-cpb-aacip-15-3b5w669619",
+      "source_url": "https://archive.org/details/aapb-cpb-aacip-15-3b5w669619",
+      "person": "Homi Bhabha",
+      "start": 845.16,
+      "reason": "The person visible in the footage is Homi Sethna, not Homi Bhabha, as confirmed by the source description. Therefore, the footage does not depict the named subject.",
+      "reviewed_at": 1798493339.1844852
+    },
+    "ad0ab55125594c85c2cb6929": {
+      "kind": "segment_rejection",
+      "source_id": "archive:aapb-cpb-aacip-15-3b5w669619",
+      "source_url": "https://archive.org/details/aapb-cpb-aacip-15-3b5w669619",
+      "person": "Homi Bhabha",
+      "start": 1055.2,
+      "reason": "The video features an interview with Homi Sethna, not Homi Bhabha. Although Homi Bhabha is mentioned in the source description, the person appearing in the footage is not the subject Homi Bhabha, making this segment unsuitable for a biography of Bhabha.",
+      "reviewed_at": 1798493345.9804876
+    },
+    "dbcff95b8a9268011f3783bf": {
+      "kind": "segment_rejection",
+      "source_id": "archive:dli.MoI.films.004295",
+      "source_url": "https://archive.org/details/dli.MoI.films.004295",
+      "person": "Homi Bhabha",
+      "start": 1168.59,
+      "reason": "The footage shows archival scenes of industrial infrastructure and control rooms from a biographical documentary about Homi Bhabha, providing historical context for his work in nuclear and atomic energy development in India, although Bhabha himself is not visible in these specific frames.",
+      "reviewed_at": 1798493445.6581037
+    },
+    "9b7b0b9cad96a82a948e692f": {
+      "kind": "segment_rejection",
+      "source_id": "archive:dli.MoI.films.004295",
+      "source_url": "https://archive.org/details/dli.MoI.films.004295",
+      "person": "Homi Bhabha",
+      "start": 1265.56,
+      "reason": "The sampled frames consist of abstract glowing lights, a black screen, and 'The End' title cards. The subject, Homi Bhabha, is not visible in any frame, and the segment does not provide usable historical context or biographical footage.",
+      "reviewed_at": 1798493455.9546576
+    },
+    "c1727a31499769581e2bb829": {
+      "kind": "segment_rejection",
+      "source_id": "archive:the-last-war-of-the-russian-empire.-exclusive-interview-with-garry-kasparov-world-today",
+      "source_url": "https://archive.org/details/the-last-war-of-the-russian-empire.-exclusive-interview-with-garry-kasparov-world-today",
+      "person": "Garry Kasparov",
+      "start": 5.0,
+      "reason": "The frames only show the intro title sequence and graphics for the news program 'World Today', with Garry Kasparov not visible anywhere in the sampled footage.",
+      "reviewed_at": 1798493737.95922
+    },
+    "88a55a1e4a2375e54a9ed29c": {
+      "kind": "segment_rejection",
+      "source_id": "archive:the-last-war-of-the-russian-empire.-exclusive-interview-with-garry-kasparov-world-today",
+      "source_url": "https://archive.org/details/the-last-war-of-the-russian-empire.-exclusive-interview-with-garry-kasparov-world-today",
+      "person": "Garry Kasparov",
+      "start": 313.76,
+      "reason": "static frames/no detectable motion",
+      "reviewed_at": 1798493774.0042818
+    },
+    "b64a9fd0530c467edd847010": {
+      "kind": "segment_rejection",
+      "source_id": "archive:the-last-war-of-the-russian-empire.-exclusive-interview-with-garry-kasparov-world-today",
+      "source_url": "https://archive.org/details/the-last-war-of-the-russian-empire.-exclusive-interview-with-garry-kasparov-world-today",
+      "person": "Garry Kasparov",
+      "start": 519.6,
+      "reason": "static frames/no detectable motion",
+      "reviewed_at": 1798493792.2824214
     }
   }
 }

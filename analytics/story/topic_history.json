@@ -884,5 +884,18 @@
     "video_id": "sGKLDwskpiI",
     "workdir": "",
     "published_at": 1798304653
+  },
+  {
+    "topic": "Garry Kasparov: The reigning world chess champion agreed to a 1997 rematch against an upgraded supercomputer, marking a pivotal moment in human-machine rivalry.",
+    "normalized": "garry kasparov the reigning world chess champion agreed to a 1997 rematch against an upgraded supercomputer marking a pivotal moment in human machine rivalry",
+    "workflow": "story",
+    "status": "reserved",
+    "reserved_at": 1798493702,
+    "recorded_at": 1798493702,
+    "metadata": {
+      "person": "Garry Kasparov",
+      "pillar": "one_decision",
+      "source": "story_topic_selection"
+    }
   }
 ]

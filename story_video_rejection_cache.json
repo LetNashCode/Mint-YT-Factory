@@ -19760,6 +19760,60 @@
       "start": 198.93,
       "reason": "The footage shows archival B-roll of an office setting associated with Homi Bhabha, featuring artwork and a desk, but the subject himself is not visible. It serves as biographical illustration for a documentary about him.",
       "reviewed_at": 1798392632.6802037
+    },
+    "ac2c0f6d678d76b02d54cda0": {
+      "kind": "segment_rejection",
+      "source_id": "archive:aapb-cpb-aacip-15-sq8qb9vd2h",
+      "source_url": "https://archive.org/details/aapb-cpb-aacip-15-sq8qb9vd2h",
+      "person": "Homi Bhabha",
+      "start": 1104.87,
+      "reason": "static frames/no detectable motion",
+      "reviewed_at": 1798467223.233639
+    },
+    "b2cec7d83f82bbafd87b725f": {
+      "kind": "segment_rejection",
+      "source_id": "archive:aapb-cpb-aacip-15-sq8qb9vd2h",
+      "source_url": "https://archive.org/details/aapb-cpb-aacip-15-sq8qb9vd2h",
+      "person": "Homi Bhabha",
+      "start": 1349.29,
+      "reason": "The video segment features physicist Abdus Salam being interviewed about Pakistan's Atomic Energy Commission and mentioning Homi Bhabha, but Homi Bhabha himself is not visible in the footage (the person depicted is Abdus Salam). Therefore, it cannot be used as identity footage for Homi Bhabha.",
+      "reviewed_at": 1798467425.9492147
+    },
+    "4f55970504b5e205099316fe": {
+      "kind": "segment_rejection",
+      "source_id": "archive:aapb-cpb-aacip-15-sq8qb9vd2h",
+      "source_url": "https://archive.org/details/aapb-cpb-aacip-15-sq8qb9vd2h",
+      "person": "Homi Bhabha",
+      "start": 1471.49,
+      "reason": "The sampled frames depict physicist Abdus Salam being interviewed, not Homi Bhabha. Although Bhabha is mentioned in the interview context, the person visible is not the target subject.",
+      "reviewed_at": 1798467430.2132363
+    },
+    "3798c5055df6a04749db2035": {
+      "kind": "segment_rejection",
+      "source_id": "archive:aapb-cpb-aacip-15-3b5w669619",
+      "source_url": "https://archive.org/details/aapb-cpb-aacip-15-3b5w669619",
+      "person": "Homi Bhabha",
+      "start": 425.08,
+      "reason": "The video features an interview with Homi Sethna, not Homi Bhabha, making this footage unsuitable for illustrating Homi Bhabha's biography.",
+      "reviewed_at": 1798467451.4886017
+    },
+    "3ac803a9bea138e7aecfbd70": {
+      "kind": "segment_rejection",
+      "source_id": "archive:aapb-cpb-aacip-15-3b5w669619",
+      "source_url": "https://archive.org/details/aapb-cpb-aacip-15-3b5w669619",
+      "person": "Homi Bhabha",
+      "start": 635.12,
+      "reason": "The sampled frames show Homi Sethna being interviewed, not Homi Bhabha (who passed away in 1966, whereas this footage is from a 1987 documentary featuring Sethna). Therefore, the named subject is not visible.",
+      "reviewed_at": 1798467464.8889043
+    },
+    "56806745d71d47af3152413c": {
+      "kind": "segment_rejection",
+      "source_id": "archive:dli.MoI.films.004295",
+      "source_url": "https://archive.org/details/dli.MoI.films.004295",
+      "person": "Homi Bhabha",
+      "start": 489.83,
+      "reason": "The named subject is not clearly identifiable in the sampled frames, which are dominated by an interview shot of another speaker rather than direct historical event footage.",
+      "reviewed_at": 1798467647.399581
     }
   }
 }

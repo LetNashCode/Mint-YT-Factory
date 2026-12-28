@@ -2,130 +2,6 @@
   "schema_version": 1,
   "segments": [
     {
-      "person": "Hrithik Roshan",
-      "source": {
-        "id": "archive:bestofhrvcd",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/bestofhrvcd/1%20%28Track%2006%29.mp4",
-        "source_url": "https://archive.org/details/bestofhrvcd",
-        "title": "Best of Hrithik Roshan vol 1 (Video Channel) VCD",
-        "description": "VC-727 sha1 track4: 6315F061B7CE6AB49CAF3AF4CF528B2A0FE0AE44 mastering code: VC 727 mastering sid: - ['vcd', 'video cd', 'video-cd']",
-        "creator": "Video Channel",
-        "license": "",
-        "subject": "['vcd', 'video cd', 'video-cd']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 395.8955,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 181.26,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 9,
-        "reason": "The video features real archival footage of actor Hrithik Roshan alongside co-star Ameesha Patel, clearly identifiable in multiple frames from their film work, making it suitable for biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "8d625e88463543b2d105a39799cf21501ac1eafa4696a61e4f1ddc9d6a5a82b3",
-      "reviewed_at": 1793661514.0032358
-    },
-    {
-      "person": "Hrithik Roshan",
-      "source": {
-        "id": "archive:bestofhrvcd",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/bestofhrvcd/1%20%28Track%2006%29.mp4",
-        "source_url": "https://archive.org/details/bestofhrvcd",
-        "title": "Best of Hrithik Roshan vol 1 (Video Channel) VCD",
-        "description": "VC-727 sha1 track4: 6315F061B7CE6AB49CAF3AF4CF528B2A0FE0AE44 mastering code: VC 727 mastering sid: - ['vcd', 'video cd', 'video-cd']",
-        "creator": "Video Channel",
-        "license": "",
-        "subject": "['vcd', 'video cd', 'video-cd']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 395.8955,
-        "identity_score": 13.0,
-        "archival_signal": 0
-      },
-      "start": 240.01,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The sampled frames clearly feature actor Hrithik Roshan in archival music video/film footage, showing him performing choreography outdoors. The footage is usable and directly illustrates his career.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "b2d2ca7093ec1226407490cc190b2d333c108bbe3d2ba44daadec1cf650becaa",
-      "reviewed_at": 1793661520.125832
-    },
-    {
-      "person": "Tom Hanks",
-      "source": {
-        "id": "archive:bliptv-20131031-040344-Celebritywire-TomHanksHitsTheRedCarpetAtLARRYCROWNEPremiere519",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/bliptv-20131031-040344-Celebritywire-TomHanksHitsTheRedCarpetAtLARRYCROWNEPremiere519/bliptv-20131031-040344-Celebritywire-TomHanksHitsTheRedCarpetAtLARRYCROWNEPremiere519.mp4",
-        "source_url": "https://archive.org/details/bliptv-20131031-040344-Celebritywire-TomHanksHitsTheRedCarpetAtLARRYCROWNEPremiere519",
-        "title": "Tom Hanks Hits The Red Carpet at LARRY CROWNE Premiere",
-        "description": "Tom Hanks is starring with Julia Roberts in Larry Crowne. Here he enjoys the Red Carpet Premiere after riding in on a scooter in Hollywood. We like this movie a lot and we say GO SEE IT on Celebrity Wire Movie Reviews ['searchonly', 'tom hanks', 'entertainment news', 'red carpet', 'premiere', 'julia roberts', 'interview', 'wilmer valderrama', 'george takei', 'nia vardalos', 'cedric the entertainer', 'maria canals barrera', 'naking of', 'behind the scnes celebrity wire', 'celebrities', 'celebs', 'a-list stars', 'web tv', 'trailer', 'movie']",
-        "creator": "",
-        "license": "",
-        "subject": "['searchonly', 'tom hanks', 'entertainment news', 'red carpet', 'premiere', 'julia roberts', 'interview', 'wilmer valderrama', 'george takei', 'nia vardalos', 'cedric the entertainer', 'maria canals barrera', 'naking of', 'behind the scnes celebrity wire', 'celebrities', 'celebs', 'a-list stars', 'web tv', 'trailer', 'movie']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 96.996967,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 51.11,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8.0,
-        "reason": "The video features real archival footage of Tom Hanks being interviewed on the red carpet for the premiere of Larry Crowne, making it suitable biographical illustration footage.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "23f1dc49609daa172812d60d7193832e0bcf3044215b4e5b6636556b22a6265e",
-      "reviewed_at": 1793711277.1325617
-    },
-    {
-      "person": "Tom Hanks",
-      "source": {
-        "id": "archive:ts-5-bts",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/ts-5-bts/TS5%20BTS.mp4",
-        "source_url": "https://archive.org/details/ts-5-bts",
-        "title": "\"It's So Cool to Be Part of an Artist Community\" Tom Hanks, Tim Allen & Joan Cusack on 'Toy Story 5'",
-        "description": " ['YouTube', 'Toy Story 5', 'Pixar', 'Disney', 'Interview', 'Tom Hanks', 'Tim Allen', 'Joan Cusack', 'Greta Lee']",
-        "creator": "Fandango",
-        "license": "",
-        "subject": "['YouTube', 'Toy Story 5', 'Pixar', 'Disney', 'Interview', 'Tom Hanks', 'Tim Allen', 'Joan Cusack', 'Greta Lee']",
-        "runtime": "",
-        "direct_subject": true,
-        "duration_hint": 1218.926042,
-        "identity_score": 13.0,
-        "archival_signal": 1
-      },
-      "start": 746.49,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6,
-        "reason": "The footage shows Tom Hanks participating in an interview/panel with other cast members, making it suitable as biographical illustration material.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "08a828adf1c3834dc9cd6de0678cb91c770ddd5348f3c31bd47db2047b845ba6",
-      "reviewed_at": 1793711358.9574099
-    },
-    {
       "person": "Tom Hanks",
       "source": {
         "id": "archive:ts-5-bts",
@@ -19490,6 +19366,142 @@
       },
       "review_key": "509ada1505a742388333fc036e877f2d96964f06b8dfc30515e509ae2c1e6f2c",
       "reviewed_at": 1798374685.4261572
+    },
+    {
+      "person": "Homi Bhabha",
+      "source": {
+        "id": "archive:dli.MoI.films.004295",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/dli.MoI.films.004295/Homi%20Bhabha%20A%20Scientific%20In%20Action.ia.mp4",
+        "source_url": "https://archive.org/details/dli.MoI.films.004295",
+        "title": "Homi Bhabha “A Scientist in Action”",
+        "description": "['Synopsis: Film on one of the greatest nuclear scientists of India - Homi Bhabha, who was an institution in himself. This film shows the violin-maestro Yehudi Menuhin, scientists Prof. MGK Menon, Prof. Udgaonkar, Mr. Sethna, Dr. Ramanna, Mr. Shiva, Dr. Gopal, Mr. Vasudevachar, Mr. JJ Bhabha, Ms. Indira Gandi and Ms. Bety Bhabha talking about Homi Bhabha. According to Menuhin, Bhabha thought a philosophy of Truth in life and he thought as an artist in action.“Bhabhaʼ laid the nuclear and atomic foundation of modern India. When the UN decided to convene a conference on the peaceful uses of atomic energy at Geneva in 1955, Homi Bhabha was unanimously elected as the Chairman of the Conference. His Presidential address was notable for long-range predictions.', 'Director: K. Vishwanath', 'From the Government of India, Ministry of Information, Films Division'] GoI Films",
+        "creator": "Ministry of Information, Films Division",
+        "license": "",
+        "subject": "GoI Films",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1274.56,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/dli.MoI.films.004295/Homi%20Bhabha%20A%20Scientific%20In%20Action.mp4"
+        ]
+      },
+      "start": 295.9,
+      "length": 8.0,
+      "verification": {
+        "person_visible": false,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The sampled frames feature authentic archival documentary footage of early cosmic ray experiment launches and Homi Bhabha's historic 1944 letter proposing a fundamental research institute, serving as direct historical context.",
+        "usage": "direct_event"
+      },
+      "review_key": "12595231b4f69e110e4a5c06593067d438ff3dcceb0454e1aa6d816879c6d389",
+      "reviewed_at": 1798467509.3066537
+    },
+    {
+      "person": "Homi Bhabha",
+      "source": {
+        "id": "archive:dli.MoI.films.004295",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/dli.MoI.films.004295/Homi%20Bhabha%20A%20Scientific%20In%20Action.ia.mp4",
+        "source_url": "https://archive.org/details/dli.MoI.films.004295",
+        "title": "Homi Bhabha “A Scientist in Action”",
+        "description": "['Synopsis: Film on one of the greatest nuclear scientists of India - Homi Bhabha, who was an institution in himself. This film shows the violin-maestro Yehudi Menuhin, scientists Prof. MGK Menon, Prof. Udgaonkar, Mr. Sethna, Dr. Ramanna, Mr. Shiva, Dr. Gopal, Mr. Vasudevachar, Mr. JJ Bhabha, Ms. Indira Gandi and Ms. Bety Bhabha talking about Homi Bhabha. According to Menuhin, Bhabha thought a philosophy of Truth in life and he thought as an artist in action.“Bhabhaʼ laid the nuclear and atomic foundation of modern India. When the UN decided to convene a conference on the peaceful uses of atomic energy at Geneva in 1955, Homi Bhabha was unanimously elected as the Chairman of the Conference. His Presidential address was notable for long-range predictions.', 'Director: K. Vishwanath', 'From the Government of India, Ministry of Information, Films Division'] GoI Films",
+        "creator": "Ministry of Information, Films Division",
+        "license": "",
+        "subject": "GoI Films",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1274.56,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/dli.MoI.films.004295/Homi%20Bhabha%20A%20Scientific%20In%20Action.mp4"
+        ]
+      },
+      "start": 392.86,
+      "length": 8.0,
+      "verification": {
+        "person_visible": false,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 7,
+        "reason": "This is genuine archival documentary footage showing researchers and the library environment at TIFR (Tata Institute of Fundamental Research), established by Homi Bhabha. While Bhabha himself is not visibly present in these frames, the footage serves as authentic historical context depicting the scientific institution he built.",
+        "usage": "direct_event"
+      },
+      "review_key": "e06fce89698189cba2b4a23adac6220a068d243819106f43a1eadd175cd7d846",
+      "reviewed_at": 1798467540.2000535
+    },
+    {
+      "person": "Homi Bhabha",
+      "source": {
+        "id": "archive:dli.MoI.films.004295",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/dli.MoI.films.004295/Homi%20Bhabha%20A%20Scientific%20In%20Action.ia.mp4",
+        "source_url": "https://archive.org/details/dli.MoI.films.004295",
+        "title": "Homi Bhabha “A Scientist in Action”",
+        "description": "['Synopsis: Film on one of the greatest nuclear scientists of India - Homi Bhabha, who was an institution in himself. This film shows the violin-maestro Yehudi Menuhin, scientists Prof. MGK Menon, Prof. Udgaonkar, Mr. Sethna, Dr. Ramanna, Mr. Shiva, Dr. Gopal, Mr. Vasudevachar, Mr. JJ Bhabha, Ms. Indira Gandi and Ms. Bety Bhabha talking about Homi Bhabha. According to Menuhin, Bhabha thought a philosophy of Truth in life and he thought as an artist in action.“Bhabhaʼ laid the nuclear and atomic foundation of modern India. When the UN decided to convene a conference on the peaceful uses of atomic energy at Geneva in 1955, Homi Bhabha was unanimously elected as the Chairman of the Conference. His Presidential address was notable for long-range predictions.', 'Director: K. Vishwanath', 'From the Government of India, Ministry of Information, Films Division'] GoI Films",
+        "creator": "Ministry of Information, Films Division",
+        "license": "",
+        "subject": "GoI Films",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1274.56,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/dli.MoI.films.004295/Homi%20Bhabha%20A%20Scientific%20In%20Action.mp4"
+        ]
+      },
+      "start": 586.8,
+      "length": 8.0,
+      "verification": {
+        "person_visible": false,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 7,
+        "usage": "direct_event",
+        "reason": "The archival documentary footage depicts nuclear research facility equipment and operations established during Homi Bhabha's tenure, serving as direct historical context for his life's work even though Bhabha himself is not visible in these frames."
+      },
+      "review_key": "33f1ea287697030ebece77519f17e131e830d5e2ecc763de27a593e8a12ba4fe",
+      "reviewed_at": 1798467661.5102503
+    },
+    {
+      "person": "Homi Bhabha",
+      "source": {
+        "id": "archive:dli.MoI.films.004295",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/dli.MoI.films.004295/Homi%20Bhabha%20A%20Scientific%20In%20Action.ia.mp4",
+        "source_url": "https://archive.org/details/dli.MoI.films.004295",
+        "title": "Homi Bhabha “A Scientist in Action”",
+        "description": "['Synopsis: Film on one of the greatest nuclear scientists of India - Homi Bhabha, who was an institution in himself. This film shows the violin-maestro Yehudi Menuhin, scientists Prof. MGK Menon, Prof. Udgaonkar, Mr. Sethna, Dr. Ramanna, Mr. Shiva, Dr. Gopal, Mr. Vasudevachar, Mr. JJ Bhabha, Ms. Indira Gandi and Ms. Bety Bhabha talking about Homi Bhabha. According to Menuhin, Bhabha thought a philosophy of Truth in life and he thought as an artist in action.“Bhabhaʼ laid the nuclear and atomic foundation of modern India. When the UN decided to convene a conference on the peaceful uses of atomic energy at Geneva in 1955, Homi Bhabha was unanimously elected as the Chairman of the Conference. His Presidential address was notable for long-range predictions.', 'Director: K. Vishwanath', 'From the Government of India, Ministry of Information, Films Division'] GoI Films",
+        "creator": "Ministry of Information, Films Division",
+        "license": "",
+        "subject": "GoI Films",
+        "runtime": "",
+        "direct_subject": true,
+        "duration_hint": 1274.56,
+        "identity_score": 13.0,
+        "archival_signal": 0,
+        "alternate_urls": [
+          "https://archive.org/download/dli.MoI.films.004295/Homi%20Bhabha%20A%20Scientific%20In%20Action.mp4"
+        ]
+      },
+      "start": 780.73,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 10,
+        "reason": "The sampled frames include clear archival footage of Homi Bhabha seated at a microphone speaking during a conference.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "3e2860282166dd2571bbdc61884e4165de36b2a939bce80587360887b0015edd",
+      "reviewed_at": 1798467790.7321837
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "status": "pending",
-  "video_id": "",
-  "youtube_url": "",
+  "status": "youtube_uploaded",
+  "video_id": "EkRv-KMTv_E",
+  "youtube_url": "https://www.youtube.com/shorts/EkRv-KMTv_E",
   "reason": "",
-  "updated_at": 1798493082
+  "updated_at": 1798551675
 }

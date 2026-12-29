@@ -19081,40 +19081,6 @@
     {
       "person": "Garry Kasparov",
       "source": {
-        "id": "archive:GarryKasparov_2017",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.mp4",
-        "source_url": "https://archive.org/details/GarryKasparov_2017",
-        "title": "Garry Kasparov: Don't fear intelligent machines. Work with them",
-        "description": "We must face our fears if we want to get the most out of technology — and we must conquer those fears if we want to get the best out of humanity, says Garry Kasparov. One of the greatest chess players in history, Kasparov lost a memorable match to IBM supercomputer Deep Blue in 1997. Now he shares his vision for a future where intelligent machines help us turn our grandest dreams into reality. ['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
-        "creator": "TED.com",
-        "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
-        "subject": "['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
-        "runtime": "00:15:20",
-        "direct_subject": true,
-        "duration_hint": 924.833333,
-        "identity_score": 13.0,
-        "archival_signal": 1,
-        "alternate_urls": [
-          "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.ogv"
-        ]
-      },
-      "start": 495.45,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6,
-        "reason": "The sampled frames clearly feature Garry Kasparov speaking on a stage, providing valid biographical footage of the subject, though it is from a TED talk rather than direct historical footage of the specific 1997 Deep Blue match.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "3888b0fcf4ec284c28ed2272f4a693afb8723a9975560850dcc6c2ea4d2fb580",
-      "reviewed_at": 1798493711.3625486
-    },
-    {
-      "person": "Garry Kasparov",
-      "source": {
         "id": "archive:the-last-war-of-the-russian-empire.-exclusive-interview-with-garry-kasparov-world-today",
         "provider": "Internet Archive",
         "url": "https://archive.org/download/the-last-war-of-the-russian-empire.-exclusive-interview-with-garry-kasparov-world-today/%E2%80%9CThe%20Last%20War%20of%20the%20Russian%20Empire.%E2%80%9D%20Exclusive%20interview%20with%20Garry%20Kasparov%20_%20World%20Today%20_.mp4",
@@ -19213,40 +19179,6 @@
     {
       "person": "Garry Kasparov",
       "source": {
-        "id": "archive:GarryKasparov_2017",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.mp4",
-        "source_url": "https://archive.org/details/GarryKasparov_2017",
-        "title": "Garry Kasparov: Don't fear intelligent machines. Work with them",
-        "description": "We must face our fears if we want to get the most out of technology — and we must conquer those fears if we want to get the best out of humanity, says Garry Kasparov. One of the greatest chess players in history, Kasparov lost a memorable match to IBM supercomputer Deep Blue in 1997. Now he shares his vision for a future where intelligent machines help us turn our grandest dreams into reality. ['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
-        "creator": "TED.com",
-        "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
-        "subject": "['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
-        "runtime": "00:15:20",
-        "direct_subject": true,
-        "duration_hint": 924.833333,
-        "identity_score": 13.0,
-        "archival_signal": 1,
-        "alternate_urls": [
-          "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.ogv"
-        ]
-      },
-      "start": 75.06,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 7,
-        "reason": "The footage shows Garry Kasparov speaking on a TED stage, serving as biographical illustration footage for a video about his life and career.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "a17b4b5f1445eb0f542a7cb5c4a5a8fbde409c64133dfd1de9aa7cd7b5a70dfc",
-      "reviewed_at": 1798493751.1472983
-    },
-    {
-      "person": "Garry Kasparov",
-      "source": {
         "id": "archive:the-last-war-of-the-russian-empire.-exclusive-interview-with-garry-kasparov-world-today",
         "provider": "Internet Archive",
         "url": "https://archive.org/download/the-last-war-of-the-russian-empire.-exclusive-interview-with-garry-kasparov-world-today/%E2%80%9CThe%20Last%20War%20of%20the%20Russian%20Empire.%E2%80%9D%20Exclusive%20interview%20with%20Garry%20Kasparov%20_%20World%20Today%20_.mp4",
@@ -19275,40 +19207,6 @@
       },
       "review_key": "3ec3a6b8813934a7c239bc4cdb2744d5425415208e9294d2101b6a4fd51379a6",
       "reviewed_at": 1798493759.007451
-    },
-    {
-      "person": "Garry Kasparov",
-      "source": {
-        "id": "archive:GarryKasparov_2017",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.mp4",
-        "source_url": "https://archive.org/details/GarryKasparov_2017",
-        "title": "Garry Kasparov: Don't fear intelligent machines. Work with them",
-        "description": "We must face our fears if we want to get the most out of technology — and we must conquer those fears if we want to get the best out of humanity, says Garry Kasparov. One of the greatest chess players in history, Kasparov lost a memorable match to IBM supercomputer Deep Blue in 1997. Now he shares his vision for a future where intelligent machines help us turn our grandest dreams into reality. ['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
-        "creator": "TED.com",
-        "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
-        "subject": "['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
-        "runtime": "00:15:20",
-        "direct_subject": true,
-        "duration_hint": 924.833333,
-        "identity_score": 13.0,
-        "archival_signal": 1,
-        "alternate_urls": [
-          "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.ogv"
-        ]
-      },
-      "start": 145.13,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 8,
-        "reason": "The clip features Garry Kasparov speaking on stage at a TED talk, which provides authentic identity footage suitable for a biographical illustration.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "f6a1527a2850e5d241913f9f892b23b893291d6b2ce1782a551b90b3504f7848",
-      "reviewed_at": 1798493767.5013835
     },
     {
       "person": "Garry Kasparov",
@@ -19345,40 +19243,6 @@
     {
       "person": "Garry Kasparov",
       "source": {
-        "id": "archive:GarryKasparov_2017",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.mp4",
-        "source_url": "https://archive.org/details/GarryKasparov_2017",
-        "title": "Garry Kasparov: Don't fear intelligent machines. Work with them",
-        "description": "We must face our fears if we want to get the most out of technology — and we must conquer those fears if we want to get the best out of humanity, says Garry Kasparov. One of the greatest chess players in history, Kasparov lost a memorable match to IBM supercomputer Deep Blue in 1997. Now he shares his vision for a future where intelligent machines help us turn our grandest dreams into reality. ['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
-        "creator": "TED.com",
-        "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
-        "subject": "['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
-        "runtime": "00:15:20",
-        "direct_subject": true,
-        "duration_hint": 924.833333,
-        "identity_score": 13.0,
-        "archival_signal": 1,
-        "alternate_urls": [
-          "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.ogv"
-        ]
-      },
-      "start": 215.19,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6,
-        "reason": "The video shows Garry Kasparov speaking on stage at a TED talk, which serves as biographical illustration footage for a short about his life and thoughts.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "bf74c2584cc315e15f6ecb3ae9a20fd99cad35a88211fa55eda1a6a2bf94a109",
-      "reviewed_at": 1798493785.8013713
-    },
-    {
-      "person": "Garry Kasparov",
-      "source": {
         "id": "archive:the-last-war-of-the-russian-empire.-exclusive-interview-with-garry-kasparov-world-today",
         "provider": "Internet Archive",
         "url": "https://archive.org/download/the-last-war-of-the-russian-empire.-exclusive-interview-with-garry-kasparov-world-today/%E2%80%9CThe%20Last%20War%20of%20the%20Russian%20Empire.%E2%80%9D%20Exclusive%20interview%20with%20Garry%20Kasparov%20_%20World%20Today%20_.mp4",
@@ -19407,40 +19271,6 @@
       },
       "review_key": "34b392b92a4e8bd6cc71867240df8b2f2261d0fcd99fc63883e77c9587af64b1",
       "reviewed_at": 1798493796.1038392
-    },
-    {
-      "person": "Garry Kasparov",
-      "source": {
-        "id": "archive:GarryKasparov_2017",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.mp4",
-        "source_url": "https://archive.org/details/GarryKasparov_2017",
-        "title": "Garry Kasparov: Don't fear intelligent machines. Work with them",
-        "description": "We must face our fears if we want to get the most out of technology — and we must conquer those fears if we want to get the best out of humanity, says Garry Kasparov. One of the greatest chess players in history, Kasparov lost a memorable match to IBM supercomputer Deep Blue in 1997. Now he shares his vision for a future where intelligent machines help us turn our grandest dreams into reality. ['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
-        "creator": "TED.com",
-        "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
-        "subject": "['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
-        "runtime": "00:15:20",
-        "direct_subject": true,
-        "duration_hint": 924.833333,
-        "identity_score": 13.0,
-        "archival_signal": 1,
-        "alternate_urls": [
-          "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.ogv"
-        ]
-      },
-      "start": 285.26,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 7,
-        "reason": "The sampled frames clearly show Garry Kasparov speaking on stage at a TED talk, making it valid biographical footage for a short about his life and career, though it is a later talk rather than archival footage of his 1997 match.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "ab02b979c9507713d8223743d94dc0070cb6b4b12e54961f510f00616a38aabd",
-      "reviewed_at": 1798493805.434217
     },
     {
       "person": "Garry Kasparov",
@@ -19477,40 +19307,6 @@
     {
       "person": "Garry Kasparov",
       "source": {
-        "id": "archive:GarryKasparov_2017",
-        "provider": "Internet Archive",
-        "url": "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.mp4",
-        "source_url": "https://archive.org/details/GarryKasparov_2017",
-        "title": "Garry Kasparov: Don't fear intelligent machines. Work with them",
-        "description": "We must face our fears if we want to get the most out of technology — and we must conquer those fears if we want to get the best out of humanity, says Garry Kasparov. One of the greatest chess players in history, Kasparov lost a memorable match to IBM supercomputer Deep Blue in 1997. Now he shares his vision for a future where intelligent machines help us turn our grandest dreams into reality. ['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
-        "creator": "TED.com",
-        "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
-        "subject": "['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
-        "runtime": "00:15:20",
-        "direct_subject": true,
-        "duration_hint": 924.833333,
-        "identity_score": 13.0,
-        "archival_signal": 1,
-        "alternate_urls": [
-          "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.ogv"
-        ]
-      },
-      "start": 355.32,
-      "length": 8.0,
-      "verification": {
-        "person_visible": true,
-        "real_footage": true,
-        "usable": true,
-        "relevance": 6,
-        "reason": "The footage features Garry Kasparov speaking on a stage, which serves as biographical illustration for a video about his life and career.",
-        "usage": "biographical_illustration"
-      },
-      "review_key": "4d9aa45bb55ef799eedd717c1762aa64165178760c464676c609ee0283f5a8ed",
-      "reviewed_at": 1798493821.3686934
-    },
-    {
-      "person": "Garry Kasparov",
-      "source": {
         "id": "archive:the-last-war-of-the-russian-empire.-exclusive-interview-with-garry-kasparov-world-today",
         "provider": "Internet Archive",
         "url": "https://archive.org/download/the-last-war-of-the-russian-empire.-exclusive-interview-with-garry-kasparov-world-today/%E2%80%9CThe%20Last%20War%20of%20the%20Russian%20Empire.%E2%80%9D%20Exclusive%20interview%20with%20Garry%20Kasparov%20_%20World%20Today%20_.mp4",
@@ -19539,6 +19335,210 @@
       },
       "review_key": "48bdabcd11d387226428eb2b9aa2860f712e000591738b048d2b9f695805e6ca",
       "reviewed_at": 1798493827.6978066
+    },
+    {
+      "person": "Garry Kasparov",
+      "source": {
+        "id": "archive:GarryKasparov_2017",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.mp4",
+        "source_url": "https://archive.org/details/GarryKasparov_2017",
+        "title": "Garry Kasparov: Don't fear intelligent machines. Work with them",
+        "description": "We must face our fears if we want to get the most out of technology — and we must conquer those fears if we want to get the best out of humanity, says Garry Kasparov. One of the greatest chess players in history, Kasparov lost a memorable match to IBM supercomputer Deep Blue in 1997. Now he shares his vision for a future where intelligent machines help us turn our grandest dreams into reality. ['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
+        "creator": "TED.com",
+        "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+        "subject": "['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
+        "runtime": "00:15:20",
+        "direct_subject": true,
+        "duration_hint": 924.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.ogv"
+        ]
+      },
+      "start": 495.45,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The video features Garry Kasparov speaking on stage at a TED talk, providing valid identity and biographical footage suitable for a biographical short.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "02ae716b94efad1128dabb604b6ba590c2a8cc5fd9edd89a1bd410803f54bd2a",
+      "reviewed_at": 1798550777.3814971
+    },
+    {
+      "person": "Garry Kasparov",
+      "source": {
+        "id": "archive:GarryKasparov_2017",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.mp4",
+        "source_url": "https://archive.org/details/GarryKasparov_2017",
+        "title": "Garry Kasparov: Don't fear intelligent machines. Work with them",
+        "description": "We must face our fears if we want to get the most out of technology — and we must conquer those fears if we want to get the best out of humanity, says Garry Kasparov. One of the greatest chess players in history, Kasparov lost a memorable match to IBM supercomputer Deep Blue in 1997. Now he shares his vision for a future where intelligent machines help us turn our grandest dreams into reality. ['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
+        "creator": "TED.com",
+        "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+        "subject": "['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
+        "runtime": "00:15:20",
+        "direct_subject": true,
+        "duration_hint": 924.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.ogv"
+        ]
+      },
+      "start": 75.06,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The video features Garry Kasparov speaking on a stage, clearly identifiable throughout the sampled frames. It serves as valid biographical illustration footage.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "3f270f4b4f76f7b0bb9b332254d2cd5cde524dc7d83aa81556fe3c3e687b1358",
+      "reviewed_at": 1798550951.7353995
+    },
+    {
+      "person": "Garry Kasparov",
+      "source": {
+        "id": "archive:GarryKasparov_2017",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.mp4",
+        "source_url": "https://archive.org/details/GarryKasparov_2017",
+        "title": "Garry Kasparov: Don't fear intelligent machines. Work with them",
+        "description": "We must face our fears if we want to get the most out of technology — and we must conquer those fears if we want to get the best out of humanity, says Garry Kasparov. One of the greatest chess players in history, Kasparov lost a memorable match to IBM supercomputer Deep Blue in 1997. Now he shares his vision for a future where intelligent machines help us turn our grandest dreams into reality. ['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
+        "creator": "TED.com",
+        "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+        "subject": "['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
+        "runtime": "00:15:20",
+        "direct_subject": true,
+        "duration_hint": 924.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.ogv"
+        ]
+      },
+      "start": 145.13,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 6,
+        "reason": "The footage shows Garry Kasparov speaking on a stage (TED talk), which provides biographical illustration of the subject, though it is not direct archival footage of his 1997 chess match.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "6178cade786371cbf94a65a0a2c3b83c0b14db75a888c567b0117de16c44cad6",
+      "reviewed_at": 1798550964.984531
+    },
+    {
+      "person": "Garry Kasparov",
+      "source": {
+        "id": "archive:GarryKasparov_2017",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.mp4",
+        "source_url": "https://archive.org/details/GarryKasparov_2017",
+        "title": "Garry Kasparov: Don't fear intelligent machines. Work with them",
+        "description": "We must face our fears if we want to get the most out of technology — and we must conquer those fears if we want to get the best out of humanity, says Garry Kasparov. One of the greatest chess players in history, Kasparov lost a memorable match to IBM supercomputer Deep Blue in 1997. Now he shares his vision for a future where intelligent machines help us turn our grandest dreams into reality. ['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
+        "creator": "TED.com",
+        "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+        "subject": "['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
+        "runtime": "00:15:20",
+        "direct_subject": true,
+        "duration_hint": 924.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.ogv"
+        ]
+      },
+      "start": 215.19,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 7,
+        "reason": "The footage shows Garry Kasparov speaking on a TED stage, serving as clear biographical illustration footage of the subject.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "dac73a854cfd406580a92df6fd8f82d152ba29a1058048cf0df4c834d058430b",
+      "reviewed_at": 1798550979.0936892
+    },
+    {
+      "person": "Garry Kasparov",
+      "source": {
+        "id": "archive:GarryKasparov_2017",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.mp4",
+        "source_url": "https://archive.org/details/GarryKasparov_2017",
+        "title": "Garry Kasparov: Don't fear intelligent machines. Work with them",
+        "description": "We must face our fears if we want to get the most out of technology — and we must conquer those fears if we want to get the best out of humanity, says Garry Kasparov. One of the greatest chess players in history, Kasparov lost a memorable match to IBM supercomputer Deep Blue in 1997. Now he shares his vision for a future where intelligent machines help us turn our grandest dreams into reality. ['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
+        "creator": "TED.com",
+        "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+        "subject": "['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
+        "runtime": "00:15:20",
+        "direct_subject": true,
+        "duration_hint": 924.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.ogv"
+        ]
+      },
+      "start": 285.26,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 7,
+        "reason": "The video features Garry Kasparov speaking on stage at a TED talk, providing valid biographical footage of the subject, although it is a modern speech rather than direct archival footage of his 1997 chess match against Deep Blue.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "c497f84cf12b6022c1996ef5047e47a24f661713a08457e84b131021cf0b42ac",
+      "reviewed_at": 1798550992.3421783
+    },
+    {
+      "person": "Garry Kasparov",
+      "source": {
+        "id": "archive:GarryKasparov_2017",
+        "provider": "Internet Archive",
+        "url": "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.mp4",
+        "source_url": "https://archive.org/details/GarryKasparov_2017",
+        "title": "Garry Kasparov: Don't fear intelligent machines. Work with them",
+        "description": "We must face our fears if we want to get the most out of technology — and we must conquer those fears if we want to get the best out of humanity, says Garry Kasparov. One of the greatest chess players in history, Kasparov lost a memorable match to IBM supercomputer Deep Blue in 1997. Now he shares his vision for a future where intelligent machines help us turn our grandest dreams into reality. ['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
+        "creator": "TED.com",
+        "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+        "subject": "['Tedtalks', 'TED', 'Talks', 'AI', 'algorithm', 'computers', 'data', 'future', 'innovation', 'intelligence', 'potential', 'robots', 'social change', 'technology', 'TED2017', '2017']",
+        "runtime": "00:15:20",
+        "direct_subject": true,
+        "duration_hint": 924.833333,
+        "identity_score": 13.0,
+        "archival_signal": 1,
+        "alternate_urls": [
+          "https://archive.org/download/GarryKasparov_2017/GarryKasparov_2017.ogv"
+        ]
+      },
+      "start": 355.32,
+      "length": 8.0,
+      "verification": {
+        "person_visible": true,
+        "real_footage": true,
+        "usable": true,
+        "relevance": 8,
+        "reason": "The footage features Garry Kasparov speaking on stage at a TED talk, providing valid archival/interview footage of the subject for biographical illustration.",
+        "usage": "biographical_illustration"
+      },
+      "review_key": "429a681bd1251a9e024e60f21fd3a9fedde451ee410aa53fd586f98451f65d62",
+      "reviewed_at": 1798551003.2591033
     }
   ]
 }

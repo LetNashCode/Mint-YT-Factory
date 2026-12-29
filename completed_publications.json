@@ -1,11 +1,5 @@
 [
   {
-    "workdir": "output/1793214295",
-    "video_id": "X1JWZ4LpMDs",
-    "topic": "Why soda cans have indented bottoms",
-    "completed_at": 1793216229
-  },
-  {
     "workdir": "output/1793358027",
     "video_id": "B9_eb1m7bO0",
     "topic": "Why does a remote need pointing",
@@ -598,5 +592,11 @@
     "video_id": "CJzC9-bX9lQ",
     "topic": "Why do shoes leave squeaky footprints",
     "completed_at": 1798502236
+  },
+  {
+    "workdir": "output/1798523500",
+    "video_id": "9niQAKFU6bI",
+    "topic": "Why phone screens crack in your pocket",
+    "completed_at": 1798525021
   }
 ]

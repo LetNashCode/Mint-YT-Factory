@@ -27409,6 +27409,116 @@
       "shot": 2,
       "query": "shoes leave squeaky highly obnoxious violin every",
       "recorded_at": 1798500779
+    },
+    {
+      "asset_key": "pexels:video:32365211",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/32365211/13807585_720_1280_25fps.mp4",
+      "scene": 1,
+      "shot": 1,
+      "query": "phone you pulled your",
+      "recorded_at": 1798523582
+    },
+    {
+      "asset_key": "pexels:video:35969466",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/35969466/15250931_1280_720_60fps.mp4",
+      "scene": 1,
+      "shot": 2,
+      "query": "phone found jagged fracture right",
+      "recorded_at": 1798523590
+    },
+    {
+      "asset_key": "pexels:video:6150144",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/6150144/6150144-hd_720_1280_30fps.mp4",
+      "scene": 2,
+      "shot": 1,
+      "query": "phone naturally you blamed invisible",
+      "recorded_at": 1798523591
+    },
+    {
+      "asset_key": "pexels:video:6754827",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/6754827/6754827-hd_1280_720_25fps.mp4",
+      "scene": 2,
+      "shot": 2,
+      "query": "phone because your expensive glass",
+      "recorded_at": 1798523592
+    },
+    {
+      "asset_key": "pexels:video:3649791",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/3649791/3649791-hd_1280_720_30fps.mp4",
+      "scene": 3,
+      "shot": 1,
+      "query": "phone real culprit your own",
+      "recorded_at": 1798523593
+    },
+    {
+      "asset_key": "pexels:video:11957096",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/11957096/11957096-hd_1280_720_60fps.mp4",
+      "scene": 3,
+      "shot": 2,
+      "query": "phone every single time you",
+      "recorded_at": 1798523594
+    },
+    {
+      "asset_key": "pexels:video:7199139",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/7199139/7199139-hd_720_1280_25fps.mp4",
+      "scene": 4,
+      "shot": 1,
+      "query": "phone tight fabric acts like",
+      "recorded_at": 1798523595
+    },
+    {
+      "asset_key": "pexels:video:5999688",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/5999688/5999688-hd_1366_720_25fps.mp4",
+      "scene": 4,
+      "shot": 2,
+      "query": "phone squeezing both ends",
+      "recorded_at": 1798523597
+    },
+    {
+      "asset_key": "pexels:video:6754821",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/6754821/6754821-hd_1280_720_25fps.mp4",
+      "scene": 5,
+      "shot": 2,
+      "query": "phone torture chamber electronics stressed",
+      "recorded_at": 1798523599
+    },
+    {
+      "asset_key": "pexels:video:7223990",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/7223990/7223990-hd_1366_720_25fps.mp4",
+      "scene": 6,
+      "shot": 1,
+      "query": "phone glass doesn flex rigid",
+      "recorded_at": 1798523600
+    },
+    {
+      "asset_key": "pexels:video:6994867",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/6994867/6994867-hd_1280_720_30fps.mp4",
+      "scene": 6,
+      "shot": 2,
+      "query": "phone next time you sit",
+      "recorded_at": 1798523602
     }
   ]
 }

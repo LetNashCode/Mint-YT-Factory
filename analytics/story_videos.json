@@ -45837,5 +45837,17 @@
     "hook_type": "before_they_were_famous",
     "story_format": "strange_turning_point",
     "published_at": "2026-12-26T17:01:27Z"
+  },
+  {
+    "video_id": "EkRv-KMTv_E",
+    "topic": "Garry Kasparov: The reigning world chess champion agreed to a 1997 rematch against an upgraded supercomputer, marking a pivotal moment in human-machine rivalry.",
+    "pillar": "one_decision",
+    "person": "Garry Kasparov",
+    "title": "The Decision That Changed Everything: Garry Kasparov",
+    "workdir": "output/interactive/1798551176",
+    "latest": {},
+    "snapshots": [],
+    "hook_type": "one_decision",
+    "story_format": "one_decision"
   }
 ]

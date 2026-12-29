@@ -534,5 +534,13 @@
     "title": "Before the Fame: Dev Anand",
     "video_id": "sGKLDwskpiI",
     "workdir": "output/interactive/1798304054"
+  },
+  {
+    "topic": "Garry Kasparov: The reigning world chess champion agreed to a 1997 rematch against an upgraded supercomputer, marking a pivotal moment in human-machine rivalry.",
+    "pillar": "one_decision",
+    "person": "Garry Kasparov",
+    "title": "The Decision That Changed Everything: Garry Kasparov",
+    "video_id": "EkRv-KMTv_E",
+    "workdir": "output/interactive/1798551176"
   }
 ]

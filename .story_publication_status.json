@@ -1,7 +1,20 @@
 {
-  "status": "youtube_uploaded",
+  "status": "complete",
   "video_id": "EkRv-KMTv_E",
   "youtube_url": "https://www.youtube.com/shorts/EkRv-KMTv_E",
-  "reason": "",
-  "updated_at": 1798551675
+  "platforms": {
+    "youtube": {
+      "status": "published",
+      "video_id": "EkRv-KMTv_E"
+    },
+    "instagram": {
+      "status": "published",
+      "media_id": "17931660381445830",
+      "container_id": "18515739229097136"
+    },
+    "facebook": {
+      "status": "published",
+      "video_id": "1193257273390832"
+    }
+  }
 }

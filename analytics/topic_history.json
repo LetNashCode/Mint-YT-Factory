@@ -3514,5 +3514,17 @@
       "source": "publish_topic_selector",
       "attempt": 1
     }
+  },
+  {
+    "topic": "Why does chocolate melt quickly",
+    "normalized": "why does chocolate melt quickly",
+    "workflow": "publish",
+    "status": "reserved",
+    "reserved_at": 1798559875,
+    "recorded_at": 1798559875,
+    "metadata": {
+      "source": "publish_topic_selector",
+      "attempt": 1
+    }
   }
 ]

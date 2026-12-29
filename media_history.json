@@ -27519,6 +27519,126 @@
       "shot": 2,
       "query": "phone next time you sit",
       "recorded_at": 1798523602
+    },
+    {
+      "asset_key": "pexels:video:4110110",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/4110110/4110110-hd_1280_720_25fps.mp4",
+      "scene": 1,
+      "shot": 1,
+      "query": "chocolate hold square three",
+      "recorded_at": 1798560473
+    },
+    {
+      "asset_key": "pexels:video:7842361",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/7842361/7842361-hd_720_1280_30fps.mp4",
+      "scene": 1,
+      "shot": 2,
+      "query": "chocolate congratulations you wearing",
+      "recorded_at": 1798560478
+    },
+    {
+      "asset_key": "pexels:video:4226091",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/4226091/4226091-hd_1280_720_25fps.mp4",
+      "scene": 2,
+      "shot": 1,
+      "query": "chocolate sits rock solid your",
+      "recorded_at": 1798560483
+    },
+    {
+      "asset_key": "pexels:video:6421079",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/6421079/6421079-hd_1366_720_30fps.mp4",
+      "scene": 2,
+      "shot": 2,
+      "query": "chocolate but touches your fingers",
+      "recorded_at": 1798560492
+    },
+    {
+      "asset_key": "pexels:video:4458590",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/4458590/4458590-hd_1366_720_24fps.mp4",
+      "scene": 3,
+      "shot": 1,
+      "query": "chocolate blame cocoa butter pale",
+      "recorded_at": 1798560497
+    },
+    {
+      "asset_key": "pexels:video:8844683",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/8844683/8844683-hd_1366_720_24fps.mp4",
+      "scene": 3,
+      "shot": 2,
+      "query": "chocolate packs its fat crystals",
+      "recorded_at": 1798560502
+    },
+    {
+      "asset_key": "pexels:video:4458587",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/4458587/4458587-hd_1366_720_24fps.mp4",
+      "scene": 4,
+      "shot": 1,
+      "query": "chocolate but cocoa butter has",
+      "recorded_at": 1798560513
+    },
+    {
+      "asset_key": "pexels:video:4061791",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/4061791/4061791-hd_1280_720_24fps.mp4",
+      "scene": 4,
+      "shot": 2,
+      "query": "chocolate two degrees below your",
+      "recorded_at": 1798560521
+    },
+    {
+      "asset_key": "pexels:video:6909681",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/6909681/6909681-hd_1280_720_25fps.mp4",
+      "scene": 5,
+      "shot": 1,
+      "query": "chocolate second your fingertips touch",
+      "recorded_at": 1798560525
+    },
+    {
+      "asset_key": "pexels:video:34969813",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/34969813/14813403_720_1280_30fps.mp4",
+      "scene": 5,
+      "shot": 2,
+      "query": "chocolate shattering crystal grid seconds",
+      "recorded_at": 1798560529
+    },
+    {
+      "asset_key": "pexels:video:4458665",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/4458665/4458665-hd_1280_720_24fps.mp4",
+      "scene": 6,
+      "shot": 1,
+      "query": "chocolate not melt accident",
+      "recorded_at": 1798560534
+    },
+    {
+      "asset_key": "pexels:video:4458598",
+      "provider": "Pexels",
+      "type": "video",
+      "source_url": "https://videos.pexels.com/video-files/4458598/4458598-hd_1280_720_24fps.mp4",
+      "scene": 6,
+      "shot": 2,
+      "query": "chocolate dissolve your tongue silky",
+      "recorded_at": 1798560540
     }
   ]
 }

@@ -1,11 +1,5 @@
 [
   {
-    "workdir": "output/1793358027",
-    "video_id": "B9_eb1m7bO0",
-    "topic": "Why does a remote need pointing",
-    "completed_at": 1793359552
-  },
-  {
     "workdir": "output/1793379054",
     "video_id": "umHsYKZxcCY",
     "topic": "Why microwave buttons stick",
@@ -598,5 +592,11 @@
     "video_id": "9niQAKFU6bI",
     "topic": "Why phone screens crack in your pocket",
     "completed_at": 1798525021
+  },
+  {
+    "workdir": "output/1798560384",
+    "video_id": "2gD-MZRkNM0",
+    "topic": "Why does chocolate melt quickly",
+    "completed_at": 1798561968
   }
 ]
